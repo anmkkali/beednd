@@ -72,7 +72,7 @@ const baseCategories: Category[] = [
   {
     id: 'footwear',
     name: 'Footwear',
-    icon: 'tag',
+    icon: 'shoe',
     blurb: "Men's, women's, and athletic footwear brands. Find seasonal shoe sales, sneakers, formals, and sandals.",
     groups: [
       group('mens-footwear', "Men's Footwear", "All men's footwear", [
@@ -97,7 +97,7 @@ const baseCategories: Category[] = [
   {
     id: 'kids-baby',
     name: 'Kids & Baby',
-    icon: 'sparkle',
+    icon: 'kids',
     blurb: 'Dedicated kids fashion, baby and newborn care, toys, school wear, and children footwear brands.',
     groups: [
       group('kids-clothing', 'Kids Clothing', 'All kids clothing', [

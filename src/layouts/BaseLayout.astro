@@ -203,10 +203,44 @@ const fontsUrl =
         })
       );
 
-      // Country selector, filled with every country
-      const selects = Array.from(document.querySelectorAll<HTMLSelectElement>('[data-country-select]'));
-      const optionsHtml = countries.map((c) => `<option value="${c.code}">${c.name}</option>`).join('');
-      selects.forEach((select) => select.insertAdjacentHTML('beforeend', optionsHtml));
+      // Searchable country selector
+      const countryLists = Array.from(document.querySelectorAll<HTMLElement>('[data-country-list]'));
+      const countrySearches = Array.from(document.querySelectorAll<HTMLInputElement>('[data-country-search]'));
+
+      function renderCountryList(listEl: HTMLElement, query = '') {
+        const q = query.trim().toLowerCase();
+        const activeVal = root.dataset.marketMode === 'auto' ? 'AUTO' : root.dataset.activeMarket || 'ALL';
+        const special = [
+          { code: 'AUTO', name: 'Auto-detect' },
+          { code: 'ALL', name: 'All countries' },
+        ];
+        const filteredCountries = countries
+          .filter((c) => !q || c.name.toLowerCase().includes(q) || c.code.toLowerCase() === q)
+          .sort((a, b) => {
+            if (!q) return a.name.localeCompare(b.name);
+            const aStarts = a.name.toLowerCase().startsWith(q) || a.code.toLowerCase() === q ? 0 : 1;
+            const bStarts = b.name.toLowerCase().startsWith(q) || b.code.toLowerCase() === q ? 0 : 1;
+            return aStarts - bStarts || a.name.localeCompare(b.name);
+          });
+        const items = q
+          ? [...special.filter((s) => s.name.toLowerCase().includes(q)), ...filteredCountries]
+          : [...special, ...filteredCountries];
+
+        if (!items.length) {
+          listEl.innerHTML = '<p class="px-3 py-3 text-[13px] text-ink-muted">No matching country found.</p>';
+          return;
+        }
+        listEl.innerHTML = items
+          .map(
+            (c) =>
+              `<button type="button" data-country-option="${c.code}" class="flex w-full items-center justify-between px-3 py-2 text-left text-[13.5px] transition-colors hover:bg-base-900 ${
+                activeVal === c.code ? 'bg-base-900 font-semibold text-ink' : 'text-ink'
+              }"><span>${c.name}</span>${c.code.length === 2 ? `<span class="text-[11px] font-mono text-ink-muted">${c.code}</span>` : ''}</button>`
+          )
+          .join('');
+      }
+
+      countryLists.forEach((el) => renderCountryList(el, ''));
 
       function marketName(market: string) {
         return market === 'ALL' ? 'All countries' : countryByCode.get(market)?.name || market;
@@ -261,7 +295,10 @@ const fontsUrl =
         document.querySelectorAll('[data-country-label]').forEach((label) => {
           label.textContent = automatic && market !== 'ALL' ? `${name} (Auto)` : name;
         });
-        selects.forEach((select) => (select.value = automatic ? 'AUTO' : market));
+        countryLists.forEach((el) => {
+          const box = el.closest('[data-country-dropdown]')?.querySelector<HTMLInputElement>('[data-country-search]');
+          renderCountryList(el, box?.value || '');
+        });
         renderCities(market);
         updateBell();
         if (!localStorage.getItem('dealssite_lang')) {
@@ -494,23 +531,48 @@ const fontsUrl =
         }
       });
 
-      selects.forEach((select) =>
-        select.addEventListener('change', () => {
-          if (select.value === 'AUTO') {
-            localStorage.removeItem('dealssite_market');
-            sessionStorage.removeItem('dealssite_ip_country');
-            applyMarket(detect ? detect() : 'ALL', true);
-          } else {
-            localStorage.setItem('dealssite_market', select.value);
-            applyMarket(select.value, false);
-          }
-          // If viewing a specific brand, deal, or city page, navigate home so the new country's brands & offers are shown
-          const p = window.location.pathname;
-          if (/^\/(brands\/.+|deals\/.+|city\/.+)/.test(p)) {
-            window.location.href = '/';
-          }
+      function chooseMarket(val: string) {
+        if (val === 'AUTO') {
+          localStorage.removeItem('dealssite_market');
+          sessionStorage.removeItem('dealssite_ip_country');
+          applyMarket(detect ? detect() : 'ALL', true);
+        } else {
+          localStorage.setItem('dealssite_market', val);
+          applyMarket(val, false);
+        }
+        document.querySelectorAll('details[data-country-dropdown][open]').forEach((d) => d.removeAttribute('open'));
+        const p = window.location.pathname;
+        if (/^\/(brands\/.+|deals\/.+|city\/.+)/.test(p)) {
+          window.location.href = '/';
+        }
+      }
+
+      countrySearches.forEach((inp) =>
+        inp.addEventListener('input', () => {
+          const list = inp.closest('[data-country-dropdown]')?.querySelector<HTMLElement>('[data-country-list]');
+          if (list) renderCountryList(list, inp.value);
         })
       );
+
+      document.querySelectorAll<HTMLDetailsElement>('[data-country-dropdown]').forEach((dd) => {
+        dd.addEventListener('toggle', () => {
+          if (!dd.open) return;
+          const inp = dd.querySelector<HTMLInputElement>('[data-country-search]');
+          const list = dd.querySelector<HTMLElement>('[data-country-list]');
+          if (inp) {
+            inp.value = '';
+            if (list) renderCountryList(list, '');
+            window.setTimeout(() => inp.focus(), 15);
+          }
+        });
+      });
+
+      document.addEventListener('click', (event) => {
+        const opt = (event.target as HTMLElement | null)?.closest<HTMLElement>('[data-country-option]');
+        if (!opt) return;
+        const val = opt.dataset.countryOption;
+        if (val) chooseMarket(val);
+      });
 
       // Opening the bell marks everything as read
       document.querySelector('[data-bell]')?.addEventListener('toggle', (event) => {

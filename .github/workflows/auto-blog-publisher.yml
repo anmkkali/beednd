@@ -44,5 +44,6 @@ jobs:
             echo "No new blog generated in this run."
           else
             git commit -m "chore(blog-bot): publish country-targeted SEO guide"
+            git pull --rebase --autostash origin main
             git push
           fi

@@ -43,5 +43,6 @@ jobs:
             echo "No new AI deals in this cycle."
           else
             git commit -m "chore(ai-bot): sync AI free trials, video/image generators & discounts"
+            git pull --rebase --autostash origin main
             git push
           fi
