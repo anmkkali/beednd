@@ -3,7 +3,7 @@ title: "Best Free AI Video & Image Generators in 2026: Muse AI, Kling, Runway, F
 description: "Compare top AI video and image tools offering free plans, daily credits, and creator trials — including Muse AI, Kling, Runway, Flux, Recraft, and Hailuo."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/ai-video-gen.jpg"
+hero_image: "/images/blog/ai-video-gen.svg"
 target_country: "GLOBAL"
 is_published: true
 tags:

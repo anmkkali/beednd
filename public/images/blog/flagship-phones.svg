@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#161615"/>
+  <rect x="36" y="36" width="1128" height="603" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <text x="600" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="4" font-weight="600" fill="#A1A1AA">FLAGSHIP SMARTPHONE LAUNCH &amp; TRADE-IN GUIDE</text>
+
+  <!-- Phone 1: iPhone Pro silhouette (single clean triple-lens module) -->
+  <g transform="translate(145, 140)">
+    <rect x="0" y="0" width="220" height="430" rx="34" fill="url(#tiGrad)" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="20" y="20" width="84" height="84" rx="20" fill="#1F1F1D" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="44" cy="44" r="14" fill="#0B0B0A" stroke="#52525B" stroke-width="2.5"/>
+    <circle cx="44" cy="80" r="14" fill="#0B0B0A" stroke="#52525B" stroke-width="2.5"/>
+    <circle cx="78" cy="62" r="14" fill="#0B0B0A" stroke="#52525B" stroke-width="2.5"/>
+    <circle cx="78" cy="36" r="4" fill="#FDE68A"/>
+    <text x="110" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="600" fill="#F7F5F0">iPhone Pro</text>
+    <text x="110" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#D4D4D8">Trade-in &amp; Carrier Deals</text>
+  </g>
+
+  <!-- Phone 2: Galaxy S Ultra silhouette (clean vertical quad-ring layout) -->
+  <g transform="translate(490, 125)">
+    <rect x="0" y="0" width="220" height="445" rx="16" fill="#232321" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="2"/>
+    <circle cx="42" cy="44" r="13" fill="#0B0B0A" stroke="#71717A" stroke-width="2.5"/>
+    <circle cx="42" cy="80" r="13" fill="#0B0B0A" stroke="#71717A" stroke-width="2.5"/>
+    <circle cx="42" cy="116" r="13" fill="#0B0B0A" stroke="#71717A" stroke-width="2.5"/>
+    <circle cx="74" cy="62" r="9" fill="#0B0B0A" stroke="#71717A" stroke-width="2"/>
+    <circle cx="74" cy="96" r="4" fill="#FDE68A"/>
+    <text x="110" y="355" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="600" fill="#F7F5F0">Galaxy Ultra</text>
+    <text x="110" y="385" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#D4D4D8">Pre-Order Bundle Credits</text>
+  </g>
+
+  <!-- Phone 3: Google Pixel Pro silhouette (clean horizontal visor bar) -->
+  <g transform="translate(835, 140)">
+    <rect x="0" y="0" width="220" height="430" rx="30" fill="#2A2926" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="2"/>
+    <rect x="16" y="42" width="188" height="48" rx="24" fill="#121211" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+    <circle cx="54" cy="66" r="13" fill="#09090B" stroke="#71717A" stroke-width="2"/>
+    <circle cx="92" cy="66" r="13" fill="#09090B" stroke="#71717A" stroke-width="2"/>
+    <circle cx="130" cy="66" r="13" fill="#09090B" stroke="#71717A" stroke-width="2"/>
+    <circle cx="172" cy="66" r="5" fill="#FDE68A"/>
+    <text x="110" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="600" fill="#F7F5F0">Pixel Pro</text>
+    <text x="110" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#D4D4D8">On-Device AI &amp; Offers</text>
+  </g>
+
+  <defs>
+    <linearGradient id="tiGrad" x1="0" y1="0" x2="220" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+</svg>
