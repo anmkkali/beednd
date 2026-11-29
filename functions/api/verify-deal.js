@@ -1,4 +1,5 @@
-import { esc, sendResendEmail } from './_resend.js';
+import { esc, jsonResponse, sendResendEmail } from './_resend.js';
+import { dealLiveTemplate, dealRejectedTemplate } from './_templates.js';
 
 function htmlPage(title, bodyHtml, status = 200) {
   return new Response(
@@ -8,56 +9,101 @@ function htmlPage(title, bodyHtml, status = 200) {
   );
 }
 
-export async function onRequestGet({ request, env }) {
-  try {
-    const url = new URL(request.url);
-    const id = Number(url.searchParams.get('id') || '0');
-    const token = String(url.searchParams.get('token') || '').trim();
+async function handleVerify({ id, token, action, reason, dealUrl, badgeText, brandName, code, env, wantsJson }) {
+  if (!id || !env.DB) {
+    return wantsJson ? jsonResponse({ error: 'Missing id or DB' }, 400) : htmlPage('Invalid Request', '<h2>Invalid verification link</h2>', 400);
+  }
 
-    if (!id || !token || !env.DB) {
-      return htmlPage('Invalid Request', '<h2>Invalid verification link</h2><p>Missing deal id or token.</p>', 400);
-    }
+  const row = await env.DB.prepare('SELECT id, title, claim_url, email, status, token FROM deal_submissions WHERE id = ?1')
+    .bind(id)
+    .first();
 
-    const row = await env.DB.prepare('SELECT id, title, claim_url, email, status, token FROM deal_submissions WHERE id = ?1')
-      .bind(id)
-      .first();
+  if (!row || row.token !== token) {
+    return wantsJson ? jsonResponse({ error: 'Unauthorized' }, 403) : htmlPage('Unauthorized', '<h2>Invalid or expired link</h2>', 403);
+  }
 
-    if (!row || row.token !== token) {
-      return htmlPage('Unauthorized', '<h2>Invalid or expired link</h2><p>This verification link does not match.</p>', 403);
-    }
+  if (row.status !== 'pending') {
+    return wantsJson
+      ? jsonResponse({ ok: true, already: row.status })
+      : htmlPage('Already Processed', `<h2>Already ${esc(row.status)}</h2><p><strong>${esc(row.title)}</strong> was already processed.</p>`);
+  }
 
-    if (row.status === 'live') {
-      return htmlPage(
-        'Already Notified',
-        `<h2>Already marked live</h2><p><strong>${esc(row.title)}</strong> was already verified and ${esc(row.email)} was notified.</p>`
-      );
-    }
+  const nextStatus = action === 'reject' ? 'rejected' : 'live';
+  await env.DB.prepare('UPDATE deal_submissions SET status = ?1 WHERE id = ?2').bind(nextStatus, id).run();
 
-    await env.DB.prepare("UPDATE deal_submissions SET status = 'live' WHERE id = ?1").bind(id).run();
-
+  if (nextStatus === 'live') {
     await sendResendEmail(env.RESEND_API_KEY, {
       from: 'BeeDND Nectar <nectar@beednd.com>',
       to: row.email,
       replyTo: 'nectar@beednd.com',
       subject: `Your deal is now live on BeeDND: ${row.title}`,
-      html: `
-        <div style="font-family:system-ui,-apple-system,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#111;">
-          <h2 style="margin:0 0 12px;">Great news — your deal is verified &amp; live!</h2>
-          <p style="line-height:1.6;color:#333;">
-            Your submitted deal <strong>${esc(row.title)}</strong> has been verified and is now live on BeeDND.
-          </p>
-          <p style="margin-top:24px;">
-            <a href="https://beednd.com/" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:10px 18px;border-radius:4px;font-weight:600;">View on BeeDND</a>
-          </p>
-        </div>
-      `,
+      html: dealLiveTemplate({
+        title: row.title,
+        brandName: brandName || 'BeeDND Verified',
+        badgeText: badgeText || 'VERIFIED LIVE',
+        code: code || '',
+        dealUrl: dealUrl || 'https://beednd.com/',
+      }),
     });
+  } else {
+    await sendResendEmail(env.RESEND_API_KEY, {
+      from: 'BeeDND Nectar <nectar@beednd.com>',
+      to: row.email,
+      replyTo: 'nectar@beednd.com',
+      subject: `Verification update for your BeeDND deal: ${row.title}`,
+      html: dealRejectedTemplate({ title: row.title, reason }),
+    });
+  }
 
-    return htmlPage(
-      'Deal Verified & Submitter Notified',
-      `<h2>Deal marked live!</h2><p><strong>${esc(row.title)}</strong> is now marked live, and an email notification was sent to <strong>${esc(row.email)}</strong> from <code>nectar@beednd.com</code>.</p>`
-    );
+  return wantsJson
+    ? jsonResponse({ ok: true, status: nextStatus, email: row.email })
+    : htmlPage(
+        `Deal ${nextStatus}`,
+        `<h2>Deal marked ${esc(nextStatus)}!</h2><p><strong>${esc(row.title)}</strong> was marked <strong>${esc(nextStatus)}</strong> and <strong>${esc(row.email)}</strong> has been notified.</p>`
+      );
+}
+
+export async function onRequestGet({ request, env }) {
+  try {
+    const url = new URL(request.url);
+    return await handleVerify({
+      id: Number(url.searchParams.get('id') || '0'),
+      token: String(url.searchParams.get('token') || '').trim(),
+      action: String(url.searchParams.get('action') || 'approve').trim(),
+      reason: String(url.searchParams.get('reason') || '').trim(),
+      dealUrl: String(url.searchParams.get('deal_url') || '').trim(),
+      badgeText: String(url.searchParams.get('badge') || '').trim(),
+      brandName: String(url.searchParams.get('brand') || '').trim(),
+      code: String(url.searchParams.get('code') || '').trim(),
+      env,
+      wantsJson: false,
+    });
   } catch (err) {
     return htmlPage('Error', `<h2>Something went wrong</h2><p>${esc(err?.message || 'Unknown error')}</p>`, 500);
+  }
+}
+
+export async function onRequestPost({ request, env }) {
+  try {
+    const auth = request.headers.get('Authorization') || '';
+    const expected = env.ADMIN_SECRET ? `Bearer ${env.ADMIN_SECRET}` : '';
+    const body = await request.json();
+    if (!expected || auth !== expected) {
+      return jsonResponse({ error: 'Unauthorized' }, 401);
+    }
+    return await handleVerify({
+      id: Number(body.id || 0),
+      token: String(body.token || '').trim(),
+      action: String(body.action || 'approve').trim(),
+      reason: String(body.reason || '').trim(),
+      dealUrl: String(body.deal_url || '').trim(),
+      badgeText: String(body.badge || '').trim(),
+      brandName: String(body.brand || '').trim(),
+      code: String(body.code || '').trim(),
+      env,
+      wantsJson: true,
+    });
+  } catch (err) {
+    return jsonResponse({ error: err?.message || 'Failed' }, 500);
   }
 }

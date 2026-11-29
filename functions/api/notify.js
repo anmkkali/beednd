@@ -1,4 +1,5 @@
-import { esc, jsonResponse, sendResendEmail } from './_resend.js';
+import { jsonResponse, sendResendEmail } from './_resend.js';
+import { welcomeTemplate } from './_templates.js';
 
 export async function onRequestPost({ request, env }) {
   try {
@@ -29,23 +30,7 @@ export async function onRequestPost({ request, env }) {
       to: email,
       replyTo: 'hey@beednd.com',
       subject: `You're subscribed to BeeDND deal alerts (${brandLabel})`,
-      html: `
-        <div style="font-family:system-ui,-apple-system,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#111;">
-          <h2 style="margin:0 0 12px;">Welcome to BeeDND Drops, ${esc(name)}!</h2>
-          <p style="line-height:1.6;color:#333;">
-            You're all set to receive verified deal alerts for <strong>${esc(brandLabel)}</strong>.
-          </p>
-          <p style="line-height:1.6;color:#333;">
-            As soon as a fresh discount, promo code, or seasonal sale drops, we'll send it straight to your inbox.
-          </p>
-          <p style="margin-top:24px;">
-            <a href="https://beednd.com/" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:10px 18px;border-radius:4px;font-weight:600;">Browse Live Deals</a>
-          </p>
-          <p style="margin-top:24px;font-size:12px;color:#777;">
-            Questions? Reply to this email or write to hey@beednd.com.
-          </p>
-        </div>
-      `,
+      html: welcomeTemplate({ name, brandLabel }),
     });
 
     return jsonResponse({ ok: true });

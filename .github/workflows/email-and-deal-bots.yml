@@ -1,0 +1,27 @@
+name: Deal Verification & Support Email Bots
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+jobs:
+  run-bots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install httpx beautifulsoup4
+      - name: Run deal verification and 12h support reply bots
+        env:
+          BEEDND_ADMIN_SECRET: ${{ secrets.BEEDND_ADMIN_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$BEEDND_ADMIN_SECRET" ]; then
+            echo "BEEDND_ADMIN_SECRET secret not set; skipping."
+            exit 0
+          fi
+          python scripts/process_deal_and_email_bots.py

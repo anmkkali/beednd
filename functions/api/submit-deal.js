@@ -1,4 +1,5 @@
 import { esc, jsonResponse, sendResendEmail } from './_resend.js';
+import { submissionReceivedTemplate } from './_templates.js';
 
 export async function onRequestPost({ request, env }) {
   try {
@@ -32,7 +33,8 @@ export async function onRequestPost({ request, env }) {
       submissionId = insertRes.meta?.last_row_id || 0;
     }
 
-    const verifyUrl = `https://beednd.com/api/verify-deal?id=${encodeURIComponent(String(submissionId))}&token=${encodeURIComponent(token)}`;
+    const approveUrl = `https://beednd.com/api/verify-deal?id=${encodeURIComponent(String(submissionId))}&token=${encodeURIComponent(token)}&action=approve`;
+    const rejectUrl = `https://beednd.com/api/verify-deal?id=${encodeURIComponent(String(submissionId))}&token=${encodeURIComponent(token)}&action=reject`;
 
     // 1. Notify BeeDND review inbox (nectar@beednd.com -> beedndeals@gmail.com)
     await sendResendEmail(env.RESEND_API_KEY, {
@@ -51,8 +53,11 @@ export async function onRequestPost({ request, env }) {
           ${
             submissionId
               ? `<p style="margin-top:24px;">
-                  <a href="${esc(verifyUrl)}" style="display:inline-block;background:#16a34a;color:#fff;text-decoration:none;padding:12px 20px;border-radius:4px;font-weight:700;">
-                    Mark Deal Live &amp; Notify Submitter
+                  <a href="${esc(approveUrl)}" style="display:inline-block;background:#16a34a;color:#fff;text-decoration:none;padding:11px 18px;border-radius:4px;font-weight:700;margin-right:8px;">
+                    Mark Live &amp; Notify Submitter
+                  </a>
+                  <a href="${esc(rejectUrl)}" style="display:inline-block;background:#dc2626;color:#fff;text-decoration:none;padding:11px 18px;border-radius:4px;font-weight:700;">
+                    Reject &amp; Notify Issues
                   </a>
                 </p>`
               : ''
@@ -61,23 +66,13 @@ export async function onRequestPost({ request, env }) {
       `,
     });
 
-    // 2. Confirm receipt to submitter
+    // 2. Branded editorial confirmation to submitter (1-24 hours review notice)
     await sendResendEmail(env.RESEND_API_KEY, {
       from: 'BeeDND Nectar <nectar@beednd.com>',
       to: email,
       replyTo: 'nectar@beednd.com',
       subject: `We received your deal submission: ${title}`,
-      html: `
-        <div style="font-family:system-ui,-apple-system,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#111;">
-          <h2 style="margin:0 0 12px;">Thanks for sharing a deal on BeeDND!</h2>
-          <p style="line-height:1.6;color:#333;">
-            We received your submission: <strong>${esc(title)}</strong>.
-          </p>
-          <p style="line-height:1.6;color:#333;">
-            Our team will verify the offer details and send you an email as soon as it goes live on BeeDND.
-          </p>
-        </div>
-      `,
+      html: submissionReceivedTemplate({ title }),
     });
 
     return jsonResponse({ ok: true, id: submissionId });
