@@ -1,31 +1,9 @@
 ---
-import { getCollection } from 'astro:content';
 import Icon from '../common/Icon.astro';
-import BrandMark from '../common/BrandMark.astro';
 import { categories } from '../../data/taxonomy';
 
-const deals = await getCollection('deals', ({ data }) => data.status === 'active');
-const brands = await getCollection('brands');
-const posts = await getCollection('blog', ({ data }) => data.is_published);
-
-const brandMap = new Map(brands.map((b) => [b.data.id, b.data]));
-
-const fashionSynonyms = 'trouser trousers pants pant denim jeans shirt shirts polo tee tees t-shirt kurtas kurta lawn unstitched stitched fabric fabrics apparel clothes clothing wear suit bottoms';
-const aiSynonyms = 'ai llm gpt model generator video transcription voice prompts bot builder';
-const techSynonyms = 'laptop computer phone mobile hardware gadgets accessories audio hosting server';
-
-function getEnrichedTerms(deal: any, brandName: string) {
-  let extra = '';
-  const cat = deal.data.category;
-  if (cat === 'clothing-fashion' || deal.data.brand_id === 'engine' || deal.data.brand_id === 'khaadi' || deal.data.brand_id === 'sapphire') {
-    extra += ` ${fashionSynonyms}`;
-  } else if (cat === 'ai-tools') {
-    extra += ` ${aiSynonyms}`;
-  } else if (cat === 'tech-electronics') {
-    extra += ` ${techSynonyms}`;
-  }
-  return `${deal.data.title} ${brandName} ${deal.data.brand_id} ${cat} ${deal.data.offer_kind || ''} ${deal.data.deal_type} ${(deal.data.cities || []).join(' ')} ${(deal.data.tags || []).join(' ')} ${deal.data.discount_value} ${deal.data.applies_to || ''} ${extra}`.toLowerCase();
-}
+const fashionSynonyms =
+  'trouser trousers pants pant denim jeans shirt shirts polo tee tees t-shirt kurtas kurta lawn unstitched stitched fabric fabrics apparel clothes clothing wear suit bottoms';
 ---
 
 <div id="search-modal" class="fixed inset-0 z-[70] hidden items-start justify-center bg-black/60 p-3 pt-[5vh] sm:p-6 sm:pt-[7vh] backdrop-blur-sm">
@@ -55,89 +33,33 @@ function getEnrichedTerms(deal: any, brandName: string) {
 
     <!-- Search Results List -->
     <div class="max-h-[68vh] space-y-6 overflow-y-auto p-4 sm:p-6">
+      <p id="search-loading" class="hidden py-6 text-center text-[13.5px] text-ink-muted">Loading search index...</p>
       <p id="search-empty" class="hidden py-12 text-center text-[15px] text-ink-muted">No matching brands or offers found for this query.</p>
 
       <!-- DEALS GROUP -->
-      <div class="search-group">
+      <div id="search-deals-group" class="search-group hidden">
         <div class="mb-2.5 flex items-center justify-between px-2">
           <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Discounts & Offers</p>
           <span class="text-[11px] text-ink-muted">Filtered by country & city</span>
         </div>
-        <div class="divide-y editorial-rule border-y editorial-rule">
-          {deals.map((deal) => {
-            const brand = brandMap.get(deal.data.brand_id);
-            const brandName = brand?.name || deal.data.brand_id;
-            const searchTerm = getEnrichedTerms(deal, brandName);
-            return (
-              <a
-                href={`/deals/${deal.data.slug}`}
-                data-search-item
-                data-market={deal.data.country}
-                data-search-term={searchTerm}
-                class="flex items-center justify-between gap-3 px-3 py-3 hover:bg-base-900 transition-colors"
-              >
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="shrink-0">
-                    <BrandMark name={brandName} logoUrl={brand?.logo_url} size="sm" />
-                  </div>
-                  <div class="min-w-0">
-                    <div class="flex items-center gap-2">
-                      <span class="text-[11.5px] font-bold uppercase tracking-wider text-ink-muted">{brandName}</span>
-                      {deal.data.cities && deal.data.cities.length > 0 && (
-                        <span class="hidden items-center gap-1 text-[11px] text-ink-muted sm:inline-flex">
-                          <Icon name="location" class="h-3 w-3" />
-                          {deal.data.cities.slice(0, 2).join(', ')}{deal.data.cities.length > 2 ? ` +${deal.data.cities.length - 2}` : ''}
-                        </span>
-                      )}
-                    </div>
-                    <span class="line-clamp-1 text-[14px] font-semibold text-ink sm:text-[14.5px]">{deal.data.title}</span>
-                  </div>
-                </div>
-                <div class="shrink-0 text-right">
-                  <span class="editorial-pill px-2.5 py-1 text-[12px] font-semibold text-ink">
-                    {deal.data.badge_text || deal.data.discount_value}
-                  </span>
-                </div>
-              </a>
-            );
-          })}
-        </div>
+        <div id="search-deals-list" class="divide-y editorial-rule border-y editorial-rule"></div>
       </div>
 
       <!-- BRANDS GROUP -->
-      <div class="search-group">
+      <div id="search-brands-group" class="search-group hidden">
         <p class="mb-2 px-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Brands</p>
-        <div class="divide-y editorial-rule border-y editorial-rule">
-          {brands.map((brand) => (
-            <a
-              href={`/brands/${brand.data.slug}`}
-              data-search-item
-              data-market={brand.data.country}
-              data-search-term={`${brand.data.name} ${brand.data.categories.join(' ')} ${brand.data.country} brand ${brand.data.name.toLowerCase() === 'engine' ? fashionSynonyms : ''}`}
-              class="flex items-center justify-between gap-3 px-3 py-2.5 hover:bg-base-900 transition-colors"
-            >
-              <span class="flex items-center gap-3">
-                <BrandMark name={brand.data.name} logoUrl={brand.data.logo_url} size="sm" />
-                <span class="text-[14.5px] font-semibold text-ink">{brand.data.name}</span>
-                {brand.data.country && brand.data.country !== 'GLOBAL' && (
-                  <span class="text-[11px] font-medium text-ink-muted border editorial-rule px-1.5 py-0.2 rounded">{brand.data.country}</span>
-                )}
-              </span>
-              <Icon name="arrow" class="h-4 w-4 text-ink-muted" />
-            </a>
-          ))}
-        </div>
+        <div id="search-brands-list" class="divide-y editorial-rule border-y editorial-rule"></div>
       </div>
 
       <!-- CATEGORIES GROUP -->
-      <div class="search-group">
+      <div id="search-cats-group" class="search-group">
         <p class="mb-2 px-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Categories</p>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
           {categories.map((category) => (
             <a
               href={`/categories/${category.id}`}
-              data-search-item
-              data-search-term={`${category.name} ${category.groups.map((g) => g.label).join(' ')} ${category.id === 'clothing-fashion' ? fashionSynonyms : ''}`}
+              data-search-cat
+              data-search-term={`${category.name} ${category.groups.map((g) => g.label).join(' ')} ${category.id === 'clothing-fashion' ? fashionSynonyms : ''}`.toLowerCase()}
               class="flex items-center gap-2 border editorial-rule px-3 py-2 text-[13px] font-medium text-ink hover:bg-base-900 transition-colors"
             >
               <Icon name={category.icon} class="h-4 w-4 shrink-0" />
@@ -148,49 +70,153 @@ function getEnrichedTerms(deal: any, brandName: string) {
       </div>
 
       <!-- BLOG GROUP -->
-      <div class="search-group">
+      <div id="search-posts-group" class="search-group hidden">
         <p class="mb-2 px-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Buying Guides & Blog</p>
-        <div class="divide-y editorial-rule border-y editorial-rule">
-          {posts.map((post) => (
-            <a
-              href={`/blog/${post.slug}`}
-              data-search-item
-              data-market={post.data.target_country}
-              data-search-term={`${post.data.title} ${post.data.tags.join(' ')} blog`}
-              class="flex items-center justify-between gap-3 px-3 py-2.5 text-[14px] text-ink hover:bg-base-900 transition-colors"
-            >
-              <span class="truncate">{post.data.title}</span>
-              <Icon name="arrow" class="h-4 w-4 shrink-0 text-ink-muted" />
-            </a>
-          ))}
-        </div>
+        <div id="search-posts-list" class="divide-y editorial-rule border-y editorial-rule"></div>
       </div>
     </div>
   </div>
 </div>
 
 <script>
+  type SearchPayload = {
+    d: [string, string, string, string, string, string, string, string][];
+    b: [string, string, string, string, string][];
+    p: [string, string, string, string][];
+  };
+
   const modal = document.getElementById('search-modal');
   const input = document.getElementById('pagefind-input') as HTMLInputElement | null;
-  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-search-item]'));
-  const groups = Array.from(document.querySelectorAll<HTMLElement>('.search-group'));
   const emptyMsg = document.getElementById('search-empty');
-  const shown = (el: Element) => getComputedStyle(el).display !== 'none';
+  const loadingMsg = document.getElementById('search-loading');
+  const dealsGroup = document.getElementById('search-deals-group');
+  const dealsList = document.getElementById('search-deals-list');
+  const brandsGroup = document.getElementById('search-brands-group');
+  const brandsList = document.getElementById('search-brands-list');
+  const catsGroup = document.getElementById('search-cats-group');
+  const catItems = Array.from(document.querySelectorAll<HTMLElement>('[data-search-cat]'));
+  const postsGroup = document.getElementById('search-posts-group');
+  const postsList = document.getElementById('search-posts-list');
 
-  function filter() {
+  let indexPromise: Promise<SearchPayload> | null = null;
+  let indexData: SearchPayload | null = (window as any).__dsSearchIndex || null;
+
+  function esc(str: string) {
+    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function brandAvatar(name: string, logoUrl: string) {
+    const initial = esc((name || 'B').charAt(0).toUpperCase());
+    if (logoUrl) {
+      return `<span class="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border editorial-rule bg-base-900 text-[12px] font-bold text-ink"><img src="${esc(logoUrl)}" alt="${esc(name)}" class="h-full w-full object-contain p-1" loading="lazy" onerror="this.remove()" /></span>`;
+    }
+    return `<span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border editorial-rule bg-base-900 text-[12px] font-bold text-ink">${initial}</span>`;
+  }
+
+  function marketAllowed(country: string) {
+    const root = document.documentElement;
+    if (root.hasAttribute('data-ignore-market')) return true;
+    const active = root.dataset.activeMarket || 'ALL';
+    return active === 'ALL' || !country || country === 'GLOBAL' || country === active;
+  }
+
+  function loadIndex() {
+    if (indexData) return Promise.resolve(indexData);
+    if (!indexPromise) {
+      loadingMsg?.classList.remove('hidden');
+      indexPromise = fetch('/search-index.json')
+        .then((r) => r.json())
+        .then((data: SearchPayload) => {
+          indexData = data;
+          (window as any).__dsSearchIndex = data;
+          loadingMsg?.classList.add('hidden');
+          return data;
+        })
+        .catch(() => {
+          loadingMsg?.classList.add('hidden');
+          return { d: [], b: [], p: [] };
+        });
+    }
+    return indexPromise;
+  }
+
+  function renderResults() {
     const query = input?.value.trim().toLowerCase() || '';
-    items.forEach((item) => {
-      const match = !query || (item.dataset.searchTerm || '').toLowerCase().includes(query);
-      item.classList.toggle('search-miss', !match);
+
+    let catVisible = 0;
+    catItems.forEach((el) => {
+      const ok = !query || (el.dataset.searchTerm || '').includes(query);
+      el.classList.toggle('search-miss', !ok);
+      if (ok) catVisible++;
     });
-    let anyVisible = false;
-    groups.forEach((group) => {
-      const has = Array.from(group.querySelectorAll<HTMLElement>('[data-search-item]')).some(
-        (el) => !el.classList.contains('search-miss') && shown(el)
-      );
-      group.style.display = has ? '' : 'none';
-      if (has) anyVisible = true;
-    });
+    catsGroup?.classList.toggle('hidden', catVisible === 0);
+
+    if (!indexData) {
+      emptyMsg?.classList.add('hidden');
+      return;
+    }
+
+    const matchedDeals: SearchPayload['d'] = [];
+    for (let i = 0; i < indexData.d.length && matchedDeals.length < 30; i++) {
+      const row = indexData.d[i];
+      if (!marketAllowed(row[3])) continue;
+      if (!query || row[6].includes(query)) matchedDeals.push(row);
+    }
+
+    const matchedBrands: SearchPayload['b'] = [];
+    for (let i = 0; i < indexData.b.length && matchedBrands.length < 24; i++) {
+      const row = indexData.b[i];
+      if (!marketAllowed(row[2])) continue;
+      if (!query || row[3].includes(query)) matchedBrands.push(row);
+    }
+
+    const matchedPosts: SearchPayload['p'] = [];
+    for (let i = 0; i < indexData.p.length && matchedPosts.length < 12; i++) {
+      const row = indexData.p[i];
+      if (!marketAllowed(row[2])) continue;
+      if (!query || row[3].includes(query)) matchedPosts.push(row);
+    }
+
+    if (dealsList) {
+      dealsList.innerHTML = matchedDeals
+        .map(
+          ([slug, title, brandName, , badge, citiesLabel, , logoUrl]) =>
+            `<a href="/deals/${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-3 hover:bg-base-900 transition-colors">` +
+            `<div class="flex items-center gap-3 min-w-0">${brandAvatar(brandName, logoUrl)}<div class="min-w-0">` +
+            `<div class="flex items-center gap-2"><span class="text-[11.5px] font-bold uppercase tracking-wider text-ink-muted">${esc(brandName)}</span>` +
+            (citiesLabel ? `<span class="hidden items-center gap-1 text-[11px] text-ink-muted sm:inline-flex">${esc(citiesLabel)}</span>` : '') +
+            `</div><span class="line-clamp-1 text-[14px] font-semibold text-ink sm:text-[14.5px]">${esc(title)}</span></div></div>` +
+            `<div class="shrink-0 text-right"><span class="editorial-pill px-2.5 py-1 text-[12px] font-semibold text-ink">${esc(badge)}</span></div></a>`
+        )
+        .join('');
+    }
+    dealsGroup?.classList.toggle('hidden', matchedDeals.length === 0);
+
+    if (brandsList) {
+      brandsList.innerHTML = matchedBrands
+        .map(
+          ([slug, name, country, , logoUrl]) =>
+            `<a href="/brands/${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-2.5 hover:bg-base-900 transition-colors">` +
+            `<span class="flex items-center gap-3">${brandAvatar(name, logoUrl)}<span class="text-[14.5px] font-semibold text-ink">${esc(name)}</span>` +
+            (country && country !== 'GLOBAL' ? `<span class="text-[11px] font-medium text-ink-muted border editorial-rule px-1.5 py-0.2 rounded">${esc(country)}</span>` : '') +
+            `</span><span class="text-ink-muted text-[13px]">&rarr;</span></a>`
+        )
+        .join('');
+    }
+    brandsGroup?.classList.toggle('hidden', matchedBrands.length === 0);
+
+    if (postsList) {
+      postsList.innerHTML = matchedPosts
+        .map(
+          ([slug, title]) =>
+            `<a href="/blog/${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-2.5 text-[14px] text-ink hover:bg-base-900 transition-colors">` +
+            `<span class="truncate">${esc(title)}</span><span class="text-ink-muted text-[13px]">&rarr;</span></a>`
+        )
+        .join('');
+    }
+    postsGroup?.classList.toggle('hidden', matchedPosts.length === 0);
+
+    const anyVisible = catVisible > 0 || matchedDeals.length > 0 || matchedBrands.length > 0 || matchedPosts.length > 0;
     emptyMsg?.classList.toggle('hidden', anyVisible);
   }
 
@@ -198,7 +224,8 @@ function getEnrichedTerms(deal: any, brandName: string) {
     modal?.classList.remove('hidden');
     modal?.classList.add('flex');
     document.body.style.overflow = 'hidden';
-    filter();
+    renderResults();
+    loadIndex().then(() => renderResults());
     window.setTimeout(() => input?.focus(), 10);
   }
 
@@ -208,9 +235,32 @@ function getEnrichedTerms(deal: any, brandName: string) {
     document.body.style.overflow = '';
   }
 
-  document.querySelectorAll('#header-search-btn, [data-search-open]').forEach((el) => el.addEventListener('click', openSearch));
+  if (!(window as any).__dsSearchBound) {
+    (window as any).__dsSearchBound = true;
+    document.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest('#header-search-btn, [data-search-open]')) {
+        openSearch();
+        return;
+      }
+      if (target?.closest('#search-modal a[href]')) {
+        closeSearch();
+        return;
+      }
+      const button = target?.closest('.copy-code-btn') as HTMLElement | null;
+      if (!button) return;
+      const code = button.dataset.code;
+      if (!code) return;
+      navigator.clipboard?.writeText(code);
+      const original = button.textContent;
+      button.textContent = 'Copied';
+      window.setTimeout(() => (button.textContent = original), 1800);
+      if (button.dataset.outbound) window.open(button.dataset.outbound, '_blank', 'noopener,noreferrer');
+    });
+  }
+
   document.getElementById('close-search-modal-btn')?.addEventListener('click', closeSearch);
-  input?.addEventListener('input', filter);
+  input?.addEventListener('input', renderResults);
   modal?.addEventListener('click', (event) => {
     if (event.target === modal) closeSearch();
   });
@@ -218,7 +268,7 @@ function getEnrichedTerms(deal: any, brandName: string) {
     btn.addEventListener('click', () => {
       if (!input) return;
       input.value = btn.dataset.quickQuery || '';
-      filter();
+      loadIndex().then(() => renderResults());
       input.focus();
     })
   );
@@ -229,19 +279,6 @@ function getEnrichedTerms(deal: any, brandName: string) {
       openSearch();
     }
     if (event.key === 'Escape') closeSearch();
-  });
-
-  // Copy-code buttons used on deal cards and deal pages
-  document.addEventListener('click', (event) => {
-    const button = (event.target as HTMLElement).closest('.copy-code-btn') as HTMLElement | null;
-    if (!button) return;
-    const code = button.dataset.code;
-    if (!code) return;
-    navigator.clipboard?.writeText(code);
-    const original = button.textContent;
-    button.textContent = 'Copied';
-    window.setTimeout(() => (button.textContent = original), 1800);
-    if (button.dataset.outbound) window.open(button.dataset.outbound, '_blank', 'noopener,noreferrer');
   });
 </script>
 
