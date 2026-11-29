@@ -3,11 +3,23 @@ import Icon from './Icon.astro';
 import Logo from './Logo.astro';
 import { getCollection } from 'astro:content';
 
+const nowMs = Date.now();
 const brands = await getCollection('brands');
 const brandNames = new Map(brands.map((brand) => [brand.data.id, brand.data.name]));
-const latest = (await getCollection('deals', ({ data }) => data.status === 'active'))
-  .sort((a, b) => b.data.last_verified_at.localeCompare(a.data.last_verified_at))
-  .slice(0, 8);
+const activeSorted = (await getCollection('deals', ({ data }) => data.status === 'active'))
+  .filter((d) => !d.data.end_date || Number.isNaN(Date.parse(d.data.end_date)) || Date.parse(d.data.end_date) >= nowMs)
+  .sort((a, b) => b.data.last_verified_at.localeCompare(a.data.last_verified_at));
+
+const perCountryNotif = new Map<string, number>();
+const latest = activeSorted
+  .filter((d) => {
+    const c = d.data.country || 'GLOBAL';
+    const n = perCountryNotif.get(c) || 0;
+    if (n >= 4) return false;
+    perCountryNotif.set(c, n + 1);
+    return true;
+  })
+  .slice(0, 40);
 ---
 
 <header class="w-full border-b editorial-rule bg-base-950/95 backdrop-blur-md">
@@ -106,12 +118,12 @@ const latest = (await getCollection('deals', ({ data }) => data.status === 'acti
             {latest.length || 8}
           </span>
         </summary>
-        <div data-mobile-panel class="fixed left-3 right-3 top-14 z-50 border editorial-rule bg-base-950 shadow-xl sm:absolute sm:left-auto sm:right-0 sm:top-12 sm:w-96">
+        <div data-mobile-panel class="fixed left-3 right-3 top-[var(--sticky-top-h,92px)] z-50 border editorial-rule bg-base-950 shadow-xl sm:absolute sm:left-auto sm:right-0 sm:top-12 sm:w-96">
           <p class="border-b editorial-rule px-4 py-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">New discounts</p>
-          <ul class="max-h-[60vh] overflow-y-auto">
+          <ul class="max-h-[60vh] overflow-y-auto overscroll-contain">
             {latest.map((deal) => (
               <li data-notif-item data-market={deal.data.country} data-ts={Date.parse(deal.data.last_verified_at)}>
-                <a href={`/deals/${deal.data.slug}`} class="block border-b editorial-rule px-4 py-3 hover:bg-base-900">
+                <a href={`/deals/${deal.data.slug}/`} data-astro-prefetch class="block border-b editorial-rule px-4 py-3 transition-colors hover:bg-base-900">
                   <span class="block text-[12px] font-semibold uppercase tracking-[0.08em] text-ink-muted">{brandNames.get(deal.data.brand_id) || deal.data.brand_id}</span>
                   <span class="mt-0.5 block text-[14px] leading-snug text-ink">{deal.data.title}</span>
                   <span class="mt-1 inline-block text-[12.5px] font-semibold text-ink">{deal.data.badge_text || deal.data.discount_value}</span>

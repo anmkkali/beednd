@@ -500,6 +500,9 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       });
 
       document.addEventListener('astro:before-preparation', () => {
+        document.querySelectorAll<HTMLDetailsElement>('details[data-dropdown][open]').forEach((dropdown) => {
+          dropdown.removeAttribute('open');
+        });
         const bar = document.getElementById('nav-progress');
         if (bar) {
           bar.style.opacity = '1';
@@ -600,10 +603,14 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         true
       );
 
-      // Close dropdowns on outside click or Escape
+      // Close dropdowns on outside click, link click inside dropdown, or Escape
       document.addEventListener('click', (event) => {
+        const target = event.target as HTMLElement | null;
+        const clickedLink = target?.closest('a[href]');
         document.querySelectorAll<HTMLDetailsElement>('details[data-dropdown][open]').forEach((dropdown) => {
-          if (!dropdown.contains(event.target as Node)) dropdown.removeAttribute('open');
+          if (!dropdown.contains(target) || (clickedLink && dropdown.contains(clickedLink))) {
+            dropdown.removeAttribute('open');
+          }
         });
       });
       document.addEventListener('keydown', (event) => {
