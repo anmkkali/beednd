@@ -35,15 +35,6 @@ const categoryTags = [
     <p class="mt-2 text-[14.5px] leading-relaxed text-ink-muted">Pick a brand and we will email you when its next discount is listed.</p>
 
     <form id="notify-form" class="mt-5 space-y-3" data-endpoint={subscribeEndpoint} novalidate>
-      <label class="block text-[13.5px] font-semibold text-ink">
-        Your name
-        <input name="name" type="text" required autocomplete="name" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
-      </label>
-      <label class="block text-[13.5px] font-semibold text-ink">
-        Email
-        <input name="email" type="email" required autocomplete="email" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
-      </label>
-
       <div class="space-y-2">
         <div class="flex items-center justify-between">
           <span class="text-[13.5px] font-semibold text-ink">Brand</span>
@@ -98,6 +89,15 @@ const categoryTags = [
           class="hidden max-h-44 overflow-y-auto border editorial-rule bg-base-950 divide-y divide-[rgb(var(--ink)/0.08)]"
         ></div>
       </div>
+
+      <label class="block text-[13.5px] font-semibold text-ink">
+        Your name
+        <input name="name" type="text" required autocomplete="name" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
+      </label>
+      <label class="block text-[13.5px] font-semibold text-ink">
+        Email
+        <input name="email" type="email" required autocomplete="email" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
+      </label>
 
       <button type="submit" id="notify-submit-btn" class="btn-primary w-full px-4 py-3 text-[14px] font-semibold">Notify me</button>
       <p id="notify-message" class="hidden text-[14px] leading-relaxed" role="status"></p>
