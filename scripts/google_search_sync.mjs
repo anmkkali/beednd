@@ -3,77 +3,95 @@ import crypto from 'node:crypto';
 
 const SITE_URL = process.env.GSC_SITE_URL || 'sc-domain:beednd.com';
 const SITEMAP_URL = process.env.GSC_SITEMAP_URL || 'https://beednd.com/sitemap.xml';
+const INDEXNOW_KEY = 'beednd-indexnow-2026';
 
 function loadServiceAccount() {
   const raw = (process.env.GOOGLE_SERVICE_ACCOUNT_JSON || '').trim();
-  if (!raw) {
-    throw new Error('GOOGLE_SERVICE_ACCOUNT_JSON env var is not set.');
-  }
-  if (raw.startsWith('{')) {
-    return JSON.parse(raw);
-  }
+  if (!raw) return null;
+  if (raw.startsWith('{')) return JSON.parse(raw);
   return JSON.parse(fs.readFileSync(raw, 'utf8'));
 }
 
 function b64u(input) {
-  return Buffer.from(input)
-    .toString('base64')
-    .replace(/=/g, '')
-    .replace(/\+/g, '-')
-    .replace(/\//g, '_');
+  return Buffer.from(input).toString('base64').replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
 }
 
 async function getAccessToken(sa, scope) {
   const now = Math.floor(Date.now() / 1000);
   const header = b64u(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
-  const claim = b64u(
-    JSON.stringify({
-      iss: sa.client_email,
-      scope,
-      aud: sa.token_uri,
-      exp: now + 3600,
-      iat: now,
-    })
-  );
+  const claim = b64u(JSON.stringify({ iss: sa.client_email, scope, aud: sa.token_uri, exp: now + 3600, iat: now }));
   const unsigned = `${header}.${claim}`;
   const sig = crypto.sign('RSA-SHA256', Buffer.from(unsigned), sa.private_key);
-  const assertion = `${unsigned}.${b64u(sig)}`;
-
   const res = await fetch(sa.token_uri, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({
-      grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
-      assertion,
-    }),
+    body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: `${unsigned}.${b64u(sig)}` }),
   });
   const data = await res.json();
-  if (!res.ok || !data.access_token) {
-    throw new Error(`OAuth token error (${res.status}): ${JSON.stringify(data)}`);
-  }
+  if (!res.ok || !data.access_token) throw new Error(`OAuth error (${res.status}): ${JSON.stringify(data)}`);
   return data.access_token;
 }
 
+async function submitIndexNow() {
+  const keyUrls = [
+    'https://beednd.com/',
+    'https://beednd.com/brands/',
+    'https://beednd.com/trending/',
+    'https://beednd.com/blog/',
+    'https://beednd.com/free-trials/',
+    'https://beednd.com/promo-codes/',
+    'https://beednd.com/vouchers/',
+    'https://beednd.com/store-sales/',
+    'https://beednd.com/bank-deals/',
+    'https://beednd.com/country/us/',
+    'https://beednd.com/country/uk/',
+    'https://beednd.com/country/pk/',
+    'https://beednd.com/country/ae/',
+    'https://beednd.com/country/ca/',
+    'https://beednd.com/country/tr/',
+    'https://beednd.com/categories/clothing-fashion/',
+    'https://beednd.com/categories/footwear/',
+    'https://beednd.com/categories/kids-baby/',
+    'https://beednd.com/categories/ai-tools/',
+    'https://beednd.com/categories/tech-electronics/',
+  ];
+  try {
+    const res = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({
+        host: 'beednd.com',
+        key: INDEXNOW_KEY,
+        keyLocation: `https://beednd.com/${INDEXNOW_KEY}.txt`,
+        urlList: keyUrls,
+      }),
+    });
+    console.log(`IndexNow ping (${keyUrls.length} URLs): HTTP ${res.status}`);
+  } catch (e) {
+    console.warn('IndexNow ping failed:', e?.message || e);
+  }
+}
+
 async function main() {
+  await submitIndexNow();
+
   const sa = loadServiceAccount();
+  if (!sa) {
+    console.log('GOOGLE_SERVICE_ACCOUNT_JSON not set; skipping Google Search Console API.');
+    return;
+  }
+
   const token = await getAccessToken(sa, 'https://www.googleapis.com/auth/webmasters');
   const encodedSite = encodeURIComponent(SITE_URL);
   const encodedSitemap = encodeURIComponent(SITEMAP_URL);
 
-  // 1. Submit sitemap to Google Search Console
   const putRes = await fetch(
     `https://www.googleapis.com/webmasters/v3/sites/${encodedSite}/sitemaps/${encodedSitemap}`,
-    {
-      method: 'PUT',
-      headers: { Authorization: `Bearer ${token}` },
-    }
+    { method: 'PUT', headers: { Authorization: `Bearer ${token}` } }
   );
-  if (!putRes.ok) {
-    throw new Error(`Sitemap submit failed (${putRes.status}): ${await putRes.text()}`);
-  }
+  if (!putRes.ok) throw new Error(`Sitemap submit failed (${putRes.status}): ${await putRes.text()}`);
   console.log(`Submitted sitemap: ${SITEMAP_URL} -> ${SITE_URL} (HTTP ${putRes.status})`);
 
-  // 2. Fetch registered sitemaps status
   const listRes = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${encodedSite}/sitemaps`, {
     headers: { Authorization: `Bearer ${token}` },
   });
@@ -82,36 +100,16 @@ async function main() {
     console.log(`Sitemap: ${sm.path} | lastSubmitted=${sm.lastSubmitted} | errors=${sm.errors} | warnings=${sm.warnings}`);
   }
 
-  // 3. Fetch last 7 days Search Analytics summary
-  const end = new Date();
-  const start = new Date(end.getTime() - 7 * 86400 * 1000);
-  const fmt = (d) => d.toISOString().slice(0, 10);
-  const analyticsRes = await fetch(
-    `https://www.googleapis.com/webmasters/v3/sites/${encodedSite}/searchAnalytics/query`,
-    {
+  // Inspect core pages
+  for (const url of ['https://beednd.com/', 'https://beednd.com/brands/', 'https://beednd.com/trending/', 'https://beednd.com/blog/']) {
+    const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {
       method: 'POST',
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        startDate: fmt(start),
-        endDate: fmt(end),
-        dimensions: ['date'],
-      }),
-    }
-  );
-  if (analyticsRes.ok) {
-    const analytics = await analyticsRes.json();
-    const rows = analytics.rows || [];
-    const totals = rows.reduce(
-      (acc, r) => ({
-        clicks: acc.clicks + (r.clicks || 0),
-        impressions: acc.impressions + (r.impressions || 0),
-      }),
-      { clicks: 0, impressions: 0 }
-    );
-    console.log(`Last 7 days (${fmt(start)}..${fmt(end)}): clicks=${totals.clicks}, impressions=${totals.impressions}`);
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ inspectionUrl: url, siteUrl: SITE_URL }),
+    });
+    const d = await r.json();
+    const idx = d?.inspectionResult?.indexStatusResult;
+    if (idx) console.log(`Inspect ${url} -> ${idx.verdict} (${idx.coverageState}, lastCrawl=${idx.lastCrawlTime})`);
   }
 }
 

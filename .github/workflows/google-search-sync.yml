@@ -1,4 +1,4 @@
-name: Google Search Console Sitemap Sync
+name: Google Search Console & IndexNow Sync
 
 on:
   schedule:
@@ -13,12 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Submit sitemap to Google Search Console
+      - name: Sync Google Search Console & IndexNow
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-        run: |
-          if [ -z "$GOOGLE_SERVICE_ACCOUNT_JSON" ]; then
-            echo "GOOGLE_SERVICE_ACCOUNT_JSON secret not set; skipping."
-            exit 0
-          fi
-          node scripts/google_search_sync.mjs
+        run: node scripts/google_search_sync.mjs
