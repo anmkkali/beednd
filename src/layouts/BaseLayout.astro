@@ -38,6 +38,32 @@ const {
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://beednd.com');
+const absImage = image.startsWith('http') ? image : new URL(image.startsWith('/') ? image : `/${image}`, Astro.site || 'https://beednd.com').toString();
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://beednd.com/#organization',
+  name: 'BeeDND',
+  alternateName: [
+    'Bee Deals and Discounts',
+    'Bee Deals',
+    'Bee Discounts',
+    'BDND',
+    'B DND',
+    'BDND Deals',
+    'BDND Discounts',
+    'BDND Offers',
+    'BeeDND Deals',
+    'BeeDND Discounts',
+  ],
+  url: 'https://beednd.com',
+  logo: 'https://beednd.com/images/email/beednd-logo.png',
+};
+const allStructuredData = structuredData
+  ? Array.isArray(structuredData)
+    ? [orgSchema, ...structuredData]
+    : [orgSchema, structuredData]
+  : [orgSchema];
 const fontsUrl =
   'https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap';
 const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
@@ -133,14 +159,14 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={image} />
+    <meta property="og:image" content={absImage} />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={image} />
+    <meta name="twitter:image" content={absImage} />
 
-    {structuredData && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
+    <script type="application/ld+json" set:html={JSON.stringify(allStructuredData)} />
     <ViewTransitions />
     <!-- Google Tag Manager (GTM-525RSF4R) -->
     <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-525RSF4R"></script>

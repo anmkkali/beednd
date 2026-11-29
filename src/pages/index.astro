@@ -58,27 +58,47 @@ const filterPills = [
   { label: 'Bank deals', value: 'bank-card' },
 ];
 
-const structuredData = [
+const homeFaqs = [
   {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'BeeDND',
-    alternateName: ['Bee Deals and Discounts', 'Bee Deals', 'Bee DND', 'BeeDND.com'],
-    url: 'https://beednd.com',
-    logo: 'https://beednd.com/images/email/beednd-logo.png',
-    sameAs: ['https://beednd.com'],
+    q: 'What is BeeDND (Bee Deals and Discounts / BDND)?',
+    a: 'BeeDND — also searched as Bee Deals and Discounts, Bee Deals, BDND, or B DND — is a global deals and coupon platform at beednd.com that tracks verified store sales, promo codes, vouchers, AI free trials, and bank card discounts.',
   },
+  {
+    q: 'How does BeeDND verify deals, promo codes, and BDND offers?',
+    a: 'Every BeeDND offer is checked directly against the brand’s official store or announcement page for active percentage markdowns, strikethrough sale pricing, or live coupon codes before it appears on the site.',
+  },
+  {
+    q: 'Which countries and categories does BeeDND cover?',
+    a: 'BeeDND automatically matches live discounts to 18+ countries including the US, UK, Pakistan, UAE, Canada, Turkey, India, Saudi Arabia, and Global offers across Fashion, Footwear, Kids & Baby, AI Tools, Tech, Beauty, Food, Travel, Pets, and Groceries.',
+  },
+  {
+    q: 'Are BDND discounts and brand deal alerts free?',
+    a: 'Yes. Browsing BeeDND discounts, copying promo codes, and subscribing to brand email alerts via Notify Me (BeeDND Drops) are 100% free.',
+  },
+];
+
+const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'BeeDND — Bee Deals and Discounts',
-    alternateName: ['BeeDND', 'Bee Deals', 'Bee Deals and Discounts'],
+    alternateName: ['BeeDND', 'Bee Deals', 'Bee Discounts', 'Bee Deals and Discounts', 'BDND', 'B DND', 'BDND Deals', 'BDND Discounts', 'BDND Offers'],
     url: 'https://beednd.com',
+    publisher: { '@id': 'https://beednd.com/#organization' },
     potentialAction: {
       '@type': 'SearchAction',
       target: 'https://beednd.com/?q={search_term_string}',
       'query-input': 'required name=search_term_string',
     },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: homeFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
   },
 ];
 ---
@@ -203,6 +223,23 @@ const structuredData = [
       No offers match this filter for your country yet. Try "All offers" or change the country.
     </p>
     <Pagination target="deal-feed" />
+  </section>
+
+  <!-- AEO / GEO Editorial Overview & FAQs -->
+  <section class="mt-10 border-t editorial-rule pt-8" aria-labelledby="beednd-faq-heading">
+    <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">About BeeDND · Bee Deals &amp; Discounts</p>
+    <h2 id="beednd-faq-heading" class="mt-1 text-2xl sm:text-3xl text-ink">Verified BDND Deals, Promo Codes &amp; Store Sales</h2>
+    <div class="mt-5 divide-y editorial-rule border-y editorial-rule">
+      {homeFaqs.map((item) => (
+        <details class="group py-3.5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-semibold text-ink">
+            <span>{item.q}</span>
+            <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-2.5 max-w-3xl text-[14.5px] leading-relaxed text-ink-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
   </section>
 
   <script>

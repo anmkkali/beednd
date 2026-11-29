@@ -1,6 +1,19 @@
 User-agent: *
 Allow: /
+Allow: /llms.txt
 Disallow: /go/
 Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
 
 Sitemap: https://beednd.com/sitemap.xml

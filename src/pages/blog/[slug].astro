@@ -21,14 +21,56 @@ export async function getStaticPaths() {
 const { post, relatedPosts } = Astro.props;
 const { Content } = await post.render();
 
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: post.data.title,
-  description: post.data.description,
-  image: post.data.hero_image,
-  datePublished: post.data.published_date,
-};
+const canonicalPostUrl = `https://beednd.com/blog/${post.slug}/`;
+const absHero = post.data.hero_image.startsWith('http')
+  ? post.data.hero_image
+  : `https://beednd.com${post.data.hero_image.startsWith('/') ? '' : '/'}${post.data.hero_image}`;
+
+const blogFaqs = [
+  {
+    q: `How can I use the deals mentioned in "${post.data.title}"?`,
+    a: `${post.data.description} Visit BeeDND (beednd.com) to view live verified brand markdowns, copy active promo codes, and click straight through to the official store.`,
+  },
+  {
+    q: 'Are BeeDND (Bee Deals and Discounts) guides updated for 2026?',
+    a: 'Yes. BeeDND updates brand offers, seasonal sales, and buying guides daily across 18+ countries so shoppers see active discounts and valid terms.',
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: post.data.title,
+    description: post.data.description,
+    image: absHero,
+    datePublished: post.data.published_date,
+    dateModified: post.data.published_date,
+    mainEntityOfPage: canonicalPostUrl,
+    keywords: (post.data.tags || []).join(', '),
+    author: { '@type': 'Organization', name: 'BeeDND Editorial' },
+    publisher: { '@id': 'https://beednd.com/#organization' },
+    inLanguage: 'en',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://beednd.com/blog/' },
+      { '@type': 'ListItem', position: 3, name: post.data.title, item: canonicalPostUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: blogFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
 ---
 
 <BaseLayout
@@ -72,11 +114,29 @@ const structuredData = {
       <p class="mt-4 max-w-xl text-[16px] leading-relaxed text-ink-muted">
         {post.data.description}
       </p>
+      <div class="mt-5 border-l-2 border-amber-500 bg-base-900/50 px-4 py-3 text-[13.5px] leading-relaxed text-ink-muted">
+        <strong class="text-ink">Quick Summary (BeeDND Guide):</strong> {post.data.description}
+      </div>
     </header>
 
     <div class="editorial-prose editorial-staggered max-w-none">
       <Content />
     </div>
+
+    <section class="mt-10 border-t editorial-rule pt-6" aria-label="Frequently Asked Questions">
+      <h2 class="text-2xl text-ink">Frequently Asked Questions</h2>
+      <div class="mt-4 divide-y editorial-rule border-y editorial-rule">
+        {blogFaqs.map((item) => (
+          <details class="group py-3">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[14.5px] font-semibold text-ink">
+              <span>{item.q}</span>
+              <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-2 text-[14px] leading-relaxed text-ink-muted">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
   </article>
 
   <div class="mx-auto mt-10 max-w-4xl">
