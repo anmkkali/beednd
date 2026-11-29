@@ -527,7 +527,8 @@ const fontsUrl =
         if (!target) return;
         const dealEl = target.closest<HTMLElement>('[data-category]');
         if (dealEl?.dataset.category && target.closest('a, button')) {
-          recordInterest(dealEl.dataset.category, 2);
+          const cat = dealEl.dataset.category;
+          window.setTimeout(() => recordInterest(cat, 2), 0);
         }
       });
 
@@ -586,11 +587,11 @@ const fontsUrl =
         'toggle',
         (event) => {
           const details = event.target as HTMLDetailsElement;
-          if (!details.open) return;
+          if (!details.open || !details.hasAttribute('data-dropdown')) return;
           const panel = details.querySelector<HTMLElement>('[data-mobile-panel]');
+          if (!panel) return;
           const header = details.closest('header');
-          if (panel && getComputedStyle(panel).position === 'fixed') {
-            // Bell sits in the header; the Cities button sits in the quick row, so anchor to its own bottom
+          if (getComputedStyle(panel).position === 'fixed') {
             const anchor = header ? header.getBoundingClientRect().bottom : details.getBoundingClientRect().bottom + 4;
             panel.style.top = `${Math.round(anchor)}px`;
           }
@@ -668,13 +669,17 @@ const fontsUrl =
           }
         };
 
+        let sparkEl: HTMLSpanElement | null = null;
         function spawnStingSpark(x: number, y: number) {
-          const spark = document.createElement('span');
-          spark.className = 'bee-sting-spark';
-          spark.style.left = `${x}px`;
-          spark.style.top = `${y}px`;
-          document.body.appendChild(spark);
-          window.setTimeout(() => spark.remove(), 320);
+          if (!sparkEl) {
+            sparkEl = document.createElement('span');
+            sparkEl.className = 'bee-sting-spark';
+            document.body.appendChild(sparkEl);
+          }
+          sparkEl.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+          sparkEl.classList.remove('is-active');
+          void sparkEl.offsetWidth;
+          sparkEl.classList.add('is-active');
         }
 
         document.addEventListener(
@@ -739,10 +744,12 @@ const fontsUrl =
             const href = link?.getAttribute('href') || target?.closest<HTMLElement>('[data-deal-href]')?.dataset.dealHref;
             if (!href || href.startsWith('/go/') || prefetched.has(href)) return;
             prefetched.add(href);
-            const l = document.createElement('link');
-            l.rel = 'prefetch';
-            l.href = href;
-            document.head.appendChild(l);
+            window.setTimeout(() => {
+              const l = document.createElement('link');
+              l.rel = 'prefetch';
+              l.href = href;
+              document.head.appendChild(l);
+            }, 0);
           },
           { passive: true }
         );
@@ -827,18 +834,23 @@ const fontsUrl =
         cursor: none !important;
       }
       @keyframes beeStingSpark {
-        0% { transform: translate(-50%, -50%) scale(0.3); opacity: 0.95; }
-        100% { transform: translate(-50%, -50%) scale(2.1); opacity: 0; }
+        0% { margin-left: -9px; margin-top: -9px; scale: 0.35; opacity: 0.95; }
+        100% { margin-left: -9px; margin-top: -9px; scale: 2.1; opacity: 0; }
       }
       .bee-sting-spark {
         position: fixed;
+        left: 0;
+        top: 0;
         width: 18px;
         height: 18px;
         border-radius: 9999px;
         border: 2px solid #F59E0B;
         box-shadow: 0 0 8px rgba(245, 158, 11, 0.65);
         pointer-events: none;
+        opacity: 0;
         z-index: 998;
+      }
+      .bee-sting-spark.is-active {
         animation: beeStingSpark 280ms ease-out forwards;
       }
     </style>
