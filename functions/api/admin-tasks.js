@@ -1,5 +1,18 @@
 import { jsonResponse, sendResendEmail } from './_resend.js';
-import { dealAlertTemplate, heyAutoReplyTemplate } from './_templates.js';
+import { dealAlertTemplate, heyAutoReplyTemplate, relatedDealsDigestTemplate } from './_templates.js';
+
+const CAT_LABELS = {
+  'clothing-fashion': 'Clothing & Fashion',
+  footwear: 'Footwear',
+  'kids-baby': 'Kids & Baby',
+  'ai-tools': 'AI Tools',
+  'tech-electronics': 'Tech & Electronics',
+  'beauty-wellness': 'Beauty & Wellness',
+  'food-dining': 'Food & Dining',
+  'travel-lifestyle': 'Travel & Hotels',
+  pets: 'Pets',
+  'groceries-essentials': 'Groceries',
+};
 
 function authorized(request, env) {
   const auth = request.headers.get('Authorization') || '';
@@ -43,6 +56,7 @@ export async function onRequestPost({ request, env }) {
   if (action === 'send-alerts') {
     const brandId = String(body.brand_id || '').trim().toLowerCase();
     const brandName = String(body.brand_name || brandId || 'BeeDND').trim();
+    const logoUrl = String(body.logo_url || '').trim();
     const title = String(body.title || '').trim();
     const badgeText = String(body.badge_text || 'NEW DEAL').trim();
     const code = String(body.code || '').trim();
@@ -64,7 +78,44 @@ export async function onRequestPost({ request, env }) {
         to: sub.email,
         replyTo: 'hey@beednd.com',
         subject: `${brandName}: ${title} (${badgeText})`,
-        html: dealAlertTemplate({ name: sub.name, brandName, title, badgeText, code, dealUrl, expiresText }),
+        html: dealAlertTemplate({ name: sub.name, brandName, logoUrl, title, badgeText, code, dealUrl, expiresText }),
+      });
+      sent++;
+    }
+    return jsonResponse({ ok: true, sent });
+  }
+
+  if (action === 'send-related-digest') {
+    // Sends strictly category-matched brand deals to subscribers (e.g. clothing-fashion only for clothing subscribers)
+    const idxRes = await fetch('https://beednd.com/email-deals-index.json');
+    if (!idxRes.ok) return jsonResponse({ error: 'Could not load email-deals-index.json' }, 500);
+    const idx = await idxRes.json();
+    const deals = idx?.deals || [];
+    const brands = idx?.brands || {};
+
+    const subs = await env.DB.prepare('SELECT name, email, brand, category FROM subscribers WHERE category IS NOT NULL AND category != "" LIMIT 200').all();
+    let sent = 0;
+    for (const sub of subs.results || []) {
+      const cat = sub.category;
+      const matching = deals.filter((d) => d.c === cat && d.bi !== sub.brand);
+      const unique = [];
+      const seen = new Set();
+      for (const d of matching) {
+        if (unique.length >= 3) break;
+        if (!seen.has(d.bi)) {
+          seen.add(d.bi);
+          unique.push(d);
+        }
+      }
+      if (unique.length === 0) continue;
+      const subBrandName = brands[sub.brand]?.n || sub.brand;
+      const catLabel = CAT_LABELS[cat] || cat;
+      await sendResendEmail(env.RESEND_API_KEY, {
+        from: 'BeeDND Drops <drops@beednd.com>',
+        to: sub.email,
+        replyTo: 'hey@beednd.com',
+        subject: `Live ${catLabel} deals related to ${subBrandName}`,
+        html: relatedDealsDigestTemplate({ name: sub.name, subscribedBrand: subBrandName, categoryLabel: catLabel, deals: unique }),
       });
       sent++;
     }

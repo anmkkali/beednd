@@ -27,19 +27,19 @@ function renderEmailShell({ preheader, eyebrow, title, introText, heroVariant = 
             <td style="padding:0;background-color:#FFFFFF;border-bottom:1px solid #ECEAE3;">
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                 <tr>
-                  <td style="padding:24px 28px 14px;">
+                  <td style="padding:22px 28px 14px;">
                     <a href="https://beednd.com/" style="text-decoration:none;display:inline-block;">
-                      <img src="${LOGO_URL}" alt="BeeDND" height="28" style="display:block;height:28px;width:auto;border:0;" />
+                      <img src="${LOGO_URL}" alt="BeeDND" width="140" height="28" style="display:block;height:28px;width:auto;border:0;" />
                     </a>
                   </td>
                 </tr>
                 <tr>
-                  <td style="padding:0;">
-                    <img src="${heroImg}" alt="BeeDND Verified Deals" width="620" style="display:block;width:100%;max-width:620px;height:auto;border:0;" />
+                  <td style="padding:0;background-color:#FFF8E1;">
+                    <img src="${heroImg}" alt="BeeDND Verified Deals" width="620" height="232" style="display:block;width:100%;max-width:620px;height:auto;border:0;" />
                   </td>
                 </tr>
                 <tr>
-                  <td style="padding:26px 28px 10px;">
+                  <td style="padding:26px 28px 12px;">
                     ${
                       eyebrow
                         ? `<p style="margin:0 0 8px;font-family:'Plus Jakarta Sans',-apple-system,sans-serif;font-size:15px;font-weight:700;letter-spacing:-0.01em;color:#141413;">${esc(eyebrow)}</p>`
@@ -61,7 +61,7 @@ function renderEmailShell({ preheader, eyebrow, title, introText, heroVariant = 
 
           <!-- Main Body -->
           <tr>
-            <td style="padding:22px 28px 28px;">
+            <td style="padding:20px 28px 28px;">
               ${bodyHtml}
               ${
                 ctaLabel && ctaUrl
@@ -100,20 +100,28 @@ function renderEmailShell({ preheader, eyebrow, title, introText, heroVariant = 
 </html>`;
 }
 
-export function renderDealCard({ brandName, title, badgeText, code, dealUrl, expiresText }) {
+export function renderDealCard({ brandName, logoUrl, title, badgeText, code, dealUrl, expiresText }) {
+  const initial = esc((brandName || 'B').charAt(0).toUpperCase());
+  const avatarHtml = logoUrl
+    ? `<img src="${esc(logoUrl)}" alt="${esc(brandName)}" width="38" height="38" style="display:block;width:38px;height:38px;object-fit:contain;border:1px solid #E5E2DA;background:#FFFFFF;padding:3px;border-radius:6px;" />`
+    : `<div style="width:38px;height:38px;line-height:38px;text-align:center;border:1px solid #E5E2DA;background:#F3F2EE;border-radius:6px;font-weight:700;font-size:15px;color:#141413;">${initial}</div>`;
+
   return `
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:14px 0;border:1px solid #141413;background-color:#FFFFFF;">
     <tr>
       <td style="padding:16px 18px;">
         <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
           <tr>
+            <td width="46" style="vertical-align:middle;padding-right:10px;">
+              ${avatarHtml}
+            </td>
             <td style="vertical-align:middle;">
-              <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#55524B;">
+              <span style="display:block;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#141413;">
                 ${esc(brandName || 'BeeDND')}
               </span>
               ${
                 expiresText
-                  ? `<span style="display:inline-block;margin-left:8px;font-size:11px;color:#9CA3AF;">&middot; ${esc(expiresText)}</span>`
+                  ? `<span style="display:block;font-size:11px;color:#6B7280;margin-top:2px;">${esc(expiresText)}</span>`
                   : ''
               }
             </td>
@@ -124,7 +132,7 @@ export function renderDealCard({ brandName, title, badgeText, code, dealUrl, exp
             </td>
           </tr>
         </table>
-        <p style="margin:10px 0 12px;font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-size:21px;line-height:1.25;font-weight:600;color:#141413;">
+        <p style="margin:12px 0 12px;font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-size:21px;line-height:1.25;font-weight:600;color:#141413;">
           <a href="${esc(dealUrl)}" style="color:#141413;text-decoration:none;">${esc(title)}</a>
         </p>
         ${
@@ -145,11 +153,52 @@ export function renderDealCard({ brandName, title, badgeText, code, dealUrl, exp
   </table>`;
 }
 
-export function welcomeTemplate({ name, brandLabel, relatedDeals = [] }) {
-  const cardsHtml = relatedDeals
+export function welcomeTemplate({ name, brandLabel, categoryLabel }) {
+  const catNote = categoryLabel
+    ? ` and handpicked offers from related <strong>${esc(categoryLabel)}</strong> brands`
+    : '';
+  return renderEmailShell({
+    preheader: `You're subscribed to verified deal alerts for ${brandLabel} on BeeDND.`,
+    eyebrow: 'BeeDND Drops',
+    title: `Welcome, ${name}!`,
+    introText: `You're subscribed to verified deal alerts for <strong>${esc(brandLabel)}</strong>. As soon as <strong>${esc(brandLabel)}</strong> drops a new discount${catNote}, we'll email you right away.`,
+    heroVariant: 'welcome',
+    bodyHtml: `
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-left:3px solid #F59E0B;background-color:#FFFBEB;">
+        <tr>
+          <td style="padding:14px 16px;font-size:14.5px;line-height:1.6;color:#374151;">
+            <strong>What happens next?</strong><br/>
+            We watch <strong>${esc(brandLabel)}</strong> daily for verified markdowns, promo codes, and seasonal sales. You'll only receive relevant alerts — never spam.
+          </td>
+        </tr>
+      </table>
+    `,
+    ctaLabel: 'Explore Live Deals →',
+    ctaUrl: 'https://beednd.com/',
+    footerNote: 'You received this because you subscribed for deal alerts on BeeDND. Reply to hey@beednd.com anytime.',
+  });
+}
+
+export function dealAlertTemplate({ name, brandName, logoUrl, title, badgeText, code, dealUrl, expiresText }) {
+  return renderEmailShell({
+    preheader: `${brandName}: ${title} (${badgeText || 'New Deal'})`,
+    eyebrow: 'BeeDND Drops · New Deal Live',
+    title: `${brandName} just dropped a deal`,
+    introText: `Hi ${esc(name || 'there')}, a new verified offer for <strong>${esc(brandName)}</strong> is now live on BeeDND.`,
+    heroVariant: 'welcome',
+    bodyHtml: renderDealCard({ brandName, logoUrl, title, badgeText, code, dealUrl, expiresText }),
+    ctaLabel: 'Claim Deal on BeeDND →',
+    ctaUrl: dealUrl || 'https://beednd.com/',
+    footerNote: 'Sent by BeeDND Drops (drops@beednd.com).',
+  });
+}
+
+export function relatedDealsDigestTemplate({ name, subscribedBrand, categoryLabel, deals }) {
+  const cardsHtml = deals
     .map((d) =>
       renderDealCard({
         brandName: d.bn,
+        logoUrl: d.lg,
         title: d.t,
         badgeText: d.bg,
         code: d.cd,
@@ -160,34 +209,14 @@ export function welcomeTemplate({ name, brandLabel, relatedDeals = [] }) {
     .join('');
 
   return renderEmailShell({
-    preheader: `You're subscribed to verified deal alerts for ${brandLabel} on BeeDND.`,
-    eyebrow: 'BeeDND Drops',
-    title: `Welcome, ${name}!`,
-    introText: `You're subscribed to verified deal alerts for <strong>${esc(brandLabel)}</strong>. As soon as a new discount or promo code goes live, we'll send it straight to your inbox.`,
+    preheader: `Live ${categoryLabel || 'brand'} deals related to ${subscribedBrand} on BeeDND.`,
+    eyebrow: `BeeDND Drops · ${categoryLabel || 'Curated Deals'}`,
+    title: `Top ${categoryLabel || 'brand'} deals live now`,
+    introText: `Hi ${esc(name || 'there')}, while we keep watching <strong>${esc(subscribedBrand)}</strong> for its next discount, here are verified live offers from similar <strong>${esc(categoryLabel || 'related')}</strong> brands:`,
     heroVariant: 'welcome',
-    bodyHtml: cardsHtml
-      ? `<p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#55524B;">
-          Live Deals You Might Like Right Now
-        </p>${cardsHtml}`
-      : `<p style="margin:0;font-size:15px;line-height:1.65;color:#55524B;">
-          Click below anytime to browse live verified brand discounts, promo codes, and seasonal sales across BeeDND.
-        </p>`,
+    bodyHtml: cardsHtml,
     ctaLabel: 'Explore Live Deals →',
     ctaUrl: 'https://beednd.com/',
-    footerNote: 'You received this because you subscribed for deal alerts on BeeDND. Reply to hey@beednd.com anytime.',
-  });
-}
-
-export function dealAlertTemplate({ name, brandName, title, badgeText, code, dealUrl, expiresText }) {
-  return renderEmailShell({
-    preheader: `${brandName}: ${title} (${badgeText || 'New Deal'})`,
-    eyebrow: 'BeeDND Drops · New Deal Live',
-    title: `${brandName} just dropped a deal`,
-    introText: `Hi ${esc(name || 'there')}, a new verified offer for <strong>${esc(brandName)}</strong> is now live on BeeDND.`,
-    heroVariant: 'welcome',
-    bodyHtml: renderDealCard({ brandName, title, badgeText, code, dealUrl, expiresText }),
-    ctaLabel: 'Claim Deal on BeeDND →',
-    ctaUrl: dealUrl || 'https://beednd.com/',
     footerNote: 'Sent by BeeDND Drops (drops@beednd.com).',
   });
 }
@@ -215,7 +244,7 @@ export function submissionReceivedTemplate({ title }) {
   });
 }
 
-export function dealLiveTemplate({ title, brandName, badgeText, code, dealUrl }) {
+export function dealLiveTemplate({ title, brandName, logoUrl, badgeText, code, dealUrl }) {
   return renderEmailShell({
     preheader: `Great news! Your submitted deal "${title}" is now live on BeeDND.`,
     eyebrow: 'BeeDND Nectar · Verified Live',
@@ -224,6 +253,7 @@ export function dealLiveTemplate({ title, brandName, badgeText, code, dealUrl })
     heroVariant: 'submit',
     bodyHtml: renderDealCard({
       brandName: brandName || 'BeeDND Verified',
+      logoUrl,
       title,
       badgeText: badgeText || 'VERIFIED LIVE',
       code,
