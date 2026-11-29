@@ -1,26 +1,127 @@
 ---
 import LegalPage from '../components/common/LegalPage.astro';
+
+const field =
+  'mt-1.5 w-full border editorial-rule bg-transparent px-3.5 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
 ---
 
 <LegalPage title="Contact Us" description="How to reach the BeeDND team for corrections, brand requests, advertising, and general questions.">
   <p>
-    We read every message. For general questions, corrections, or privacy requests, email us at
-    <a href="mailto:hey@beednd.com">hey@beednd.com</a>.
+    Send us a message using the form below, or email us directly at
+    <a href="mailto:hey@beednd.com">hey@beednd.com</a> (general support),
+    <a href="mailto:nectar@beednd.com">nectar@beednd.com</a> (brand listings &amp; deals), or
+    <a href="mailto:sponsor@beednd.com">sponsor@beednd.com</a> (sponsorships &amp; advertising).
   </p>
-  <p>
-    For brand listings and deal verification, reach out at
-    <a href="mailto:nectar@beednd.com">nectar@beednd.com</a>. For sponsorships and advertising partnerships, email
-    <a href="mailto:sponsor@beednd.com">sponsor@beednd.com</a>.
-  </p>
+
+  <form id="contact-form" class="not-prose mt-6 space-y-4 border editorial-rule bg-base-900/40 p-5 sm:p-6" novalidate>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <label class="block text-[13.5px] font-semibold text-ink">
+        Your name <span aria-hidden="true">*</span>
+        <input name="name" type="text" required autocomplete="name" placeholder="Your name" class={field} />
+      </label>
+      <label class="block text-[13.5px] font-semibold text-ink">
+        Email <span aria-hidden="true">*</span>
+        <input name="email" type="email" required autocomplete="email" placeholder="you@example.com" class={field} />
+      </label>
+    </div>
+
+    <label class="block text-[13.5px] font-semibold text-ink">
+      Topic
+      <select name="topic" class={field}>
+        <option value="General Question">General Question</option>
+        <option value="Sponsorship & Advertising">Sponsorship &amp; Advertising</option>
+        <option value="Brand Listing Request">Brand Listing Request</option>
+        <option value="Expired or Incorrect Deal">Expired or Incorrect Deal</option>
+        <option value="Privacy Request">Privacy Request</option>
+      </select>
+    </label>
+
+    <label class="block text-[13.5px] font-semibold text-ink">
+      Message <span aria-hidden="true">*</span>
+      <textarea
+        name="message"
+        required
+        rows="5"
+        placeholder="Write your message, brand link, or question here..."
+        class={field}
+      ></textarea>
+    </label>
+
+    <input name="website" type="text" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+    <p id="contact-status" class="hidden text-[14px]" role="status"></p>
+
+    <button type="submit" id="contact-submit" class="btn-primary px-6 py-2.5 text-[14px] font-semibold">
+      Send message
+    </button>
+  </form>
 
   <h2>What to write to us about</h2>
   <ul>
     <li><strong>Expired or incorrect offers:</strong> send the page link and what you saw on the brand's site.</li>
     <li><strong>Brand listings:</strong> if you represent a brand and want an offer listed or updated, include the official offer page.</li>
     <li><strong>Privacy requests:</strong> mention the request type in the subject line.</li>
-    <li><strong>Advertising:</strong> include your website and the placement you are interested in.</li>
+    <li><strong>Advertising &amp; Sponsorships:</strong> include your website and the placement you are interested in.</li>
   </ul>
 
   <h2>Response time</h2>
-  <p>We aim to reply within a few business days.</p>
+  <p>We aim to reply within 12 to 24 hours.</p>
 </LegalPage>
+
+<script>
+  function initContactForm() {
+    const form = document.getElementById('contact-form') as HTMLFormElement | null;
+    if (!form || form.dataset.bound) return;
+    form.dataset.bound = '1';
+
+    const statusEl = document.getElementById('contact-status');
+    const submitBtn = document.getElementById('contact-submit') as HTMLButtonElement | null;
+
+    const showStatus = (text: string, ok: boolean) => {
+      if (!statusEl) return;
+      statusEl.textContent = text;
+      statusEl.className = `text-[14px] ${ok ? 'text-emerald-600 dark:text-emerald-400' : 'text-red-500'}`;
+    };
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      if (String(data.get('website') || '')) return;
+
+      const name = String(data.get('name') || '').trim();
+      const email = String(data.get('email') || '').trim();
+      const topic = String(data.get('topic') || 'General Question').trim();
+      const message = String(data.get('message') || '').trim();
+
+      if (!name || !/^\S+@\S+\.\S+$/.test(email) || message.length < 5) {
+        showStatus('Please fill in your name, a valid email address, and your message.', false);
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      }
+
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ name, email, topic, message }),
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        showStatus('Thanks! Your message has been sent. We will reply shortly.', true);
+        form.reset();
+      } catch {
+        showStatus('Sorry, something went wrong. Please email hey@beednd.com directly.', false);
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send message';
+        }
+      }
+    });
+  }
+
+  document.addEventListener('astro:page-load', initContactForm);
+</script>
