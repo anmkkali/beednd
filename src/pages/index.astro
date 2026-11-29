@@ -58,17 +58,31 @@ const filterPills = [
   { label: 'Bank deals', value: 'bank-card' },
 ];
 
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'BeeDND',
-  url: 'https://beednd.com',
-};
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'BeeDND',
+    url: 'https://beednd.com',
+    logo: 'https://beednd.com/favicon.svg',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'BeeDND',
+    url: 'https://beednd.com',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: 'https://beednd.com/?q={search_term_string}',
+      'query-input': 'required name=search_term_string',
+    },
+  },
+];
 ---
 
 <BaseLayout
-  title="BeeDND — Verified Deals, Discounts, Promo Codes & Free Trials"
-  description="BeeDND curates verified brand deals, everyday discounts, promo codes, and free trials automatically matched to your country."
+  title="BeeDND — Global Deals, Promo Codes & Online Shopping Discounts"
+  description="Discover the latest global deals, verified promo codes, and seasonal sales on BeeDND. Save money on top fashion, footwear, kids, tech, and AI brands worldwide."
   structuredData={structuredData}
 >
   <section class="mb-8 border-b editorial-rule pb-8">

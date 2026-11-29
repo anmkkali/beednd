@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DealBannerCard from '../../components/deals/DealBannerCard.astro';
+import BrandMark from '../../components/common/BrandMark.astro';
+import Pagination from '../../components/common/Pagination.astro';
+import { getCollection } from 'astro:content';
+import { countries } from '../../data/countries';
+
+export async function getStaticPaths() {
+  const nowMs = Date.now();
+  const allDeals = (await getCollection('deals', ({ data }) => data.status === 'active'))
+    .filter((d) => !d.data.end_date || Number.isNaN(Date.parse(d.data.end_date)) || Date.parse(d.data.end_date) >= nowMs)
+    .sort((a, b) => Number(b.data.is_trending) - Number(a.data.is_trending) || b.data.last_verified_at.localeCompare(a.data.last_verified_at));
+
+  const allBrands = await getCollection('brands');
+  const brandMap = new Map(allBrands.map((b) => [b.data.id, b.data]));
+
+  const focusCodes = new Set(['PK', 'US', 'GB', 'IN', 'AE', 'SA', 'TR', 'NL', 'DE', 'JP', 'CN', 'BD', 'ZA', 'NG', 'KE', 'SG', 'CA', 'AU']);
+  return countries
+    .filter((c) => focusCodes.has(c.code))
+    .map((country) => {
+      const countryDeals = allDeals.filter((d) => d.data.country === country.code || d.data.country === 'GLOBAL');
+      const localBrands = allBrands.filter((b) => b.data.country === country.code);
+      return {
+        params: { code: country.code.toLowerCase() },
+        props: { country, deals: countryDeals, localBrands, brandMap },
+      };
+    });
+}
+
+const { country, deals, localBrands, brandMap } = Astro.props;
+---
+
+<BaseLayout
+  title={`${country.name} Deals, Promo Codes & Brand Sales`}
+  description={`Discover verified ${country.name} deals, promo codes, and seasonal brand discounts across fashion, footwear, kids, tech, and AI tools on BeeDND.`}
+  ignoreMarket={true}
+>
+  <div class="mb-6 border-b editorial-rule pb-6">
+    <nav class="mb-3 flex items-center gap-2 text-[13px] text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-ink hover:underline">Home</a>
+      <span>/</span>
+      <span class="text-ink">{country.name} Deals</span>
+    </nav>
+    <h1 class="text-4xl leading-[1.02] text-ink sm:text-5xl">{country.name} Deals &amp; Discounts</h1>
+    <p class="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-ink-muted">
+      Verified seasonal sales, promo codes, and brand offers for shoppers in {country.name}.
+    </p>
+  </div>
+
+  {localBrands.length > 0 && (
+    <section class="mb-8">
+      <h2 class="mb-3 text-2xl text-ink">Top {country.name} Brands</h2>
+      <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-4">
+        {localBrands.slice(0, 16).map((brand) => (
+          <a
+            href={`/brands/${brand.data.slug}/`}
+            class="flex items-center gap-3 border-b border-r editorial-rule p-3 transition-colors hover:bg-base-900/70 sm:p-4"
+          >
+            <BrandMark name={brand.data.name} logoUrl={brand.data.logo_url} size="sm" />
+            <span class="truncate text-[14px] font-semibold text-ink">{brand.data.name}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section>
+    <h2 class="mb-3 text-2xl text-ink">Active Offers in {country.name}</h2>
+    <div id="country-deals-feed" class="scroll-mt-24 border-t editorial-rule">
+      {deals.map((deal) => (
+        <DealBannerCard
+          deal={deal.data}
+          brandName={brandMap.get(deal.data.brand_id)?.name}
+          brandLogo={brandMap.get(deal.data.brand_id)?.logo_url}
+        />
+      ))}
+    </div>
+    <Pagination target="country-deals-feed" />
+  </section>
+</BaseLayout>
