@@ -1,0 +1,43 @@
+{
+  "id": "banggood-cn-live-offer",
+  "slug": "banggood-cn-live-offer",
+  "title": "Banggood: Up to 50% Off Flash Deals on Tech & Drones",
+  "short_description": "Verified active offer from Banggood. Click through to the official Banggood page to view current markdowns and eligibility.",
+  "brand_id": "banggood-cn",
+  "country": "CN",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from Banggood's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.banggood.com/FlashDeals.html",
+  "affiliate_url": "https://www.banggood.com/FlashDeals.html",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=banggood.com",
+    "alt": "Banggood"
+  },
+  "tags": [
+    "china",
+    "gadgets",
+    "drones"
+  ]
+}

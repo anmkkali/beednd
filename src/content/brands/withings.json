@@ -1,0 +1,18 @@
+{
+  "id": "withings",
+  "name": "Withings",
+  "slug": "withings",
+  "logo_url": "/api/logo?d=withings.com",
+  "website_url": "https://www.withings.com/us/en/deals",
+  "country": "GLOBAL",
+  "categories": [
+    "beauty-wellness"
+  ],
+  "short_bio": "Withings is a popular beauty wellness brand for shoppers in GLOBAL. Follow Withings on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Beauty Wellness",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Withings provides beauty wellness products and deals for customers in GLOBAL. BeeDND tracks Withings's latest sales, vouchers, and official offers here."
+}

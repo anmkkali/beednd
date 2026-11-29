@@ -1,0 +1,18 @@
+{
+  "id": "petshop-pk",
+  "name": "Petshop.pk",
+  "slug": "petshop-pk",
+  "logo_url": "/api/logo?d=petshop.pk",
+  "website_url": "https://petshop.pk/",
+  "country": "PK",
+  "categories": [
+    "pets"
+  ],
+  "short_bio": "Petshop.pk is a popular pets brand for shoppers in PK. Follow Petshop.pk on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Pets",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Petshop.pk provides pets products and deals for customers in PK. BeeDND tracks Petshop.pk's latest sales, vouchers, and official offers here."
+}

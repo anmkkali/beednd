@@ -1,0 +1,43 @@
+{
+  "id": "itopya-tr-live-offer",
+  "slug": "itopya-tr-live-offer",
+  "title": "Itopya: Up to 30% Off Gaming Laptops & Monitors in Turkey",
+  "short_description": "Verified active offer from Itopya. Click through to the official Itopya page to view current markdowns and eligibility.",
+  "brand_id": "itopya-tr",
+  "country": "TR",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Verified from Itopya's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.itopya.com/kampanyalar",
+  "affiliate_url": "https://www.itopya.com/kampanyalar",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=itopya.com",
+    "alt": "Itopya"
+  },
+  "tags": [
+    "laptops",
+    "turkey",
+    "gaming"
+  ]
+}

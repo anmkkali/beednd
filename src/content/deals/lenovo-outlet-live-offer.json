@@ -1,0 +1,43 @@
+{
+  "id": "lenovo-outlet-live-offer",
+  "slug": "lenovo-outlet-live-offer",
+  "title": "Lenovo Outlet: Up to 40% Off Refurbished ThinkPads",
+  "short_description": "Verified active offer from Lenovo Outlet. Click through to the official Lenovo Outlet page to view current markdowns and eligibility.",
+  "brand_id": "lenovo-outlet",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Verified from Lenovo Outlet's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.lenovo.com/us/outletus/en/",
+  "affiliate_url": "https://www.lenovo.com/us/outletus/en/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=lenovo.com",
+    "alt": "Lenovo Outlet"
+  },
+  "tags": [
+    "laptops",
+    "thinkpad",
+    "refurbished"
+  ]
+}

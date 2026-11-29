@@ -1,0 +1,18 @@
+{
+  "id": "bh-photo",
+  "name": "B&H Photo",
+  "slug": "bh-photo",
+  "logo_url": "/api/logo?d=bhphotovideo.com",
+  "website_url": "https://www.bhphotovideo.com/c/buy/rebates-promotions/ci/22144",
+  "country": "US",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "B&H Photo is a popular tech electronics brand for shoppers in US. Follow B&H Photo on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "B&H Photo provides tech electronics products and deals for customers in US. BeeDND tracks B&H Photo's latest sales, vouchers, and official offers here."
+}

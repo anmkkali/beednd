@@ -1,0 +1,18 @@
+{
+  "id": "croma-in",
+  "name": "Croma",
+  "slug": "croma-in",
+  "logo_url": "/api/logo?d=croma.com",
+  "website_url": "https://www.croma.com/deals-of-the-week",
+  "country": "IN",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Croma is a popular tech electronics brand for shoppers in IN. Follow Croma on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Croma provides tech electronics products and deals for customers in IN. BeeDND tracks Croma's latest sales, vouchers, and official offers here."
+}

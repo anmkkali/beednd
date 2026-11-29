@@ -1,0 +1,43 @@
+{
+  "id": "aliexpress-cn-live-offer",
+  "slug": "aliexpress-cn-live-offer",
+  "title": "AliExpress: Up to 60% Off Choice Tech, Gadgets & Accessories",
+  "short_description": "Verified active offer from AliExpress. Click through to the official AliExpress page to view current markdowns and eligibility.",
+  "brand_id": "aliexpress-cn",
+  "country": "CN",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Verified from AliExpress's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.aliexpress.com/",
+  "affiliate_url": "https://www.aliexpress.com/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=aliexpress.com",
+    "alt": "AliExpress"
+  },
+  "tags": [
+    "china",
+    "gadgets",
+    "electronics"
+  ]
+}

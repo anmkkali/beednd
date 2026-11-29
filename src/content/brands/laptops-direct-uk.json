@@ -1,0 +1,18 @@
+{
+  "id": "laptops-direct-uk",
+  "name": "Laptops Direct",
+  "slug": "laptops-direct-uk",
+  "logo_url": "/api/logo?d=laptopsdirect.co.uk",
+  "website_url": "https://www.laptopsdirect.co.uk/st/laptop-deals",
+  "country": "UK",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Laptops Direct is a popular tech electronics brand for shoppers in UK. Follow Laptops Direct on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Laptops Direct provides tech electronics products and deals for customers in UK. BeeDND tracks Laptops Direct's latest sales, vouchers, and official offers here."
+}

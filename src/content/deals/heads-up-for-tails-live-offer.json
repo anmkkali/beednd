@@ -1,0 +1,43 @@
+{
+  "id": "heads-up-for-tails-live-offer",
+  "slug": "heads-up-for-tails-live-offer",
+  "title": "Heads Up For Tails: Up to 30% Off Pet Food & Beds",
+  "short_description": "Verified active offer from Heads Up For Tails. Click through to the official Heads Up For Tails page to view current markdowns and eligibility.",
+  "brand_id": "heads-up-for-tails",
+  "country": "IN",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Verified from Heads Up For Tails's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://headsupfortails.com/collections/offers",
+  "affiliate_url": "https://headsupfortails.com/collections/offers",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=headsupfortails.com",
+    "alt": "Heads Up For Tails"
+  },
+  "tags": [
+    "pets",
+    "india",
+    "pet-food"
+  ]
+}

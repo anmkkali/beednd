@@ -1,0 +1,18 @@
+{
+  "id": "jd-sports-uk",
+  "name": "JD Sports",
+  "slug": "jd-sports-uk",
+  "logo_url": "/api/logo?d=jdsports.co.uk",
+  "website_url": "https://www.jdsports.co.uk/sale/",
+  "country": "UK",
+  "categories": [
+    "footwear"
+  ],
+  "short_bio": "JD Sports is a popular footwear brand for shoppers in UK. Follow JD Sports on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Footwear",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "JD Sports provides footwear products and deals for customers in UK. BeeDND tracks JD Sports's latest sales, vouchers, and official offers here."
+}

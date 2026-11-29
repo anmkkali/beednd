@@ -1,0 +1,43 @@
+{
+  "id": "naheed-pk-live-offer",
+  "slug": "naheed-pk-live-offer",
+  "title": "Naheed.pk: Up to 30% Off Monthly Groceries & Household",
+  "short_description": "Verified active offer from Naheed.pk. Click through to the official Naheed.pk page to view current markdowns and eligibility.",
+  "brand_id": "naheed-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Verified from Naheed.pk's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.naheed.pk/deals",
+  "affiliate_url": "https://www.naheed.pk/deals",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=naheed.pk",
+    "alt": "Naheed.pk"
+  },
+  "tags": [
+    "groceries",
+    "pakistan",
+    "karachi"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "whoop-live-offer",
+  "slug": "whoop-live-offer",
+  "title": "WHOOP: Free 1-Month Trial + Band Included",
+  "short_description": "Verified active offer from WHOOP. Click through to the official WHOOP page to view current markdowns and eligibility.",
+  "brand_id": "whoop",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "1 MONTH FREE",
+  "badge_text": "Free Trial",
+  "numeric_discount_percent": 100,
+  "terms_and_conditions": [
+    "Verified from WHOOP's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.whoop.com/",
+  "affiliate_url": "https://www.whoop.com/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "trial",
+  "image": {
+    "src": "/api/logo?d=whoop.com",
+    "alt": "WHOOP"
+  },
+  "tags": [
+    "health-tech",
+    "fitness",
+    "wearables"
+  ]
+}

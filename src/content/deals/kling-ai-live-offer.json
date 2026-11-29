@@ -1,0 +1,42 @@
+{
+  "id": "kling-ai-live-offer",
+  "slug": "kling-ai-live-offer",
+  "title": "Kling AI: Free Monthly Video Generation Credits",
+  "short_description": "Verified active offer from Kling AI. Click through to the official Kling AI page to view current markdowns and eligibility.",
+  "brand_id": "kling-ai",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FREE CREDITS",
+  "badge_text": "Free Tier",
+  "numeric_discount_percent": 100,
+  "terms_and_conditions": [
+    "Verified from Kling AI's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://klingai.com/",
+  "affiliate_url": "https://klingai.com/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "trial",
+  "image": {
+    "src": "/api/logo?d=klingai.com",
+    "alt": "Kling AI"
+  },
+  "tags": [
+    "ai-video",
+    "free-tier"
+  ]
+}

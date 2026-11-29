@@ -1,0 +1,18 @@
+{
+  "id": "temu-cn",
+  "name": "Temu",
+  "slug": "temu-cn",
+  "logo_url": "/api/logo?d=temu.com",
+  "website_url": "https://www.temu.com/",
+  "country": "CN",
+  "categories": [
+    "clothing-fashion"
+  ],
+  "short_bio": "Temu is a popular clothing fashion brand for shoppers in CN. Follow Temu on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Clothing Fashion",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Temu provides clothing fashion products and deals for customers in CN. BeeDND tracks Temu's latest sales, vouchers, and official offers here."
+}

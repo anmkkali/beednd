@@ -1,8 +1,8 @@
-name: Auto Sync AI Tools & Free Trials (Every 12 Hours)
+name: Auto Sync AI Tools & Free Trials (Every 3 Hours)
 
 on:
   schedule:
-    - cron: '30 */12 * * *'
+    - cron: '30 */3 * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,18 @@
+{
+  "id": "pets-at-home",
+  "name": "Pets at Home",
+  "slug": "pets-at-home",
+  "logo_url": "/api/logo?d=petsathome.com",
+  "website_url": "https://www.petsathome.com/shop/en/pets/offers",
+  "country": "UK",
+  "categories": [
+    "pets"
+  ],
+  "short_bio": "Pets at Home is a popular pets brand for shoppers in UK. Follow Pets at Home on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Pets",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Pets at Home provides pets products and deals for customers in UK. BeeDND tracks Pets at Home's latest sales, vouchers, and official offers here."
+}

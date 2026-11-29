@@ -1,0 +1,18 @@
+{
+  "id": "mega-pk",
+  "name": "Mega.pk",
+  "slug": "mega-pk",
+  "logo_url": "/api/logo?d=mega.pk",
+  "website_url": "https://www.mega.pk/laptop/",
+  "country": "PK",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Mega.pk is a popular tech electronics brand for shoppers in PK. Follow Mega.pk on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Mega.pk provides tech electronics products and deals for customers in PK. BeeDND tracks Mega.pk's latest sales, vouchers, and official offers here."
+}

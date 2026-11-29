@@ -1,0 +1,18 @@
+{
+  "id": "gamma-app",
+  "name": "Gamma",
+  "slug": "gamma-app",
+  "logo_url": "/api/logo?d=gamma.app",
+  "website_url": "https://gamma.app/pricing",
+  "country": "GLOBAL",
+  "categories": [
+    "ai-tools"
+  ],
+  "short_bio": "Gamma is a popular ai tools brand for shoppers in GLOBAL. Follow Gamma on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Ai Tools",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Gamma provides ai tools products and deals for customers in GLOBAL. BeeDND tracks Gamma's latest sales, vouchers, and official offers here."
+}

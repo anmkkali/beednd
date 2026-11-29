@@ -1,0 +1,43 @@
+{
+  "id": "ocado-uk-live-offer",
+  "slug": "ocado-uk-live-offer",
+  "title": "Ocado UK: 25% Off First Grocery Shop + Free Delivery",
+  "short_description": "Verified active offer from Ocado. Click through to the official Ocado page to view current markdowns and eligibility.",
+  "brand_id": "ocado-uk",
+  "country": "UK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "25% OFF FIRST",
+  "badge_text": "25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Verified from Ocado's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.ocado.com/offers",
+  "affiliate_url": "https://www.ocado.com/offers",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=ocado.com",
+    "alt": "Ocado"
+  },
+  "tags": [
+    "groceries",
+    "uk",
+    "delivery"
+  ]
+}

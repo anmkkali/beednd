@@ -1,0 +1,43 @@
+{
+  "id": "jd-sports-uk-live-offer",
+  "slug": "jd-sports-uk-live-offer",
+  "title": "JD Sports UK: Up to 50% Off Nike, Adidas & New Balance",
+  "short_description": "Verified active offer from JD Sports. Click through to the official JD Sports page to view current markdowns and eligibility.",
+  "brand_id": "jd-sports-uk",
+  "country": "UK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from JD Sports's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.jdsports.co.uk/sale/",
+  "affiliate_url": "https://www.jdsports.co.uk/sale/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=jdsports.co.uk",
+    "alt": "JD Sports"
+  },
+  "tags": [
+    "footwear",
+    "sneakers",
+    "uk"
+  ]
+}

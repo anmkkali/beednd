@@ -1,0 +1,43 @@
+{
+  "id": "bh-photo-live-offer",
+  "slug": "bh-photo-live-offer",
+  "title": "B&H Photo: Up to $400 Off MacBooks, Cameras & Tech",
+  "short_description": "Verified active offer from B&H Photo. Click through to the official B&H Photo page to view current markdowns and eligibility.",
+  "brand_id": "bh-photo",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO $400 OFF",
+  "badge_text": "Deal Zone",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Verified from B&H Photo's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.bhphotovideo.com/c/buy/rebates-promotions/ci/22144",
+  "affiliate_url": "https://www.bhphotovideo.com/c/buy/rebates-promotions/ci/22144",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=bhphotovideo.com",
+    "alt": "B&H Photo"
+  },
+  "tags": [
+    "laptops",
+    "cameras",
+    "electronics"
+  ]
+}

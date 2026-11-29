@@ -1,0 +1,43 @@
+{
+  "id": "borjan-pk-live-offer",
+  "slug": "borjan-pk-live-offer",
+  "title": "Borjan: Up to 50% Off Footwear & Handbags",
+  "short_description": "Verified active offer from Borjan. Click through to the official Borjan page to view current markdowns and eligibility.",
+  "brand_id": "borjan-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from Borjan's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.borjan.com.pk/collections/sale",
+  "affiliate_url": "https://www.borjan.com.pk/collections/sale",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=borjan.com.pk",
+    "alt": "Borjan"
+  },
+  "tags": [
+    "footwear",
+    "pakistan",
+    "womens-footwear"
+  ]
+}

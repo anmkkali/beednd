@@ -1,0 +1,43 @@
+{
+  "id": "pc-express-ca-live-offer",
+  "slug": "pc-express-ca-live-offer",
+  "title": "PC Express: Bonus PC Optimum Points + Weekly Flyers",
+  "short_description": "Verified active offer from PC Express. Click through to the official PC Express page to view current markdowns and eligibility.",
+  "brand_id": "pc-express-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "BONUS POINTS",
+  "badge_text": "Weekly Deals",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Verified from PC Express's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.pcexpress.ca/",
+  "affiliate_url": "https://www.pcexpress.ca/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=pcexpress.ca",
+    "alt": "PC Express"
+  },
+  "tags": [
+    "groceries",
+    "canada",
+    "pc-optimum"
+  ]
+}

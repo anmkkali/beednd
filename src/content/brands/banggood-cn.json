@@ -1,0 +1,18 @@
+{
+  "id": "banggood-cn",
+  "name": "Banggood",
+  "slug": "banggood-cn",
+  "logo_url": "/api/logo?d=banggood.com",
+  "website_url": "https://www.banggood.com/FlashDeals.html",
+  "country": "CN",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Banggood is a popular tech electronics brand for shoppers in CN. Follow Banggood on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Banggood provides tech electronics products and deals for customers in CN. BeeDND tracks Banggood's latest sales, vouchers, and official offers here."
+}

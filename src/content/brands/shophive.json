@@ -1,0 +1,18 @@
+{
+  "id": "shophive",
+  "name": "Shophive",
+  "slug": "shophive",
+  "logo_url": "/api/logo?d=shophive.com",
+  "website_url": "https://www.shophive.com/laptops-computers",
+  "country": "PK",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Shophive is a popular tech electronics brand for shoppers in PK. Follow Shophive on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Shophive provides tech electronics products and deals for customers in PK. BeeDND tracks Shophive's latest sales, vouchers, and official offers here."
+}

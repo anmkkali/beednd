@@ -1,0 +1,43 @@
+{
+  "id": "manus-ai-live-offer",
+  "slug": "manus-ai-live-offer",
+  "title": "Manus AI Agent: Free Starter Credits on Sign-Up",
+  "short_description": "Verified active offer from Manus AI. Click through to the official Manus AI page to view current markdowns and eligibility.",
+  "brand_id": "manus-ai",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FREE CREDITS",
+  "badge_text": "Free Trial",
+  "numeric_discount_percent": 100,
+  "terms_and_conditions": [
+    "Verified from Manus AI's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://manus.im/",
+  "affiliate_url": "https://manus.im/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "trial",
+  "image": {
+    "src": "/api/logo?d=manus.im",
+    "alt": "Manus AI"
+  },
+  "tags": [
+    "ai-agent",
+    "automation",
+    "free-tier"
+  ]
+}

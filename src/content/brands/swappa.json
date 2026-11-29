@@ -1,0 +1,18 @@
+{
+  "id": "swappa",
+  "name": "Swappa",
+  "slug": "swappa",
+  "logo_url": "/api/logo?d=swappa.com",
+  "website_url": "https://swappa.com/laptops",
+  "country": "US",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Swappa is a popular tech electronics brand for shoppers in US. Follow Swappa on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Swappa provides tech electronics products and deals for customers in US. BeeDND tracks Swappa's latest sales, vouchers, and official offers here."
+}

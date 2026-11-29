@@ -1,0 +1,18 @@
+{
+  "id": "bigbasket-in",
+  "name": "BigBasket",
+  "slug": "bigbasket-in",
+  "logo_url": "/api/logo?d=bigbasket.com",
+  "website_url": "https://www.bigbasket.com/",
+  "country": "IN",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "BigBasket is a popular groceries essentials brand for shoppers in IN. Follow BigBasket on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Groceries Essentials",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "BigBasket provides groceries essentials products and deals for customers in IN. BeeDND tracks BigBasket's latest sales, vouchers, and official offers here."
+}

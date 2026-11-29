@@ -1,0 +1,43 @@
+{
+  "id": "boohoo-uk-live-offer",
+  "slug": "boohoo-uk-live-offer",
+  "title": "Boohoo UK: Up to 60% Off Everything + Student Discount",
+  "short_description": "Verified active offer from Boohoo. Click through to the official Boohoo page to view current markdowns and eligibility.",
+  "brand_id": "boohoo-uk",
+  "country": "UK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Verified from Boohoo's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.boohoo.com/",
+  "affiliate_url": "https://www.boohoo.com/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=boohoo.com",
+    "alt": "Boohoo"
+  },
+  "tags": [
+    "womens-clothing",
+    "mens-clothing",
+    "uk"
+  ]
+}

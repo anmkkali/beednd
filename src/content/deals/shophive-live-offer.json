@@ -1,0 +1,43 @@
+{
+  "id": "shophive-live-offer",
+  "slug": "shophive-live-offer",
+  "title": "Shophive: Flash Deals on Laptops & Tech Accessories",
+  "short_description": "Verified active offer from Shophive. Click through to the official Shophive page to view current markdowns and eligibility.",
+  "brand_id": "shophive",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Verified from Shophive's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.shophive.com/laptops-computers",
+  "affiliate_url": "https://www.shophive.com/laptops-computers",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=shophive.com",
+    "alt": "Shophive"
+  },
+  "tags": [
+    "laptops",
+    "electronics",
+    "pakistan"
+  ]
+}

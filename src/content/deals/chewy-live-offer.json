@@ -1,0 +1,43 @@
+{
+  "id": "chewy-live-offer",
+  "slug": "chewy-live-offer",
+  "title": "Chewy: 35% Off First Autoship + $20 eGift Card",
+  "short_description": "Verified active offer from Chewy. Click through to the official Chewy page to view current markdowns and eligibility.",
+  "brand_id": "chewy",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "35% OFF AUTOSHIP",
+  "badge_text": "35% Off",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "Verified from Chewy's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.chewy.com/b/deals-2723",
+  "affiliate_url": "https://www.chewy.com/b/deals-2723",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=chewy.com",
+    "alt": "Chewy"
+  },
+  "tags": [
+    "pet-food",
+    "autoship",
+    "us"
+  ]
+}

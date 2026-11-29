@@ -1,0 +1,42 @@
+{
+  "id": "gamma-app-live-offer",
+  "slug": "gamma-app-live-offer",
+  "title": "Gamma AI Decks: 400 Free AI Credits on Sign-Up",
+  "short_description": "Verified active offer from Gamma. Click through to the official Gamma page to view current markdowns and eligibility.",
+  "brand_id": "gamma-app",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "400 FREE CREDITS",
+  "badge_text": "Free Tier",
+  "numeric_discount_percent": 100,
+  "terms_and_conditions": [
+    "Verified from Gamma's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://gamma.app/pricing",
+  "affiliate_url": "https://gamma.app/pricing",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "trial",
+  "image": {
+    "src": "/api/logo?d=gamma.app",
+    "alt": "Gamma"
+  },
+  "tags": [
+    "ai-presentations",
+    "free-tier"
+  ]
+}

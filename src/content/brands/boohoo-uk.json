@@ -1,0 +1,18 @@
+{
+  "id": "boohoo-uk",
+  "name": "Boohoo",
+  "slug": "boohoo-uk",
+  "logo_url": "/api/logo?d=boohoo.com",
+  "website_url": "https://www.boohoo.com/",
+  "country": "UK",
+  "categories": [
+    "clothing-fashion"
+  ],
+  "short_bio": "Boohoo is a popular clothing fashion brand for shoppers in UK. Follow Boohoo on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Clothing Fashion",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Boohoo provides clothing fashion products and deals for customers in UK. BeeDND tracks Boohoo's latest sales, vouchers, and official offers here."
+}

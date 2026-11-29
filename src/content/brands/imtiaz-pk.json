@@ -1,0 +1,18 @@
+{
+  "id": "imtiaz-pk",
+  "name": "Imtiaz Super Market",
+  "slug": "imtiaz-pk",
+  "logo_url": "/api/logo?d=imtiaz.com.pk",
+  "website_url": "https://shop.imtiaz.com.pk/",
+  "country": "PK",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "Imtiaz Super Market is a popular groceries essentials brand for shoppers in PK. Follow Imtiaz Super Market on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Groceries Essentials",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Imtiaz Super Market provides groceries essentials products and deals for customers in PK. BeeDND tracks Imtiaz Super Market's latest sales, vouchers, and official offers here."
+}

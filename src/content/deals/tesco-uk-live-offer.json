@@ -1,0 +1,43 @@
+{
+  "id": "tesco-uk-live-offer",
+  "slug": "tesco-uk-live-offer",
+  "title": "Tesco Clubcard: Up to 50% Off Weekly Groceries",
+  "short_description": "Verified active offer from Tesco. Click through to the official Tesco page to view current markdowns and eligibility.",
+  "brand_id": "tesco-uk",
+  "country": "UK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Clubcard Prices",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from Tesco's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.tesco.com/groceries/en-GB/buylists/offers",
+  "affiliate_url": "https://www.tesco.com/groceries/en-GB/buylists/offers",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=tesco.com",
+    "alt": "Tesco"
+  },
+  "tags": [
+    "groceries",
+    "uk",
+    "clubcard"
+  ]
+}

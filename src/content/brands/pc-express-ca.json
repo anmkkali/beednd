@@ -1,0 +1,18 @@
+{
+  "id": "pc-express-ca",
+  "name": "PC Express",
+  "slug": "pc-express-ca",
+  "logo_url": "/api/logo?d=pcexpress.ca",
+  "website_url": "https://www.pcexpress.ca/",
+  "country": "CA",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "PC Express is a popular groceries essentials brand for shoppers in CA. Follow PC Express on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Groceries Essentials",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "PC Express provides groceries essentials products and deals for customers in CA. BeeDND tracks PC Express's latest sales, vouchers, and official offers here."
+}

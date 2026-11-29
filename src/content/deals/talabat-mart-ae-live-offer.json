@@ -1,0 +1,43 @@
+{
+  "id": "talabat-mart-ae-live-offer",
+  "slug": "talabat-mart-ae-live-offer",
+  "title": "Talabat Mart UAE: Up to 40% Off Daily Grocery Essentials",
+  "short_description": "Verified active offer from Talabat Mart. Click through to the official Talabat Mart page to view current markdowns and eligibility.",
+  "brand_id": "talabat-mart-ae",
+  "country": "AE",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Verified from Talabat Mart's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.talabat.com/uae",
+  "affiliate_url": "https://www.talabat.com/uae",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=talabat.com",
+    "alt": "Talabat Mart"
+  },
+  "tags": [
+    "groceries",
+    "dubai",
+    "uae"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "memory-express",
+  "name": "Memory Express",
+  "slug": "memory-express",
+  "logo_url": "/api/logo?d=memoryexpress.com",
+  "website_url": "https://www.memoryexpress.com/Clearance",
+  "country": "CA",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Memory Express is a popular tech electronics brand for shoppers in CA. Follow Memory Express on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Memory Express provides tech electronics products and deals for customers in CA. BeeDND tracks Memory Express's latest sales, vouchers, and official offers here."
+}

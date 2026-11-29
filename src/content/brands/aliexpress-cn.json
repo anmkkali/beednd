@@ -1,0 +1,18 @@
+{
+  "id": "aliexpress-cn",
+  "name": "AliExpress",
+  "slug": "aliexpress-cn",
+  "logo_url": "/api/logo?d=aliexpress.com",
+  "website_url": "https://www.aliexpress.com/",
+  "country": "CN",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "AliExpress is a popular tech electronics brand for shoppers in CN. Follow AliExpress on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "AliExpress provides tech electronics products and deals for customers in CN. BeeDND tracks AliExpress's latest sales, vouchers, and official offers here."
+}

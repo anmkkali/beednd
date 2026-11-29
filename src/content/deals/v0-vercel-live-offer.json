@@ -1,0 +1,43 @@
+{
+  "id": "v0-vercel-live-offer",
+  "slug": "v0-vercel-live-offer",
+  "title": "v0 by Vercel: Free Plan with Monthly UI Generation Credits",
+  "short_description": "Verified active offer from v0 by Vercel. Click through to the official v0 by Vercel page to view current markdowns and eligibility.",
+  "brand_id": "v0-vercel",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FREE PLAN",
+  "badge_text": "Free Tier",
+  "numeric_discount_percent": 100,
+  "terms_and_conditions": [
+    "Verified from v0 by Vercel's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://v0.dev/pricing",
+  "affiliate_url": "https://v0.dev/pricing",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "trial",
+  "image": {
+    "src": "/api/logo?d=v0.dev",
+    "alt": "v0 by Vercel"
+  },
+  "tags": [
+    "ai-ui",
+    "react",
+    "free-tier"
+  ]
+}

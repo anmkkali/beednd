@@ -1,0 +1,18 @@
+{
+  "id": "musicmagpie-uk",
+  "name": "MusicMagpie",
+  "slug": "musicmagpie-uk",
+  "logo_url": "/api/logo?d=musicmagpie.co.uk",
+  "website_url": "https://www.musicmagpie.co.uk/store/category/tech/",
+  "country": "UK",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "MusicMagpie is a popular tech electronics brand for shoppers in UK. Follow MusicMagpie on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "MusicMagpie provides tech electronics products and deals for customers in UK. BeeDND tracks MusicMagpie's latest sales, vouchers, and official offers here."
+}

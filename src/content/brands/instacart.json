@@ -1,0 +1,18 @@
+{
+  "id": "instacart",
+  "name": "Instacart",
+  "slug": "instacart",
+  "logo_url": "/api/logo?d=instacart.com",
+  "website_url": "https://www.instacart.com/",
+  "country": "US",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "Instacart is a popular groceries essentials brand for shoppers in US. Follow Instacart on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Groceries Essentials",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Instacart provides groceries essentials products and deals for customers in US. BeeDND tracks Instacart's latest sales, vouchers, and official offers here."
+}

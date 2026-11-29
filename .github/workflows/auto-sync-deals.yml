@@ -1,9 +1,9 @@
-name: Auto Sync Brand Deals & AI Tools (Every 12 Hours)
+name: Auto Sync Brand Deals (Every 3 Hours)
 
 on:
   schedule:
-    # Runs twice daily (every 12 hours at 00:00 and 12:00 UTC)
-    - cron: '0 */12 * * *'
+    # Runs every 3 hours
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:

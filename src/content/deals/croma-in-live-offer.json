@@ -1,0 +1,43 @@
+{
+  "id": "croma-in-live-offer",
+  "slug": "croma-in-live-offer",
+  "title": "Croma: Up to 40% Off Laptops, Appliances & Audio",
+  "short_description": "Verified active offer from Croma. Click through to the official Croma page to view current markdowns and eligibility.",
+  "brand_id": "croma-in",
+  "country": "IN",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Verified from Croma's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.croma.com/deals-of-the-week",
+  "affiliate_url": "https://www.croma.com/deals-of-the-week",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=croma.com",
+    "alt": "Croma"
+  },
+  "tags": [
+    "laptops",
+    "india",
+    "electronics"
+  ]
+}

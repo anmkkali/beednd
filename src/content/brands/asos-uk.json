@@ -1,0 +1,18 @@
+{
+  "id": "asos-uk",
+  "name": "ASOS",
+  "slug": "asos-uk",
+  "logo_url": "/api/logo?d=asos.com",
+  "website_url": "https://www.asos.com/men/sale/cat/?cid=8409",
+  "country": "UK",
+  "categories": [
+    "clothing-fashion"
+  ],
+  "short_bio": "ASOS is a popular clothing fashion brand for shoppers in UK. Follow ASOS on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Clothing Fashion",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "ASOS provides clothing fashion products and deals for customers in UK. BeeDND tracks ASOS's latest sales, vouchers, and official offers here."
+}

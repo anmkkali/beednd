@@ -1,0 +1,18 @@
+{
+  "id": "dell-refurbished",
+  "name": "Dell Refurbished",
+  "slug": "dell-refurbished",
+  "logo_url": "/api/logo?d=dellrefurbished.com",
+  "website_url": "https://www.dellrefurbished.com/coupons",
+  "country": "US",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Dell Refurbished is a popular tech electronics brand for shoppers in US. Follow Dell Refurbished on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Dell Refurbished provides tech electronics products and deals for customers in US. BeeDND tracks Dell Refurbished's latest sales, vouchers, and official offers here."
+}

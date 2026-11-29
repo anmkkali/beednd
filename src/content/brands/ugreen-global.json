@@ -1,0 +1,18 @@
+{
+  "id": "ugreen-global",
+  "name": "Ugreen",
+  "slug": "ugreen-global",
+  "logo_url": "/api/logo?d=ugreen.com",
+  "website_url": "https://www.ugreen.com/collections/deals",
+  "country": "GLOBAL",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Ugreen is a popular tech electronics brand for shoppers in GLOBAL. Follow Ugreen on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Ugreen provides tech electronics products and deals for customers in GLOBAL. BeeDND tracks Ugreen's latest sales, vouchers, and official offers here."
+}

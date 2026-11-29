@@ -1,0 +1,18 @@
+{
+  "id": "ocado-uk",
+  "name": "Ocado",
+  "slug": "ocado-uk",
+  "logo_url": "/api/logo?d=ocado.com",
+  "website_url": "https://www.ocado.com/offers",
+  "country": "UK",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "Ocado is a popular groceries essentials brand for shoppers in UK. Follow Ocado on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Groceries Essentials",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Ocado provides groceries essentials products and deals for customers in UK. BeeDND tracks Ocado's latest sales, vouchers, and official offers here."
+}

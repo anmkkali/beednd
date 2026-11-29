@@ -1,0 +1,43 @@
+{
+  "id": "instacart-live-offer",
+  "slug": "instacart-live-offer",
+  "title": "Instacart: $0 Delivery Fee on First 3 Grocery Orders",
+  "short_description": "Verified active offer from Instacart. Click through to the official Instacart page to view current markdowns and eligibility.",
+  "brand_id": "instacart",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FREE DELIVERY",
+  "badge_text": "Free Trial",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Verified from Instacart's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.instacart.com/",
+  "affiliate_url": "https://www.instacart.com/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "trial",
+  "image": {
+    "src": "/api/logo?d=instacart.com",
+    "alt": "Instacart"
+  },
+  "tags": [
+    "groceries",
+    "delivery",
+    "us"
+  ]
+}

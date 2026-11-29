@@ -1,0 +1,43 @@
+{
+  "id": "petshop-pk-live-offer",
+  "slug": "petshop-pk-live-offer",
+  "title": "Petshop.pk: Up to 20% Off Cat & Dog Food Bundles",
+  "short_description": "Verified active offer from Petshop.pk. Click through to the official Petshop.pk page to view current markdowns and eligibility.",
+  "brand_id": "petshop-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Verified from Petshop.pk's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://petshop.pk/",
+  "affiliate_url": "https://petshop.pk/",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=petshop.pk",
+    "alt": "Petshop.pk"
+  },
+  "tags": [
+    "pets",
+    "pakistan",
+    "pet-food"
+  ]
+}

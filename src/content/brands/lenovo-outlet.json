@@ -1,0 +1,18 @@
+{
+  "id": "lenovo-outlet",
+  "name": "Lenovo Outlet",
+  "slug": "lenovo-outlet",
+  "logo_url": "/api/logo?d=lenovo.com",
+  "website_url": "https://www.lenovo.com/us/outletus/en/",
+  "country": "US",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Lenovo Outlet is a popular tech electronics brand for shoppers in US. Follow Lenovo Outlet on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Lenovo Outlet provides tech electronics products and deals for customers in US. BeeDND tracks Lenovo Outlet's latest sales, vouchers, and official offers here."
+}

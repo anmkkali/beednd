@@ -1,0 +1,18 @@
+{
+  "id": "dji-cn",
+  "name": "DJI",
+  "slug": "dji-cn",
+  "logo_url": "/api/logo?d=dji.com",
+  "website_url": "https://store.dji.com/pages/deals",
+  "country": "CN",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "DJI is a popular tech electronics brand for shoppers in CN. Follow DJI on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Tech Electronics",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "DJI provides tech electronics products and deals for customers in CN. BeeDND tracks DJI's latest sales, vouchers, and official offers here."
+}

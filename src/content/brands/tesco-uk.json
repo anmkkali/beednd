@@ -1,0 +1,18 @@
+{
+  "id": "tesco-uk",
+  "name": "Tesco",
+  "slug": "tesco-uk",
+  "logo_url": "/api/logo?d=tesco.com",
+  "website_url": "https://www.tesco.com/groceries/en-GB/buylists/offers",
+  "country": "UK",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "Tesco is a popular groceries essentials brand for shoppers in UK. Follow Tesco on BeeDND for verified discounts, seasonal sales, and active promo codes.",
+  "known_for": [
+    "Groceries Essentials",
+    "Verified offers",
+    "Seasonal markdowns"
+  ],
+  "about": "Tesco provides groceries essentials products and deals for customers in UK. BeeDND tracks Tesco's latest sales, vouchers, and official offers here."
+}

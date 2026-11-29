@@ -1,0 +1,43 @@
+{
+  "id": "asos-uk-live-offer",
+  "slug": "asos-uk-live-offer",
+  "title": "ASOS: Up to 50% Off Outlet + 10% Student Code",
+  "short_description": "Verified active offer from ASOS. Click through to the official ASOS page to view current markdowns and eligibility.",
+  "brand_id": "asos-uk",
+  "country": "UK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from ASOS's official offer page.",
+    "Confirm final pricing, stock, and terms at checkout."
+  ],
+  "start_date": "2026-11-29T23:07:15Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.asos.com/men/sale/cat/?cid=8409",
+  "affiliate_url": "https://www.asos.com/men/sale/cat/?cid=8409",
+  "last_verified_at": "2026-11-29T23:07:15Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=asos.com",
+    "alt": "ASOS"
+  },
+  "tags": [
+    "mens-clothing",
+    "womens-clothing",
+    "uk"
+  ]
+}
