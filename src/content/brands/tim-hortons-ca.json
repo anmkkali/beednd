@@ -1,0 +1,18 @@
+{
+  "id": "tim-hortons-ca",
+  "name": "Tim Hortons",
+  "slug": "tim-hortons-ca",
+  "logo_url": "https://www.google.com/s2/favicons?domain=timhortons.ca&sz=128",
+  "website_url": "https://www.timhortons.ca/offers",
+  "country": "CA",
+  "categories": [
+    "food-dining"
+  ],
+  "short_bio": "Tim Hortons is a retail brand popular with shoppers across Canada, known for fresh meals, restaurant dining, and food delivery. Shoppers follow Tim Hortons on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Dining & delivery",
+    "Meal combos",
+    "App vouchers"
+  ],
+  "about": "Tim Hortons offers fresh meals, restaurant dining, and food delivery tailored for customers in Canada. Whenever Tim Hortons launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

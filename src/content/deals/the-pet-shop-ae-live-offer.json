@@ -1,0 +1,48 @@
+{
+  "id": "the-pet-shop-ae-live-offer",
+  "slug": "the-pet-shop-ae-live-offer",
+  "title": "The Pet Shop UAE: Up to 25% Off Pet Food, Litter & Accessories",
+  "short_description": "Verified AE promotion at The Pet Shop UAE \u2014 up to 25% off pet food, litter & accessories. Confirm eligible items and checkout terms on the official store.",
+  "brand_id": "the-pet-shop-ae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Valid on selected items at The Pet Shop UAE (AE).",
+    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+  ],
+  "start_date": "2026-11-28T00:00:00Z",
+  "end_date": "2026-12-20T23:59:00Z",
+  "source_url": "https://www.thepetshop.com/offers",
+  "affiliate_url": "https://www.thepetshop.com/offers",
+  "last_verified_at": "2026-11-29T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=thepetshop.com&sz=128",
+    "alt": "The Pet Shop UAE"
+  },
+  "tags": [
+    "dog",
+    "cat",
+    "all-items"
+  ]
+}

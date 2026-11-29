@@ -1,0 +1,18 @@
+{
+  "id": "air-canada",
+  "name": "Air Canada",
+  "slug": "air-canada",
+  "logo_url": "https://www.google.com/s2/favicons?domain=aircanada.com&sz=128",
+  "website_url": "https://www.aircanada.com/ca/en/aco/home/book/special-offers.html",
+  "country": "CA",
+  "categories": [
+    "travel-lifestyle"
+  ],
+  "short_bio": "Air Canada is a retail brand popular with shoppers across Canada, known for flights, hotel stays, and travel bookings. Shoppers follow Air Canada on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Flights & hotels",
+    "Travel packages",
+    "Seasonal fares"
+  ],
+  "about": "Air Canada offers flights, hotel stays, and travel bookings tailored for customers in Canada. Whenever Air Canada launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

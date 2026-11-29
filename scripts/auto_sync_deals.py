@@ -17,7 +17,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 NOW_ISO = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 FOCUS_COUNTRIES = [
-    "PK", "US", "GB", "IN", "AE", "SA", "TR", "NL",
+    "PK", "US", "GB", "CA", "IN", "AE", "SA", "TR", "NL",
     "DE", "JP", "CN", "BD", "ZA", "NG", "KE", "SG", "GLOBAL",
 ]
 

@@ -1,0 +1,42 @@
+{
+  "id": "skipthedishes-ca-live-offer",
+  "slug": "skipthedishes-ca-live-offer",
+  "title": "SkipTheDishes: Up to 25% Off Local Delivery & Zero Fee Deals",
+  "short_description": "Verified CA promotion at SkipTheDishes \u2014 up to 25% off local delivery & zero fee deals. Confirm eligible items and checkout terms on the official store.",
+  "brand_id": "skipthedishes-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Valid on selected items at SkipTheDishes (CA).",
+    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+  ],
+  "start_date": "2026-11-28T00:00:00Z",
+  "end_date": "2026-12-20T23:59:00Z",
+  "source_url": "https://www.skipthedishes.com/",
+  "affiliate_url": "https://www.skipthedishes.com/",
+  "last_verified_at": "2026-11-29T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=skipthedishes.com&sz=128",
+    "alt": "SkipTheDishes"
+  },
+  "tags": [
+    "delivery",
+    "all-items"
+  ]
+}

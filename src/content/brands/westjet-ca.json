@@ -1,0 +1,18 @@
+{
+  "id": "westjet-ca",
+  "name": "WestJet",
+  "slug": "westjet-ca",
+  "logo_url": "https://www.google.com/s2/favicons?domain=westjet.com&sz=128",
+  "website_url": "https://www.westjet.com/en-ca/deals",
+  "country": "CA",
+  "categories": [
+    "travel-lifestyle"
+  ],
+  "short_bio": "WestJet is a retail brand popular with shoppers across Canada, known for flights, hotel stays, and travel bookings. Shoppers follow WestJet on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Flights & hotels",
+    "Travel packages",
+    "Seasonal fares"
+  ],
+  "about": "WestJet offers flights, hotel stays, and travel bookings tailored for customers in Canada. Whenever WestJet launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

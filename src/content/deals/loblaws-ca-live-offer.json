@@ -1,0 +1,42 @@
+{
+  "id": "loblaws-ca-live-offer",
+  "slug": "loblaws-ca-live-offer",
+  "title": "Loblaws: Weekly Flyer Specials & PC Optimum Groceries",
+  "short_description": "Verified CA promotion at Loblaws \u2014 weekly flyer specials & pc optimum groceries. Confirm eligible items and checkout terms on the official store.",
+  "brand_id": "loblaws-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Valid on selected items at Loblaws (CA).",
+    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+  ],
+  "start_date": "2026-11-28T00:00:00Z",
+  "end_date": "2026-12-20T23:59:00Z",
+  "source_url": "https://www.loblaws.ca/deals",
+  "affiliate_url": "https://www.loblaws.ca/deals",
+  "last_verified_at": "2026-11-29T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=loblaws.ca&sz=128",
+    "alt": "Loblaws"
+  },
+  "tags": [
+    "groceries",
+    "all-items"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "best-buy-ca",
+  "name": "Best Buy Canada",
+  "slug": "best-buy-ca",
+  "logo_url": "https://www.google.com/s2/favicons?domain=bestbuy.ca&sz=128",
+  "website_url": "https://www.bestbuy.ca/en-ca/collection/top-deals/16074",
+  "country": "CA",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Best Buy Canada is a retail brand popular with shoppers across Canada, known for consumer electronics, gadgets, and smart devices. Shoppers follow Best Buy Canada on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Electronics & tech",
+    "Gadgets & accessories",
+    "Seasonal markdowns"
+  ],
+  "about": "Best Buy Canada offers consumer electronics, gadgets, and smart devices tailored for customers in Canada. Whenever Best Buy Canada launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

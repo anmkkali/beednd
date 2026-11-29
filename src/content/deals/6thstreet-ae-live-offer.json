@@ -1,0 +1,48 @@
+{
+  "id": "6thstreet-ae-live-offer",
+  "slug": "6thstreet-ae-live-offer",
+  "title": "6thStreet: Up to 60% Off Fashion, Bags & Streetwear",
+  "short_description": "Verified AE promotion at 6thStreet \u2014 up to 60% off fashion, bags & streetwear. Confirm eligible items and checkout terms on the official store.",
+  "brand_id": "6thstreet-ae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Valid on selected items at 6thStreet (AE).",
+    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+  ],
+  "start_date": "2026-11-28T00:00:00Z",
+  "end_date": "2026-12-20T23:59:00Z",
+  "source_url": "https://en-ae.6thstreet.com/sale",
+  "affiliate_url": "https://en-ae.6thstreet.com/sale",
+  "last_verified_at": "2026-11-29T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=en-ae.6thstreet.com&sz=128",
+    "alt": "6thStreet"
+  },
+  "tags": [
+    "men",
+    "women",
+    "bags"
+  ]
+}

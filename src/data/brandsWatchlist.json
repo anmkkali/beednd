@@ -14,6 +14,13 @@
     "url": "https://24mantraorganic.com/"
   },
   {
+    "id": "6thstreet-ae",
+    "name": "6thStreet",
+    "country": "AE",
+    "category": "clothing-fashion",
+    "url": "https://en-ae.6thstreet.com/sale"
+  },
+  {
     "id": "aarong",
     "name": "Aarong",
     "country": "BD",
@@ -140,6 +147,13 @@
     "url": "https://www.agoda.com/en-in/"
   },
   {
+    "id": "air-canada",
+    "name": "Air Canada",
+    "country": "CA",
+    "category": "travel-lifestyle",
+    "url": "https://www.aircanada.com/ca/en/aco/home/book/special-offers.html"
+  },
+  {
     "id": "air-india",
     "name": "Air India",
     "country": "IN",
@@ -243,6 +257,13 @@
     "country": "GB",
     "category": "groceries-essentials",
     "url": "https://www.aldi.co.uk/specialbuys"
+  },
+  {
+    "id": "aldo-ca",
+    "name": "ALDO Canada",
+    "country": "CA",
+    "category": "footwear",
+    "url": "https://www.aldoshoes.com/ca/en/sale"
   },
   {
     "id": "aliexpress",
@@ -425,6 +446,13 @@
     "country": "GB",
     "category": "tech-electronics",
     "url": "https://www.argos.co.uk/amazing-deals"
+  },
+  {
+    "id": "aritzia-ca",
+    "name": "Aritzia",
+    "country": "CA",
+    "category": "clothing-fashion",
+    "url": "https://www.aritzia.com/en/sale"
   },
   {
     "id": "arrow-india",
@@ -789,6 +817,13 @@
     "country": "US",
     "category": "tech-electronics",
     "url": "https://www.bestbuy.com/top-deals"
+  },
+  {
+    "id": "best-buy-ca",
+    "name": "Best Buy Canada",
+    "country": "CA",
+    "category": "tech-electronics",
+    "url": "https://www.bestbuy.ca/en-ca/collection/top-deals/16074"
   },
   {
     "id": "bewakoof",
@@ -1197,6 +1232,13 @@
     "url": "https://www.campusshoes.com/"
   },
   {
+    "id": "canada-computers",
+    "name": "Canada Computers",
+    "country": "CA",
+    "category": "tech-electronics",
+    "url": "https://www.canadacomputers.com/promotions"
+  },
+  {
     "id": "canva",
     "name": "Canva",
     "country": "GLOBAL",
@@ -1223,6 +1265,13 @@
     "country": "AE",
     "category": "food-dining",
     "url": "https://www.careem.com/"
+  },
+  {
+    "id": "careem-food-ae",
+    "name": "Careem Food",
+    "country": "AE",
+    "category": "food-dining",
+    "url": "https://www.careem.com/en-ae/food/"
   },
   {
     "id": "carhartt",
@@ -1265,6 +1314,13 @@
     "country": "US",
     "category": "kids-baby",
     "url": "https://www.carters.com/carters-clearance"
+  },
+  {
+    "id": "carters-ca",
+    "name": "Carter's OshKosh Canada",
+    "country": "CA",
+    "category": "kids-baby",
+    "url": "https://www.cartersoshkosh.ca/en_CA/carters-clearance"
   },
   {
     "id": "castore",
@@ -1701,6 +1757,13 @@
     "url": "https://www.debenhams.com/categories/sale"
   },
   {
+    "id": "defacto-tr",
+    "name": "DeFacto",
+    "country": "TR",
+    "category": "clothing-fashion",
+    "url": "https://www.defacto.com.tr/indirim"
+  },
+  {
     "id": "deliveroo",
     "name": "Deliveroo",
     "country": "GB",
@@ -2114,6 +2177,13 @@
     "url": "https://www.fabindia.com/"
   },
   {
+    "id": "faces-ae",
+    "name": "Faces Beauty UAE",
+    "country": "AE",
+    "category": "beauty-wellness",
+    "url": "https://www.faces.ae/en/offers"
+  },
+  {
     "id": "faces-canada",
     "name": "Faces Canada",
     "country": "IN",
@@ -2231,6 +2301,13 @@
     "country": "IN",
     "category": "groceries-essentials",
     "url": "https://www.flipkart.com/flipkart-minutes-store?marketplace=HYPERLOCAL"
+  },
+  {
+    "id": "flo-tr",
+    "name": "FLO Shoes",
+    "country": "TR",
+    "category": "footwear",
+    "url": "https://www.flo.com.tr/kampanyalar"
   },
   {
     "id": "fly-jinnah",
@@ -2821,6 +2898,13 @@
     "url": "https://www.hepsiburada.com/"
   },
   {
+    "id": "hepsiburada-tr",
+    "name": "Hepsiburada",
+    "country": "TR",
+    "category": "tech-electronics",
+    "url": "https://www.hepsiburada.com/kampanyalar"
+  },
+  {
     "id": "herbiotics",
     "name": "Herbiotics",
     "country": "PK",
@@ -2980,6 +3064,13 @@
     "country": "PK",
     "category": "clothing-fashion",
     "url": "https://hub.com.pk/"
+  },
+  {
+    "id": "hudsons-bay-ca",
+    "name": "Hudson's Bay",
+    "country": "CA",
+    "category": "clothing-fashion",
+    "url": "https://www.thebay.com/c/sale"
   },
   {
     "id": "huel-uk",
@@ -3283,6 +3374,13 @@
     "url": "https://www.julke.pk/collections/sale"
   },
   {
+    "id": "jumbo-ae",
+    "name": "Jumbo Electronics",
+    "country": "AE",
+    "category": "tech-electronics",
+    "url": "https://www.jumbo.ae/deals"
+  },
+  {
     "id": "jumia-ke",
     "name": "Jumia Kenya",
     "country": "KE",
@@ -3521,6 +3619,13 @@
     "url": "https://www.konga.com/"
   },
   {
+    "id": "koton-tr",
+    "name": "Koton",
+    "country": "TR",
+    "category": "clothing-fashion",
+    "url": "https://www.koton.com/indirim"
+  },
+  {
     "id": "koton-kids-tr",
     "name": "Koton Kids",
     "country": "TR",
@@ -3696,6 +3801,13 @@
     "url": "https://leonardo.ai"
   },
   {
+    "id": "level-shoes-ae",
+    "name": "Level Shoes",
+    "country": "AE",
+    "category": "footwear",
+    "url": "https://www.levelshoes.com/sale"
+  },
+  {
     "id": "levi-s",
     "name": "Levi's",
     "country": "US",
@@ -3808,6 +3920,13 @@
     "url": "https://www.lizearle.com/offers/"
   },
   {
+    "id": "loblaws-ca",
+    "name": "Loblaws",
+    "country": "CA",
+    "category": "groceries-essentials",
+    "url": "https://www.loblaws.ca/deals"
+  },
+  {
     "id": "logitech",
     "name": "Logitech",
     "country": "US",
@@ -3869,6 +3988,13 @@
     "country": "US",
     "category": "clothing-fashion",
     "url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd"
+  },
+  {
+    "id": "lululemon-ca",
+    "name": "Lululemon Canada",
+    "country": "CA",
+    "category": "clothing-fashion",
+    "url": "https://shop.lululemon.com/c/we-made-too-much"
   },
   {
     "id": "luma",
@@ -4067,11 +4193,25 @@
     "url": "https://masarratmakeup.com/"
   },
   {
+    "id": "mastermind-toys-ca",
+    "name": "Mastermind Toys",
+    "country": "CA",
+    "category": "kids-baby",
+    "url": "https://www.mastermindtoys.com/collections/sale"
+  },
+  {
     "id": "matalan",
     "name": "Matalan",
     "country": "GB",
     "category": "clothing-fashion",
     "url": "https://www.matalan.co.uk/c/sale/"
+  },
+  {
+    "id": "mavi-tr",
+    "name": "Mavi",
+    "country": "TR",
+    "category": "clothing-fashion",
+    "url": "https://www.mavi.com/indirim"
   },
   {
     "id": "mcaffeine",
@@ -4226,6 +4366,13 @@
     "country": "US",
     "category": "tech-electronics",
     "url": "https://www.microcenter.com/site/content/top-deals.aspx"
+  },
+  {
+    "id": "migros-tr",
+    "name": "Migros Sanal Market",
+    "country": "TR",
+    "category": "groceries-essentials",
+    "url": "https://www.migros.com.tr/kampanyalar"
   },
   {
     "id": "miki-house-jp",
@@ -4886,6 +5033,13 @@
     "url": "https://www.otto.de/"
   },
   {
+    "id": "ounass-ae",
+    "name": "Ounass",
+    "country": "AE",
+    "category": "clothing-fashion",
+    "url": "https://www.ounass.ae/sale"
+  },
+  {
     "id": "ounass-uae",
     "name": "Ounass UAE",
     "country": "AE",
@@ -5026,6 +5180,13 @@
     "url": "https://www.pedigree.in/dog-products/dry-dog-food"
   },
   {
+    "id": "pegasus-tr",
+    "name": "Pegasus Airlines",
+    "country": "TR",
+    "category": "travel-lifestyle",
+    "url": "https://www.flypgs.com/en/campaigns"
+  },
+  {
     "id": "pel",
     "name": "PEL",
     "country": "PK",
@@ -5087,6 +5248,13 @@
     "country": "US",
     "category": "pets",
     "url": "https://www.petsuppliesplus.com/offers"
+  },
+  {
+    "id": "pet-valu-ca",
+    "name": "Pet Valu",
+    "country": "CA",
+    "category": "pets",
+    "url": "https://www.petvalu.ca/flyer"
   },
   {
     "id": "petbazaar-pk",
@@ -5691,6 +5859,13 @@
     "url": "https://roomy.pk/"
   },
   {
+    "id": "roots-ca",
+    "name": "Roots Canada",
+    "country": "CA",
+    "category": "clothing-fashion",
+    "url": "https://www.roots.com/ca/en/sale/"
+  },
+  {
     "id": "rover",
     "name": "Rover",
     "country": "US",
@@ -5929,6 +6104,13 @@
     "url": "https://www.sephora.com/sale"
   },
   {
+    "id": "sephora-ca",
+    "name": "Sephora Canada",
+    "country": "CA",
+    "category": "beauty-wellness",
+    "url": "https://www.sephora.com/ca/en/sale"
+  },
+  {
     "id": "sephora-sg",
     "name": "Sephora Singapore",
     "country": "SG",
@@ -6013,6 +6195,13 @@
     "url": "https://uae.sharafdg.com/"
   },
   {
+    "id": "sharaf-dg-ae",
+    "name": "Sharaf DG",
+    "country": "AE",
+    "category": "tech-electronics",
+    "url": "https://uae.sharafdg.com/deals/"
+  },
+  {
     "id": "sharkninja",
     "name": "SharkNinja",
     "country": "US",
@@ -6062,6 +6251,13 @@
     "url": "https://www.shophive.com/"
   },
   {
+    "id": "shoppers-beauty-ca",
+    "name": "Shoppers Drug Mart",
+    "country": "CA",
+    "category": "beauty-wellness",
+    "url": "https://shop.shoppersdrugmart.ca/offers"
+  },
+  {
     "id": "shoppers-stop",
     "name": "Shoppers Stop",
     "country": "IN",
@@ -6074,6 +6270,13 @@
     "country": "NG",
     "category": "groceries-essentials",
     "url": "https://www.shoprite.com.ng/"
+  },
+  {
+    "id": "simons-ca",
+    "name": "Simons",
+    "country": "CA",
+    "category": "clothing-fashion",
+    "url": "https://www.simons.ca/en/women-sale--6706"
   },
   {
     "id": "singapore-airlines",
@@ -6102,6 +6305,13 @@
     "country": "US",
     "category": "footwear",
     "url": "https://www.skechers.com/sale/"
+  },
+  {
+    "id": "skipthedishes-ca",
+    "name": "SkipTheDishes",
+    "country": "CA",
+    "category": "food-dining",
+    "url": "https://www.skipthedishes.com/"
   },
   {
     "id": "sky",
@@ -6146,6 +6356,13 @@
     "url": "https://www.snitch.com/"
   },
   {
+    "id": "snuggle-bugz-ca",
+    "name": "Snuggle Bugz",
+    "country": "CA",
+    "category": "kids-baby",
+    "url": "https://www.snugglebugz.ca/pages/sale"
+  },
+  {
     "id": "so-kamal",
     "name": "So Kamal",
     "country": "PK",
@@ -6158,6 +6375,13 @@
     "country": "IN",
     "category": "clothing-fashion",
     "url": "https://www.soch.com/in/"
+  },
+  {
+    "id": "softmoc-ca",
+    "name": "SoftMoc",
+    "country": "CA",
+    "category": "footwear",
+    "url": "https://www.softmoc.com/ca/sale"
   },
   {
     "id": "sol-de-janeiro",
@@ -6328,6 +6552,13 @@
     "url": "https://www.sugarcosmetics.com/"
   },
   {
+    "id": "sun-sand-sports-ae",
+    "name": "Sun & Sand Sports",
+    "country": "AE",
+    "category": "footwear",
+    "url": "https://en-ae.sssports.com/sale"
+  },
+  {
     "id": "suno",
     "name": "Suno",
     "country": "GLOBAL",
@@ -6361,6 +6592,13 @@
     "country": "GB",
     "category": "clothing-fashion",
     "url": "https://www.superdry.com/sale/"
+  },
+  {
+    "id": "superstep-tr",
+    "name": "SuperStep",
+    "country": "TR",
+    "category": "footwear",
+    "url": "https://www.superstep.com.tr/indirim/"
   },
   {
     "id": "supertails",
@@ -6447,6 +6685,13 @@
     "url": "https://www.talabat.com/uae"
   },
   {
+    "id": "talabat-ae",
+    "name": "Talabat UAE",
+    "country": "AE",
+    "category": "food-dining",
+    "url": "https://www.talabat.com/uae"
+  },
+  {
     "id": "tanishq",
     "name": "Tanishq",
     "country": "IN",
@@ -6501,6 +6746,13 @@
     "country": "PK",
     "category": "food-dining",
     "url": "https://www.tehzeeb.com/"
+  },
+  {
+    "id": "teknosa-tr",
+    "name": "Teknosa",
+    "country": "TR",
+    "category": "tech-electronics",
+    "url": "https://www.teknosa.com/kampanyalar"
   },
   {
     "id": "telemart-telex",
@@ -6622,6 +6874,13 @@
     "url": "https://www.theperfumeshop.com/offers/all-offers/fragrance-offers/c/W30050"
   },
   {
+    "id": "the-pet-shop-ae",
+    "name": "The Pet Shop UAE",
+    "country": "AE",
+    "category": "pets",
+    "url": "https://www.thepetshop.com/offers"
+  },
+  {
     "id": "the-pet-store-pk",
     "name": "The Pet Store PK",
     "country": "PK",
@@ -6690,6 +6949,13 @@
     "country": "NL",
     "category": "food-dining",
     "url": "https://www.thuisbezorgd.nl/"
+  },
+  {
+    "id": "tim-hortons-ca",
+    "name": "Tim Hortons",
+    "country": "CA",
+    "category": "food-dining",
+    "url": "https://www.timhortons.ca/offers"
   },
   {
     "id": "tim-hortons-pakistan",
@@ -7154,6 +7420,13 @@
     "url": "https://www.walmart.com/shop/deals/black-friday"
   },
   {
+    "id": "watsons-tr",
+    "name": "Watsons Turkey",
+    "country": "TR",
+    "category": "beauty-wellness",
+    "url": "https://www.watsons.com.tr/kampanyalar"
+  },
+  {
     "id": "wegmans",
     "name": "Wegmans",
     "country": "US",
@@ -7173,6 +7446,13 @@
     "country": "US",
     "category": "food-dining",
     "url": "https://www.wendys.com/offers-coupons"
+  },
+  {
+    "id": "westjet-ca",
+    "name": "WestJet",
+    "country": "CA",
+    "category": "travel-lifestyle",
+    "url": "https://www.westjet.com/en-ca/deals"
   },
   {
     "id": "westside",

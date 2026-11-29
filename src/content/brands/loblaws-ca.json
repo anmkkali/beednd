@@ -1,0 +1,18 @@
+{
+  "id": "loblaws-ca",
+  "name": "Loblaws",
+  "slug": "loblaws-ca",
+  "logo_url": "https://www.google.com/s2/favicons?domain=loblaws.ca&sz=128",
+  "website_url": "https://www.loblaws.ca/deals",
+  "country": "CA",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "Loblaws is a retail brand popular with shoppers across Canada, known for daily groceries, household staples, and pantry essentials. Shoppers follow Loblaws on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Daily groceries",
+    "Household essentials",
+    "Weekly savings"
+  ],
+  "about": "Loblaws offers daily groceries, household staples, and pantry essentials tailored for customers in Canada. Whenever Loblaws launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

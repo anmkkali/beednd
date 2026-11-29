@@ -1,0 +1,17 @@
+{
+  "id": "pet-valu-ca",
+  "name": "Pet Valu",
+  "slug": "pet-valu-ca",
+  "logo_url": "https://www.google.com/s2/favicons?domain=petvalu.ca&sz=128",
+  "website_url": "https://www.petvalu.ca/flyer",
+  "country": "CA",
+  "categories": [
+    "pets"
+  ],
+  "short_bio": "Pet Valu is a retail brand popular with shoppers across Canada, known for pet supplies. Shoppers follow Pet Valu on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Pet supplies",
+    "Bundle savings"
+  ],
+  "about": "Pet Valu offers pet supplies tailored for customers in Canada. Whenever Pet Valu launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}
