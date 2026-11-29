@@ -5,6 +5,7 @@ import BrandMark from '../../components/common/BrandMark.astro';
 import Icon from '../../components/common/Icon.astro';
 import BrandAbout from '../../components/common/BrandAbout.astro';
 import Pagination from '../../components/common/Pagination.astro';
+import AdSlot from '../../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 
@@ -74,6 +75,8 @@ const structuredData = {
       <span>/</span>
       <span class="text-ink">{brand.name}</span>
     </nav>
+
+    <AdSlot slotType="leaderboard" />
 
     <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-start">
       <div class="flex items-start gap-4 sm:gap-5">

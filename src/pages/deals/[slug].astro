@@ -4,6 +4,7 @@ import StackFinder from '../../components/deals/StackFinder.astro';
 import BrandMark from '../../components/common/BrandMark.astro';
 import BrandAbout from '../../components/common/BrandAbout.astro';
 import Icon from '../../components/common/Icon.astro';
+import AdSlot from '../../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 
@@ -94,6 +95,8 @@ const structuredData = [
       {brand?.name || deal.brand_id}
     </a>
   </nav>
+
+  <AdSlot slotType="leaderboard" />
 
   <!-- Editorial Deal Detail Sheet -->
   <article class="border-t border-b editorial-rule py-8">
