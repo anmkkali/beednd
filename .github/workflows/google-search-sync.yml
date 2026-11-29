@@ -8,7 +8,6 @@ on:
 jobs:
   sync-sitemap:
     runs-on: ubuntu-latest
-    if: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -17,4 +16,9 @@ jobs:
       - name: Submit sitemap to Google Search Console
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-        run: node scripts/google_search_sync.mjs
+        run: |
+          if [ -z "$GOOGLE_SERVICE_ACCOUNT_JSON" ]; then
+            echo "GOOGLE_SERVICE_ACCOUNT_JSON secret not set; skipping."
+            exit 0
+          fi
+          node scripts/google_search_sync.mjs
