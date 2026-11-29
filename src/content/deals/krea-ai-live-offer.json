@@ -1,7 +1,7 @@
 {
   "id": "krea-ai-live-offer",
   "slug": "krea-ai-live-offer",
-  "title": "Krea AI: Free Daily Generations & Plan Offers",
+  "title": "Krea AI: Free Trial & Plan Discounts",
   "short_description": "Krea AI provides real-time image generation, upscaling, and video synthesis with daily free generations.",
   "brand_id": "krea-ai",
   "country": "GLOBAL",
@@ -14,23 +14,23 @@
     "online"
   ],
   "discount_type": "freebie",
-  "discount_value": "FREE DAILY GEN",
-  "badge_text": "Free Daily Generations",
-  "numeric_discount_percent": 0,
+  "discount_value": "FREE TRIAL",
+  "badge_text": "Free Trial",
+  "numeric_discount_percent": 75,
   "terms_and_conditions": [
     "Verified directly from Krea AI's official pricing page.",
     "Free tier credit limits and Pro renewal pricing apply."
   ],
   "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "end_date": "2026-12-02T23:59:00Z",
   "source_url": "https://www.krea.ai/pricing",
   "affiliate_url": "https://www.krea.ai/pricing",
-  "last_verified_at": "2026-11-29T01:50:00Z",
+  "last_verified_at": "2026-11-29T06:53:58Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
-  "offer_kind": "free",
+  "offer_kind": "trial",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=krea.ai&sz=128",
     "alt": "Krea AI"

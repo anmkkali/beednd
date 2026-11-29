@@ -1,7 +1,7 @@
 {
   "id": "pika-live-offer",
   "slug": "pika-live-offer",
-  "title": "Pika: Free + 60% Off Annual & Starter Credits",
+  "title": "Pika: Free Trial & Plan Discounts",
   "short_description": "Verified active AI offer on Pika (60% off). Confirm plan limits and billing terms on the official pricing page.",
   "brand_id": "pika",
   "country": "GLOBAL",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 60% OFF",
-  "badge_text": "Free + 60% Off Annual",
+  "discount_value": "FREE TRIAL",
+  "badge_text": "Free Trial",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
     "Auto-verified from Pika official pricing/home page.",
     "Confirm current credit limits and renewal terms before upgrading."
   ],
   "start_date": "2026-11-28T20:51:08Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-02T23:59:00Z",
   "source_url": "https://pika.art",
   "affiliate_url": "https://pika.art",
-  "last_verified_at": "2026-11-28T20:51:08Z",
+  "last_verified_at": "2026-11-29T06:53:58Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

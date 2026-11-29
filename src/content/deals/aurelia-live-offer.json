@@ -1,0 +1,50 @@
+{
+  "id": "aurelia-live-offer",
+  "slug": "aurelia-live-offer",
+  "title": "Aurelia: Seasonal Offers on Kurta & Waistcoats",
+  "short_description": "Verified active promotion detected on Aurelia's official store (End of Season Sale). Confirm exclusions at checkout.",
+  "brand_id": "aurelia",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru",
+    "Hyderabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "SEASONAL SALE",
+  "badge_text": "Sale Live",
+  "numeric_discount_percent": 0,
+  "terms_and_conditions": [
+    "Auto-verified from Aurelia official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-11-29T06:53:58Z",
+  "end_date": "2026-12-02T23:59:00Z",
+  "source_url": "https://shopforaurelia.com/collections/sale",
+  "affiliate_url": "https://shopforaurelia.com/collections/sale",
+  "last_verified_at": "2026-11-29T06:53:58Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=shopforaurelia.com&sz=128",
+    "alt": "Aurelia"
+  },
+  "tags": [
+    "men",
+    "kurta",
+    "women",
+    "trousers"
+  ]
+}

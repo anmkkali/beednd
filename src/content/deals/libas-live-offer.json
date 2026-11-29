@@ -1,0 +1,48 @@
+{
+  "id": "libas-live-offer",
+  "slug": "libas-live-offer",
+  "title": "Libas: Flat 70% Off Sale",
+  "short_description": "Verified active promotion detected on Libas's official store (Black Friday). Confirm exclusions at checkout.",
+  "brand_id": "libas",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru",
+    "Hyderabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FLAT 70% OFF",
+  "badge_text": "Flat 70% Off",
+  "numeric_discount_percent": 70,
+  "terms_and_conditions": [
+    "Auto-verified from Libas official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-11-29T06:53:58Z",
+  "end_date": "2026-12-02T23:59:00Z",
+  "source_url": "https://www.libas.in/collections/sale",
+  "affiliate_url": "https://www.libas.in/collections/sale",
+  "last_verified_at": "2026-11-29T06:53:58Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=libas.in&sz=128",
+    "alt": "Libas"
+  },
+  "tags": [
+    "men",
+    "women"
+  ]
+}

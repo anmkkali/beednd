@@ -1,0 +1,18 @@
+{
+  "id": "diners",
+  "name": "Diners",
+  "slug": "diners",
+  "logo_url": "https://www.google.com/s2/favicons?domain=diners.com.pk&sz=128",
+  "website_url": "https://diners.com.pk/",
+  "country": "PK",
+  "categories": [
+    "clothing-fashion"
+  ],
+  "short_bio": "Diners is a retail brand popular with shoppers across Pakistan, known for ready-to-wear and kids' apparel. Shoppers follow Diners on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Ready-to-wear",
+    "Kids' apparel",
+    "Online & store deals"
+  ],
+  "about": "Diners offers ready-to-wear and kids' apparel tailored for customers in Pakistan. Whenever Diners launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

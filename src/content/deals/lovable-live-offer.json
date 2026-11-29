@@ -1,7 +1,7 @@
 {
   "id": "lovable-live-offer",
   "slug": "lovable-live-offer",
-  "title": "Lovable: Free Plan & Starter Credits",
+  "title": "Lovable: Free Trial & Plan Discounts",
   "short_description": "Verified active AI offer on Lovable (Start for free). Confirm plan limits and billing terms on the official pricing page.",
   "brand_id": "lovable",
   "country": "GLOBAL",
@@ -14,23 +14,23 @@
     "online"
   ],
   "discount_type": "freebie",
-  "discount_value": "FREE PLAN",
-  "badge_text": "Free Plan",
-  "numeric_discount_percent": 0,
+  "discount_value": "FREE TRIAL",
+  "badge_text": "Free Trial",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Auto-verified from Lovable official pricing/home page.",
     "Confirm current credit limits and renewal terms before upgrading."
   ],
   "start_date": "2026-11-28T20:51:08Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-02T23:59:00Z",
   "source_url": "https://lovable.dev/pricing",
   "affiliate_url": "https://lovable.dev/pricing",
-  "last_verified_at": "2026-11-28T20:51:08Z",
+  "last_verified_at": "2026-11-29T06:53:58Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
-  "offer_kind": "free",
+  "offer_kind": "trial",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=lovable.dev&sz=128",
     "alt": "Lovable"
