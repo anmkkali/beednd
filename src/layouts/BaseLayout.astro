@@ -684,10 +684,14 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
             sparkEl.className = 'bee-sting-spark';
             document.body.appendChild(sparkEl);
           }
-          sparkEl.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-          sparkEl.classList.remove('is-active');
-          void sparkEl.offsetWidth;
-          sparkEl.classList.add('is-active');
+          // Web Animations API runs on compositor with zero forced layout (no offsetWidth reflow)
+          sparkEl.animate(
+            [
+              { transform: `translate3d(${x - 9}px, ${y - 9}px, 0) scale(0.35)`, opacity: 0.95 },
+              { transform: `translate3d(${x - 9}px, ${y - 9}px, 0) scale(2.1)`, opacity: 0 },
+            ],
+            { duration: 280, easing: 'ease-out', fill: 'forwards' }
+          );
         }
 
         document.addEventListener(
@@ -706,8 +710,11 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
               bee.style.opacity = '1';
             }
             const t = e.target as HTMLElement | null;
-            hovering = Boolean(t?.closest('a, button, summary, select, [data-deal-href], .sb-link'));
-            bee.classList.toggle('is-hover', hovering);
+            const nextHover = Boolean(t?.closest('a, button, summary, select, [data-deal-href], .sb-link'));
+            if (nextHover !== hovering) {
+              hovering = nextHover;
+              bee.classList.toggle('is-hover', hovering);
+            }
             kick();
           },
           { passive: true }
@@ -838,12 +845,16 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         animation-duration: 0.07s;
       }
       html.has-bee-cursor,
-      html.has-bee-cursor * {
+      html.has-bee-cursor a,
+      html.has-bee-cursor button,
+      html.has-bee-cursor summary,
+      html.has-bee-cursor select,
+      html.has-bee-cursor input,
+      html.has-bee-cursor textarea,
+      html.has-bee-cursor label,
+      html.has-bee-cursor [role="button"],
+      html.has-bee-cursor .cursor-pointer {
         cursor: none !important;
-      }
-      @keyframes beeStingSpark {
-        0% { margin-left: -9px; margin-top: -9px; scale: 0.35; opacity: 0.95; }
-        100% { margin-left: -9px; margin-top: -9px; scale: 2.1; opacity: 0; }
       }
       .bee-sting-spark {
         position: fixed;
@@ -857,9 +868,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         pointer-events: none;
         opacity: 0;
         z-index: 998;
-      }
-      .bee-sting-spark.is-active {
-        animation: beeStingSpark 280ms ease-out forwards;
+        will-change: transform, opacity;
       }
     </style>
   </body>

@@ -65,16 +65,35 @@ const { target } = Astro.props;
     }
 
     function render(resetPage = false) {
+      const root = document.documentElement;
+      const checkMarket = !root.hasAttribute('data-ignore-market');
+      const activeMarket = root.dataset.activeMarket || 'ALL';
       const items = Array.from(container!.querySelectorAll<HTMLElement>('[data-page-item]'));
-      items.forEach((item) => item.classList.remove('page-hidden'));
-      // Rows hidden by a filter or by the country selection take no space, so they are not counted
-      const eligible = items.filter((item) => item.getClientRects().length > 0);
+      // Check visibility via DOM classes & active market without getClientRects() to avoid forced synchronous reflow
+      const eligible = items.filter((item) => {
+        if (item.closest('.hidden')) return false;
+        if (checkMarket && activeMarket !== 'ALL') {
+          const marketEl = item.hasAttribute('data-market') ? item : item.closest<HTMLElement>('[data-market]');
+          const m = marketEl?.dataset.market;
+          if (m && m !== activeMarket && m !== 'GLOBAL') return false;
+        }
+        return true;
+      });
       const total = eligible.length;
       const pages = Math.max(1, Math.ceil(total / size));
       if (resetPage || page > pages) page = 1;
 
       const start = (page - 1) * size;
-      eligible.forEach((item, index) => item.classList.toggle('page-hidden', index < start || index >= start + size));
+      const eligibleSet = new Set(eligible);
+      let visIdx = 0;
+      items.forEach((item) => {
+        if (!eligibleSet.has(item)) {
+          item.classList.remove('page-hidden');
+          return;
+        }
+        item.classList.toggle('page-hidden', visIdx < start || visIdx >= start + size);
+        visIdx++;
+      });
 
       nav.classList.toggle('hidden', total === 0);
       pagesEl!.classList.toggle('hidden', pages === 1);
