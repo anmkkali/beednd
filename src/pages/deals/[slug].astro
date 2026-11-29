@@ -68,6 +68,16 @@ const structuredData = [
   },
   {
     '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },
+      { '@type': 'ListItem', position: 2, name: deal.category.replaceAll('-', ' '), item: `https://beednd.com/categories/${deal.category}/` },
+      { '@type': 'ListItem', position: 3, name: brandLabel, item: `https://beednd.com/brands/${deal.brand_id}/` },
+      { '@type': 'ListItem', position: 4, name: cleanTitle, item: `https://beednd.com/deals/${deal.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: dealFaqs.map((item) => ({
       '@type': 'Question',

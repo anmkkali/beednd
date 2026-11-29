@@ -50,15 +50,26 @@ const faqItems = [
     a: `${brand.name} deals on BeeDND apply in ${countryLabel}${brand.known_for?.length ? ` across ${brand.known_for.join(', ').toLowerCase()}` : ''}. Always confirm store exclusions on the official ${brand.name} website before checkout.`,
   },
 ];
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faqItems.map((item) => ({
-    '@type': 'Question',
-    name: item.q,
-    acceptedAnswer: { '@type': 'Answer', text: item.a },
-  })),
-};
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Brands', item: 'https://beednd.com/brands/' },
+      { '@type': 'ListItem', position: 3, name: brand.name, item: `https://beednd.com/brands/${brand.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqItems.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
 ---
 
 <BaseLayout
