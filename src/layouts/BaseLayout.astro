@@ -142,6 +142,14 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
 
     {structuredData && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
     <ViewTransitions />
+    <!-- Google Tag Manager (GTM-525RSF4R) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-525RSF4R"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
   </head>
   <body class="bg-base-950 text-ink">
     <div id="nav-progress" transition:persist="nav-progress" class="pointer-events-none fixed left-0 top-0 z-[100] h-[2px] w-0 bg-ink opacity-0 transition-[width,opacity] duration-200"></div>
