@@ -3,7 +3,7 @@ title: "Dubai & UAE Deals Guide 2026: Ounass, 6thStreet, Level Shoes, Sharaf DG 
 description: "Save 30% to 60% in Dubai and Abu Dhabi across Ounass, 6thStreet, Level Shoes, Sun & Sand Sports, Sharaf DG, and Emirates NBD / ADCB card discounts."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/dubai-shopping.jpg"
+hero_image: "/images/blog/dubai-shopping.webp"
 target_country: "AE"
 is_published: true
 tags:

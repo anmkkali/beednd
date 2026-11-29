@@ -3,7 +3,7 @@ title: "India End-of-Season & Festive Sales 2026: Myntra, FirstCry, Zomato & Ban
 description: "How Indian shoppers combine Myntra, Nykaa, FirstCry, and Zepto seasonal discounts with HDFC, ICICI, and SBI instant bank offers."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/kids-winter.jpg"
+hero_image: "/images/blog/kids-winter.webp"
 target_country: "IN"
 is_published: true
 tags:

@@ -3,7 +3,7 @@ title: "Turkey Shopping Deals 2026: LC Waikiki, Mavi, Trendyol, FLO & Hepsiburad
 description: "Find verified Turkey discounts and seasonal campaign codes across LC Waikiki, Mavi, Koton, DeFacto, FLO Shoes, Hepsiburada, and Turkish bank card offers."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/turkey-shopping.jpg"
+hero_image: "/images/blog/turkey-shopping.webp"
 target_country: "TR"
 is_published: true
 tags:

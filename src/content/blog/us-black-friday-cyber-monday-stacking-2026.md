@@ -3,7 +3,7 @@ title: "US Black Friday & Cyber Monday 2026: How to Stack Target, Best Buy & Ama
 description: "A practical US shopper guide to stacking Target Circle, Best Buy My Best Buy, Walmart+, and Chase/Amex card offers during Black Friday and Cyber Monday 2026."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/us-shopping.jpg"
+hero_image: "/images/blog/us-shopping.webp"
 target_country: "US"
 is_published: true
 tags:

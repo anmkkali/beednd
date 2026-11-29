@@ -3,7 +3,7 @@ title: "USA Promo Codes & Outlet Hacks 2026: Nike, Carter's, Best Buy, Gap & Cas
 description: "Proven US shopping strategies to stack factory outlet promos, Rakuten/Chase offers, student discounts, and seasonal clearance across Nike, Gap, Best Buy, and Carter's."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/us-shopping.jpg"
+hero_image: "/images/blog/us-shopping.webp"
 target_country: "US"
 is_published: true
 tags:

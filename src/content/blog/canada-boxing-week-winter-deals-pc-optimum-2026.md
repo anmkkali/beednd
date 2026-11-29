@@ -3,7 +3,7 @@ title: "Canada Winter & Boxing Week Deals 2026: Aritzia, Lululemon, Hudson's Bay
 description: "Save up to 50% across Canada on Aritzia Clientele, Lululemon We Made Too Much, Hudson's Bay, ALDO, Carter's Canada, and PC Optimum grocery points stacking."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/canada-deals.jpg"
+hero_image: "/images/blog/canada-deals.webp"
 target_country: "CA"
 is_published: true
 tags:

@@ -3,7 +3,7 @@ title: "UK Winter & Boxing Day Sales 2026: Next, Clarks, Marks & Spencer & Boots
 description: "How UK shoppers save 30% to 60% across Next, Clarks, M&S, Boots Advantage Card, and ASOS clearance events with verified promo codes."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/uk-fashion.jpg"
+hero_image: "/images/blog/uk-fashion.webp"
 target_country: "GB"
 is_published: true
 tags:

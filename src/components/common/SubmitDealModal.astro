@@ -58,9 +58,20 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
         </label>
       </div>
 
-      <button type="submit" class="btn-primary w-full px-4 py-3 text-[14px] font-semibold">Submit deal</button>
+      <button type="submit" id="submit-deal-btn" class="btn-primary w-full px-4 py-3 text-[14px] font-semibold">Submit deal</button>
       <p id="submit-message" class="hidden text-[14px] leading-relaxed" role="status"></p>
     </form>
+
+    <div id="submit-success" class="mt-5 hidden border editorial-rule bg-base-900/50 p-6 text-center">
+      <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-500">
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12" />
+        </svg>
+      </div>
+      <h3 class="mt-3 text-[24px] leading-tight text-ink">Deal submitted for review!</h3>
+      <p id="submit-success-text" class="mt-2 text-[14px] leading-relaxed text-ink-muted"></p>
+      <button type="button" data-submit-close class="btn-primary mt-5 w-full px-4 py-2.5 text-[14px] font-semibold">Done</button>
+    </div>
   </div>
 </div>
 
@@ -68,6 +79,9 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
   const modal = document.getElementById('submit-modal');
   const form = document.getElementById('submit-form') as HTMLFormElement | null;
   const message = document.getElementById('submit-message');
+  const successBox = document.getElementById('submit-success');
+  const successText = document.getElementById('submit-success-text');
+  const submitBtn = document.getElementById('submit-deal-btn') as HTMLButtonElement | null;
 
   function show(text: string, ok: boolean) {
     if (!message) return;
@@ -80,6 +94,8 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
 
   function open() {
     message?.classList.add('hidden');
+    successBox?.classList.add('hidden');
+    form?.classList.remove('hidden');
     modal?.classList.remove('hidden');
     modal?.classList.add('flex');
     window.setTimeout(() => form?.querySelector<HTMLInputElement>('input[name="title"]')?.focus(), 10);
@@ -133,6 +149,10 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
       show('Deal submissions are not switched on yet. Please check back soon.', false);
       return;
     }
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+    }
     try {
       const response = await fetch(endpoint, {
         method: 'POST',
@@ -140,10 +160,19 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
         body: JSON.stringify({ type: 'deal-submission', title, details, claim_url: claimUrl, source_url: sourceUrl, email, page: location.href }),
       });
       if (!response.ok) throw new Error(String(response.status));
-      show('Thanks. We will check your deal and publish it if it qualifies.', true);
+      if (successText) {
+        successText.textContent = `We've sent a confirmation to ${email}. Our verification bot and team are checking "${title}" (1–24 hours) and will email you as soon as it goes live.`;
+      }
+      form.classList.add('hidden');
+      successBox?.classList.remove('hidden');
       form.reset();
     } catch {
       show('Sorry, something went wrong. Please try again in a moment.', false);
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit deal';
+      }
     }
   });
 </script>

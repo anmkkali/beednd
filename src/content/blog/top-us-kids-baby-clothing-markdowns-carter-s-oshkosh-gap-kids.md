@@ -3,7 +3,7 @@ title: "Top US Kids & Baby Clothing Markdowns: Carter's, OshKosh & Gap Kids"
 description: "Verified USA kids baby deals and seasonal discounts across Gap Kids, Old Navy Kids, KiwiCo, Monica + Andy. Updated 2026-11-29 on BeeDND."
 published_date: "2026-11-29"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/kids-winter.jpg"
+hero_image: "/images/blog/kids-winter.webp"
 target_country: "US"
 is_published: true
 tags:

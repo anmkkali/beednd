@@ -3,7 +3,7 @@ title: "Best US Clothing & Winter Clearance Sales This Week"
 description: "Verified USA clothing fashion deals and seasonal discounts across ASOS, Athleta, Gap, Old Navy. Updated 2026-11-28 on BeeDND."
 published_date: "2026-11-28"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/uk-fashion.jpg"
+hero_image: "/images/blog/uk-fashion.webp"
 target_country: "US"
 is_published: true
 tags:
