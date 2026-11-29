@@ -20,7 +20,26 @@ const allDeals = (await getCollection('deals', ({ data }) => data.status === 'ac
 const allBrands = await getCollection('brands');
 const brandMap = new Map(allBrands.map((brand) => [brand.data.id, brand.data]));
 const withDeals = new Set(allDeals.map((deal) => deal.data.brand_id));
-const localBrands = allBrands.filter((b) => b.data.country !== 'GLOBAL' && withDeals.has(b.data.id));
+
+// Cap per-country homepage deals & brand marquee to keep / HTML light (< 1.5MB) and LCP fast
+const perCountryDealCount = new Map<string, number>();
+const homeDeals = allDeals.filter((d) => {
+  const c = d.data.country || 'GLOBAL';
+  const limit = c === 'GLOBAL' ? 14 : 16;
+  const n = perCountryDealCount.get(c) || 0;
+  if (n >= limit) return false;
+  perCountryDealCount.set(c, n + 1);
+  return true;
+});
+
+const perCountryBrandCount = new Map<string, number>();
+const localBrands = allBrands.filter((b) => {
+  if (b.data.country === 'GLOBAL' || !withDeals.has(b.data.id)) return false;
+  const n = perCountryBrandCount.get(b.data.country) || 0;
+  if (n >= 8) return false;
+  perCountryBrandCount.set(b.data.country, n + 1);
+  return true;
+});
 const globalBrands = allBrands.filter((b) => b.data.country === 'GLOBAL' && withDeals.has(b.data.id)).slice(0, 8);
 const homeBrands = [...localBrands, ...globalBrands];
 
@@ -145,7 +164,7 @@ const structuredData = {
     </div>
 
     <div id="deal-feed" class="scroll-mt-24 border-t editorial-rule">
-      {allDeals.map((deal) => (
+      {homeDeals.map((deal) => (
         <div
           data-deal-wrapper
           data-market={deal.data.country}

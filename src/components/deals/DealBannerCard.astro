@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCachedActiveDeals, getCachedBanks } from '../../lib/collections';
 import Icon from '../common/Icon.astro';
 import BrandMark from '../common/BrandMark.astro';
 import { dealKind, dealTokens, expiryLabel, shortDate } from '../../lib/deals';
@@ -42,9 +42,9 @@ interface Props {
 }
 
 const { deal, brandName = deal.brand_id, brandLogo } = Astro.props;
-const activeDeals = await getCollection('deals', ({ data }) => data.status === 'active');
+const activeDeals = await getCachedActiveDeals();
 const brandDealCount = activeDeals.filter((d) => d.data.brand_id === deal.brand_id).length;
-const allBanks = deal.bank_details ? await getCollection('banks') : [];
+const allBanks = deal.bank_details ? await getCachedBanks() : [];
 const bank = allBanks.find((b) => b.data.id === deal.bank_details?.bank_id);
 
 const kind = dealKind(deal);
