@@ -1,0 +1,59 @@
+{
+  "id": "alfalah-carrefour-pk-25",
+  "slug": "alfalah-carrefour-pk-25",
+  "title": "Bank Alfalah x Carrefour Pakistan: Up to 25% Off Card Discount",
+  "short_description": "Enjoy up to 25% off at Carrefour Pakistan stores and carrefour.pk using Bank Alfalah Premier, Credit & Debit Cards.",
+  "brand_id": "carrefour-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "alfalah",
+    "eligible_cards": [
+      "Bank Alfalah Visa & Mastercard",
+      "Alfalah Premier",
+      "Alfalah Islamic Cards"
+    ],
+    "cashback_percent": 25
+  },
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Pay with an eligible Bank Alfalah card at Carrefour Pakistan checkout.",
+    "Discount caps vary by card tier and promo day."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefour.pk/mafpak/en/",
+  "affiliate_url": "https://www.carrefour.pk/mafpak/en/",
+  "last_verified_at": "2026-12-01T03:30:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.pk&sz=128",
+    "alt": "Bank Alfalah Carrefour Pakistan Bank Card Deal"
+  },
+  "tags": [
+    "pakistan",
+    "bank-card",
+    "alfalah",
+    "carrefour",
+    "groceries"
+  ]
+}

@@ -47,5 +47,14 @@
     "ubl",
     "alfalah",
     "groceries"
-  ]
+  ],
+  "bank_details": {
+    "bank_id": "hbl",
+    "eligible_cards": [
+      "HBL Credit Card",
+      "HBL Debit Card",
+      "HBL Gold & Platinum"
+    ],
+    "cashback_percent": 30
+  }
 }

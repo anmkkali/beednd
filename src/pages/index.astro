@@ -306,6 +306,28 @@ const structuredData = [
         return wrapper.dataset.dealType === type;
       }
 
+      function rotateTrendingOnVisit() {
+        if (!feed || current === 'new') return;
+        try {
+          const rot = (Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1) % 1000;
+          sessionStorage.setItem('beednd_feed_rot', String(rot));
+          const trending: HTMLElement[] = [];
+          const regular: HTMLElement[] = [];
+          wrappers.forEach((w) => {
+            if (w.dataset.trending === 'true') trending.push(w);
+            else regular.push(w);
+          });
+          if (trending.length > 1) {
+            const offset = (rot * 3) % trending.length;
+            const rotated = [...trending.slice(offset), ...trending.slice(0, offset)];
+            const frag = document.createDocumentFragment();
+            rotated.forEach((w) => frag.appendChild(w));
+            regular.forEach((w) => frag.appendChild(w));
+            feed.appendChild(frag);
+          }
+        } catch {}
+      }
+
       function personalizeFeed() {
         if (!feed || current !== 'all') return;
         try {
@@ -344,6 +366,7 @@ const structuredData = [
           sorted.forEach((w) => frag.appendChild(w));
           feed.appendChild(frag);
         } else if (!personalizedOnce) {
+          rotateTrendingOnVisit();
           personalizeFeed();
           personalizedOnce = true;
         }
@@ -382,6 +405,9 @@ const structuredData = [
     }
 
     document.addEventListener('astro:page-load', initHomeFeed);
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) initHomeFeed();
+    });
   </script>
 </BaseLayout>
 

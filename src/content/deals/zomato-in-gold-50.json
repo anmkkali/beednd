@@ -1,7 +1,7 @@
 {
   "id": "zomato-in-gold-50",
   "slug": "zomato-in-gold-50",
-  "title": "Zomato: Zomato Gold 20%\u201350% Off Dining & Bank Cashback",
+  "title": "Zomato: Zomato Gold 20%–50% Off Dining & Bank Cashback",
   "short_description": "20% to 50% off partner restaurants via Zomato Gold plus delivery discounts and bank offers.",
   "brand_id": "zomato",
   "country": "IN",
@@ -38,11 +38,20 @@
   "offer_kind": "voucher",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=zomato.com&sz=128",
-    "alt": "Zomato: Zomato Gold 20%\u201350% Off Dining & Bank Cashback"
+    "alt": "Zomato: Zomato Gold 20%–50% Off Dining & Bank Cashback"
   },
   "tags": [
     "restaurants",
     "delivery",
     "fine-dining"
-  ]
+  ],
+  "bank_details": {
+    "bank_id": "hdfc",
+    "eligible_cards": [
+      "HDFC Millennia",
+      "HDFC Regalia",
+      "HDFC Diners Club"
+    ],
+    "cashback_percent": 20
+  }
 }

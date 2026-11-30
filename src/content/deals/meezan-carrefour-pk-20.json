@@ -1,0 +1,58 @@
+{
+  "id": "meezan-carrefour-pk-20",
+  "slug": "meezan-carrefour-pk-20",
+  "title": "Meezan Bank x Carrefour Pakistan: Up to 20% Off Grocery Deals",
+  "short_description": "Save up to 20% at Carrefour Pakistan hypermarkets and carrefour.pk when paying with Meezan Bank Visa or Mastercard Debit Cards.",
+  "brand_id": "carrefour-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "meezan",
+    "eligible_cards": [
+      "Meezan Visa Platinum",
+      "Meezan Titanium & Gold Debit Card"
+    ],
+    "cashback_percent": 20
+  },
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Applies automatically at POS or online checkout on eligible Meezan Bank debit cards.",
+    "Check Meezan Bank card discounts portal for monthly limits."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefour.pk/mafpak/en/",
+  "affiliate_url": "https://www.carrefour.pk/mafpak/en/",
+  "last_verified_at": "2026-12-01T03:30:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.pk&sz=128",
+    "alt": "Meezan Bank Carrefour Pakistan Bank Card Deal"
+  },
+  "tags": [
+    "pakistan",
+    "bank-card",
+    "meezan",
+    "carrefour",
+    "groceries"
+  ]
+}

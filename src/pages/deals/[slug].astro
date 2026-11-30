@@ -208,11 +208,21 @@ const structuredData = [
     </div>
 
     {deal.bank_details && (
-      <StackFinder
-        baseSalePercent={deal.numeric_discount_percent || 40}
-        bankCashbackPercent={deal.bank_details.cashback_percent || 15}
-        promoCodePercent={deal.promo_code ? 5 : 0}
-      />
+      <>
+        <StackFinder
+          baseSalePercent={deal.numeric_discount_percent || 40}
+          bankCashbackPercent={deal.bank_details.cashback_percent || 15}
+          promoCodePercent={deal.promo_code ? 5 : 0}
+        />
+        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 border editorial-rule bg-base-900/40 px-4 py-2.5 text-[13.5px]">
+          <span class="text-ink-muted">
+            Eligible cards: <strong class="text-ink">{deal.bank_details.eligible_cards.join(', ')}</strong>
+          </span>
+          <a href={`/banks/${deal.bank_details.bank_id}`} class="font-semibold text-ink hover:underline">
+            View all {deal.bank_details.bank_id.toUpperCase()} bank deals →
+          </a>
+        </div>
+      </>
     )}
 
     <!-- How to Claim & Saving Guide -->
