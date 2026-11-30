@@ -1,7 +1,7 @@
 {
   "id": "furor-live-offer",
   "slug": "furor-live-offer",
-  "title": "Furor: Flat 50% Off on Winter Wear",
+  "title": "Furor: Flat 30% Off on Winter Wear",
   "short_description": "Verified active promotion detected on Furor's official store (Flat 30% Off). Confirm exclusions at checkout.",
   "brand_id": "furor",
   "country": "PK",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 50% OFF",
-  "badge_text": "Flat 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "FLAT 30% OFF",
+  "badge_text": "Flat 30% Off",
+  "numeric_discount_percent": 30,
   "terms_and_conditions": [
     "Auto-verified from Furor official sale page.",
     "Confirm final discount and exclusions on the official store."

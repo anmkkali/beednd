@@ -1,7 +1,7 @@
 {
   "id": "espa-live-offer",
   "slug": "espa-live-offer",
-  "title": "ESPA: Up to 50% Off Sale",
+  "title": "ESPA: Up to 15% Off Sale",
   "short_description": "Verified active promotion detected on ESPA's official store (15% Off). Confirm exclusions at checkout.",
   "brand_id": "espa",
   "country": "GB",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up to 15% Off",
+  "numeric_discount_percent": 15,
   "terms_and_conditions": [
     "Auto-verified from ESPA official sale page.",
     "Confirm final discount and exclusions on the official store."

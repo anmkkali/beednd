@@ -1,7 +1,7 @@
 {
   "id": "kapiva-live-offer",
   "slug": "kapiva-live-offer",
-  "title": "Kapiva: Up to 25% Off Sale",
+  "title": "Kapiva: Up to 10% Off Sale",
   "short_description": "Verified active promotion detected on Kapiva's official store (10% OFF). Confirm exclusions at checkout.",
   "brand_id": "kapiva",
   "country": "IN",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
-  "numeric_discount_percent": 25,
+  "discount_value": "UP TO 10% OFF",
+  "badge_text": "Up to 10% Off",
+  "numeric_discount_percent": 10,
   "terms_and_conditions": [
     "Auto-verified from Kapiva official sale page.",
     "Confirm final discount and exclusions on the official store."

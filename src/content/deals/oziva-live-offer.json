@@ -1,7 +1,7 @@
 {
   "id": "oziva-live-offer",
   "slug": "oziva-live-offer",
-  "title": "OZiva: Flat 15% Off Sale",
+  "title": "OZiva: Flat 5% Off Sale",
   "short_description": "Verified active promotion detected on OZiva's official store (5% OFF). Confirm exclusions at checkout.",
   "brand_id": "oziva",
   "country": "IN",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 15% OFF",
-  "badge_text": "Flat 15% Off",
-  "numeric_discount_percent": 15,
+  "discount_value": "FLAT 5% OFF",
+  "badge_text": "Flat 5% Off",
+  "numeric_discount_percent": 5,
   "terms_and_conditions": [
     "Auto-verified from OZiva official sale page.",
     "Confirm final discount and exclusions on the official store."

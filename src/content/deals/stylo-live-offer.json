@@ -1,7 +1,7 @@
 {
   "id": "stylo-live-offer",
   "slug": "stylo-live-offer",
-  "title": "Stylo: Flat 71% Off on Ready-to-Wear Pret",
+  "title": "Stylo: Flat 51% Off on Ready-to-Wear Pret",
   "short_description": "Verified active promotion detected on Stylo's official store (51% Off). Confirm exclusions at checkout.",
   "brand_id": "stylo",
   "country": "PK",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 71% OFF",
-  "badge_text": "Flat 71% Off",
-  "numeric_discount_percent": 71,
+  "discount_value": "FLAT 51% OFF",
+  "badge_text": "Flat 51% Off",
+  "numeric_discount_percent": 51,
   "terms_and_conditions": [
     "Auto-verified from Stylo official sale page.",
     "Confirm final discount and exclusions on the official store."

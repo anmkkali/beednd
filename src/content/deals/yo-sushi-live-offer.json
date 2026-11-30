@@ -1,7 +1,7 @@
 {
   "id": "yo-sushi-live-offer",
   "slug": "yo-sushi-live-offer",
-  "title": "YO! Sushi: Up to 25% Off on School Wear & Bags",
+  "title": "YO! Sushi: Up to 20% Off on School Wear & Bags",
   "short_description": "Verified active promotion detected on YO! Sushi's official store (20% off). Confirm exclusions at checkout.",
   "brand_id": "yo-sushi",
   "country": "GB",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
-  "numeric_discount_percent": 25,
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Auto-verified from YO! Sushi official sale page.",
     "Confirm final discount and exclusions on the official store."

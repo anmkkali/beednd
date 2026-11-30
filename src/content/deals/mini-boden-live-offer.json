@@ -1,7 +1,7 @@
 {
   "id": "mini-boden-live-offer",
   "slug": "mini-boden-live-offer",
-  "title": "Mini Boden: Up to 50% Off on Boys Apparel",
+  "title": "Mini Boden: Up to 40% Off on Boys Apparel",
   "short_description": "Verified active promotion detected on Mini Boden's official store (40% off). Confirm exclusions at checkout.",
   "brand_id": "mini-boden",
   "country": "GB",
@@ -20,9 +20,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Auto-verified from Mini Boden official sale page.",
     "Confirm final discount and exclusions on the official store."

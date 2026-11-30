@@ -1,7 +1,7 @@
 {
   "id": "eazydiner-live-offer",
   "slug": "eazydiner-live-offer",
-  "title": "EazyDiner: Up to 40% Off Sale",
+  "title": "EazyDiner: Up to 25% Off Sale",
   "short_description": "Verified active promotion detected on EazyDiner's official store (25% Off). Confirm exclusions at checkout.",
   "brand_id": "eazydiner",
   "country": "IN",
@@ -20,9 +20,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 40% OFF",
-  "badge_text": "Up to 40% Off",
-  "numeric_discount_percent": 40,
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
   "terms_and_conditions": [
     "Auto-verified from EazyDiner official sale page.",
     "Confirm final discount and exclusions on the official store."

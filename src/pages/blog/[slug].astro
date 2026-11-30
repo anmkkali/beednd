@@ -94,7 +94,9 @@ const structuredData = [
         <span>/</span>
         <a href="/blog/" class="hover:text-ink hover:underline">Blog &amp; articles</a>
       </nav>
-      <span>{post.data.published_date.split('T')[0]}</span>
+      <span class="text-[12.5px] text-ink-muted">
+        By <strong class="font-semibold text-ink">{post.data.author || 'BeeDND Team'}</strong> · {post.data.published_date.split('T')[0]}
+      </span>
     </div>
 
     <AdSlot slotType="leaderboard" />

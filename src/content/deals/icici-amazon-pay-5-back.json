@@ -1,7 +1,7 @@
 {
   "id": "icici-amazon-pay-5-back",
   "slug": "icici-amazon-pay-5-back",
-  "title": "Amazon Pay ICICI Credit Card: 5% Unlimited Cashback on Amazon",
+  "title": "Amazon Pay ICICI Credit Card: 3% Unlimited Cashback on Amazon",
   "short_description": "Lifetime-free card offering 5% unlimited cashback for Prime members (3% non-Prime) on Amazon India plus 1% everywhere else.",
   "brand_id": "amazon-in",
   "country": "IN",
@@ -21,9 +21,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "5% CASHBACK (LTF)",
-  "badge_text": "5% Unlimited",
-  "numeric_discount_percent": 5,
+  "discount_value": "UP TO 3% OFF",
+  "badge_text": "Up to 3% Off",
+  "numeric_discount_percent": 3,
   "bank_details": {
     "bank_id": "icici",
     "bank_name": "ICICI Bank",

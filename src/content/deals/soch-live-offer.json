@@ -1,7 +1,7 @@
 {
   "id": "soch-live-offer",
   "slug": "soch-live-offer",
-  "title": "Soch: Flat 60% Off on Unstitched Collection",
+  "title": "Soch: Flat 20% Off on Unstitched Collection",
   "short_description": "Verified active promotion detected on Soch's official store (Flat 20% Off). Confirm exclusions at checkout.",
   "brand_id": "soch",
   "country": "IN",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 60% OFF",
-  "badge_text": "Flat 60% Off",
-  "numeric_discount_percent": 60,
+  "discount_value": "FLAT 20% OFF",
+  "badge_text": "Flat 20% Off",
+  "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Auto-verified from Soch official sale page.",
     "Confirm final discount and exclusions on the official store."
