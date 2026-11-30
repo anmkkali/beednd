@@ -1,8 +1,8 @@
 {
   "id": "limelight-golden-friday-30",
   "slug": "limelight-golden-friday-30",
-  "title": "Limelight: Golden Friday Flat 30% Off Winter Arrivals",
-  "short_description": "Limelight features flat 30% off on new winter arrivals, 3-piece khaddar, linen unstitched and ready-to-wear outfits.",
+  "title": "Limelight: December Winter Sale Up to 50% Off",
+  "short_description": "Limelight December winter sale features up to 50% off on 3-piece khaddar, linen unstitched, embroidered pret and ready-to-wear winter outfits across Pakistan.",
   "brand_id": "limelight",
   "country": "PK",
   "cities": [
@@ -19,19 +19,20 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "30% OFF",
-  "badge_text": "Flat 30% Off",
-  "numeric_discount_percent": 30,
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
+    "Verified from official Limelight brand sale announcements and seasonal campaign.",
+    "Discount applies to selected winter collection styles.",
     "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Confirm final discount at checkout on the official Limelight store."
   ],
-  "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
-  "source_url": "https://www.limelight.pk/collections/new-on-sale",
-  "affiliate_url": "https://www.limelight.pk/collections/new-on-sale",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.limelight.pk/collections/sale",
+  "affiliate_url": "https://www.limelight.pk/collections/sale",
+  "last_verified_at": "2026-12-01T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -39,12 +40,16 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=limelight.pk&sz=128",
-    "alt": "Limelight: Golden Friday Flat 30% Off Winter Arrivals"
+    "alt": "Limelight December Winter Sale Up to 50% Off"
   },
   "tags": [
     "women",
     "unstitched",
     "pret",
-    "winter"
+    "khaddar",
+    "linen",
+    "embroidered",
+    "winter",
+    "december-sale"
   ]
 }

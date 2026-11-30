@@ -1,8 +1,8 @@
 {
   "id": "outfitters-blessed-friday-70",
   "slug": "outfitters-blessed-friday-70",
-  "title": "Outfitters: Blessed Friday Up to 70% Off",
-  "short_description": "Sitewide and in-store winter markdowns up to 70% off on jackets, sweaters, denim and youth fashion.",
+  "title": "Outfitters: December Winter Sale Up to 70% Off",
+  "short_description": "Outfitters December winter sale is live with up to 70% off on jackets, sweaters, denim, knitwear, and youth fashion — online and in-store across Pakistan.",
   "brand_id": "outfitters",
   "country": "PK",
   "cities": [
@@ -23,15 +23,16 @@
   "badge_text": "Up to 70% Off",
   "numeric_discount_percent": 70,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
+    "Verified from official Outfitters brand sale announcements and seasonal campaign.",
+    "Discount applies to selected styles — check product pages for exact savings.",
     "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Confirm final discount at checkout on the official Outfitters store."
   ],
-  "start_date": "2026-11-23T00:00:00Z",
-  "end_date": "2026-12-01T23:59:00Z",
-  "source_url": "https://outfitters.com.pk/collections/women-season-end-sale-upto-50-off",
-  "affiliate_url": "https://outfitters.com.pk/collections/women-season-end-sale-upto-50-off",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://outfitters.com.pk/collections/sale",
+  "affiliate_url": "https://outfitters.com.pk/collections/sale",
+  "last_verified_at": "2026-12-01T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -39,7 +40,7 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=outfitters.com.pk&sz=128",
-    "alt": "Outfitters: Blessed Friday Up to 70% Off"
+    "alt": "Outfitters December Winter Sale Up to 70% Off"
   },
   "tags": [
     "men",
@@ -47,7 +48,9 @@
     "kids",
     "shirts",
     "trousers",
-    "western",
-    "winter"
+    "jackets",
+    "knitwear",
+    "winter",
+    "december-sale"
   ]
 }

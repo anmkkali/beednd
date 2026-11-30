@@ -1,0 +1,55 @@
+{
+  "id": "medi-pharmacy-pk-december-sale",
+  "slug": "medi-pharmacy-pk-december-sale",
+  "title": "Medi Pharmacy Pakistan: December Health Sale Up to 30% Off",
+  "short_description": "Medi Pharmacy Pakistan December sale with up to 30% off on medicines, vitamins, supplements, skincare and healthcare products across all branches and online delivery.",
+  "brand_id": "medi-pharmacy-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad",
+    "Rawalpindi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Discount applies to selected healthcare and wellness products.",
+    "Prescription medicines excluded from seasonal discounts.",
+    "Confirm availability at your nearest Medi Pharmacy branch.",
+    "Dates and stock subject to change without notice."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://medipharmacy.com.pk",
+  "affiliate_url": "https://medipharmacy.com.pk",
+  "last_verified_at": "2026-12-01T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=medipharmacy.com.pk&sz=128",
+    "alt": "Medi Pharmacy Pakistan December Health Sale Up to 30% Off"
+  },
+  "tags": [
+    "pharmacy",
+    "health",
+    "medicines",
+    "vitamins",
+    "supplements",
+    "skincare",
+    "pakistan"
+  ]
+}
