@@ -77,8 +77,8 @@ const structuredData = [
 ---
 
 <BaseLayout
-  title={`${brand.name} — Latest Sale, Discounts & Promo Codes in ${countryLabel}`}
-  description={`Find verified ${brand.name} sales, ${topOffer.toLowerCase()}, promo codes, and seasonal offers in ${countryLabel}. ${brand.short_bio} Updated daily on BeeDND.`}
+  title={brand.seo_title || `${brand.name} Discount Codes & Deals (Dec 2026) — ${topOffer} | ${countryLabel}`}
+  description={brand.seo_description || `Verified ${brand.name} promo codes, ${topOffer.toLowerCase()}, and seasonal offers in ${countryLabel} for Dec 2026. ${brand.short_bio} Updated daily on BeeDND.`}
   image={brand.banner_image}
   noindex={deals.length === 0 && expiredDeals.length === 0}
   ignoreMarket={true}

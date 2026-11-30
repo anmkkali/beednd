@@ -97,8 +97,8 @@ const structuredData = [
 ---
 
 <BaseLayout
-  title={`${cleanTitle} | Latest Sale & Discount (${countryLabel})`}
-  description={`${deal.short_description} Verified ${brandLabel} ${deal.badge_text || deal.discount_value} deal in ${countryLabel} — view terms, validity, and official store link on BeeDND.`}
+  title={deal.seo_title || `${cleanTitle} (Dec 2026) — ${displayBadge} | ${countryLabel}`}
+  description={deal.seo_description || `${deal.short_description} Verified ${brandLabel} ${deal.badge_text || deal.discount_value} deal in ${countryLabel} — view terms, validity & store link on BeeDND.`}
   image={deal.banner_image}
   structuredData={structuredData}
 >
@@ -214,6 +214,22 @@ const structuredData = [
         promoCodePercent={deal.promo_code ? 5 : 0}
       />
     )}
+
+    <!-- How to Claim & Saving Guide -->
+    <div class="mt-8 border-t editorial-rule pt-6">
+      <h2 class="text-2xl text-ink mb-3">How to Claim This {brandLabel} Offer</h2>
+      <div class="space-y-2.5 text-[15px] leading-relaxed text-ink-muted">
+        <p>
+          This verified {brandLabel} promotion ({displayBadge}) is available {deal.channels.length === 2 ? 'both online and in-store' : deal.channels[0] === 'online' ? 'online' : 'in-store'} across {deal.cities.length > 0 ? deal.cities.join(', ') : countryLabel}.
+          {deal.promo_code
+            ? ` Copy the promo code ${deal.promo_code} above, proceed to the official ${brandLabel} checkout, and paste it in the discount or voucher box before paying.`
+            : ` No manual coupon code is required — click "Visit Store" to go straight to the official ${brandLabel} offer page where qualifying markdowns apply automatically.`}
+        </p>
+        <p>
+          Offer verified on {deal.last_verified_at.split('T')[0]}{deal.end_date ? ` and scheduled to remain valid through ${deal.end_date.split('T')[0]}` : ''}. To maximize savings, check if your bank card or loyalty membership stacks with this {brandLabel} promotion at checkout.
+        </p>
+      </div>
+    </div>
 
     <!-- Terms & Conditions -->
     <div class="mt-8 border-t editorial-rule pt-6">

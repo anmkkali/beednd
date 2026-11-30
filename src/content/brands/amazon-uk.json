@@ -5,7 +5,19 @@
   "logo_url": "https://www.google.com/s2/favicons?domain=amazon.co.uk&sz=128",
   "website_url": "https://www.amazon.co.uk/blackfriday",
   "country": "GB",
-  "categories": ["tech-electronics"],
+  "categories": [
+    "tech-electronics"
+  ],
   "short_bio": "Verified UK marketplace offering Black Friday, Cyber Monday, and daily deals.",
-  "known_for": ["Black Friday", "Lightning Deals"]
+  "known_for": [
+    "Black Friday",
+    "Lightning Deals"
+  ],
+  "founded_year": "1998 (UK)",
+  "parent_company": "Amazon.com, Inc.",
+  "headquarters": "London, United Kingdom",
+  "serving_regions": "England, Scotland, Wales & Northern Ireland",
+  "seo_title": "Amazon UK December Holiday Deals (Dec 2026) — Up to 60% Off Today",
+  "seo_description": "Save up to 60% on Amazon UK December deals, Echo & Fire TV devices, toys & daily Lightning Deals with Prime next-day delivery.",
+  "about": "Amazon.co.uk (launched in 1998 and headquartered in London) is the UK’s largest online shopping platform offering next-day Prime delivery across tech, homeware, fashion, beauty, and groceries.\n\nUK shoppers save through Today’s Deals, Warehouse Deals on open-box tech, Subscribe & Save up to 15% off, and seasonal December holiday markdowns."
 }

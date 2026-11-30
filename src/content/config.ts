@@ -68,6 +68,8 @@ const dealsCollection = defineCollection({
     badge_text: z.string().max(80).optional(),
     applies_to: z.string().max(80).optional(),
     banner_image: z.string().optional(),
+    seo_title: z.string().optional(),
+    seo_description: z.string().optional(),
     image: z.object({
       src: z.string(),
       alt: z.string()
@@ -89,6 +91,12 @@ const brandsCollection = defineCollection({
     categories: z.array(z.string()),
     short_bio: z.string(),
     about: z.string().optional(),
+    founded_year: z.string().optional(),
+    parent_company: z.string().optional(),
+    headquarters: z.string().optional(),
+    serving_regions: z.string().optional(),
+    seo_title: z.string().optional(),
+    seo_description: z.string().optional(),
     known_for: z.array(z.string()).default([]),
     return_policy_days: z.number().optional(),
     free_shipping_min_order: z.number().optional()

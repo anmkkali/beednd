@@ -1,18 +1,39 @@
 ---
 // "What this brand is" section. Shown under every deal and brand page, above the bottom ad.
 interface Props {
-  brand: { name: string; categories: string[]; short_bio: string; about?: string; known_for?: string[] };
+  brand: {
+    name: string;
+    country?: string;
+    categories: string[];
+    short_bio: string;
+    about?: string;
+    founded_year?: string;
+    parent_company?: string;
+    headquarters?: string;
+    serving_regions?: string;
+    known_for?: string[];
+  };
   class?: string;
 }
 const { brand, class: className = '' } = Astro.props;
 const names: Record<string, string> = {
-  'clothing-fashion': 'Clothing & Fashion', footwear: 'Footwear', 'kids-baby': 'Kids & Baby', 'tech-electronics': 'Tech & Electronics', 'ai-tools': 'AI Tools',
-  'food-dining': 'Food & Dining', 'beauty-wellness': 'Beauty & Wellness', 'travel-lifestyle': 'Travel & Hotels',
-  'groceries-essentials': 'Groceries', pets: 'Pets',
+  'clothing-fashion': 'Clothing & Fashion',
+  footwear: 'Footwear',
+  'kids-baby': 'Kids & Baby',
+  'tech-electronics': 'Tech & Electronics',
+  'ai-tools': 'AI Tools',
+  'food-dining': 'Food & Dining',
+  'beauty-wellness': 'Beauty & Wellness',
+  'travel-lifestyle': 'Travel & Hotels',
+  'groceries-essentials': 'Groceries',
+  pets: 'Pets',
+  'health-labs': 'Health & Labs',
 };
 const isAI = brand.categories.includes('ai-tools');
 const categoryLine = brand.categories.map((c) => names[c] || c).join(' / ');
 const known = brand.known_for || [];
+const paragraphs = (brand.about || brand.short_bio).split(/\n\n+/).filter(Boolean);
+const hasFacts = Boolean(brand.founded_year || brand.parent_company || brand.headquarters || brand.serving_regions);
 ---
 
 <section class:list={['border editorial-rule p-5 sm:p-7', className]} aria-labelledby="about-brand">
@@ -20,7 +41,40 @@ const known = brand.known_for || [];
   <h2 id="about-brand" class="mt-1 text-[26px] leading-tight text-ink sm:text-[32px]">
     {isAI ? `What ${brand.name} is used for` : `About ${brand.name}`}
   </h2>
-  <p class="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink-muted">{brand.about || brand.short_bio}</p>
+
+  {hasFacts && (
+    <dl class="mt-4 grid grid-cols-2 gap-3 border-t border-b editorial-rule py-3.5 text-[13.5px] sm:grid-cols-4">
+      {brand.founded_year && (
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">Founded</dt>
+          <dd class="mt-0.5 font-medium text-ink">{brand.founded_year}</dd>
+        </div>
+      )}
+      {brand.parent_company && (
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">Owner / Group</dt>
+          <dd class="mt-0.5 font-medium text-ink">{brand.parent_company}</dd>
+        </div>
+      )}
+      {brand.headquarters && (
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">Origin / HQ</dt>
+          <dd class="mt-0.5 font-medium text-ink">{brand.headquarters}</dd>
+        </div>
+      )}
+      {brand.serving_regions && (
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">Serving In</dt>
+          <dd class="mt-0.5 font-medium text-ink">{brand.serving_regions}</dd>
+        </div>
+      )}
+    </dl>
+  )}
+
+  <div class="mt-3.5 max-w-3xl space-y-3 text-[15px] leading-relaxed text-ink-muted">
+    {paragraphs.map((p) => <p>{p}</p>)}
+  </div>
+
   {known.length > 0 && (
     <div class="mt-4 flex flex-wrap items-center gap-2">
       <span class="text-[13px] font-semibold text-ink">{isAI ? 'Good for:' : 'Known for:'}</span>
