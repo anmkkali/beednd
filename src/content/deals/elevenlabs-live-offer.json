@@ -1,7 +1,7 @@
 {
   "id": "elevenlabs-live-offer",
   "slug": "elevenlabs-live-offer",
-  "title": "ElevenLabs: Free + 55% Off Annual & Starter Credits",
+  "title": "ElevenLabs: Free Trial & Plan Discounts",
   "short_description": "Verified active AI offer on ElevenLabs (55% off). Confirm plan limits and billing terms on the official pricing page.",
   "brand_id": "elevenlabs",
   "country": "GLOBAL",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 55% OFF",
-  "badge_text": "Free + 55% Off Annual",
+  "discount_value": "FREE TRIAL",
+  "badge_text": "Free Trial",
   "numeric_discount_percent": 55,
   "terms_and_conditions": [
     "Auto-verified from ElevenLabs official pricing/home page.",
     "Confirm current credit limits and renewal terms before upgrading."
   ],
   "start_date": "2026-11-28T20:51:08Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-03T23:59:00Z",
   "source_url": "https://elevenlabs.io/pricing",
   "affiliate_url": "https://elevenlabs.io/pricing",
-  "last_verified_at": "2026-11-28T20:51:08Z",
+  "last_verified_at": "2026-11-30T17:36:06Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

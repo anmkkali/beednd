@@ -1,0 +1,18 @@
+{
+  "id": "krispy-kreme",
+  "name": "Krispy Kreme",
+  "slug": "krispy-kreme",
+  "logo_url": "https://www.google.com/s2/favicons?domain=krispykreme.com&sz=128",
+  "website_url": "https://www.krispykreme.com/offers",
+  "country": "US",
+  "categories": [
+    "food-dining"
+  ],
+  "short_bio": "Krispy Kreme is a retail brand popular with shoppers across the United States, known for fresh meals, restaurant dining, and food delivery. Shoppers follow Krispy Kreme on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Dining & delivery",
+    "Meal combos",
+    "App vouchers"
+  ],
+  "about": "Krispy Kreme offers fresh meals, restaurant dining, and food delivery tailored for customers in the United States. Whenever Krispy Kreme launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}

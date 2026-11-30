@@ -1,7 +1,7 @@
 {
   "id": "wow-skin-science-buywow-live-offer",
   "slug": "wow-skin-science-buywow-live-offer",
-  "title": "WOW Skin Science (Buywow): Seasonal Sale & Offers",
+  "title": "WOW Skin Science (Buywow): Up to 60% Off Sale",
   "short_description": "Verified active promotion detected on WOW Skin Science (Buywow)'s official store (BLACK FRIDAY). Confirm exclusions at checkout.",
   "brand_id": "wow-skin-science-buywow",
   "country": "IN",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
-  "numeric_discount_percent": 0,
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
   "terms_and_conditions": [
     "Auto-verified from WOW Skin Science (Buywow) official sale page.",
     "Confirm final discount and exclusions on the official store."
   ],
   "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-01T23:59:00Z",
+  "end_date": "2026-12-03T23:59:00Z",
   "source_url": "https://www.buywow.in/",
   "affiliate_url": "https://www.buywow.in/",
-  "last_verified_at": "2026-11-28T20:10:57Z",
+  "last_verified_at": "2026-11-30T17:36:06Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
