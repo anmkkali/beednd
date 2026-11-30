@@ -22,6 +22,7 @@ interface Props {
   noindex?: boolean;
   ignoreMarket?: boolean;
   wideMain?: boolean;
+  preloadImage?: string;
 }
 
 const {
@@ -36,6 +37,7 @@ const {
   noindex = false,
   ignoreMarket = false,
   wideMain = false,
+  preloadImage,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://beednd.com');
@@ -166,23 +168,9 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absImage} />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 
     <script type="application/ld+json" set:html={JSON.stringify(allStructuredData)} />
-    <!-- Google Tag Manager (GTM-525RSF4R) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-525RSF4R"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
-    <!-- Google AdSense -->
-    <script
-      is:inline
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8854524426032804"
-      crossorigin="anonymous"
-    ></script>
   </head>
   <body class="bg-base-950 text-ink">
     <div id="nav-progress" transition:persist="nav-progress" class="pointer-events-none fixed left-0 top-0 z-[100] h-[3px] w-0 bg-amber-400 opacity-0 transition-[width,opacity] duration-150"></div>
@@ -921,5 +909,19 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         will-change: transform, opacity;
       }
     </style>
+    <!-- Google Tag Manager (GTM-525RSF4R) & AdSense loaded after DOM to avoid render delay -->
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-525RSF4R"></script>
+    <script
+      is:inline
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8854524426032804"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>

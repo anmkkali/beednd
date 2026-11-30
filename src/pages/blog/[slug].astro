@@ -80,6 +80,7 @@ const structuredData = [
   structuredData={structuredData}
   showBottom={false}
   wideMain={true}
+  preloadImage={post.data.hero_image}
 >
   <div class="2xl:flex 2xl:items-start 2xl:justify-center 2xl:gap-6">
     <div class="hidden 2xl:block sticky top-[calc(var(--sticky-top-h,96px)+1.5rem)] shrink-0">
@@ -107,7 +108,7 @@ const structuredData = [
         class="block h-full w-full object-cover"
         loading="eager"
         fetchpriority="high"
-        decoding="async"
+        decoding="sync"
         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
       />
       <div class="hidden h-full w-full items-center justify-center bg-base-900 p-8 text-center">
