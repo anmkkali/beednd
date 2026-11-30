@@ -90,13 +90,11 @@ const structuredData = [
       <span>{post.data.published_date.split('T')[0]}</span>
     </div>
 
-    <div class="mb-8 aspect-[16/9] max-h-[420px] w-full overflow-hidden border editorial-rule bg-base-900">
+    <div class="mb-8 w-full overflow-hidden border editorial-rule bg-base-900">
       <img
         src={post.data.hero_image}
         alt={post.data.title}
-        width="1200"
-        height="675"
-        class="h-full w-full object-cover"
+        class="block h-auto w-full"
         loading="eager"
         fetchpriority="high"
         decoding="async"

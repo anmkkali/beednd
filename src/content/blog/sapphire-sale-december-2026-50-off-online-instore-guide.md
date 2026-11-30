@@ -18,7 +18,14 @@ Sapphire is kicking off its **December End-of-Season Sale** across Pakistan with
 
 If you want to grab popular Unstitched winter suits, Ready-to-Wear (Pret) kurtas, or Menswear before sizes sell out, here is everything you need to know.
 
-> **Direct Offer Link:** [Claim Sapphire Up to 50% Off Sale on BeeDND →](/deals/sapphire-december-50-off/) · [View All Sapphire Offers →](/brands/sapphire/)
+<div class="not-prose my-6 flex flex-wrap items-center gap-3">
+  <a href="/deals/sapphire-december-50-off/" class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold">
+    Claim Sapphire 50% Off Sale &rarr;
+  </a>
+  <a href="/brands/sapphire/" class="btn-outline inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold">
+    View All Sapphire Offers &rarr;
+  </a>
+</div>
 
 ## Key Sale Dates & Channels
 - **Online Sale Launch:** **December 1, 2026** at `pk.sapphireonline.pk`
