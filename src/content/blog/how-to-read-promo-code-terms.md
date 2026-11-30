@@ -3,7 +3,7 @@ title: "How to Read Promo Code Terms Before You Buy"
 description: "A short checklist for spotting minimum spends, excluded items, expiry dates and renewal pricing before you apply a discount code."
 published_date: "2026-11-19T09:00:00Z"
 author: "Editorial Desk"
-hero_image: "/images/blog/bank-cards.webp"
+hero_image: "/images/blog/promo-code-terms.webp"
 target_country: "GLOBAL"
 featured_deal_ids: []
 tags: ["promo codes", "shopping tips", "subscriptions"]
