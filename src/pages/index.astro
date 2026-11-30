@@ -12,25 +12,53 @@ import { categoryById } from '../data/taxonomy';
 const nowMs = Date.now();
 const allDeals = (await getCollection('deals', ({ data }) => data.status === 'active'))
   .filter((d) => !d.data.end_date || Number.isNaN(Date.parse(d.data.end_date)) || Date.parse(d.data.end_date) >= nowMs)
-  .sort(
-    (a, b) =>
-      b.data.last_verified_at.localeCompare(a.data.last_verified_at) ||
-      Number(b.data.is_trending) - Number(a.data.is_trending)
-  );
+  .sort((a, b) => {
+    const dayCmp = b.data.last_verified_at.slice(0, 10).localeCompare(a.data.last_verified_at.slice(0, 10));
+    if (dayCmp !== 0) return dayCmp;
+    const trendCmp = Number(b.data.is_trending) - Number(a.data.is_trending);
+    if (trendCmp !== 0) return trendCmp;
+    const pctCmp = (b.data.numeric_discount_percent || 0) - (a.data.numeric_discount_percent || 0);
+    if (pctCmp !== 0) return pctCmp;
+    return b.data.last_verified_at.localeCompare(a.data.last_verified_at);
+  });
 const allBrands = await getCollection('brands');
 const brandMap = new Map(allBrands.map((brand) => [brand.data.id, brand.data]));
 const withDeals = new Set(allDeals.map((deal) => deal.data.brand_id));
 
-// Cap per-country homepage deals & brand marquee to keep / HTML light (< 1.5MB) and LCP fast
-const perCountryDealCount = new Map<string, number>();
-const homeDeals = allDeals.filter((d) => {
+// Balanced per-country selection so every filter (Bank deals, Promo codes, Vouchers, Free trials, Store sales, Discounts) always has offers on /
+const pickedIds = new Set<string>();
+const perCountryTotal = new Map<string, number>();
+const perCountryKind = new Map<string, number>();
+
+const addHomeDeal = (d: (typeof allDeals)[number]) => {
+  if (pickedIds.has(d.id)) return false;
   const c = d.data.country || 'GLOBAL';
-  const limit = c === 'GLOBAL' ? 14 : 16;
-  const n = perCountryDealCount.get(c) || 0;
-  if (n >= limit) return false;
-  perCountryDealCount.set(c, n + 1);
+  const maxTotal = c === 'GLOBAL' ? 20 : 28;
+  const total = perCountryTotal.get(c) || 0;
+  if (total >= maxTotal) return false;
+  pickedIds.add(d.id);
+  perCountryTotal.set(c, total + 1);
   return true;
-});
+};
+
+// Pass 1: Guarantee representation for every filter kind (bank, promo, voucher, trial, store-sale)
+for (const d of allDeals) {
+  const c = d.data.country || 'GLOBAL';
+  const kind = d.data.bank_details || d.data.deal_type === 'bank-card' ? 'bank' : dealKind(d.data);
+  const key = `${c}:${kind}`;
+  const kindLimit = kind === 'store-sale' ? 10 : 6;
+  const count = perCountryKind.get(key) || 0;
+  if (count < kindLimit && addHomeDeal(d)) {
+    perCountryKind.set(key, count + 1);
+  }
+}
+
+// Pass 2: Fill remaining slots per country in priority order
+for (const d of allDeals) {
+  addHomeDeal(d);
+}
+
+const homeDeals = allDeals.filter((d) => pickedIds.has(d.id));
 
 const perCountryBrandCount = new Map<string, number>();
 const localBrands = allBrands.filter((b) => {
@@ -51,6 +79,7 @@ allDeals.forEach((deal) => {
 const filterPills = [
   { label: 'All offers', value: 'all' },
   { label: 'New', value: 'new' },
+  { label: 'Discounts', value: 'discount' },
   { label: 'Trending', value: 'trending' },
   { label: 'Free trials', value: 'trial' },
   { label: 'Promo codes', value: 'promo-code' },
@@ -210,7 +239,8 @@ const structuredData = [
           data-kind={dealKind(deal.data)}
           data-category={deal.data.category}
           data-trending={deal.data.is_trending ? 'true' : 'false'}
-          data-has-bank={deal.data.bank_details ? 'true' : 'false'}
+          data-has-bank={deal.data.bank_details || deal.data.deal_type === 'bank-card' ? 'true' : 'false'}
+          data-has-discount={(deal.data.numeric_discount_percent || 0) > 0 || /%|\boff\b|\bflat\b/i.test(deal.data.discount_value || '') ? 'true' : 'false'}
           data-ts={Date.parse(deal.data.last_verified_at) || 0}
         >
           <DealBannerCard
@@ -267,6 +297,7 @@ const structuredData = [
       function matches(wrapper: HTMLElement, type: string) {
         if (type === 'all') return true;
         if (type === 'new') return Date.now() - Number(wrapper.dataset.ts || 0) <= 72 * 3600 * 1000;
+        if (type === 'discount') return wrapper.dataset.hasDiscount === 'true';
         if (type === 'trending') return wrapper.dataset.trending === 'true';
         if (type === 'trial') return wrapper.dataset.kind === 'trial';
         if (type === 'promo-code') return wrapper.dataset.kind === 'promo';
