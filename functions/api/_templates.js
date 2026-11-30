@@ -153,22 +153,47 @@ export function renderDealCard({ brandName, logoUrl, title, badgeText, code, dea
   </table>`;
 }
 
-export function welcomeTemplate({ name, brandLabel, categoryLabel }) {
+export function welcomeTemplate({ name, brandLabel, brandNames = [], categoryLabel }) {
+  const isMulti = Array.isArray(brandNames) && brandNames.length > 1;
+  const displayList =
+    brandNames.length > 1
+      ? `${brandNames.slice(0, -1).map(esc).join(', ')} &amp; ${esc(brandNames[brandNames.length - 1])}`
+      : esc(brandLabel);
   const catNote = categoryLabel
     ? ` and handpicked offers from related <strong>${esc(categoryLabel)}</strong> brands`
     : '';
+  const chipsHtml =
+    brandNames.length > 0
+      ? `<div style="margin:0 0 16px;">
+          <p style="margin:0 0 8px;font-size:11.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#6B7280;">
+            ${isMulti ? `Tracked Brands (${brandNames.length})` : 'Tracked Brand'}
+          </p>
+          <div>
+            ${brandNames
+              .map(
+                (b) =>
+                  `<span style="display:inline-block;margin:0 6px 6px 0;padding:5px 11px;border:1px solid #141413;background-color:#FAFAF8;font-size:12.5px;font-weight:600;color:#141413;">${esc(b)}</span>`
+              )
+              .join('')}
+          </div>
+        </div>`
+      : '';
+
   return renderEmailShell({
     preheader: `You're subscribed to verified deal alerts for ${brandLabel} on BeeDND.`,
     eyebrow: 'BeeDND Drops',
     title: `Welcome, ${name}!`,
-    introText: `You're subscribed to verified deal alerts for <strong>${esc(brandLabel)}</strong>. As soon as <strong>${esc(brandLabel)}</strong> drops a new discount${catNote}, we'll email you right away.`,
+    introText: isMulti
+      ? `You're subscribed to verified deal alerts for <strong>${brandNames.length} brands</strong> (${displayList}). As soon as any of them drops a new discount${catNote}, we'll email you right away.`
+      : `You're subscribed to verified deal alerts for <strong>${displayList}</strong>. As soon as <strong>${displayList}</strong> drops a new discount${catNote}, we'll email you right away.`,
     heroVariant: 'welcome',
     bodyHtml: `
+      ${chipsHtml}
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-left:3px solid #F59E0B;background-color:#FFFBEB;">
         <tr>
           <td style="padding:14px 16px;font-size:14.5px;line-height:1.6;color:#374151;">
             <strong>What happens next?</strong><br/>
-            We watch <strong>${esc(brandLabel)}</strong> daily for verified markdowns, promo codes, and seasonal sales. You'll only receive relevant alerts — never spam.
+            We watch <strong>${displayList}</strong> daily for verified markdowns, promo codes, and seasonal sales. You'll only receive relevant alerts — never spam.
           </td>
         </tr>
       </table>

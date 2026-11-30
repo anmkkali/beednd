@@ -1,11 +1,26 @@
 ---
+import { getCollection } from 'astro:content';
 import Icon from './Icon.astro';
 import { subscribeEndpoint } from '../../data/site';
 import brandsWatchlist from '../../data/brandsWatchlist.json';
 
-const brands = [...brandsWatchlist]
-  .map((b) => ({ id: b.id, name: b.name, country: b.country, category: b.category }))
-  .sort((a, b) => a.name.localeCompare(b.name));
+const contentBrands = await getCollection('brands');
+const brandMap = new Map<string, { id: string; name: string; country: string; category: string }>();
+for (const b of contentBrands) {
+  brandMap.set(b.id, {
+    id: b.id,
+    name: b.data.name,
+    country: b.data.country,
+    category: b.data.category,
+  });
+}
+for (const b of brandsWatchlist) {
+  if (!brandMap.has(b.id)) {
+    brandMap.set(b.id, { id: b.id, name: b.name, country: b.country, category: b.category });
+  }
+}
+
+const brands = Array.from(brandMap.values()).sort((a, b) => a.name.localeCompare(b.name));
 
 const categoryTags = [
   { id: 'all', label: 'All' },
@@ -32,7 +47,7 @@ const categoryTags = [
       <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Email alerts</p>
     </div>
     <h2 id="notify-title" class="mt-2 text-[32px] leading-tight text-ink">Get told when a brand has a new discount</h2>
-    <p class="mt-2 text-[14.5px] leading-relaxed text-ink-muted">Pick a brand and we will email you when its next discount is listed.</p>
+    <p class="mt-2 text-[14.5px] leading-relaxed text-ink-muted">Pick up to 6 brands (or any brand) and we will email you when new discounts are listed.</p>
 
     <form id="notify-form" class="mt-5 space-y-3" data-endpoint={subscribeEndpoint} novalidate>
       <div class="space-y-2">
@@ -60,14 +75,16 @@ const categoryTags = [
 
         <input type="hidden" name="brand" id="notify-brand" value="any" />
 
+        <div id="notify-selected-chips" class="hidden flex-wrap gap-1.5" aria-label="Selected brands"></div>
+
         <div class="relative">
           <Icon name="search" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
           <input
             id="notify-brand-search"
             type="text"
-            placeholder="Search or pick a brand (default: Any brand)..."
+            placeholder="Search & add up to 6 brands (default: Any brand)..."
             autocomplete="off"
-            aria-label="Search or pick a brand"
+            aria-label="Search or pick brands"
             aria-autocomplete="list"
             aria-controls="notify-brand-suggestions"
             class="w-full border editorial-rule bg-transparent py-2.5 pl-9 pr-9 text-[14px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none"
@@ -75,7 +92,7 @@ const categoryTags = [
           <button
             type="button"
             id="notify-brand-clear"
-            aria-label="Clear selected brand"
+            aria-label="Clear search"
             class="hidden absolute right-2 top-1/2 -translate-y-1/2 p-1 text-ink-muted hover:text-ink"
           >
             <Icon name="close" class="h-3.5 w-3.5" />
@@ -140,11 +157,13 @@ const categoryTags = [
     'groceries-essentials': 'Groceries',
   };
 
+  const MAX_BRANDS = 6;
   const modal = document.getElementById('notify-modal');
   const form = document.getElementById('notify-form') as HTMLFormElement | null;
   const brandInput = document.getElementById('notify-brand') as HTMLInputElement | null;
   const brandSearch = document.getElementById('notify-brand-search') as HTMLInputElement | null;
   const brandClear = document.getElementById('notify-brand-clear');
+  const selectedChipsBox = document.getElementById('notify-selected-chips');
   const suggestionsBox = document.getElementById('notify-brand-suggestions');
   const brandCount = document.getElementById('notify-brand-count');
   const categoryContainer = document.getElementById('notify-category-tags');
@@ -159,7 +178,7 @@ const categoryTags = [
   } catch {}
 
   let activeCategory = 'all';
-  let selectedBrandName = '';
+  let selectedBrands: { id: string; name: string }[] = [];
 
   function getInterestScores(): Record<string, number> {
     try {
@@ -192,8 +211,47 @@ const categoryTags = [
   }
 
   function updateClearBtn() {
-    const hasVal = Boolean((brandSearch?.value || '').trim() || (brandInput && brandInput.value !== 'any'));
+    const hasVal = Boolean((brandSearch?.value || '').trim());
     brandClear?.classList.toggle('hidden', !hasVal);
+  }
+
+  function renderSelectedChips() {
+    if (brandInput) {
+      brandInput.value = selectedBrands.length ? selectedBrands.map((b) => b.id).join(',') : 'any';
+    }
+    if (brandSearch) {
+      brandSearch.placeholder =
+        selectedBrands.length >= MAX_BRANDS
+          ? `Max ${MAX_BRANDS} brands selected (remove one to add more)`
+          : selectedBrands.length > 0
+            ? `Add another brand (${selectedBrands.length}/${MAX_BRANDS} selected)...`
+            : 'Search & add up to 6 brands (default: Any brand)...';
+    }
+    if (!selectedChipsBox) return;
+    if (selectedBrands.length === 0) {
+      selectedChipsBox.innerHTML = '';
+      selectedChipsBox.classList.add('hidden');
+      selectedChipsBox.classList.remove('flex');
+      return;
+    }
+    const frag = document.createDocumentFragment();
+    selectedBrands.forEach((b) => {
+      const chip = document.createElement('span');
+      chip.className = 'inline-flex items-center gap-1.5 border border-ink bg-ink px-2.5 py-1 text-[12px] font-medium text-base-950';
+      const label = document.createElement('span');
+      label.textContent = b.name;
+      const removeBtn = document.createElement('button');
+      removeBtn.type = 'button';
+      removeBtn.dataset.removeBrand = b.id;
+      removeBtn.setAttribute('aria-label', `Remove ${b.name}`);
+      removeBtn.className = 'ml-0.5 inline-flex h-4 w-4 items-center justify-center rounded-full hover:bg-base-950/20';
+      removeBtn.innerHTML = '&times;';
+      chip.append(label, removeBtn);
+      frag.appendChild(chip);
+    });
+    selectedChipsBox.replaceChildren(frag);
+    selectedChipsBox.classList.remove('hidden');
+    selectedChipsBox.classList.add('flex');
   }
 
   function getMatchingBrands(query: string): WatchBrand[] {
@@ -229,12 +287,11 @@ const categoryTags = [
   function renderSuggestions(openList = true) {
     if (!suggestionsBox || !brandInput) return;
     const rawQuery = brandSearch?.value || '';
-    // If the input currently matches the already-selected brand name, show all category/market suggestions when opened
-    const effectiveQuery = selectedBrandName && rawQuery === selectedBrandName ? '' : rawQuery;
-    const matches = getMatchingBrands(effectiveQuery);
+    const matches = getMatchingBrands(rawQuery);
 
     if (brandCount) {
-      brandCount.textContent = `${matches.length} ${matches.length === 1 ? 'brand' : 'brands'}`;
+      const countTxt = `${matches.length} ${matches.length === 1 ? 'brand' : 'brands'}`;
+      brandCount.textContent = selectedBrands.length ? `${countTxt} · ${selectedBrands.length}/${MAX_BRANDS} selected` : countTxt;
     }
     updateClearBtn();
 
@@ -244,6 +301,7 @@ const categoryTags = [
     }
 
     const fragment = document.createDocumentFragment();
+    const selectedIds = new Set(selectedBrands.map((b) => b.id));
 
     const anyBtn = document.createElement('button');
     anyBtn.type = 'button';
@@ -251,7 +309,7 @@ const categoryTags = [
     anyBtn.dataset.suggestId = 'any';
     anyBtn.dataset.suggestName = '';
     anyBtn.className = `flex w-full items-center justify-between px-3 py-2 text-left text-[13.5px] transition-colors hover:bg-[rgb(var(--ink)/0.06)] ${
-      brandInput.value === 'any' ? 'font-semibold text-ink bg-[rgb(var(--ink)/0.05)]' : 'text-ink-muted'
+      selectedBrands.length === 0 ? 'font-semibold text-ink bg-[rgb(var(--ink)/0.05)]' : 'text-ink-muted'
     }`;
     anyBtn.innerHTML = '<span>Any brand</span><span class="text-[11px] opacity-70">All matching offers</span>';
     fragment.appendChild(anyBtn);
@@ -262,18 +320,18 @@ const categoryTags = [
       empty.textContent = 'No matching brands found in this category/country.';
       fragment.appendChild(empty);
     } else {
-      matches.slice(0, 50).forEach((b) => {
+      matches.slice(0, 80).forEach((b) => {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.setAttribute('role', 'option');
         btn.dataset.suggestId = b.id;
         btn.dataset.suggestName = b.name;
-        const isSelected = brandInput.value === b.id;
+        const isSelected = selectedIds.has(b.id);
         btn.className = `flex w-full items-center justify-between px-3 py-2 text-left text-[13.5px] transition-colors hover:bg-[rgb(var(--ink)/0.06)] ${
-          isSelected ? 'font-semibold text-ink bg-[rgb(var(--ink)/0.06)]' : 'text-ink'
+          isSelected ? 'font-semibold text-ink bg-[rgb(var(--ink)/0.08)]' : 'text-ink'
         }`;
         const label = CAT_LABELS[b.category] || b.category;
-        btn.innerHTML = `<span class="truncate pr-2">${b.name}</span><span class="shrink-0 text-[11px] text-ink-muted">${label}</span>`;
+        btn.innerHTML = `<span class="truncate pr-2">${isSelected ? '&#10003; ' : ''}${b.name}</span><span class="shrink-0 text-[11px] text-ink-muted">${label}</span>`;
         fragment.appendChild(btn);
       });
     }
@@ -282,16 +340,28 @@ const categoryTags = [
     suggestionsBox.classList.remove('hidden');
   }
 
-  function selectBrand(id: string, name: string, closeList = true) {
-    if (brandInput) brandInput.value = id || 'any';
-    selectedBrandName = id && id !== 'any' ? name : '';
-    if (brandSearch) brandSearch.value = selectedBrandName;
-    updateClearBtn();
-    if (closeList) {
-      suggestionsBox?.classList.add('hidden');
-    } else {
-      renderSuggestions(true);
+  function addBrand(id: string, name: string) {
+    if (!id || id === 'any') {
+      selectedBrands = [];
+      if (brandSearch) brandSearch.value = '';
+      renderSelectedChips();
+      renderSuggestions(false);
+      return;
     }
+    const existingIdx = selectedBrands.findIndex((b) => b.id === id);
+    if (existingIdx !== -1) {
+      selectedBrands.splice(existingIdx, 1);
+    } else if (selectedBrands.length >= MAX_BRANDS) {
+      show(`You can select up to ${MAX_BRANDS} brands at once. Remove one with × to add another.`, false);
+      return;
+    } else {
+      selectedBrands.push({ id, name });
+    }
+    message?.classList.add('hidden');
+    if (brandSearch) brandSearch.value = '';
+    renderSelectedChips();
+    renderSuggestions(selectedBrands.length < MAX_BRANDS);
+    if (selectedBrands.length < MAX_BRANDS) brandSearch?.focus();
   }
 
   function filterNotifyBrands() {
@@ -305,7 +375,9 @@ const categoryTags = [
     activeCategory = 'all';
     updateCategoryButtons();
     const matched = brand ? allBrands.find((b) => b.id === brand) : undefined;
-    selectBrand(matched ? matched.id : 'any', matched ? matched.name : '', true);
+    selectedBrands = matched ? [{ id: matched.id, name: matched.name }] : [];
+    if (brandSearch) brandSearch.value = '';
+    renderSelectedChips();
     renderSuggestions(false);
     message?.classList.add('hidden');
     modal?.classList.remove('hidden');
@@ -314,23 +386,28 @@ const categoryTags = [
   }
 
   brandSearch?.addEventListener('focus', () => renderSuggestions(true));
-  brandSearch?.addEventListener('input', () => {
-    if (selectedBrandName && brandSearch.value !== selectedBrandName) {
-      selectedBrandName = '';
-      if (brandInput) brandInput.value = 'any';
-    }
-    renderSuggestions(true);
-  });
+  brandSearch?.addEventListener('input', () => renderSuggestions(true));
 
   brandClear?.addEventListener('click', () => {
-    selectBrand('any', '', false);
+    if (brandSearch) brandSearch.value = '';
+    renderSuggestions(true);
     brandSearch?.focus();
+  });
+
+  selectedChipsBox?.addEventListener('click', (event) => {
+    const btn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-remove-brand]');
+    if (!btn) return;
+    const removeId = btn.dataset.removeBrand;
+    selectedBrands = selectedBrands.filter((b) => b.id !== removeId);
+    message?.classList.add('hidden');
+    renderSelectedChips();
+    renderSuggestions(!suggestionsBox?.classList.contains('hidden'));
   });
 
   suggestionsBox?.addEventListener('click', (event) => {
     const btn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-suggest-id]');
     if (!btn) return;
-    selectBrand(btn.dataset.suggestId || 'any', btn.dataset.suggestName || '', true);
+    addBrand(btn.dataset.suggestId || 'any', btn.dataset.suggestName || '');
   });
 
   categoryContainer?.addEventListener('click', (event) => {
@@ -382,21 +459,22 @@ const categoryTags = [
       submitBtn.textContent = 'Subscribing...';
     }
     try {
-      const brandVal = String(data.get('brand') || 'any');
+      const brandIds = selectedBrands.length ? selectedBrands.map((b) => b.id) : ['any'];
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name, email, brand: brandVal, page: location.href }),
+        body: JSON.stringify({ name, email, brands: brandIds, brand: brandIds[0], page: location.href }),
       });
       if (!response.ok) throw new Error(String(response.status));
-      const label = selectedBrandName || (brandVal === 'any' ? 'all top brands' : brandVal);
+      const label = selectedBrands.length ? selectedBrands.map((b) => b.name).join(', ') : 'all top brands';
       if (successText) {
         successText.textContent = `We'll notify ${email} as soon as ${label} drops a new discount — and we've just sent a welcome email with live deals to your inbox.`;
       }
       form.classList.add('hidden');
       successBox?.classList.remove('hidden');
       form.reset();
-      selectBrand('any', '', true);
+      selectedBrands = [];
+      renderSelectedChips();
     } catch {
       show('Sorry, something went wrong. Please try again in a moment.', false);
     } finally {
