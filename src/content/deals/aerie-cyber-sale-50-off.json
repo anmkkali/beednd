@@ -1,0 +1,44 @@
+{
+  "id": "aerie-cyber-sale-50-off",
+  "slug": "aerie-cyber-sale-50-off",
+  "title": "Aerie & AE Epic Cyber Sale: 40–50% Off Everything + All Undies 10 for $38",
+  "short_description": "Limited-time Epic Cyber Sale at Aerie & American Eagle: take 40–50% off all Aerie & AE apparel, bras, and sweaters, plus all undies 10 for $38.",
+  "brand_id": "aerie",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "40–50% OFF + 10 FOR $38",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "40–50% off applies automatically on eligible Aerie & AE Cyber Sale styles.",
+    "All Aerie undies 10 for $38 bundle applies in cart; limited-time Cyber offer."
+  ],
+  "start_date": "2026-11-30T00:00:00Z",
+  "end_date": "2026-12-03T23:59:00Z",
+  "source_url": "https://www.ae.com/us/en/c/aerie/cat4840006",
+  "affiliate_url": "https://www.ae.com/us/en/c/aerie/cat4840006",
+  "last_verified_at": "2026-11-30T16:59:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ae.com&sz=128",
+    "alt": "Aerie Epic Cyber Sale"
+  },
+  "tags": [
+    "cyber sale",
+    "aerie",
+    "undies 10 for 38",
+    "women"
+  ]
+}

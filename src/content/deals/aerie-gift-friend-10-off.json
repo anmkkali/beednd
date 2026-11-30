@@ -1,0 +1,44 @@
+{
+  "id": "aerie-gift-friend-10-off",
+  "slug": "aerie-gift-friend-10-off",
+  "title": "Aerie Referral Offer: Gift a Friend 10% Off, Get 10% Off Your Next Order",
+  "short_description": "Share your Aerie referral link to gift a friend 10% off their first purchase and receive a 10% off reward voucher for your next Aerie or AE order.",
+  "brand_id": "aerie",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "GIFT 10% · GET 10% OFF",
+  "badge_text": "10% Off Referral",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Friend must be a new Aerie / American Eagle customer using your referral link.",
+    "10% off reward is issued once your friend completes a qualifying order."
+  ],
+  "start_date": "2026-11-30T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.ae.com/us/en/x/aerie/aerie-clearance?menu=cat4840006",
+  "affiliate_url": "https://www.ae.com/us/en/x/aerie/aerie-clearance?menu=cat4840006",
+  "last_verified_at": "2026-11-30T16:59:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "voucher",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ae.com&sz=128",
+    "alt": "Aerie Gift a Friend 10% Off"
+  },
+  "tags": [
+    "referral",
+    "voucher",
+    "10% off",
+    "aerie"
+  ]
+}

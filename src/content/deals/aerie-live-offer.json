@@ -1,42 +1,46 @@
 {
   "id": "aerie-live-offer",
   "slug": "aerie-live-offer",
-  "title": "Aerie: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Aerie's official store (Black Friday). Confirm exclusions at checkout.",
+  "title": "Aerie Clearance Sale: 60% Off All Clearance (+ New Styles Added)",
+  "short_description": "Save 60% off all Aerie clearance across apparel, bras & bralettes, OFFLINE activewear, and swimsuits in sizes XXS to XXL — new markdown styles added.",
   "brand_id": "aerie",
   "country": "US",
   "cities": [],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
-  "deal_type": "online",
+  "deal_type": "store-sale",
   "channels": [
-    "online"
+    "online",
+    "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up to 20% Off",
-  "numeric_discount_percent": 20,
+  "discount_value": "60% OFF CLEARANCE",
+  "badge_text": "60% Off Clearance",
+  "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Auto-verified from Aerie official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Valid on Aerie US clearance apparel, bras, bralettes, loungewear, and swimwear.",
+    "New clearance styles added; exclusions may apply on select items at checkout."
   ],
-  "start_date": "2026-11-26T07:52:10Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2026-11-30T00:00:00Z",
+  "end_date": "2026-12-15T23:59:00Z",
   "source_url": "https://www.ae.com/us/en/x/aerie/aerie-clearance?menu=cat4840006",
   "affiliate_url": "https://www.ae.com/us/en/x/aerie/aerie-clearance?menu=cat4840006",
-  "last_verified_at": "2026-11-26T07:52:10Z",
+  "last_verified_at": "2026-11-30T16:59:00Z",
   "status": "active",
-  "is_trending": false,
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=ae.com&sz=128",
-    "alt": "Aerie"
+    "alt": "Aerie 60% Off Clearance"
   },
   "tags": [
-    "men",
-    "women"
+    "aerie clearance",
+    "women",
+    "bras",
+    "swimsuits",
+    "us deals"
   ]
 }

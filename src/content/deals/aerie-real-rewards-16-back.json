@@ -1,0 +1,52 @@
+{
+  "id": "aerie-real-rewards-16-back",
+  "slug": "aerie-real-rewards-16-back",
+  "title": "Aerie & AE Real Rewards Credit Card: Earn 16% Back on Purchases",
+  "short_description": "Earn 16% back in Real Rewards on eligible Aerie and American Eagle purchases when you prequalify and pay with the Real Rewards Credit Card.",
+  "brand_id": "aerie",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "EARN 16% BACK",
+  "badge_text": "16% Back",
+  "numeric_discount_percent": 16,
+  "bank_details": {
+    "bank_id": "ae-real-rewards",
+    "bank_name": "AE & Aerie Real Rewards Credit Card",
+    "eligible_cards": ["Real Rewards Credit Card", "Real Rewards Signature Visa"],
+    "card_tier": "Store Credit Card",
+    "cashback_percent": 16
+  },
+  "terms_and_conditions": [
+    "16% back applies to eligible AE & Aerie Real Rewards Credit Card purchases.",
+    "Check prequalification with no impact to your credit score on ae.com."
+  ],
+  "start_date": "2026-11-30T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.ae.com/us/en/x/aerie/aerie-clearance?menu=cat4840006",
+  "affiliate_url": "https://www.ae.com/us/en/x/aerie/aerie-clearance?menu=cat4840006",
+  "last_verified_at": "2026-11-30T16:59:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ae.com&sz=128",
+    "alt": "Aerie 16% Back Real Rewards"
+  },
+  "tags": [
+    "cashback",
+    "real rewards",
+    "credit card",
+    "aerie"
+  ]
+}
