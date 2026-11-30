@@ -1,0 +1,47 @@
+{
+  "id": "carrefour-qatar-promo-code",
+  "slug": "carrefour-qatar-promo-code",
+  "title": "Carrefour Qatar Promo Code ALC10: Up to 10% Off Groceries & Home",
+  "short_description": "Apply Carrefour Qatar coupon code ALC10 at checkout on carrefourqatar.com or the MAF Carrefour app for up to 10% off groceries, beauty, and cleaning supplies.",
+  "brand_id": "carrefour-qatar",
+  "country": "QA",
+  "cities": [
+    "Doha"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "promo_code": "ALC10",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% OFF",
+  "badge_text": "Up to 10% Off",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Use code ALC10 in the Apply Promo Code field at checkout on carrefourqatar.com.",
+    "Applies to eligible grocery, personal care, and household categories."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefourqatar.com/mafqat/en/",
+  "affiliate_url": "https://www.carrefourqatar.com/mafqat/en/",
+  "last_verified_at": "2026-12-01T01:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefourqatar.com&sz=128",
+    "alt": "Carrefour Qatar Promo Code ALC10"
+  },
+  "tags": [
+    "promo-code",
+    "qatar",
+    "doha",
+    "groceries"
+  ]
+}

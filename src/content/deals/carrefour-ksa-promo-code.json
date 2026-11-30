@@ -1,0 +1,49 @@
+{
+  "id": "carrefour-ksa-promo-code",
+  "slug": "carrefour-ksa-promo-code",
+  "title": "Carrefour KSA Promo Code KSS10 / BTS2: Extra 10% Off Online",
+  "short_description": "Use Carrefour Saudi Arabia promo code KSS10 or BTS2 at checkout for an extra 10% off grocery, food cupboard, and household orders on carrefourksa.com.",
+  "brand_id": "carrefour-ksa",
+  "country": "SA",
+  "cities": [
+    "Riyadh",
+    "Jeddah",
+    "Dammam"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "promo_code": "KSS10",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "badge_text": "Extra 10% Off",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Apply promo code KSS10 (or BTS2) at checkout on carrefourksa.com or MAF Carrefour app.",
+    "Valid on selected grocery and household categories; check bank offers banner for SAIB/Al Rajhi card deals."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefourksa.com/mafsau/en/",
+  "affiliate_url": "https://www.carrefourksa.com/mafsau/en/",
+  "last_verified_at": "2026-12-01T01:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefourksa.com&sz=128",
+    "alt": "Carrefour KSA Promo Code KSS10"
+  },
+  "tags": [
+    "promo-code",
+    "ksa",
+    "groceries",
+    "app-offer"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "carrefour-pk",
+  "name": "Carrefour Pakistan",
+  "slug": "carrefour-pk",
+  "logo_url": "https://www.google.com/s2/favicons?domain=carrefour.pk&sz=128",
+  "website_url": "https://www.carrefour.pk/mafpak/en/",
+  "country": "PK",
+  "categories": [
+    "groceries-essentials"
+  ],
+  "short_bio": "Carrefour Pakistan (carrefour.pk) operates hypermarkets in Lahore, Karachi, Islamabad, Faisalabad, Gujranwala, and Sialkot with MyCLUB savings and bank card discounts.",
+  "known_for": [
+    "MyCLUB Loyalty Discounts",
+    "Bank Card Grocery Deals",
+    "Monthly Super Saver"
+  ],
+  "about": "Carrefour Pakistan (Majid Al Futtaim) offers groceries, fresh produce, electronics, home appliances, and household essentials online and in hypermarkets across major Pakistani cities. BeeDND tracks live Carrefour Pakistan deals and bank card offers."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "carrefoursa-tr-first-order",
+  "slug": "carrefoursa-tr-first-order",
+  "title": "CarrefourSA Turkey First App Order: Up to 300 TL Off + Free Delivery",
+  "short_description": "New CarrefourSA mobile app and Hızlı Gelsin shoppers in Turkey get 250 TL to 300 TL off their first online grocery order plus free delivery.",
+  "brand_id": "carrefoursa-tr",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "UP TO 300 TL OFF",
+  "badge_text": "Up to 300 TL Off",
+  "terms_and_conditions": [
+    "Valid for first-time CarrefourSA mobile app / carrefoursa.com orders meeting minimum basket thresholds.",
+    "Check Kampanyalar tab in the CarrefourSA app before checkout."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefoursa.com/",
+  "affiliate_url": "https://www.carrefoursa.com/",
+  "last_verified_at": "2026-12-01T01:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefoursa.com&sz=128",
+    "alt": "CarrefourSA Turkey First App Order 300 TL Off"
+  },
+  "tags": [
+    "turkey",
+    "istanbul",
+    "first-order",
+    "groceries",
+    "hizli-gelsin"
+  ]
+}

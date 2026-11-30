@@ -1,0 +1,48 @@
+{
+  "id": "carrefour-uae-promo-code",
+  "slug": "carrefour-uae-promo-code",
+  "title": "Carrefour UAE Promo Code NHH / MGEXP: Extra Savings on App & Web",
+  "short_description": "Apply Carrefour UAE promo code NHH or MGEXP at checkout on the MAF Carrefour app or carrefouruae.com for extra savings on groceries and essentials.",
+  "brand_id": "carrefour-uae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "promo_code": "NHH",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "EXTRA SAVINGS",
+  "badge_text": "Promo Code",
+  "terms_and_conditions": [
+    "Enter promo code NHH (or MGEXP) in the coupon box at checkout on carrefouruae.com or MAF Carrefour app.",
+    "Valid on eligible online grocery and non-grocery items; minimum spend may apply."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefouruae.com/mafuae/en/",
+  "affiliate_url": "https://www.carrefouruae.com/mafuae/en/",
+  "last_verified_at": "2026-12-01T01:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefouruae.com&sz=128",
+    "alt": "Carrefour UAE Promo Code NHH"
+  },
+  "tags": [
+    "promo-code",
+    "uae",
+    "groceries",
+    "app-offer"
+  ]
+}

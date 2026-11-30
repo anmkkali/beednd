@@ -1,0 +1,49 @@
+{
+  "id": "carrefoursa-tr-payfour-turktelekom",
+  "slug": "carrefoursa-tr-payfour-turktelekom",
+  "title": "CarrefourSA x Turk Telekom Payfour: 200 TL Puan on 1,000 TL+ Spend",
+  "short_description": "Turk Telekom users get 200 TL CarrefourSA Puan when adding their Bi'Dünya Fırsat campaign code to Payfour and spending 1,000 TL+ through Dec 31, 2026.",
+  "brand_id": "carrefoursa-tr",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "200 TL PUAN",
+  "badge_text": "200 TL Puan",
+  "terms_and_conditions": [
+    "Get campaign code from Turk Telekom Bi'Dünya Fırsat and add it inside the Payfour app.",
+    "Spend 1,000 TL or more at CarrefourSA stores or carrefoursa.com by December 31, 2026."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefoursa.com/",
+  "affiliate_url": "https://www.carrefoursa.com/",
+  "last_verified_at": "2026-12-01T01:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefoursa.com&sz=128",
+    "alt": "CarrefourSA Turk Telekom Payfour 200 TL Puan"
+  },
+  "tags": [
+    "turkey",
+    "payfour",
+    "turk-telekom",
+    "puan",
+    "groceries"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "id": "carrefour-uae-white-friday",
   "slug": "carrefour-uae-white-friday",
-  "title": "Carrefour UAE: White Friday & Clearance Up to 50% Off",
-  "short_description": "Weekly catalogues, smart TV deals, and grocery markdowns up to 50% off with MAF SHARE points.",
+  "title": "Carrefour UAE National Day & December Sale: Up to 70% Off",
+  "short_description": "Carrefour UAE celebrates UAE National Day and December clearance with up to 70% off groceries, electronics, smartphones, and home appliances plus MAF SHARE points.",
   "brand_id": "carrefour-uae",
   "country": "AE",
   "cities": [
@@ -19,19 +19,19 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up to 70% Off",
+  "numeric_discount_percent": 70,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Live across carrefouruae.com, MAF Carrefour app, and UAE hypermarkets.",
+    "Includes UAE National Day (Dec 2) promotions and December clearance markdowns.",
+    "Earn and redeem MAF SHARE points on eligible purchases."
   ],
-  "start_date": "2026-11-21T00:00:00Z",
-  "end_date": "2026-12-01T23:59:00Z",
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.carrefouruae.com/mafuae/en/",
   "affiliate_url": "https://www.carrefouruae.com/mafuae/en/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-01T01:55:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -39,10 +39,12 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=carrefouruae.com&sz=128",
-    "alt": "Carrefour UAE: White Friday & Clearance Up to 50% Off"
+    "alt": "Carrefour UAE National Day & December Sale Up to 70% Off"
   },
   "tags": [
     "supermarkets",
+    "national-day",
+    "uae",
     "household",
     "fresh"
   ]

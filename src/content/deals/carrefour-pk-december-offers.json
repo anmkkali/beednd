@@ -1,0 +1,49 @@
+{
+  "id": "carrefour-pk-december-offers",
+  "slug": "carrefour-pk-december-offers",
+  "title": "Carrefour Pakistan December Super Deals & MyCLUB Savings: Up to 50% Off",
+  "short_description": "Shop Carrefour Pakistan December weekly booklet offers and MyCLUB member markdowns up to 50% off groceries, fresh produce, and appliances across Lahore, Karachi & Islamabad.",
+  "brand_id": "carrefour-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Valid at Carrefour Pakistan hypermarkets and carrefour.pk.",
+    "Scan MyCLUB in the MAF Carrefour app to earn loyalty points and unlock member-only prices."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefour.pk/mafpak/en/",
+  "affiliate_url": "https://www.carrefour.pk/mafpak/en/",
+  "last_verified_at": "2026-12-01T01:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.pk&sz=128",
+    "alt": "Carrefour Pakistan December Super Deals Up to 50% Off"
+  },
+  "tags": [
+    "pakistan",
+    "supermarkets",
+    "myclub",
+    "groceries"
+  ]
+}
