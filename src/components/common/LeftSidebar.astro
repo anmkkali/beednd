@@ -215,6 +215,10 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
       }
       if (target.closest('[data-sidebar-close]')) {
         closeDrawer();
+        return;
+      }
+      if (target.closest('[data-sb-summary]') && isCollapsed()) {
+        setCollapsed(false);
       }
     });
   }

@@ -185,7 +185,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
     ></script>
   </head>
   <body class="bg-base-950 text-ink">
-    <div id="nav-progress" transition:persist="nav-progress" class="pointer-events-none fixed left-0 top-0 z-[100] h-[2px] w-0 bg-ink opacity-0 transition-[width,opacity] duration-200"></div>
+    <div id="nav-progress" transition:persist="nav-progress" class="pointer-events-none fixed left-0 top-0 z-[100] h-[3px] w-0 bg-amber-400 opacity-0 transition-[width,opacity] duration-150"></div>
     <div id="sticky-top" class="sticky top-0 z-30 w-full" transition:persist="sticky-top">
       <SponsorBar />
       <Header />
@@ -549,9 +549,13 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           bar.style.opacity = '1';
           bar.style.width = '72%';
         }
+        const mainEl = document.querySelector('main');
+        if (mainEl) mainEl.style.opacity = '0.72';
       });
 
       document.addEventListener('astro:page-load', () => {
+        const mainEl = document.querySelector('main');
+        if (mainEl) mainEl.style.opacity = '';
         const bar = document.getElementById('nav-progress');
         if (bar) {
           bar.style.width = '100%';

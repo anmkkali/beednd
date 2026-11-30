@@ -3,7 +3,7 @@
   "name": "Anker",
   "slug": "anker-global",
   "logo_url": "/api/logo?d=anker.com",
-  "website_url": "https://www.anker.com/deals",
+  "website_url": "https://www.anker.com/",
   "country": "GLOBAL",
   "categories": [
     "tech-electronics"
