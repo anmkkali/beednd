@@ -4,14 +4,17 @@ import DealBannerCard from '../../components/deals/DealBannerCard.astro';
 import BrandMark from '../../components/common/BrandMark.astro';
 import Icon from '../../components/common/Icon.astro';
 import BrandAbout from '../../components/common/BrandAbout.astro';
+import BrandBlogGuide from '../../components/common/BrandBlogGuide.astro';
 import Pagination from '../../components/common/Pagination.astro';
 import AdSlot from '../../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
+import { getBrandBlogs } from '../../utils/brandBlogs';
 
 export async function getStaticPaths() {
   const brands = await getCollection('brands');
   const allDeals = await getCollection('deals', ({ data }) => data.status !== 'draft');
+  const allBlogs = await getCollection('blog', ({ data }) => data.is_published);
   const nowMs = Date.now();
 
   return brands.map((brand) => {
@@ -22,15 +25,16 @@ export async function getStaticPaths() {
     const expiredDeals = brandDeals
       .filter((d) => d.data.status === 'expired' || (d.data.end_date && !Number.isNaN(Date.parse(d.data.end_date)) && Date.parse(d.data.end_date) < nowMs))
       .sort((a, b) => b.data.last_verified_at.localeCompare(a.data.last_verified_at));
+    const relatedBlogs = getBrandBlogs(allBlogs, brand.data.id, brand.data.name);
 
     return {
       params: { slug: brand.data.slug },
-      props: { brand: brand.data, deals: liveDeals, expiredDeals },
+      props: { brand: brand.data, deals: liveDeals, expiredDeals, relatedBlogs },
     };
   });
 }
 
-const { brand, deals, expiredDeals } = Astro.props;
+const { brand, deals, expiredDeals, relatedBlogs } = Astro.props;
 const countryName = brand.country === 'GLOBAL' ? 'Available worldwide' : countryByCode.get(brand.country)?.name || brand.country;
 const countryLabel = brand.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(brand.country)?.name || brand.country;
 const topOffer = deals[0]?.data.badge_text || deals[0]?.data.discount_value || 'Latest Sales & Promo Codes';
@@ -156,6 +160,8 @@ const structuredData = [
       </div>
     </section>
   )}
+
+  <BrandBlogGuide brandName={brand.name} posts={relatedBlogs} class="mt-10" />
 
   <BrandAbout brand={brand} class="mt-10" />
 

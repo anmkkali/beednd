@@ -3,26 +3,34 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import StackFinder from '../../components/deals/StackFinder.astro';
 import BrandMark from '../../components/common/BrandMark.astro';
 import BrandAbout from '../../components/common/BrandAbout.astro';
+import BrandBlogGuide from '../../components/common/BrandBlogGuide.astro';
 import Icon from '../../components/common/Icon.astro';
 import AdSlot from '../../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
+import { getBrandBlogs } from '../../utils/brandBlogs';
 
 export async function getStaticPaths() {
   const deals = await getCollection('deals');
   const brands = await getCollection('brands');
+  const allBlogs = await getCollection('blog', ({ data }) => data.is_published);
   const brandMap = new Map(brands.map((b) => [b.data.id, b.data]));
 
-  return deals.map((deal) => ({
-    params: { slug: deal.data.slug },
-    props: {
-      deal: deal.data,
-      brand: brandMap.get(deal.data.brand_id),
-    },
-  }));
+  return deals.map((deal) => {
+    const b = brandMap.get(deal.data.brand_id);
+    const relatedBlogs = getBrandBlogs(allBlogs, deal.data.brand_id, b?.name || deal.data.brand_id);
+    return {
+      params: { slug: deal.data.slug },
+      props: {
+        deal: deal.data,
+        brand: b,
+        relatedBlogs,
+      },
+    };
+  });
 }
 
-const { deal, brand } = Astro.props;
+const { deal, brand, relatedBlogs } = Astro.props;
 const countryLabel = deal.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(deal.country)?.name || deal.country;
 const brandLabel = brand?.name || deal.brand_id;
 const cleanTitle = deal.title.toLowerCase().startsWith(brandLabel.toLowerCase()) ? deal.title : `${brandLabel} — ${deal.title}`;
@@ -233,6 +241,8 @@ const structuredData = [
       </div>
     )}
   </article>
+
+  <BrandBlogGuide brandName={brandLabel} posts={relatedBlogs} class="mt-8" />
 
   {brand && <BrandAbout brand={brand} class="mt-8" />}
 
