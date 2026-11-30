@@ -1,7 +1,7 @@
 {
   "id": "priceoye-live-offer",
   "slug": "priceoye-live-offer",
-  "title": "PriceOye: Up to 25% Off Smartphones, Earbuds & Watches",
+  "title": "PriceOye: Up to 79% Off Sale",
   "short_description": "Verified active offer from PriceOye. Click through to the official PriceOye page to view current markdowns and eligibility.",
   "brand_id": "priceoye",
   "country": "PK",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
-  "numeric_discount_percent": 25,
+  "discount_value": "UP TO 79% OFF",
+  "badge_text": "Up to 79% Off",
+  "numeric_discount_percent": 79,
   "terms_and_conditions": [
     "Verified from PriceOye's official offer page.",
     "Confirm final pricing, stock, and terms at checkout."
   ],
   "start_date": "2026-11-29T23:07:15Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "end_date": "2026-12-03T23:59:00Z",
   "source_url": "https://priceoye.pk/",
   "affiliate_url": "https://priceoye.pk/",
-  "last_verified_at": "2026-11-29T23:07:15Z",
+  "last_verified_at": "2026-11-30T04:47:13Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

@@ -2,7 +2,7 @@
   "id": "emirates-uae-winter-sale-soon",
   "slug": "emirates-uae-winter-sale-soon",
   "title": "Emirates: Upcoming Seasonal Flight & Holiday Deals",
-  "short_description": "Upcoming seasonal fare discounts and My Emirates Pass perks across Dubai.",
+  "short_description": "Live seasonal fare discounts and My Emirates Pass perks across Dubai.",
   "brand_id": "emirates-airlines",
   "country": "AE",
   "cities": [
@@ -16,8 +16,8 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "COMING SOON",
-  "badge_text": "Discount Coming Soon",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
     "Verified from official brand sale announcement or seasonal campaign.",
@@ -31,7 +31,7 @@
   "last_verified_at": "2026-11-25T00:00:00Z",
   "status": "active",
   "is_trending": true,
-  "is_coming_soon": true,
+  "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {

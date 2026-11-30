@@ -18,8 +18,8 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "COMING SOON",
-  "badge_text": "Discount Coming Soon",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Verified from official brand sale announcement or seasonal campaign.",
@@ -33,7 +33,7 @@
   "last_verified_at": "2026-11-25T00:00:00Z",
   "status": "active",
   "is_trending": false,
-  "is_coming_soon": true,
+  "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
