@@ -288,16 +288,16 @@ html[data-theme='dark'] .theme-icon-moon {
 
 .editorial-prose h1,
 .editorial-prose h2 {
-  font-size: 2.1rem;
-  line-height: 1.12;
-  margin-top: 2rem;
+  font-size: 1.65rem;
+  line-height: 1.18;
+  margin-top: 2.25rem;
   margin-bottom: 0.75rem;
   color: rgb(var(--ink));
 }
 
 .editorial-prose h3 {
-  font-size: 1.55rem;
-  line-height: 1.2;
+  font-size: 1.3rem;
+  line-height: 1.24;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
   color: rgb(var(--ink));
@@ -324,6 +324,84 @@ html[data-theme='dark'] .theme-icon-moon {
 .editorial-prose hr {
   border-color: rgb(var(--ink) / 0.18);
   margin: 2rem 0;
+}
+
+.editorial-prose .editorial-table-wrap {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  border: 1px solid rgb(var(--ink) / 0.16);
+  background: rgb(var(--base-900) / 0.28);
+}
+
+.editorial-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 1.5rem 0;
+  border: 1px solid rgb(var(--ink) / 0.16);
+}
+
+.editorial-prose .editorial-table-wrap table {
+  margin: 0;
+  border: 0;
+}
+
+.editorial-prose thead {
+  background: rgb(var(--base-900));
+  border-bottom: 1.5px solid rgb(var(--ink) / 0.22);
+}
+
+.editorial-prose th {
+  padding: 0.8rem 1rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: rgb(var(--ink));
+  vertical-align: middle;
+  border-right: 1px solid rgb(var(--ink) / 0.1);
+}
+
+.editorial-prose td {
+  padding: 0.8rem 1rem;
+  color: rgb(var(--muted));
+  vertical-align: top;
+  border-top: 1px solid rgb(var(--ink) / 0.1);
+  border-right: 1px solid rgb(var(--ink) / 0.08);
+}
+
+.editorial-prose th:last-child,
+.editorial-prose td:last-child {
+  border-right: 0;
+}
+
+.editorial-prose tbody tr:nth-child(even) {
+  background: rgb(var(--base-900) / 0.32);
+}
+
+.editorial-prose tbody tr:hover {
+  background: rgb(var(--base-900) / 0.72);
+  transition: background-color 150ms ease;
+}
+
+.editorial-prose tbody td:first-child {
+  font-weight: 600;
+  color: rgb(var(--ink));
+  white-space: nowrap;
+}
+
+.editorial-prose .table-cell-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.editorial-prose .table-ico {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  color: rgb(217 119 6);
 }
 
 ::-webkit-scrollbar {

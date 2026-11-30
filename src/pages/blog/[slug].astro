@@ -206,3 +206,40 @@ const structuredData = [
     </section>
   )}
 </BaseLayout>
+
+<script is:inline>
+  (() => {
+    const tables = document.querySelectorAll('.editorial-prose table');
+    if (!tables.length) return;
+    const thIcon = '<svg class="table-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>';
+    const firstColIcon = '<svg class="table-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+
+    tables.forEach((table) => {
+      if (!table.parentElement?.classList.contains('editorial-table-wrap')) {
+        const wrap = document.createElement('div');
+        wrap.className = 'editorial-table-wrap';
+        table.parentNode?.insertBefore(wrap, table);
+        wrap.appendChild(table);
+      }
+
+      table.querySelectorAll('thead th').forEach((th, idx) => {
+        if (th.querySelector('.table-cell-inner')) return;
+        const span = document.createElement('span');
+        span.className = 'table-cell-inner';
+        span.innerHTML = (idx === 0 ? firstColIcon : thIcon) + '<span>' + th.innerHTML + '</span>';
+        th.innerHTML = '';
+        th.appendChild(span);
+      });
+
+      table.querySelectorAll('tbody tr').forEach((tr) => {
+        const td = tr.querySelector('td:first-child');
+        if (!td || td.querySelector('.table-cell-inner')) return;
+        const span = document.createElement('span');
+        span.className = 'table-cell-inner';
+        span.innerHTML = firstColIcon + '<span>' + td.innerHTML + '</span>';
+        td.innerHTML = '';
+        td.appendChild(span);
+      });
+    });
+  })();
+</script>
