@@ -1,0 +1,15 @@
+{
+  "id": "doha-bank",
+  "name": "Doha Bank",
+  "short_code": "doha-bank",
+  "country": "QA",
+  "logo_url": "https://www.google.com/s2/favicons?domain=qa.dohabank.com&sz=128",
+  "official_discounts_page": "https://qa.dohabank.com/personal/cards/credit-card-promotions/",
+  "helpline_number": "+974-4445-6000",
+  "supported_card_tiers": [
+    "LuLu Mastercard Platinum",
+    "Dine with Doha Bank",
+    "Al Riyada Visa Infinite"
+  ],
+  "primary_color_hex": "#007A33"
+}

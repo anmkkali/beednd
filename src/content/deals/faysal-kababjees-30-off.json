@@ -1,0 +1,60 @@
+{
+  "id": "faysal-kababjees-30-off",
+  "slug": "faysal-kababjees-30-off",
+  "title": "Faysal Bank Islami Cards: Up to 30% Off Dining",
+  "short_description": "Get up to 30% off at Kababjees and partner restaurants across Pakistan with Faysal Islami Noor Credit and Debit Cards.",
+  "brand_id": "kababjees",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "bank_details": {
+    "bank_id": "faysal",
+    "bank_name": "Faysal Bank",
+    "eligible_cards": [
+      "Faysal Islami Noor World",
+      "Faysal Islami Platinum",
+      "Faysal Gold"
+    ],
+    "card_tier": "World / Platinum",
+    "cashback_percent": 30
+  },
+  "terms_and_conditions": [
+    "Valid on dine-in payments via Faysal Bank POS.",
+    "Check Faysal DigiBank app for branch participation."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.faysalbank.com/en/personal/cards/deals-and-discounts/",
+  "affiliate_url": "https://www.faysalbank.com/en/personal/cards/deals-and-discounts/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.faysalbank.com&sz=128",
+    "alt": "Faysal Bank Islami Cards: Up to 30% Off Dining"
+  },
+  "tags": [
+    "faysal",
+    "kababjees",
+    "pk",
+    "bank deal"
+  ]
+}

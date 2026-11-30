@@ -1,0 +1,60 @@
+{
+  "id": "isbank-maximum-maxipuan",
+  "slug": "isbank-maximum-maxipuan",
+  "title": "İş Bankası Maximum Mobil: MaxiPuan & Taksit Campaigns in Turkey",
+  "short_description": "Earn MaxiPuan and zero-interest installment campaigns across Turkish supermarkets, travel portals, and e-commerce via Maximum Mobil.",
+  "brand_id": "trendyol",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "MAXIPUAN CAMPAIGNS",
+  "badge_text": "MaxiPuan",
+  "numeric_discount_percent": 12,
+  "bank_details": {
+    "bank_id": "isbank",
+    "bank_name": "Türkiye İş Bankası (Maximum)",
+    "eligible_cards": [
+      "Maximum Card",
+      "Maximiles",
+      "Maximum Premier"
+    ],
+    "card_tier": "Maximum / Premier",
+    "cashback_percent": 12
+  },
+  "terms_and_conditions": [
+    "Activate campaign in Maximum Mobil prior to checkout.",
+    "Valid across participating Turkish retail & travel partners."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.maximum.com.tr/kampanyalar",
+  "affiliate_url": "https://www.maximum.com.tr/kampanyalar",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.maximum.com.tr&sz=128",
+    "alt": "İş Bankası Maximum Mobil: MaxiPuan & Taksit Campaigns in Turkey"
+  },
+  "tags": [
+    "isbank",
+    "trendyol",
+    "tr",
+    "bank deal"
+  ]
+}

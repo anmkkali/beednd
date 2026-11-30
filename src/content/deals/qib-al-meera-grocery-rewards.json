@@ -1,0 +1,58 @@
+{
+  "id": "qib-al-meera-grocery-rewards",
+  "slug": "qib-al-meera-grocery-rewards",
+  "title": "QIB Al Meera Co-Branded Card: Boosted Meera Rewards on Groceries",
+  "short_description": "Earn boosted Meera Rewards points and free online grocery delivery perks at Al Meera branches across Doha with QIB Al Meera Credit Cards.",
+  "brand_id": "al-meera",
+  "country": "QA",
+  "cities": [
+    "Doha"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "MEERA REWARDS",
+  "badge_text": "Boosted Rewards",
+  "numeric_discount_percent": 10,
+  "bank_details": {
+    "bank_id": "qib",
+    "bank_name": "QIB (Qatar Islamic Bank)",
+    "eligible_cards": [
+      "QIB Al Meera Credit Card",
+      "QIB Visa Infinite",
+      "QIB Absher"
+    ],
+    "card_tier": "Co-Branded / Infinite",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Earn accelerated Meera Rewards points at Al Meera Qatar.",
+    "Also includes up to 40% off Aura Group dining in Doha on Infinite/World Elite."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.qib.com.qa/en/personal/cards/credit-cards/",
+  "affiliate_url": "https://www.qib.com.qa/en/personal/cards/credit-cards/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.qib.com.qa&sz=128",
+    "alt": "QIB Al Meera Co-Branded Card: Boosted Meera Rewards on Groceries"
+  },
+  "tags": [
+    "qib",
+    "al-meera",
+    "qa",
+    "bank deal"
+  ]
+}

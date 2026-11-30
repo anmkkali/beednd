@@ -1,0 +1,16 @@
+{
+  "id": "yapi-kredi",
+  "name": "Yapı Kredi (World)",
+  "short_code": "yapi-kredi",
+  "country": "TR",
+  "logo_url": "https://www.google.com/s2/favicons?domain=yapikredi.com.tr&sz=128",
+  "official_discounts_page": "https://www.worldcard.com.tr/kampanyalar",
+  "helpline_number": "444-0-444",
+  "supported_card_tiers": [
+    "Worldcard",
+    "World Gold",
+    "World Platinum",
+    "Crystal"
+  ],
+  "primary_color_hex": "#003876"
+}

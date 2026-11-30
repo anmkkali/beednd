@@ -1,0 +1,16 @@
+{
+  "id": "isbank",
+  "name": "Türkiye İş Bankası (Maximum)",
+  "short_code": "isbank",
+  "country": "TR",
+  "logo_url": "https://www.google.com/s2/favicons?domain=isbank.com.tr&sz=128",
+  "official_discounts_page": "https://www.maximum.com.tr/kampanyalar",
+  "helpline_number": "0850-724-0724",
+  "supported_card_tiers": [
+    "Maximum Card",
+    "Maximiles",
+    "Maximum Genç",
+    "Maximum Premier"
+  ],
+  "primary_color_hex": "#004B87"
+}

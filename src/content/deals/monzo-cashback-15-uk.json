@@ -1,0 +1,61 @@
+{
+  "id": "monzo-cashback-15-uk",
+  "slug": "monzo-cashback-15-uk",
+  "title": "Monzo Cashback: 2%–15% Back at Greggs, ASOS & UK Supermarkets",
+  "short_description": "Activate personalized in-app Monzo Cashback offers for 2% to 15% back on UK food, fashion, and supermarket boosts with Monzo Debit or Flex.",
+  "brand_id": "greggs",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Edinburgh"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "2%–15% CASHBACK",
+  "badge_text": "Up to 15% Back",
+  "numeric_discount_percent": 15,
+  "bank_details": {
+    "bank_id": "monzo",
+    "bank_name": "Monzo",
+    "eligible_cards": [
+      "Monzo Personal Debit",
+      "Monzo Joint",
+      "Monzo Flex"
+    ],
+    "card_tier": "Personal / Flex",
+    "cashback_percent": 15
+  },
+  "terms_and_conditions": [
+    "Activate offers in the Monzo app before paying.",
+    "Works with physical Monzo card, Apple Pay, and Google Pay."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://monzo.com/features/cashback/",
+  "affiliate_url": "https://monzo.com/features/cashback/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=monzo.com&sz=128",
+    "alt": "Monzo Cashback: 2%–15% Back at Greggs, ASOS & UK Supermarkets"
+  },
+  "tags": [
+    "monzo",
+    "greggs",
+    "gb",
+    "bank deal"
+  ]
+}

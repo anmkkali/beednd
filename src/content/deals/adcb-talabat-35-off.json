@@ -1,0 +1,59 @@
+{
+  "id": "adcb-talabat-35-off",
+  "slug": "adcb-talabat-35-off",
+  "title": "ADCB Talabat & 365 Cashback: 6%–35% Back on Dining & Delivery",
+  "short_description": "Get up to 35% back in Talabat credit with the ADCB Talabat Card or 6% cashback on dining & food delivery with ADCB 365 Cashback.",
+  "brand_id": "talabat",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "6%–35% BACK",
+  "badge_text": "Up to 35% Back",
+  "numeric_discount_percent": 35,
+  "bank_details": {
+    "bank_id": "adcb",
+    "bank_name": "ADCB (Abu Dhabi Commercial Bank)",
+    "eligible_cards": [
+      "ADCB Talabat Platinum",
+      "ADCB 365 Cashback"
+    ],
+    "card_tier": "Platinum",
+    "cashback_percent": 35
+  },
+  "terms_and_conditions": [
+    "6% cashback on dining with ADCB 365; up to 35% back on first 10 Talabat orders/month with ADCB Talabat Card.",
+    "Monthly spend criteria apply."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.adcb.com/en/personal/cards/offers-and-privileges/",
+  "affiliate_url": "https://www.adcb.com/en/personal/cards/offers-and-privileges/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.adcb.com&sz=128",
+    "alt": "ADCB Talabat & 365 Cashback: 6%–35% Back on Dining & Delivery"
+  },
+  "tags": [
+    "adcb",
+    "talabat",
+    "ae",
+    "bank deal"
+  ]
+}

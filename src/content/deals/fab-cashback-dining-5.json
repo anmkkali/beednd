@@ -1,0 +1,59 @@
+{
+  "id": "fab-cashback-dining-5",
+  "slug": "fab-cashback-dining-5",
+  "title": "FAB Cashback Card: 5% Cashback on UAE Dining & Supermarkets",
+  "short_description": "Earn a flat 5% cashback on dining, groceries, and fashion purchases in Dubai and across the UAE with the FAB Cashback Credit Card.",
+  "brand_id": "carrefour-uae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5% CASHBACK",
+  "badge_text": "5% Cashback",
+  "numeric_discount_percent": 5,
+  "bank_details": {
+    "bank_id": "fab",
+    "bank_name": "FAB (First Abu Dhabi Bank)",
+    "eligible_cards": [
+      "FAB Cashback Credit Card",
+      "FAB Rewards Indulge"
+    ],
+    "card_tier": "Cashback / Infinite",
+    "cashback_percent": 5
+  },
+  "terms_and_conditions": [
+    "5% cashback on supermarkets & dining up to monthly cap.",
+    "Minimum monthly spend threshold applies for full rate."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers",
+  "affiliate_url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.bankfab.com&sz=128",
+    "alt": "FAB Cashback Card: 5% Cashback on UAE Dining & Supermarkets"
+  },
+  "tags": [
+    "fab",
+    "carrefour-uae",
+    "ae",
+    "bank deal"
+  ]
+}

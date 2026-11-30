@@ -1,0 +1,62 @@
+{
+  "id": "hbl-kababjees-40-off",
+  "slug": "hbl-kababjees-40-off",
+  "title": "HBL Cards at Kababjees: Up to 40% Off Dining",
+  "short_description": "Enjoy up to 40% off your dining bill at Kababjees outlets across Karachi, Lahore, and Islamabad when paying with eligible HBL Credit or Debit Cards.",
+  "brand_id": "kababjees",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Hyderabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "bank_details": {
+    "bank_id": "hbl",
+    "bank_name": "Habib Bank Limited (HBL)",
+    "eligible_cards": [
+      "HBL World Credit Card",
+      "HBL Platinum Credit Card",
+      "HBL Gold Credit Card",
+      "HBL Debit Cards"
+    ],
+    "card_tier": "Platinum / Gold",
+    "cashback_percent": 40
+  },
+  "terms_and_conditions": [
+    "Valid on dine-in orders at participating Kababjees outlets.",
+    "Discount percentage and monthly cap depend on HBL card tier."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.hbl.com/personal/cards/discounts-and-promotions",
+  "affiliate_url": "https://www.hbl.com/personal/cards/discounts-and-promotions",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.hbl.com&sz=128",
+    "alt": "HBL Cards at Kababjees: Up to 40% Off Dining"
+  },
+  "tags": [
+    "hbl",
+    "kababjees",
+    "pk",
+    "bank deal"
+  ]
+}

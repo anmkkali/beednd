@@ -1,0 +1,18 @@
+{
+  "id": "amazon-in",
+  "name": "Amazon India",
+  "slug": "amazon-in",
+  "logo_url": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+  "website_url": "https://www.amazon.in",
+  "country": "IN",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Amazon India offers daily deals, bank card instant discounts, and 5% Amazon Pay ICICI cashback across electronics, fashion, and groceries.",
+  "known_for": [
+    "Verified Bank Card Discounts",
+    "Seasonal Offers",
+    "Online & In-Store"
+  ],
+  "about": "Amazon India offers daily deals, bank card instant discounts, and 5% Amazon Pay ICICI cashback across electronics, fashion, and groceries. BeeDND tracks verified Amazon India offers and partnered bank card discounts."
+}

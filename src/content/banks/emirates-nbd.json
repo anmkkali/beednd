@@ -1,0 +1,17 @@
+{
+  "id": "emirates-nbd",
+  "name": "Emirates NBD",
+  "short_code": "emirates-nbd",
+  "country": "AE",
+  "logo_url": "https://www.google.com/s2/favicons?domain=emiratesnbd.com&sz=128",
+  "official_discounts_page": "https://www.emiratesnbd.com/en/cards/credit-cards/offers",
+  "helpline_number": "+971-600-540-000",
+  "supported_card_tiers": [
+    "SHARE Visa Infinite",
+    "SHARE Visa Signature",
+    "Titanium",
+    "Platinum",
+    "Bon Appétit"
+  ],
+  "primary_color_hex": "#003B71"
+}

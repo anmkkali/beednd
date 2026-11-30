@@ -1,0 +1,61 @@
+{
+  "id": "hdfc-swiggy-10-cashback",
+  "slug": "hdfc-swiggy-10-cashback",
+  "title": "Swiggy HDFC Credit Card: 10% Cashback on Swiggy & 5% Online",
+  "short_description": "Earn 10% cashback on Swiggy Food, Instamart, and Dineout plus 5% cashback on Amazon, Flipkart, Myntra, and Zomato with Swiggy HDFC.",
+  "brand_id": "swiggy",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru",
+    "Hyderabad",
+    "Chennai"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% SWIGGY · 5% ONLINE",
+  "badge_text": "10% Cashback",
+  "numeric_discount_percent": 10,
+  "bank_details": {
+    "bank_id": "hdfc",
+    "bank_name": "HDFC Bank",
+    "eligible_cards": [
+      "Swiggy HDFC Credit Card",
+      "HDFC Millennia Credit Card"
+    ],
+    "card_tier": "Cashback",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "10% cashback on Swiggy spends; 5% across major online shopping apps.",
+    "Monthly cashback caps apply per billing cycle."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
+  "affiliate_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.hdfcbank.com&sz=128",
+    "alt": "Swiggy HDFC Credit Card: 10% Cashback on Swiggy & 5% Online"
+  },
+  "tags": [
+    "hdfc",
+    "swiggy",
+    "in",
+    "bank deal"
+  ]
+}

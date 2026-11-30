@@ -1,0 +1,60 @@
+{
+  "id": "citi-merchant-offers-cashback",
+  "slug": "citi-merchant-offers-cashback",
+  "title": "Citi Merchant Offers: Targeted Statement Credits on Dining & Retail",
+  "short_description": "Enroll eligible Citi cards in Citi Merchant Offers to earn automatic statement credits at participating US restaurants, electronics, and clothing stores.",
+  "brand_id": "uber",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% CREDIT",
+  "badge_text": "Merchant Credits",
+  "numeric_discount_percent": 10,
+  "bank_details": {
+    "bank_id": "citi",
+    "bank_name": "Citi",
+    "eligible_cards": [
+      "Citi Double Cash",
+      "Citi Custom Cash",
+      "Citi Strata Premier"
+    ],
+    "card_tier": "Custom / Premier",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Select offers inside Citi Online or Citi Mobile app.",
+    "Pay with the enrolled Citi card before expiration date."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.citi.com/credit-cards/",
+  "affiliate_url": "https://www.citi.com/credit-cards/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.citi.com&sz=128",
+    "alt": "Citi Merchant Offers: Targeted Statement Credits on Dining & Retail"
+  },
+  "tags": [
+    "citi",
+    "uber",
+    "us",
+    "bank deal"
+  ]
+}

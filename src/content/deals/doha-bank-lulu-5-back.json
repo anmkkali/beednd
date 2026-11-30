@@ -1,0 +1,57 @@
+{
+  "id": "doha-bank-lulu-5-back",
+  "slug": "doha-bank-lulu-5-back",
+  "title": "Doha Bank LuLu Mastercard: 5% Back at LuLu Hypermarket Doha",
+  "short_description": "Get 5% cashback in LuLu points on groceries and hypermarket shopping in Doha, plus up to 25% off with Dine with Doha Bank.",
+  "brand_id": "lulu-uae",
+  "country": "QA",
+  "cities": [
+    "Doha"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5% BACK + 25% DINING",
+  "badge_text": "5% Back",
+  "numeric_discount_percent": 5,
+  "bank_details": {
+    "bank_id": "doha-bank",
+    "bank_name": "Doha Bank",
+    "eligible_cards": [
+      "Doha Bank LuLu Mastercard Platinum",
+      "Al Riyada Visa Infinite"
+    ],
+    "card_tier": "Platinum / Infinite",
+    "cashback_percent": 5
+  },
+  "terms_and_conditions": [
+    "5% savings on LuLu Hypermarket Qatar purchases.",
+    "Up to 25% off at participating Dine with Doha Bank restaurants."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://qa.dohabank.com/personal/cards/credit-card-promotions/",
+  "affiliate_url": "https://qa.dohabank.com/personal/cards/credit-card-promotions/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=qa.dohabank.com&sz=128",
+    "alt": "Doha Bank LuLu Mastercard: 5% Back at LuLu Hypermarket Doha"
+  },
+  "tags": [
+    "doha-bank",
+    "lulu-uae",
+    "qa",
+    "bank deal"
+  ]
+}

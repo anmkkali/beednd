@@ -1,0 +1,16 @@
+{
+  "id": "garanti-bbva",
+  "name": "Garanti BBVA (Bonus)",
+  "short_code": "garanti-bbva",
+  "country": "TR",
+  "logo_url": "https://www.google.com/s2/favicons?domain=garantibbva.com.tr&sz=128",
+  "official_discounts_page": "https://www.bonus.com.tr/kampanyalar",
+  "helpline_number": "444-0-333",
+  "supported_card_tiers": [
+    "Bonus Card",
+    "Bonus Platinum",
+    "Shop&Fly",
+    "American Express"
+  ],
+  "primary_color_hex": "#008A3E"
+}

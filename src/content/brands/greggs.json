@@ -1,0 +1,18 @@
+{
+  "id": "greggs",
+  "name": "Greggs",
+  "slug": "greggs",
+  "logo_url": "https://www.google.com/s2/favicons?domain=greggs.co.uk&sz=128",
+  "website_url": "https://www.greggs.co.uk",
+  "country": "GB",
+  "categories": [
+    "food-dining"
+  ],
+  "short_bio": "Greggs is the UK’s largest bakery and grab-and-go food chain with Monzo, Barclays, and NatWest cashback partner offers.",
+  "known_for": [
+    "Verified Bank Card Discounts",
+    "Seasonal Offers",
+    "Online & In-Store"
+  ],
+  "about": "Greggs is the UK’s largest bakery and grab-and-go food chain with Monzo, Barclays, and NatWest cashback partner offers. BeeDND tracks verified Greggs offers and partnered bank card discounts."
+}

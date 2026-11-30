@@ -1,0 +1,16 @@
+{
+  "id": "qnb",
+  "name": "QNB (Qatar National Bank)",
+  "short_code": "qnb",
+  "country": "QA",
+  "logo_url": "https://www.google.com/s2/favicons?domain=qnb.com&sz=128",
+  "official_discounts_page": "https://www.qnb.com/sites/qnb/qnbqatar/page/en/encardoffers.html",
+  "helpline_number": "+974-4440-7777",
+  "supported_card_tiers": [
+    "Life Rewards",
+    "Qatar Airways Visa Infinite",
+    "Visa Signature",
+    "World Mastercard"
+  ],
+  "primary_color_hex": "#6E1E44"
+}

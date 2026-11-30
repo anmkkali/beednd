@@ -1,0 +1,59 @@
+{
+  "id": "santander-uk-3-cashback",
+  "slug": "santander-uk-3-cashback",
+  "title": "Santander Rewards & Boosts: 3% Year-1 Cashback on Dining & Travel",
+  "short_description": "Earn 3% cashback in year 1 on UK takeaways, eating out, trains, and fuel with the fee-free Santander Rewards Credit Card plus Santander Boosts.",
+  "brand_id": "dominos-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "3% DINING & TRAVEL",
+  "badge_text": "3% Cashback",
+  "numeric_discount_percent": 3,
+  "bank_details": {
+    "bank_id": "santander-uk",
+    "bank_name": "Santander UK",
+    "eligible_cards": [
+      "Santander Rewards Credit Card",
+      "Santander Edge Debit"
+    ],
+    "card_tier": "Rewards / Edge",
+    "cashback_percent": 3
+  },
+  "terms_and_conditions": [
+    "3% cashback rate applies in year 1 on eligible UK dining and travel.",
+    "Also unlocks Santander Boosts merchant discounts."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.santander.co.uk/personal/credit-cards",
+  "affiliate_url": "https://www.santander.co.uk/personal/credit-cards",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.santander.co.uk&sz=128",
+    "alt": "Santander Rewards & Boosts: 3% Year-1 Cashback on Dining & Travel"
+  },
+  "tags": [
+    "santander-uk",
+    "dominos-uk",
+    "gb",
+    "bank deal"
+  ]
+}

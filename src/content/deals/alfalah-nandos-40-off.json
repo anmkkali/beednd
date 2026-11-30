@@ -1,0 +1,61 @@
+{
+  "id": "alfalah-nandos-40-off",
+  "slug": "alfalah-nandos-40-off",
+  "title": "Bank Alfalah Cards at Nando's: Up to 40% Off",
+  "short_description": "Get up to 40% off on PERi-PERi meals at Nando's Pakistan with Bank Alfalah Premier, Platinum, and Gold Credit/Debit Cards.",
+  "brand_id": "nandos-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "bank_details": {
+    "bank_id": "alfalah",
+    "bank_name": "Bank Alfalah",
+    "eligible_cards": [
+      "Alfalah Premier",
+      "Alfalah Visa Infinite",
+      "Alfalah Platinum",
+      "Alfalah Gold"
+    ],
+    "card_tier": "Premier / Platinum",
+    "cashback_percent": 40
+  },
+  "terms_and_conditions": [
+    "Up to 40%–50% on Premier/Signature tiers; 20%–30% on Gold/Classic.",
+    "Standard Bank Alfalah per-transaction cap applies."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.bankalfalah.com/personal-banking/cards/deals-and-discounts",
+  "affiliate_url": "https://www.bankalfalah.com/personal-banking/cards/deals-and-discounts",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.bankalfalah.com&sz=128",
+    "alt": "Bank Alfalah Cards at Nando's: Up to 40% Off"
+  },
+  "tags": [
+    "alfalah",
+    "nandos-pk",
+    "pk",
+    "bank deal"
+  ]
+}

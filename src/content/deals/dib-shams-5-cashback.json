@@ -1,0 +1,59 @@
+{
+  "id": "dib-shams-5-cashback",
+  "slug": "dib-shams-5-cashback",
+  "title": "Dubai Islamic Bank (DIB) Cashback: Up to 5% on Groceries & Dining",
+  "short_description": "Earn up to 5% cashback on supermarkets, dining, and utility bills across Dubai and the UAE with DIB Consumer Cashback & SHAMS cards.",
+  "brand_id": "lulu-uae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 5% BACK",
+  "badge_text": "5% Cashback",
+  "numeric_discount_percent": 5,
+  "bank_details": {
+    "bank_id": "dib",
+    "bank_name": "Dubai Islamic Bank (DIB)",
+    "eligible_cards": [
+      "DIB Consumer Cashback",
+      "DIB SHAMS Infinite"
+    ],
+    "card_tier": "Infinite / Cashback",
+    "cashback_percent": 5
+  },
+  "terms_and_conditions": [
+    "Sharia-compliant cashback credited automatically.",
+    "Monthly category caps apply."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.dib.ae/personal/cards/offers",
+  "affiliate_url": "https://www.dib.ae/personal/cards/offers",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.dib.ae&sz=128",
+    "alt": "Dubai Islamic Bank (DIB) Cashback: Up to 5% on Groceries & Dining"
+  },
+  "tags": [
+    "dib",
+    "lulu-uae",
+    "ae",
+    "bank deal"
+  ]
+}

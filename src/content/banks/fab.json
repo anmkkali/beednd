@@ -1,0 +1,16 @@
+{
+  "id": "fab",
+  "name": "FAB (First Abu Dhabi Bank)",
+  "short_code": "fab",
+  "country": "AE",
+  "logo_url": "https://www.google.com/s2/favicons?domain=bankfab.com&sz=128",
+  "official_discounts_page": "https://www.bankfab.com/en-ae/personal/credit-cards/offers",
+  "helpline_number": "600-52-5500",
+  "supported_card_tiers": [
+    "FAB Cashback",
+    "FAB Rewards Indulge",
+    "Share / Blue",
+    "Visa Infinite"
+  ],
+  "primary_color_hex": "#00205B"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "akbank",
+  "name": "Akbank (Axess)",
+  "short_code": "akbank",
+  "country": "TR",
+  "logo_url": "https://www.google.com/s2/favicons?domain=akbank.com&sz=128",
+  "official_discounts_page": "https://www.axess.com.tr/axess/kampanyalar",
+  "helpline_number": "444-25-25",
+  "supported_card_tiers": [
+    "Axess",
+    "Wings",
+    "Free",
+    "Axess Platinum"
+  ],
+  "primary_color_hex": "#E30613"
+}

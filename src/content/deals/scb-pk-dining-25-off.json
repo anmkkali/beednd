@@ -1,0 +1,60 @@
+{
+  "id": "scb-pk-dining-25-off",
+  "slug": "scb-pk-dining-25-off",
+  "title": "Standard Chartered PK: Up to 25% Off Partner Dining",
+  "short_description": "Save up to 25% at top partner restaurants and cafes in Karachi, Lahore, and Islamabad with Standard Chartered Pakistan Credit Cards.",
+  "brand_id": "barbq-tonight",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "bank_details": {
+    "bank_id": "scb-pk",
+    "bank_name": "Standard Chartered Pakistan",
+    "eligible_cards": [
+      "SC Manhattan",
+      "SC Visa Platinum",
+      "SC Saadiq"
+    ],
+    "card_tier": "Platinum",
+    "cashback_percent": 25
+  },
+  "terms_and_conditions": [
+    "Valid under Standard Chartered Good Life Privileges.",
+    "Confirm outlet participation prior to ordering."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.sc.com/pk/credit-cards/good-life-privileges/",
+  "affiliate_url": "https://www.sc.com/pk/credit-cards/good-life-privileges/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.sc.com&sz=128",
+    "alt": "Standard Chartered PK: Up to 25% Off Partner Dining"
+  },
+  "tags": [
+    "scb-pk",
+    "barbq-tonight",
+    "pk",
+    "bank deal"
+  ]
+}

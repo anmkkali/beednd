@@ -1,0 +1,63 @@
+{
+  "id": "ubl-optp-35-off",
+  "slug": "ubl-optp-35-off",
+  "title": "UBL Cards at OPTP: Up to 35% Off Burgers & Fries",
+  "short_description": "Save up to 35% at OPTP outlets across Pakistan when paying with UBL Visa Infinite, Mastercard Signature, or eligible Debit/Credit Cards.",
+  "brand_id": "optp",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Rawalpindi",
+    "Faisalabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "badge_text": "Up to 35% Off",
+  "numeric_discount_percent": 35,
+  "bank_details": {
+    "bank_id": "ubl",
+    "bank_name": "United Bank Limited (UBL)",
+    "eligible_cards": [
+      "UBL Visa Infinite",
+      "UBL Mastercard Signature",
+      "UBL Platinum",
+      "UBL Classic"
+    ],
+    "card_tier": "Infinite / Signature",
+    "cashback_percent": 35
+  },
+  "terms_and_conditions": [
+    "Valid at participating OPTP branches nationwide.",
+    "Present physical or contactless UBL card before billing."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.ubldigital.com/Personal/Cards/Deals-Discounts",
+  "affiliate_url": "https://www.ubldigital.com/Personal/Cards/Deals-Discounts",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.ubldigital.com&sz=128",
+    "alt": "UBL Cards at OPTP: Up to 35% Off Burgers & Fries"
+  },
+  "tags": [
+    "ubl",
+    "optp",
+    "pk",
+    "bank deal"
+  ]
+}

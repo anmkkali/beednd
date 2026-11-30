@@ -1,0 +1,60 @@
+{
+  "id": "capitalone-shopping-offers",
+  "slug": "capitalone-shopping-offers",
+  "title": "Capital One Offers: Portal Cashback & Miles Boost on Top US Brands",
+  "short_description": "Activate Capital One Offers for boosted cashback and statement credits across hundreds of US retail, fashion, and travel merchants.",
+  "brand_id": "amazon",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "BOOSTED OFFERS",
+  "badge_text": "Up to 10% Back",
+  "numeric_discount_percent": 10,
+  "bank_details": {
+    "bank_id": "capitalone",
+    "bank_name": "Capital One",
+    "eligible_cards": [
+      "Venture X",
+      "Savor",
+      "Quicksilver"
+    ],
+    "card_tier": "Venture / Savor",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Click through Capital One Offers in your account portal before buying.",
+    "Rates vary by merchant and cardholder eligibility."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.capitalone.com/credit-cards/",
+  "affiliate_url": "https://www.capitalone.com/credit-cards/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.capitalone.com&sz=128",
+    "alt": "Capital One Offers: Portal Cashback & Miles Boost on Top US Brands"
+  },
+  "tags": [
+    "capitalone",
+    "amazon",
+    "us",
+    "bank deal"
+  ]
+}

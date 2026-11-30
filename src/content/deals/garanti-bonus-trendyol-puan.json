@@ -1,0 +1,61 @@
+{
+  "id": "garanti-bonus-trendyol-puan",
+  "slug": "garanti-bonus-trendyol-puan",
+  "title": "Garanti BBVA BonusFlaş: Extra BonusPuan on Trendyol & Fashion",
+  "short_description": "Join BonusFlaş campaigns to earn extra BonusPuan and interest-free installments on Trendyol, supermarkets, and Turkish fashion brands.",
+  "brand_id": "trendyol",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara",
+    "Izmir",
+    "Antalya"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "EXTRA BONUSPUAN",
+  "badge_text": "BonusPuan + Taksit",
+  "numeric_discount_percent": 15,
+  "bank_details": {
+    "bank_id": "garanti-bbva",
+    "bank_name": "Garanti BBVA (Bonus)",
+    "eligible_cards": [
+      "Bonus Card",
+      "Bonus Platinum",
+      "Shop&Fly"
+    ],
+    "card_tier": "Bonus / Platinum",
+    "cashback_percent": 15
+  },
+  "terms_and_conditions": [
+    "Join the campaign in BonusFlaş (\"Katıl\") before purchasing.",
+    "Valid on eligible Trendyol and partner POS transactions."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.bonus.com.tr/kampanyalar",
+  "affiliate_url": "https://www.bonus.com.tr/kampanyalar",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.bonus.com.tr&sz=128",
+    "alt": "Garanti BBVA BonusFlaş: Extra BonusPuan on Trendyol & Fashion"
+  },
+  "tags": [
+    "garanti-bbva",
+    "trendyol",
+    "tr",
+    "bank deal"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "yapikredi-world-worldpuan",
+  "slug": "yapikredi-world-worldpuan",
+  "title": "Yapı Kredi World Mobil: High-Value Worldpuan & Retail Discounts",
+  "short_description": "Earn boosted Worldpuan and installment perks across Turkey’s largest merchant network via Yapı Kredi World Mobil.",
+  "brand_id": "trendyol",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "WORLDPUN + TAKSIT",
+  "badge_text": "Worldpuan",
+  "numeric_discount_percent": 15,
+  "bank_details": {
+    "bank_id": "yapi-kredi",
+    "bank_name": "Yapı Kredi (World)",
+    "eligible_cards": [
+      "Worldcard",
+      "World Gold",
+      "World Platinum"
+    ],
+    "card_tier": "World / Platinum",
+    "cashback_percent": 15
+  },
+  "terms_and_conditions": [
+    "Participate via World Mobil before completing payment.",
+    "Worldpuan redeemable at participating World member stores."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.worldcard.com.tr/kampanyalar",
+  "affiliate_url": "https://www.worldcard.com.tr/kampanyalar",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.worldcard.com.tr&sz=128",
+    "alt": "Yapı Kredi World Mobil: High-Value Worldpuan & Retail Discounts"
+  },
+  "tags": [
+    "yapi-kredi",
+    "trendyol",
+    "tr",
+    "bank deal"
+  ]
+}

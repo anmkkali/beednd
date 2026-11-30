@@ -1,0 +1,15 @@
+{
+  "id": "dib",
+  "name": "Dubai Islamic Bank (DIB)",
+  "short_code": "dib",
+  "country": "AE",
+  "logo_url": "https://www.google.com/s2/favicons?domain=dib.ae&sz=128",
+  "official_discounts_page": "https://www.dib.ae/personal/cards/offers",
+  "helpline_number": "+971-4-609-2222",
+  "supported_card_tiers": [
+    "SHAMS Infinite",
+    "Consumer Cashback",
+    "Al Islami Platinum"
+  ],
+  "primary_color_hex": "#006B54"
+}

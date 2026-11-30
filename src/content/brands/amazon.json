@@ -1,0 +1,18 @@
+{
+  "id": "amazon",
+  "name": "Amazon US",
+  "slug": "amazon",
+  "logo_url": "https://www.google.com/s2/favicons?domain=amazon.com&sz=128",
+  "website_url": "https://www.amazon.com",
+  "country": "US",
+  "categories": [
+    "tech-electronics"
+  ],
+  "short_bio": "Amazon US features Prime savings, Chase/Amex/Discover rewards promos, and daily lightning deals.",
+  "known_for": [
+    "Verified Bank Card Discounts",
+    "Seasonal Offers",
+    "Online & In-Store"
+  ],
+  "about": "Amazon US features Prime savings, Chase/Amex/Discover rewards promos, and daily lightning deals. BeeDND tracks verified Amazon US offers and partnered bank card discounts."
+}

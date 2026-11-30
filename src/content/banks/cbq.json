@@ -1,0 +1,16 @@
+{
+  "id": "cbq",
+  "name": "Commercial Bank of Qatar (CBQ)",
+  "short_code": "cbq",
+  "country": "QA",
+  "logo_url": "https://www.google.com/s2/favicons?domain=cbq.qa&sz=128",
+  "official_discounts_page": "https://www.cbq.qa/EN/Personal/Cards/Pages/default.aspx",
+  "helpline_number": "+974-4449-0000",
+  "supported_card_tiers": [
+    "Sadara Visa Infinite",
+    "Limited Edition World Elite",
+    "À La Card Dining",
+    "CB Rewards"
+  ],
+  "primary_color_hex": "#005EB8"
+}

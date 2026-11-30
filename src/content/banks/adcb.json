@@ -1,0 +1,16 @@
+{
+  "id": "adcb",
+  "name": "ADCB (Abu Dhabi Commercial Bank)",
+  "short_code": "adcb",
+  "country": "AE",
+  "logo_url": "https://www.google.com/s2/favicons?domain=adcb.com&sz=128",
+  "official_discounts_page": "https://www.adcb.com/en/personal/cards/offers-and-privileges/",
+  "helpline_number": "600-50-2030",
+  "supported_card_tiers": [
+    "365 Cashback",
+    "LuLu Platinum",
+    "Talabat ADCB",
+    "TouchPoints Infinite"
+  ],
+  "primary_color_hex": "#D71920"
+}

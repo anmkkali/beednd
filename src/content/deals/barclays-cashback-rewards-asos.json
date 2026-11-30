@@ -1,0 +1,60 @@
+{
+  "id": "barclays-cashback-rewards-asos",
+  "slug": "barclays-cashback-rewards-asos",
+  "title": "Barclays Cashback Rewards: Tailored Offers at ASOS & Domino's UK",
+  "short_description": "Link your Visa Barclaycard or Blue Rewards account to earn tailored retail cashback at ASOS, Domino's, Greggs, and Currys.",
+  "brand_id": "asos",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "badge_text": "Tailored Cashback",
+  "numeric_discount_percent": 10,
+  "bank_details": {
+    "bank_id": "barclays",
+    "bank_name": "Barclays",
+    "eligible_cards": [
+      "Barclaycard Rewards",
+      "Amazon Barclaycard",
+      "Barclays Blue Rewards"
+    ],
+    "card_tier": "Blue Rewards / Visa",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Available to Barclays Blue Rewards and personal Visa Barclaycard holders.",
+    "Offers rotate inside the Barclays / Barclaycard app."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.barclays.co.uk/credit-cards/",
+  "affiliate_url": "https://www.barclays.co.uk/credit-cards/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.barclays.co.uk&sz=128",
+    "alt": "Barclays Cashback Rewards: Tailored Offers at ASOS & Domino's UK"
+  },
+  "tags": [
+    "barclays",
+    "asos",
+    "gb",
+    "bank deal"
+  ]
+}

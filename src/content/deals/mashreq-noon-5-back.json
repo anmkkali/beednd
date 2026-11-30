@@ -1,0 +1,59 @@
+{
+  "id": "mashreq-noon-5-back",
+  "slug": "mashreq-noon-5-back",
+  "title": "Mashreq Noon VIP Card: 5% Cashback on Noon & Dining",
+  "short_description": "Get 5% cashback on all Noon orders plus complimentary Noon One delivery and 5% dining cashback with Mashreq Cashback & Noon VIP cards.",
+  "brand_id": "noon",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5% CASHBACK",
+  "badge_text": "5% Cashback",
+  "numeric_discount_percent": 5,
+  "bank_details": {
+    "bank_id": "mashreq",
+    "bank_name": "Mashreq Bank",
+    "eligible_cards": [
+      "Mashreq Noon VIP",
+      "Mashreq Cashback Credit Card"
+    ],
+    "card_tier": "Cashback / VIP",
+    "cashback_percent": 5
+  },
+  "terms_and_conditions": [
+    "5% back on Noon UAE purchases; 5% dining cashback on Mashreq Cashback.",
+    "Instant statement or Noon credit redemption."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.mashreq.com/en/uae/personal/cards/credit-cards/offers/",
+  "affiliate_url": "https://www.mashreq.com/en/uae/personal/cards/credit-cards/offers/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.mashreq.com&sz=128",
+    "alt": "Mashreq Noon VIP Card: 5% Cashback on Noon & Dining"
+  },
+  "tags": [
+    "mashreq",
+    "noon",
+    "ae",
+    "bank deal"
+  ]
+}

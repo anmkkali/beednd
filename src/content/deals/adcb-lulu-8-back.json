@@ -1,0 +1,60 @@
+{
+  "id": "adcb-lulu-8-back",
+  "slug": "adcb-lulu-8-back",
+  "title": "ADCB LuLu Platinum Card: Up to 8% Back at LuLu Hypermarket",
+  "short_description": "Earn up to 8% back in LuLu points on groceries and electronics at LuLu Hypermarkets across Dubai and the UAE.",
+  "brand_id": "lulu-uae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah",
+    "Ajman"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 8% BACK",
+  "badge_text": "Up to 8% Back",
+  "numeric_discount_percent": 8,
+  "bank_details": {
+    "bank_id": "adcb",
+    "bank_name": "ADCB (Abu Dhabi Commercial Bank)",
+    "eligible_cards": [
+      "ADCB LuLu Platinum",
+      "ADCB LuLu Titanium"
+    ],
+    "card_tier": "Platinum / Titanium",
+    "cashback_percent": 8
+  },
+  "terms_and_conditions": [
+    "Points redeemable instantly at LuLu Hypermarket POS.",
+    "Valid across UAE LuLu Hypermarket stores and web."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.adcb.com/en/personal/cards/offers-and-privileges/",
+  "affiliate_url": "https://www.adcb.com/en/personal/cards/offers-and-privileges/",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.adcb.com&sz=128",
+    "alt": "ADCB LuLu Platinum Card: Up to 8% Back at LuLu Hypermarket"
+  },
+  "tags": [
+    "adcb",
+    "lulu-uae",
+    "ae",
+    "bank deal"
+  ]
+}

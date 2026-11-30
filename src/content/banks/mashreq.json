@@ -1,0 +1,16 @@
+{
+  "id": "mashreq",
+  "name": "Mashreq Bank",
+  "short_code": "mashreq",
+  "country": "AE",
+  "logo_url": "https://www.google.com/s2/favicons?domain=mashreq.com&sz=128",
+  "official_discounts_page": "https://www.mashreq.com/en/uae/personal/cards/credit-cards/offers/",
+  "helpline_number": "+971-4-424-4444",
+  "supported_card_tiers": [
+    "Mashreq Cashback",
+    "Platinum Elite",
+    "Noon VIP",
+    "Solitaire"
+  ],
+  "primary_color_hex": "#FF5E00"
+}

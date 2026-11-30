@@ -1,0 +1,60 @@
+{
+  "id": "enbd-carrefour-share-8-back",
+  "slug": "enbd-carrefour-share-8-back",
+  "title": "Emirates NBD SHARE Cards: Up to 8% Back at Carrefour & Malls",
+  "short_description": "Earn up to 8% back in SHARE points at Carrefour UAE, Mall of the Emirates, and Majid Al Futtaim malls with Emirates NBD SHARE Credit Cards.",
+  "brand_id": "carrefour-uae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 8% BACK",
+  "badge_text": "8% Back",
+  "numeric_discount_percent": 8,
+  "bank_details": {
+    "bank_id": "emirates-nbd",
+    "bank_name": "Emirates NBD",
+    "eligible_cards": [
+      "SHARE Visa Infinite",
+      "SHARE Visa Signature",
+      "SHARE Visa Platinum"
+    ],
+    "card_tier": "Infinite / Signature",
+    "cashback_percent": 8
+  },
+  "terms_and_conditions": [
+    "Earn 6%–8% in SHARE points across Majid Al Futtaim malls & Carrefour.",
+    "Redeem points instantly via SHARE app or at checkout."
+  ],
+  "start_date": "2026-11-30T17:35:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.emiratesnbd.com/en/cards/credit-cards/offers",
+  "affiliate_url": "https://www.emiratesnbd.com/en/cards/credit-cards/offers",
+  "last_verified_at": "2026-11-30T17:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.emiratesnbd.com&sz=128",
+    "alt": "Emirates NBD SHARE Cards: Up to 8% Back at Carrefour & Malls"
+  },
+  "tags": [
+    "emirates-nbd",
+    "carrefour-uae",
+    "ae",
+    "bank deal"
+  ]
+}
