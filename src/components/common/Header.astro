@@ -23,7 +23,7 @@ const latest = activeSorted
 ---
 
 <header class="w-full border-b editorial-rule bg-base-950">
-  <div class="relative flex h-14 items-center justify-between px-3 sm:h-16 sm:px-5">
+  <div class="relative flex h-14 items-center justify-between px-2.5 sm:h-16 sm:px-5">
     <!-- LEFT: Menu button (hamburger + Menu label) -->
     <div class="flex items-center gap-2">
       <button
@@ -38,8 +38,8 @@ const latest = activeSorted
       </button>
     </div>
 
-    <!-- CENTER: Slightly left-of-center on narrow mobile so right icons never touch it, dead-center on sm+ -->
-    <div class="absolute left-[39%] top-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-auto sm:left-1/2">
+    <!-- CENTER: Brand Logo perfectly centered on desktop and mobile -->
+    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-auto">
       <a href="/" class="flex items-center justify-center transition-opacity hover:opacity-85" aria-label="DealsSite home">
         <Logo class="h-5 w-auto max-w-[104px] sm:h-7.5 sm:max-w-[170px]" />
       </a>
@@ -143,7 +143,7 @@ const latest = activeSorted
       <button
         type="button"
         data-notify-open
-        class="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border editorial-rule px-2.5 text-[12.5px] font-medium text-ink transition-colors hover:bg-base-900 sm:h-10 sm:px-3 sm:text-[13px]"
+        class="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded-full border editorial-rule p-0 text-[12.5px] font-medium text-ink transition-colors hover:bg-base-900 sm:h-10 sm:w-auto sm:px-3 sm:text-[13px]"
         title="Notify me by email when a brand drops a deal"
         aria-label="Notify me"
       >
