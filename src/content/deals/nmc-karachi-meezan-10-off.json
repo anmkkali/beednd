@@ -1,0 +1,59 @@
+{
+  "id": "nmc-karachi-meezan-10-off",
+  "slug": "nmc-karachi-meezan-10-off",
+  "title": "National Medical Centre (NMC): Flat 10% Off Labs & MRI on Meezan Bank",
+  "short_description": "Get flat 10% discount on all Meezan Bank Debit and Credit Cards for lab tests, X-ray, Ultrasound, CT Scan, MRI, and Echo at NMC Karachi.",
+  "brand_id": "nmc-karachi",
+  "country": "PK",
+  "cities": [
+    "Karachi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FLAT 10% OFF",
+  "badge_text": "Flat 10% Off",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Valid across all Meezan Bank debit & credit card tiers at NMC Karachi.",
+    "Applies to diagnostics, radiology, and lab services."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://nmc.net.pk",
+  "affiliate_url": "https://nmc.net.pk",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nmc.net.pk&sz=128",
+    "alt": "National Medical Centre (NMC): Flat 10% Off Labs & MRI on Meezan Bank"
+  },
+  "tags": [
+    "hospitals",
+    "labs",
+    "radiology",
+    "meezan"
+  ],
+  "bank_details": {
+    "bank_id": "meezan",
+    "bank_name": "Meezan Bank",
+    "eligible_cards": [
+      "Meezan Classic",
+      "Meezan Gold",
+      "Meezan Platinum",
+      "Meezan World / Infinite"
+    ],
+    "card_tier": "All Meezan Cards",
+    "cashback_percent": 10
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "dwatson-pharmacy-seasonal-offers",
+  "slug": "dwatson-pharmacy-seasonal-offers",
+  "title": "D.Watson Pharmacy & Optical: Up to 15% Off Skincare, Vitamins & Frames",
+  "short_description": "Save up to 15% on selected vitamins, skincare, cosmetics, and optical frames across D.Watson branches in Islamabad, Rawalpindi, and Lahore.",
+  "brand_id": "dwatson",
+  "country": "PK",
+  "cities": [
+    "Islamabad",
+    "Rawalpindi",
+    "Lahore"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "in-store",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up to 15% Off",
+  "numeric_discount_percent": 15,
+  "terms_and_conditions": [
+    "Applies to selected wellness, skincare, and optical collections.",
+    "Prescription medicines excluded where regulated."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://dwatson.pk",
+  "affiliate_url": "https://dwatson.pk",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dwatson.pk&sz=128",
+    "alt": "D.Watson Pharmacy & Optical: Up to 15% Off Skincare, Vitamins & Frames"
+  },
+  "tags": [
+    "pharmacies",
+    "wellness",
+    "optical"
+  ]
+}

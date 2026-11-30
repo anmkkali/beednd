@@ -241,6 +241,20 @@ const baseCategories: Category[] = [
       group('fresh', 'Fresh & Organic', 'All fresh & organic', []),
     ],
   },
+  {
+    id: 'health-labs',
+    name: 'Health & Labs',
+    icon: 'health',
+    blurb: 'Diagnostic laboratories, hospitals, clinics, and pharmacies with verified bank card discounts and member savings.',
+    groups: [
+      group('labs', 'Diagnostic Labs & Tests', 'All diagnostic labs', [
+        { label: 'Blood tests', sub: 'blood-tests' },
+        { label: 'Radiology & MRI', sub: 'radiology' },
+      ]),
+      group('hospitals', 'Hospitals & Clinics', 'All hospitals & clinics', []),
+      group('pharmacies', 'Pharmacies & Medicine', 'All pharmacies', []),
+    ],
+  },
 ];
 
 export const categories: Category[] = baseCategories.map((category) =>

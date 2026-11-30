@@ -1,0 +1,62 @@
+{
+  "id": "idc-pakistan-bank-15-off",
+  "slug": "idc-pakistan-bank-15-off",
+  "title": "Islamabad Diagnostic Centre (IDC): 15% Off Lab Tests & 10% Off Radiology",
+  "short_description": "Get 15% off in-house pathology lab tests and 10% off MRI/CT/X-ray imaging at IDC with UBL, Standard Chartered, BankIslami & Faysal Bank cards.",
+  "brand_id": "idc-pakistan",
+  "country": "PK",
+  "cities": [
+    "Islamabad",
+    "Rawalpindi",
+    "Lahore",
+    "Peshawar"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "15% LABS · 10% RADIOLOGY",
+  "badge_text": "15% Off Labs",
+  "numeric_discount_percent": 15,
+  "terms_and_conditions": [
+    "15% discount on in-house lab tests; 10% on radiology & imaging.",
+    "Excludes outsourced specialized tests; per-transaction cap may apply."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://idc.net.pk",
+  "affiliate_url": "https://idc.net.pk",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=idc.net.pk&sz=128",
+    "alt": "Islamabad Diagnostic Centre (IDC): 15% Off Lab Tests & 10% Off Radiology"
+  },
+  "tags": [
+    "labs",
+    "radiology",
+    "idc",
+    "ubl"
+  ],
+  "bank_details": {
+    "bank_id": "ubl",
+    "bank_name": "UBL / SCB / Faysal / BankIslami",
+    "eligible_cards": [
+      "UBL Cards",
+      "Standard Chartered Cards",
+      "Faysal Bank Cards",
+      "BankIslami Cards"
+    ],
+    "card_tier": "Gold / Platinum / Titanium",
+    "cashback_percent": 15
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "apollo-247-sbi-25-back",
+  "slug": "apollo-247-sbi-25-back",
+  "title": "Apollo 24|7: Up to 25% Value Back on Medicines, Labs & Consults (SBI)",
+  "short_description": "Earn up to 25% value back in Health Credits and reward points on Apollo 24|7 medicines, diagnostic lab tests, and doctor consultations with Apollo SBI Card.",
+  "brand_id": "apollo-247",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru",
+    "Hyderabad",
+    "Chennai"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% VALUE BACK",
+  "badge_text": "Up to 25% Back",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Valid on Apollo 24|7 app/web and Apollo Pharmacy outlets.",
+    "Includes complimentary health checkup benefits on SELECT tier."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.apollo247.com",
+  "affiliate_url": "https://www.apollo247.com",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.apollo247.com&sz=128",
+    "alt": "Apollo 24|7: Up to 25% Value Back on Medicines, Labs & Consults (SBI)"
+  },
+  "tags": [
+    "labs",
+    "pharmacies",
+    "hospitals",
+    "sbi"
+  ],
+  "bank_details": {
+    "bank_id": "sbi",
+    "bank_name": "State Bank of India (SBI)",
+    "eligible_cards": [
+      "Apollo SBI Card SELECT",
+      "Apollo SBI Card"
+    ],
+    "card_tier": "Co-Branded Health",
+    "cashback_percent": 25
+  }
+}

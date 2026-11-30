@@ -1,0 +1,61 @@
+{
+  "id": "cvs-chase-citi-amex-10-back",
+  "slug": "cvs-chase-citi-amex-10-back",
+  "title": "CVS Pharmacy US: 10% Back or $5 Off $15+ via Chase, Citi & Amex Offers",
+  "short_description": "Save at CVS Pharmacy across the US by activating targeted Chase Offers, Citi Merchant Offers, or Amex Offers on top of ExtraCare coupons.",
+  "brand_id": "cvs-pharmacy",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Houston"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% BACK / $5 OFF $15+",
+  "badge_text": "10% Back + ExtraCare",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Add the targeted offer in your Chase, Citi, or Amex app before checkout.",
+    "Stackable with free CVS ExtraCare digital coupons."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.cvs.com",
+  "affiliate_url": "https://www.cvs.com",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.cvs.com&sz=128",
+    "alt": "CVS Pharmacy US: 10% Back or $5 Off $15+ via Chase, Citi & Amex Offers"
+  },
+  "tags": [
+    "pharmacies",
+    "us",
+    "chase",
+    "extra-care"
+  ],
+  "bank_details": {
+    "bank_id": "chase",
+    "bank_name": "Chase / Citi / Amex",
+    "eligible_cards": [
+      "Chase Offers",
+      "Citi Merchant Offers",
+      "Amex Offers"
+    ],
+    "card_tier": "Targeted Card Offers",
+    "cashback_percent": 10
+  }
+}

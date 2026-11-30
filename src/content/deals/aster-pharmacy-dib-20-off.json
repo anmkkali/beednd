@@ -1,0 +1,59 @@
+{
+  "id": "aster-pharmacy-dib-20-off",
+  "slug": "aster-pharmacy-dib-20-off",
+  "title": "Aster Pharmacy UAE: Up to 20% Off Wellness & Skincare on DIB Cards",
+  "short_description": "Enjoy 10%–20% off vitamins, supplements, skincare, and optical items at Aster Pharmacy branches across Dubai and the UAE with DIB & RAKBANK cards.",
+  "brand_id": "aster-pharmacy",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10%–20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Valid on vitamins, skincare, nutrition, and optical products.",
+    "Excludes regulated prescription medicines."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.asterpharmacy.ae",
+  "affiliate_url": "https://www.asterpharmacy.ae",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.asterpharmacy.ae&sz=128",
+    "alt": "Aster Pharmacy UAE: Up to 20% Off Wellness & Skincare on DIB Cards"
+  },
+  "tags": [
+    "pharmacies",
+    "hospitals",
+    "dib",
+    "dubai"
+  ],
+  "bank_details": {
+    "bank_id": "dib",
+    "bank_name": "Dubai Islamic Bank (DIB)",
+    "eligible_cards": [
+      "DIB Credit Cards",
+      "DIB Debit Cards"
+    ],
+    "card_tier": "All DIB Cards",
+    "cashback_percent": 20
+  }
+}

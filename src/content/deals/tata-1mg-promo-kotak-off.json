@@ -1,0 +1,61 @@
+{
+  "id": "tata-1mg-promo-kotak-off",
+  "slug": "tata-1mg-promo-kotak-off",
+  "title": "Tata 1mg: Extra Off Medicines & Lab Tests with Promo Code 1MGNEWPLUS",
+  "short_description": "Save on online medicine orders and diagnostic lab packages at Tata 1mg using code 1MGNEWPLUS plus Kotak Mahindra Bank instant card discounts.",
+  "brand_id": "tata-1mg",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru",
+    "Hyderabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "promo-code",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Code + Bank Offer",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Apply 1MGNEWPLUS at Tata 1mg checkout on eligible orders.",
+    "Bank instant discount terms vary by cart value."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.1mg.com",
+  "affiliate_url": "https://www.1mg.com",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.1mg.com&sz=128",
+    "alt": "Tata 1mg: Extra Off Medicines & Lab Tests with Promo Code 1MGNEWPLUS"
+  },
+  "tags": [
+    "pharmacies",
+    "labs",
+    "kotak",
+    "promo"
+  ],
+  "bank_details": {
+    "bank_id": "kotak",
+    "bank_name": "Kotak Mahindra Bank",
+    "eligible_cards": [
+      "Kotak Credit Cards",
+      "Kotak Debit Cards"
+    ],
+    "card_tier": "All Kotak Cards",
+    "cashback_percent": 10
+  },
+  "promo_code": "1MGNEWPLUS"
+}

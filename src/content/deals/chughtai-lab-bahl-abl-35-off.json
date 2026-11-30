@@ -1,0 +1,64 @@
+{
+  "id": "chughtai-lab-bahl-abl-35-off",
+  "slug": "chughtai-lab-bahl-abl-35-off",
+  "title": "Chughtai Lab: Up to 35% Off Lab Tests on Bank AL Habib & ABL Cards",
+  "short_description": "Save up to 35% with Bank AL Habib, up to 30% with Allied Bank (ABL), and 15% with Standard Chartered on in-house lab tests at Chughtai Lab.",
+  "brand_id": "chughtai-lab",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad",
+    "Rawalpindi",
+    "Multan",
+    "Faisalabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "badge_text": "Up to 35% Off",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "Valid on in-house diagnostic lab tests across Chughtai Lab centers.",
+    "Inform the reception desk before billing and pay via eligible bank card."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://chughtailab.com",
+  "affiliate_url": "https://chughtailab.com",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=chughtailab.com&sz=128",
+    "alt": "Chughtai Lab: Up to 35% Off Lab Tests on Bank AL Habib & ABL Cards"
+  },
+  "tags": [
+    "labs",
+    "blood-tests",
+    "chughtai-lab",
+    "bahl",
+    "abl"
+  ],
+  "bank_details": {
+    "bank_id": "bahl",
+    "bank_name": "Bank AL Habib / ABL / SCB",
+    "eligible_cards": [
+      "Bank AL Habib Debit/Credit (35%)",
+      "Allied Bank Cards (30%)",
+      "Standard Chartered (15%)"
+    ],
+    "card_tier": "All Eligible Tiers",
+    "cashback_percent": 35
+  }
+}

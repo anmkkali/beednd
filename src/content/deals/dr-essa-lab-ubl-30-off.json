@@ -1,0 +1,58 @@
+{
+  "id": "dr-essa-lab-ubl-30-off",
+  "slug": "dr-essa-lab-ubl-30-off",
+  "title": "Dr. Essa's Laboratory: Up to 30% Off Testing Packages on UBL & ABL",
+  "short_description": "Save up to 25%–30% on diagnostic lab testing packages at Dr. Essa's Lab across Karachi & Sindh with UBL Signature/Platinum and Allied Bank cards.",
+  "brand_id": "dr-essa-lab",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Hyderabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Applies to in-house tests and health screening packages.",
+    "Cannot be combined with other corporate panel discounts."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://essalab.com",
+  "affiliate_url": "https://essalab.com",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=essalab.com&sz=128",
+    "alt": "Dr. Essa's Laboratory: Up to 30% Off Testing Packages on UBL & ABL"
+  },
+  "tags": [
+    "labs",
+    "blood-tests",
+    "karachi"
+  ],
+  "bank_details": {
+    "bank_id": "abl",
+    "bank_name": "Allied Bank / UBL / Soneri",
+    "eligible_cards": [
+      "UBL Signature / Platinum / Gold",
+      "Allied Bank Cards",
+      "Soneri / DIB Cards (20%)"
+    ],
+    "card_tier": "Signature / Platinum",
+    "cashback_percent": 30
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "boots-uk",
+  "name": "Boots UK",
+  "slug": "boots-uk",
+  "logo_url": "https://www.google.com/s2/favicons?domain=boots.com&sz=128",
+  "website_url": "https://www.boots.com",
+  "country": "GB",
+  "categories": [
+    "health-labs"
+  ],
+  "short_bio": "Boots UK is Britain’s flagship pharmacy, health, and beauty retailer offering Boots Advantage Card savings and 10% student discounts.",
+  "known_for": [
+    "Diagnostic Lab & Health Discounts",
+    "Bank Card Privileges",
+    "Verified Offers"
+  ],
+  "about": "Boots UK is Britain’s flagship pharmacy, health, and beauty retailer offering Boots Advantage Card savings and 10% student discounts. BeeDND tracks verified Boots UK discounts and bank card healthcare offers."
+}

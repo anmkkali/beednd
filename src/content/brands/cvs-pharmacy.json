@@ -1,0 +1,18 @@
+{
+  "id": "cvs-pharmacy",
+  "name": "CVS Pharmacy",
+  "slug": "cvs-pharmacy",
+  "logo_url": "https://www.google.com/s2/favicons?domain=cvs.com&sz=128",
+  "website_url": "https://www.cvs.com",
+  "country": "US",
+  "categories": [
+    "health-labs"
+  ],
+  "short_bio": "CVS Pharmacy is a nationwide US pharmacy and health retailer with ExtraCare digital coupons and Chase, Citi, and Amex Offers cashback.",
+  "known_for": [
+    "Diagnostic Lab & Health Discounts",
+    "Bank Card Privileges",
+    "Verified Offers"
+  ],
+  "about": "CVS Pharmacy is a nationwide US pharmacy and health retailer with ExtraCare digital coupons and Chase, Citi, and Amex Offers cashback. BeeDND tracks verified CVS Pharmacy discounts and bank card healthcare offers."
+}

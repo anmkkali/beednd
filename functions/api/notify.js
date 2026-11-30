@@ -9,6 +9,7 @@ const CAT_LABELS = {
   'tech-electronics': 'Tech & Electronics',
   'beauty-wellness': 'Beauty & Wellness',
   'food-dining': 'Food & Dining',
+  'health-labs': 'Health & Labs',
   'travel-lifestyle': 'Travel & Hotels',
   pets: 'Pets',
   'groceries-essentials': 'Groceries',

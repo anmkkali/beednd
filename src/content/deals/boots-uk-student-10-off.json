@@ -1,0 +1,49 @@
+{
+  "id": "boots-uk-student-10-off",
+  "slug": "boots-uk-student-10-off",
+  "title": "Boots UK: 10% Student Discount + Advantage Card Price Savings",
+  "short_description": "Get 10% off at Boots UK with a linked Boots Advantage Card and student ID, plus exclusive Price Advantage markdowns on health and beauty.",
+  "brand_id": "boots-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Edinburgh"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "in-store",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF + POINTS",
+  "badge_text": "10% Student + Card",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Link a valid student ID / TOTUM card with your Boots Advantage Card.",
+    "Earn 3 points per £1 spent across Boots UK."
+  ],
+  "start_date": "2026-11-30T18:05:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.boots.com",
+  "affiliate_url": "https://www.boots.com",
+  "last_verified_at": "2026-11-30T18:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=www.boots.com&sz=128",
+    "alt": "Boots UK: 10% Student Discount + Advantage Card Price Savings"
+  },
+  "tags": [
+    "pharmacies",
+    "uk",
+    "advantage-card"
+  ]
+}

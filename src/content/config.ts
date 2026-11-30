@@ -24,6 +24,7 @@ const dealsCollection = defineCollection({
       'tech-electronics',
       'ai-tools',
       'food-dining',
+      'health-labs',
       'beauty-wellness',
       'travel-lifestyle',
       'groceries-essentials',
