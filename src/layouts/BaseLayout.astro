@@ -21,6 +21,7 @@ interface Props {
   showBottom?: boolean;
   noindex?: boolean;
   ignoreMarket?: boolean;
+  wideMain?: boolean;
 }
 
 const {
@@ -34,6 +35,7 @@ const {
   showBottom = true,
   noindex = false,
   ignoreMarket = false,
+  wideMain = false,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://beednd.com');
@@ -192,7 +194,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       <LeftSidebar activeTopic={activeTopic} activeCategory={activeCategory} />
 
       <div class="flex min-w-0 flex-1 flex-col">
-        <main class="mx-auto w-full max-w-6xl flex-1 px-4 pb-20 pt-6 sm:px-6 lg:px-10" transition:animate="none">
+        <main class={`mx-auto w-full flex-1 px-4 pb-20 pt-6 sm:px-6 lg:px-10 ${wideMain ? 'max-w-[1560px]' : 'max-w-6xl'}`} transition:animate="none">
           <slot />
           {showBottom && (
             <>

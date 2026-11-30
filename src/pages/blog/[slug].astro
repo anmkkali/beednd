@@ -79,9 +79,10 @@ const structuredData = [
   image={post.data.hero_image}
   structuredData={structuredData}
   showBottom={false}
+  wideMain={true}
 >
   <div class="2xl:flex 2xl:items-start 2xl:justify-center 2xl:gap-6">
-    <div class="hidden 2xl:block sticky top-24 shrink-0">
+    <div class="hidden 2xl:block sticky top-[calc(var(--sticky-top-h,96px)+1.5rem)] shrink-0">
       <AdSlot slotType="skyscraper" />
     </div>
 
@@ -115,7 +116,7 @@ const structuredData = [
     </div>
 
     <header class="mb-8 border-b editorial-rule pb-8 md:pl-[30%]">
-      <h1 class="text-4xl leading-[1.03] text-ink sm:text-5xl lg:text-[54px]">
+      <h1 class="text-2xl leading-[1.15] text-ink sm:text-3xl lg:text-[32px]">
         {post.data.title}
       </h1>
       <p class="mt-4 max-w-xl text-[16px] leading-relaxed text-ink-muted">
@@ -146,7 +147,7 @@ const structuredData = [
     </section>
   </article>
 
-    <div class="hidden 2xl:block sticky top-24 shrink-0">
+    <div class="hidden 2xl:block sticky top-[calc(var(--sticky-top-h,96px)+1.5rem)] shrink-0">
       <AdSlot slotType="skyscraper" />
     </div>
   </div>
