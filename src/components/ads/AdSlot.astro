@@ -2,7 +2,7 @@
 // Reserved ad space. Replace the placeholder block with the Google AdSense snippet once the account is approved.
 // The fixed minimum height keeps the layout from shifting when the real ad loads.
 interface Props {
-  slotType?: 'leaderboard' | 'infeed' | 'rectangle';
+  slotType?: 'leaderboard' | 'infeed' | 'rectangle' | 'skyscraper';
 }
 
 const { slotType = 'leaderboard' } = Astro.props;
@@ -10,6 +10,7 @@ const size = {
   leaderboard: { box: 'min-h-[100px] sm:min-h-[90px]', text: 'Banner ad space  728 x 90' },
   infeed: { box: 'min-h-[120px]', text: 'In-feed ad space  responsive' },
   rectangle: { box: 'min-h-[250px]', text: 'Rectangle ad space  300 x 250' },
+  skyscraper: { box: 'min-h-[600px] w-[160px] shrink-0', text: 'Skyscraper ad  160 x 600' },
 }[slotType];
 ---
 

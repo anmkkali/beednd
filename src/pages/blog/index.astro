@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../../components/common/Icon.astro';
+import AdSlot from '../../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 
 const allPosts = (await getCollection('blog', ({ data }) => data.is_published)).sort((a, b) =>
@@ -109,6 +110,8 @@ const topTags = Array.from(tagCounts.entries())
       </div>
     </article>
   )}
+
+  <AdSlot slotType="leaderboard" />
 
   {restPosts.length > 0 && (
     <section aria-labelledby="latest-articles-heading">
