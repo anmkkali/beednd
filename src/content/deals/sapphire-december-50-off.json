@@ -1,0 +1,57 @@
+{
+  "id": "sapphire-december-50-off",
+  "slug": "sapphire-december-50-off",
+  "title": "Sapphire December Sale: Up to 50% Off Entire Brand (Online Dec 1, In-Store Dec 2)",
+  "short_description": "Sapphire's December End-of-Season Sale goes live online on 1st December and in stores across Pakistan on 2nd December with up to 50% off entire brand.",
+  "brand_id": "sapphire",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad",
+    "Rawalpindi",
+    "Faisalabad",
+    "Multan"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Online Dec 1 · In-Store Dec 2",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Online sale goes live on December 1, 2026 at pk.sapphireonline.pk.",
+    "In-store sale starts December 2, 2026 across Sapphire retail outlets in Pakistan.",
+    "Up to 50% off across Unstitched, Ready-to-Wear (Pret), Menswear, Kids, Home & Cosmetics while stock lasts."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-10T23:59:00Z",
+  "source_url": "https://pk.sapphireonline.pk/",
+  "affiliate_url": "https://pk.sapphireonline.pk/",
+  "last_verified_at": "2026-11-30T02:48:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "banner_image": "/images/deals/sapphire-50-off-banner.webp",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=sapphireonline.pk&sz=128",
+    "alt": "Sapphire"
+  },
+  "tags": [
+    "sapphire sale",
+    "50% off",
+    "december sale",
+    "pakistan",
+    "unstitched",
+    "ready to wear",
+    "winter sale"
+  ]
+}

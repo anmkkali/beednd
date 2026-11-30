@@ -75,6 +75,7 @@ const structuredData = [
 <BaseLayout
   title={`${brand.name} — Latest Sale, Discounts & Promo Codes in ${countryLabel}`}
   description={`Find verified ${brand.name} sales, ${topOffer.toLowerCase()}, promo codes, and seasonal offers in ${countryLabel}. ${brand.short_bio} Updated daily on BeeDND.`}
+  image={brand.banner_image}
   noindex={deals.length === 0 && expiredDeals.length === 0}
   structuredData={structuredData}
 >
@@ -88,6 +89,20 @@ const structuredData = [
     </nav>
 
     <AdSlot slotType="leaderboard" />
+
+    {brand.banner_image && (
+      <div class="mb-6 overflow-hidden border editorial-rule bg-base-900">
+        <img
+          src={brand.banner_image}
+          alt={`${brand.name} Sale & Discounts`}
+          width="1024"
+          height="384"
+          class="h-auto w-full object-cover"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    )}
 
     <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-start">
       <div class="flex items-start gap-4 sm:gap-5">

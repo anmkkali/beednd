@@ -91,6 +91,7 @@ const structuredData = [
 <BaseLayout
   title={`${cleanTitle} | Latest Sale & Discount (${countryLabel})`}
   description={`${deal.short_description} Verified ${brandLabel} ${deal.badge_text || deal.discount_value} deal in ${countryLabel} — view terms, validity, and official store link on BeeDND.`}
+  image={deal.banner_image}
   structuredData={structuredData}
 >
   <!-- Breadcrumb -->
@@ -107,6 +108,20 @@ const structuredData = [
   </nav>
 
   <AdSlot slotType="leaderboard" />
+
+  {deal.banner_image && (
+    <div class="mb-6 overflow-hidden border editorial-rule bg-base-900">
+      <img
+        src={deal.banner_image}
+        alt={cleanTitle}
+        width="1024"
+        height="384"
+        class="h-auto w-full object-cover"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </div>
+  )}
 
   <!-- Editorial Deal Detail Sheet -->
   <article class="border-t border-b editorial-rule py-8">

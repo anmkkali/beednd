@@ -66,6 +66,7 @@ const dealsCollection = defineCollection({
     offer_kind: z.enum(['discount', 'trial', 'free', 'promo', 'voucher', 'credits']).optional(),
     badge_text: z.string().max(80).optional(),
     applies_to: z.string().max(80).optional(),
+    banner_image: z.string().optional(),
     image: z.object({
       src: z.string(),
       alt: z.string()
@@ -81,6 +82,7 @@ const brandsCollection = defineCollection({
     name: z.string(),
     slug: z.string(),
     logo_url: z.string(),
+    banner_image: z.string().optional(),
     website_url: z.string(),
     country: z.string().regex(/^([A-Z]{2}|GLOBAL)$/).default('GLOBAL'),
     categories: z.array(z.string()),
