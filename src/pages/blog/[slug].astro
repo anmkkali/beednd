@@ -115,11 +115,11 @@ const structuredData = [
       </div>
     </div>
 
-    <header class="mb-8 border-b editorial-rule pb-8 md:pl-[30%]">
+    <header class="mb-8 border-b editorial-rule pb-8">
       <h1 class="text-2xl leading-[1.15] text-ink sm:text-3xl lg:text-[32px]">
         {post.data.title}
       </h1>
-      <p class="mt-4 max-w-xl text-[16px] leading-relaxed text-ink-muted">
+      <p class="mt-4 max-w-2xl text-[16px] leading-relaxed text-ink-muted">
         {post.data.description}
       </p>
       <div class="mt-5 border-l-2 border-amber-500 bg-base-900/50 px-4 py-3 text-[13.5px] leading-relaxed text-ink-muted">
@@ -127,7 +127,7 @@ const structuredData = [
       </div>
     </header>
 
-    <div class="editorial-prose editorial-staggered max-w-none">
+    <div class="editorial-prose max-w-none">
       <Content />
     </div>
 
@@ -205,24 +205,3 @@ const structuredData = [
     </section>
   )}
 </BaseLayout>
-
-<style is:global>
-  @media (min-width: 768px) {
-    .editorial-staggered > h2:nth-of-type(odd),
-    .editorial-staggered > h2:nth-of-type(odd) + p,
-    .editorial-staggered > h2:nth-of-type(odd) + p + ul,
-    .editorial-staggered > h2:nth-of-type(odd) + p + ol,
-    .editorial-staggered > h2:nth-of-type(odd) + ul,
-    .editorial-staggered > h2:nth-of-type(odd) + ol {
-      margin-left: 34%;
-    }
-    .editorial-staggered > h2:nth-of-type(even),
-    .editorial-staggered > h2:nth-of-type(even) + p,
-    .editorial-staggered > h2:nth-of-type(even) + p + ul,
-    .editorial-staggered > h2:nth-of-type(even) + p + ol,
-    .editorial-staggered > h2:nth-of-type(even) + ul,
-    .editorial-staggered > h2:nth-of-type(even) + ol {
-      max-width: 36rem;
-    }
-  }
-</style>
