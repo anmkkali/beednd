@@ -1,0 +1,43 @@
+{
+  "id": "nordvpn-cyber-week-78-off",
+  "slug": "nordvpn-cyber-week-78-off",
+  "title": "NordVPN Extended Cyber Week: Up to 78% Off 2-Year Plans + 3 Months Free",
+  "short_description": "Save up to 78% on NordVPN 2-year Basic, Plus, and Complete plans plus 3 extra months free during the extended December Cyber Week sale.",
+  "brand_id": "nordvpn",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 78% OFF + 3 MO",
+  "badge_text": "Up to 78% Off",
+  "numeric_discount_percent": 78,
+  "terms_and_conditions": [
+    "Valid on 2-year NordVPN subscriptions with 3 bonus months included.",
+    "Backed by a 30-day risk-free refund window."
+  ],
+  "start_date": "2026-12-01T00:40:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
+  "source_url": "https://nordvpn.com/offer/",
+  "affiliate_url": "https://nordvpn.com/offer/",
+  "last_verified_at": "2026-12-01T00:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nordvpn.com&sz=128",
+    "alt": "NordVPN 78% Off"
+  },
+  "tags": [
+    "vpn",
+    "cyber week",
+    "privacy"
+  ]
+}

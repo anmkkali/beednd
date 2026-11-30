@@ -1,0 +1,43 @@
+{
+  "id": "elevenlabs-cyber-week-55-off",
+  "slug": "elevenlabs-cyber-week-55-off",
+  "title": "ElevenLabs AI Voice: Up to 55% Off Annual Creator & Pro Plans",
+  "short_description": "Save up to 55% on ElevenLabs annual Creator and Pro AI voice generation plans during the extended Cyber Monday promotional window.",
+  "brand_id": "elevenlabs",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 55% OFF",
+  "badge_text": "Up to 55% Off",
+  "numeric_discount_percent": 55,
+  "terms_and_conditions": [
+    "Discount applies to annual Creator and Pro billing plans on ElevenLabs.",
+    "Limited early-December extension; verify live checkout rate before confirming."
+  ],
+  "start_date": "2026-12-01T00:40:00Z",
+  "end_date": "2026-12-03T23:59:00Z",
+  "source_url": "https://elevenlabs.io/pricing",
+  "affiliate_url": "https://elevenlabs.io/pricing",
+  "last_verified_at": "2026-12-01T00:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
+    "alt": "ElevenLabs 55% Off"
+  },
+  "tags": [
+    "ai voice",
+    "tts",
+    "cyber week"
+  ]
+}

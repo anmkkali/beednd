@@ -1,0 +1,43 @@
+{
+  "id": "adobe-creative-cloud-57-off",
+  "slug": "adobe-creative-cloud-57-off",
+  "title": "Adobe Creative Cloud Pro: 57% Off First Year ($29.99/mo vs $69.99/mo)",
+  "short_description": "Get 57% off Adobe Creative Cloud All Apps Pro for your first year ($29.99/mo instead of $69.99/mo) including Photoshop, Premiere Pro & Firefly AI.",
+  "brand_id": "adobe",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "57% OFF FIRST YEAR",
+  "badge_text": "57% Off",
+  "numeric_discount_percent": 57,
+  "terms_and_conditions": [
+    "57% introductory discount applies to first-year individual Creative Cloud Pro annual plans.",
+    "Renews at standard rate after 12 months unless cancelled or renegotiated."
+  ],
+  "start_date": "2026-12-01T00:40:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
+  "source_url": "https://www.adobe.com/creativecloud/plans.html",
+  "affiliate_url": "https://www.adobe.com/creativecloud/plans.html",
+  "last_verified_at": "2026-12-01T00:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=adobe.com&sz=128",
+    "alt": "Adobe 57% Off"
+  },
+  "tags": [
+    "creative cloud",
+    "ai design",
+    "cyber week"
+  ]
+}

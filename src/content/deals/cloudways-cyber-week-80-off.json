@@ -1,0 +1,44 @@
+{
+  "id": "cloudways-cyber-week-80-off",
+  "slug": "cloudways-cyber-week-80-off",
+  "title": "Cloudways Managed Cloud Hosting: 80% Off First 2 Months (Code: BFCM802)",
+  "short_description": "Use promo code BFCM802 at Cloudways for 80% off your first 2 months on managed DigitalOcean, AWS, or Google Cloud servers through December 4.",
+  "brand_id": "cloudways",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "80% OFF (2 MONTHS)",
+  "badge_text": "80% Off",
+  "numeric_discount_percent": 80,
+  "promo_code": "BFCM802",
+  "terms_and_conditions": [
+    "Apply promo code BFCM802 at Cloudways signup before December 4, 2026.",
+    "80% discount applies to the first 2 invoices for new accounts."
+  ],
+  "start_date": "2026-12-01T00:40:00Z",
+  "end_date": "2026-12-04T23:59:00Z",
+  "source_url": "https://www.cloudways.com",
+  "affiliate_url": "https://www.cloudways.com",
+  "last_verified_at": "2026-12-01T00:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=cloudways.com&sz=128",
+    "alt": "Cloudways 80% Off"
+  },
+  "tags": [
+    "cloud hosting",
+    "promo code",
+    "cyber week"
+  ]
+}
