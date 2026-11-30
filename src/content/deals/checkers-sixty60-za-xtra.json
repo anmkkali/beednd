@@ -1,8 +1,8 @@
 {
   "id": "checkers-sixty60-za-xtra",
   "slug": "checkers-sixty60-za-xtra",
-  "title": "Checkers Sixty60: Xtra Savings Black Friday Groceries",
-  "short_description": "Xtra Savings Black Friday catalogue deals on groceries, household essentials, and appliances.",
+  "title": "Checkers Sixty60 South Africa: December Xtra Savings & 60-Min Delivery",
+  "short_description": "Unlock Xtra Savings card deals and festive December grocery specials on Checkers Sixty60 across South Africa with 60-minute doorstep delivery.",
   "brand_id": "checkers-sixty60",
   "country": "ZA",
   "cities": [
@@ -26,18 +26,18 @@
     "Exclusions and dates are set by the brand."
   ],
   "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.checkers.co.za/",
   "affiliate_url": "https://www.checkers.co.za/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-01T01:35:00Z",
   "status": "active",
-  "is_trending": false,
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=checkers.co.za&sz=128",
-    "alt": "Checkers Sixty60: Xtra Savings Black Friday Groceries"
+    "alt": "Checkers Sixty60 South Africa: December Xtra Savings & 60-Min Delivery"
   },
   "tags": [
     "supermarkets",

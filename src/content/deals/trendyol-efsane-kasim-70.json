@@ -1,8 +1,8 @@
 {
   "id": "trendyol-efsane-kasim-70",
   "slug": "trendyol-efsane-kasim-70",
-  "title": "Trendyol: Efsane Kas\u0131m Up to 70% Off + Coupons",
-  "short_description": "Massive multi-week Efsane Kas\u0131m markdowns up to 70% off fashion, beauty, and electronics plus daily Kuponlar\u0131m.",
+  "title": "Trendyol Turkey & Europe: December Winter Sale Up to 70% Off",
+  "short_description": "Trendyol December winter sale and year-end markdowns up to 70% off fashion, footwear, electronics, and home essentials across Turkey and Europe.",
   "brand_id": "trendyol",
   "country": "TR",
   "cities": [
@@ -26,10 +26,10 @@
     "Exclusions and dates are set by the brand."
   ],
   "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.trendyol.com/",
   "affiliate_url": "https://www.trendyol.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-01T01:35:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -37,7 +37,7 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=trendyol.com&sz=128",
-    "alt": "Trendyol: Efsane Kas\u0131m Up to 70% Off + Coupons"
+    "alt": "Trendyol Turkey & Europe: December Winter Sale Up to 70% Off"
   },
   "tags": [
     "women",

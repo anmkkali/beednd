@@ -1,0 +1,50 @@
+{
+  "id": "carrefour-ke-deal-of-the-day",
+  "slug": "carrefour-ke-deal-of-the-day",
+  "title": "Carrefour Kenya Deal of the Day & Bundle Offers: Up to 45% Off",
+  "short_description": "Save up to 45% off on daily flash markdowns, multi-buy bundle deals, beverages, cleaning supplies, and fresh groceries via Carrefour Kenya Deal of the Day.",
+  "brand_id": "carrefour-ke",
+  "country": "KE",
+  "cities": [
+    "Nairobi",
+    "Mombasa",
+    "Kisumu"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 45% OFF",
+  "badge_text": "Up to 45% Off",
+  "numeric_discount_percent": 45,
+  "terms_and_conditions": [
+    "Daily flash deals and bundle discounts rotate every 24 hours on carrefour.ke.",
+    "Available for Scheduled, Express, and 30-Minute Rapid delivery in eligible Nairobi & Mombasa zones."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefour.ke/mafken/en/",
+  "affiliate_url": "https://www.carrefour.ke/mafken/en/",
+  "last_verified_at": "2026-12-01T01:35:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.ke&sz=128",
+    "alt": "Carrefour Kenya Deal of the Day & Bundle Offers"
+  },
+  "tags": [
+    "deal-of-the-day",
+    "bundles",
+    "groceries",
+    "rapid-delivery",
+    "kenya"
+  ]
+}

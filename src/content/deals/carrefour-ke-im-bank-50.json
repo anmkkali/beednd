@@ -1,0 +1,51 @@
+{
+  "id": "carrefour-ke-im-bank-50",
+  "slug": "carrefour-ke-im-bank-50",
+  "title": "Carrefour Kenya x I&M Bank Mastercard: Up to 50% Off / KES 1,500 Off",
+  "short_description": "Get up to 50% off (or KES 800 off KES 4,000+ / KES 1,500 off KES 7,500+) on the Carrefour Kenya app when paying with an I&M Bank Mastercard using promo code MA20.",
+  "brand_id": "carrefour-ke",
+  "country": "KE",
+  "cities": [
+    "Nairobi",
+    "Mombasa",
+    "Kisumu"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "promo_code": "MA20",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Pay with an eligible I&M Bank Mastercard (debit, credit, or prepaid) on the Carrefour Kenya app or website.",
+    "Use promo code MA20 at checkout (KES 800 off KES 4,000+ or KES 1,500 off KES 7,500+); check app banner for IM50 up to 50% off campaign.",
+    "Valid through December 31, 2026 or while promotional funds last."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefour.ke/mafken/en/",
+  "affiliate_url": "https://www.carrefour.ke/mafken/en/",
+  "last_verified_at": "2026-12-01T01:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.ke&sz=128",
+    "alt": "Carrefour Kenya I&M Bank Mastercard Promo Code"
+  },
+  "tags": [
+    "bank-card",
+    "mastercard",
+    "im-bank",
+    "promo-code",
+    "kenya"
+  ]
+}

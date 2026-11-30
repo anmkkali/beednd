@@ -1,8 +1,8 @@
 {
   "id": "amazon-sa-white-friday",
   "slug": "amazon-sa-white-friday",
-  "title": "Amazon.sa: White Friday Sale Up to 60% Off",
-  "short_description": "Flagship White Friday savings across electronics, fashion, home appliances, and beauty in KSA.",
+  "title": "Amazon Saudi Arabia December Year-End Deals: Up to 60% Off",
+  "short_description": "Browse Amazon.sa December year-end deals with up to 60% off on electronics, home appliances, beauty, and Prime-eligible savings across Saudi Arabia.",
   "brand_id": "amazon-saudi-arabia",
   "country": "SA",
   "cities": [
@@ -27,10 +27,10 @@
     "Confirm final discount at checkout on the official store."
   ],
   "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
-  "source_url": "https://www.amazon.sa/events/whitefriday",
-  "affiliate_url": "https://www.amazon.sa/events/whitefriday",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.amazon.sa/deals",
+  "affiliate_url": "https://www.amazon.sa/deals",
+  "last_verified_at": "2026-12-01T01:35:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -38,7 +38,7 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=amazon.sa&sz=128",
-    "alt": "Amazon.sa: White Friday Sale Up to 60% Off"
+    "alt": "Amazon Saudi Arabia December Year-End Deals: Up to 60% Off"
   },
   "tags": [
     "mobiles",

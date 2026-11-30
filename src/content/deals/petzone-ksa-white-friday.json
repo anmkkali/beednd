@@ -1,8 +1,8 @@
 {
   "id": "petzone-ksa-white-friday",
   "slug": "petzone-ksa-white-friday",
-  "title": "Petzone KSA: White Friday 10% to 30% Off Pet Food & Gear",
-  "short_description": "White Friday discounts and bundle offers on Royal Canin, Purina, Reflex, litter and accessories across KSA.",
+  "title": "Petzone Saudi Arabia: Up to 50% Off + Extra 10% Off Code PAXC",
+  "short_description": "Shop Petzone KSA December deals with up to 50% off pet food and supplies, plus apply promo code PAXC or PA4X at checkout for an extra 10% off.",
   "brand_id": "petzone-ksa",
   "country": "SA",
   "cities": [
@@ -13,34 +13,35 @@
   "areas": [],
   "branch_info": [],
   "category": "pets",
-  "deal_type": "store-sale",
+  "deal_type": "promo-code",
   "channels": [
     "online",
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
-  "numeric_discount_percent": 30,
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Valid during White Friday across Petzone Saudi Arabia."
   ],
   "start_date": "2026-11-21T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
-  "source_url": "https://www.petzone.com/",
-  "affiliate_url": "https://www.petzone.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.petzone.com/sa/en/",
+  "affiliate_url": "https://www.petzone.com/sa/en/",
+  "last_verified_at": "2026-12-01T01:35:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
-  "offer_kind": "discount",
+  "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=petzone.com&sz=128",
-    "alt": "Petzone KSA"
+    "alt": "Petzone Saudi Arabia: Up to 50% Off + Extra 10% Off Code PAXC"
   },
   "tags": [
     "pet-food",
     "pet-accessories"
-  ]
+  ],
+  "promo_code": "PAXC"
 }

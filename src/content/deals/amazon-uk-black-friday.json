@@ -1,8 +1,8 @@
 {
   "id": "amazon-uk-black-friday",
   "slug": "amazon-uk-black-friday",
-  "title": "Amazon UK: Black Friday Week Up to 60% Off",
-  "short_description": "Deep markdowns on electronics, Dyson, Echo devices, and home goods through Cyber Monday.",
+  "title": "Amazon UK December Holiday & Lightning Deals: Up to 60% Off",
+  "short_description": "Shop Amazon UK December deals with up to 60% off across tech, Echo & Fire devices, winter home essentials, toys, and daily Lightning Deals.",
   "brand_id": "amazon-uk",
   "country": "GB",
   "cities": [
@@ -26,10 +26,10 @@
     "Valid while promotional stock lasts."
   ],
   "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
-  "source_url": "https://www.amazon.co.uk/blackfriday",
-  "affiliate_url": "https://www.amazon.co.uk/blackfriday",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.amazon.co.uk/deals",
+  "affiliate_url": "https://www.amazon.co.uk/deals",
+  "last_verified_at": "2026-12-01T01:35:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -37,7 +37,7 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=amazon.co.uk&sz=128",
-    "alt": "Amazon UK Black Friday"
+    "alt": "Amazon UK December Holiday & Lightning Deals: Up to 60% Off"
   },
   "tags": [
     "mobiles",
