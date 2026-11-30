@@ -1,0 +1,46 @@
+{
+  "id": "engine-men-flat-70-off",
+  "slug": "engine-men-flat-70-off",
+  "title": "Engine: Flat 70% Off Men's Shirts, Trousers & Western Wear",
+  "short_description": "Verified Flat 70% Off sale on Engine's official Men's Flat 70% Off collection (160+ products including casual shirts, relaxed shirts, and trousers).",
+  "brand_id": "engine",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FLAT 70% OFF",
+  "badge_text": "Flat 70% Off",
+  "numeric_discount_percent": 70,
+  "terms_and_conditions": [
+    "Verified from Engine's official Flat 70% Off collection page.",
+    "Applies to selected men's casual shirts, oxford shirts, and western wear while stock lasts."
+  ],
+  "start_date": "2026-11-30T00:00:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
+  "source_url": "https://engine.com.pk/collections/men-flat-70-off",
+  "affiliate_url": "https://engine.com.pk/collections/men-flat-70-off",
+  "last_verified_at": "2026-11-30T02:42:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=engine.com.pk",
+    "alt": "Engine"
+  },
+  "tags": [
+    "men",
+    "shirts",
+    "trousers",
+    "western",
+    "flat-70-off"
+  ]
+}
