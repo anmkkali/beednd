@@ -2,16 +2,17 @@
   "id": "rituals-nl",
   "name": "Rituals",
   "slug": "rituals-nl",
-  "logo_url": "https://www.google.com/s2/favicons?domain=rituals.com&sz=128",
-  "website_url": "https://www.rituals.com/nl-nl/home",
+  "logo_url": "/images/logos/rituals.png",
+  "website_url": "https://www.rituals.com/nl-nl/c/all-offers.html",
   "country": "NL",
   "categories": [
     "beauty-wellness"
   ],
-  "short_bio": "Rituals is a retail brand popular with shoppers across the Netherlands, known for home textiles. Shoppers follow Rituals on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "short_bio": "Rituals is a luxury Dutch bath, body care, skincare, and home fragrance brand. Shop Rituals Netherlands online outlet offers, eco-refill bundles, seasonal gift sets, and member perks on BeeDND.",
   "known_for": [
-    "Home textiles",
-    "Bundle offers"
+    "Bath & body care",
+    "Home fragrance & candles",
+    "Online outlet & gift sets"
   ],
-  "about": "Rituals offers home textiles tailored for customers in the Netherlands. Whenever Rituals launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+  "about": "Rituals offers luxury bath, body care, skincare, and home fragrance collections tailored for customers in the Netherlands, including free delivery from €35, online outlet markdowns, and My Rituals member gifts."
 }

@@ -81,6 +81,7 @@ const structuredData = [
   description={`Find verified ${brand.name} sales, ${topOffer.toLowerCase()}, promo codes, and seasonal offers in ${countryLabel}. ${brand.short_bio} Updated daily on BeeDND.`}
   image={brand.banner_image}
   noindex={deals.length === 0 && expiredDeals.length === 0}
+  ignoreMarket={true}
   structuredData={structuredData}
 >
   <div class="mb-6 border-b editorial-rule pb-6">
