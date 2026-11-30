@@ -8,7 +8,6 @@ import SponsorBar from '../components/common/SponsorBar.astro';
 import BlogStrip from '../components/common/BlogStrip.astro';
 import NotifyModal from '../components/common/NotifyModal.astro';
 import SubmitDealModal from '../components/common/SubmitDealModal.astro';
-import { ViewTransitions } from 'astro:transitions';
 import '../styles/global.css';
 
 interface Props {
@@ -167,7 +166,6 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
     <meta name="twitter:image" content={absImage} />
 
     <script type="application/ld+json" set:html={JSON.stringify(allStructuredData)} />
-    <ViewTransitions />
     <!-- Google Tag Manager (GTM-525RSF4R) -->
     <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-525RSF4R"></script>
     <script is:inline>
@@ -551,6 +549,11 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         }
         const mainEl = document.querySelector('main');
         if (mainEl) mainEl.style.opacity = '0.72';
+      });
+
+      // Native MPA navigation compatibility: trigger astro:page-load once DOMContentLoaded fires
+      document.addEventListener('DOMContentLoaded', () => {
+        document.dispatchEvent(new Event('astro:page-load'));
       });
 
       document.addEventListener('astro:page-load', () => {
