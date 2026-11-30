@@ -3,7 +3,7 @@
   "name": "United Bank Limited (UBL)",
   "short_code": "ubl",
   "country": "PK",
-  "logo_url": "",
+  "logo_url": "/images/logos/ubl.svg",
   "website_url": "https://ubl.com.pk",
   "supported_card_tiers": []
 }

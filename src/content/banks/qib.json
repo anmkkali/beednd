@@ -3,7 +3,7 @@
   "name": "QIB (Qatar Islamic Bank)",
   "short_code": "qib",
   "country": "QA",
-  "logo_url": "https://www.google.com/s2/favicons?domain=qib.com.qa&sz=128",
+  "logo_url": "/images/logos/qib.svg",
   "official_discounts_page": "https://www.qib.com.qa/en/personal/cards/credit-cards/",
   "helpline_number": "+974-4444-8444",
   "supported_card_tiers": [

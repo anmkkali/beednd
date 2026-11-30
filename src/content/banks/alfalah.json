@@ -3,7 +3,7 @@
   "name": "Bank Alfalah",
   "short_code": "alfalah",
   "country": "PK",
-  "logo_url": "",
+  "logo_url": "/images/logos/alfalah.svg",
   "official_discounts_page": "https://www.bankalfalah.com/personal-banking/cards/discounts-and-privileges/",
   "helpline_number": "111-225-111",
   "supported_card_tiers": [

@@ -17,27 +17,30 @@ export async function onRequestGet({ request }) {
 
   if (!domain) return fallbackSvg();
 
-  try {
-    const upstream = await fetch(
-      `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64`,
-      { redirect: 'follow', cf: { cacheTtl: 604800, cacheEverything: true } }
-    );
-    const ct = upstream.headers.get('content-type') || '';
-    if (!upstream.ok || !ct.startsWith('image/')) {
-      return fallbackSvg();
-    }
-    const body = await upstream.arrayBuffer();
-    if (!body || body.byteLength < 64) {
-      return fallbackSvg();
-    }
-    return new Response(body, {
-      status: 200,
-      headers: {
-        'Content-Type': ct,
-        'Cache-Control': 'public, max-age=604800, immutable',
-      },
-    });
-  } catch {
-    return fallbackSvg();
+  const candidates = [
+    `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`,
+    `https://icons.duckduckgo.com/ip3/${encodeURIComponent(domain)}.ico`,
+  ];
+
+  for (const src of candidates) {
+    try {
+      const upstream = await fetch(src, {
+        redirect: 'follow',
+        cf: { cacheTtl: 604800, cacheEverything: true },
+      });
+      const ct = upstream.headers.get('content-type') || '';
+      if (!upstream.ok || !ct.startsWith('image/')) continue;
+      const body = await upstream.arrayBuffer();
+      if (!body || body.byteLength < 100) continue;
+      return new Response(body, {
+        status: 200,
+        headers: {
+          'Content-Type': ct,
+          'Cache-Control': 'public, max-age=604800, immutable',
+        },
+      });
+    } catch {}
   }
+
+  return fallbackSvg();
 }
