@@ -366,7 +366,13 @@ const structuredData = [
       buttons.forEach((button) =>
         button.addEventListener('click', () => {
           current = button.dataset.typeFilter || 'all';
-          refresh();
+          buttons.forEach((b) => {
+            const active = b.dataset.typeFilter === current;
+            b.classList.toggle('btn-primary', active);
+            b.classList.toggle('text-ink-muted', !active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+          requestAnimationFrame(() => setTimeout(refresh, 0));
         })
       );
 
