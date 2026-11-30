@@ -14,8 +14,8 @@ const allDeals = (await getCollection('deals', ({ data }) => data.status === 'ac
   .filter((d) => !d.data.end_date || Number.isNaN(Date.parse(d.data.end_date)) || Date.parse(d.data.end_date) >= nowMs)
   .sort(
     (a, b) =>
-      Number(b.data.is_trending) - Number(a.data.is_trending) ||
-      b.data.last_verified_at.localeCompare(a.data.last_verified_at)
+      b.data.last_verified_at.localeCompare(a.data.last_verified_at) ||
+      Number(b.data.is_trending) - Number(a.data.is_trending)
   );
 const allBrands = await getCollection('brands');
 const brandMap = new Map(allBrands.map((brand) => [brand.data.id, brand.data]));
@@ -50,6 +50,7 @@ allDeals.forEach((deal) => {
 
 const filterPills = [
   { label: 'All offers', value: 'all' },
+  { label: 'New', value: 'new' },
   { label: 'Trending', value: 'trending' },
   { label: 'Free trials', value: 'trial' },
   { label: 'Promo codes', value: 'promo-code' },
@@ -210,6 +211,7 @@ const structuredData = [
           data-category={deal.data.category}
           data-trending={deal.data.is_trending ? 'true' : 'false'}
           data-has-bank={deal.data.bank_details ? 'true' : 'false'}
+          data-ts={Date.parse(deal.data.last_verified_at) || 0}
         >
           <DealBannerCard
             deal={deal.data}
@@ -264,6 +266,7 @@ const structuredData = [
 
       function matches(wrapper: HTMLElement, type: string) {
         if (type === 'all') return true;
+        if (type === 'new') return Date.now() - Number(wrapper.dataset.ts || 0) <= 72 * 3600 * 1000;
         if (type === 'trending') return wrapper.dataset.trending === 'true';
         if (type === 'trial') return wrapper.dataset.kind === 'trial';
         if (type === 'promo-code') return wrapper.dataset.kind === 'promo';
@@ -304,7 +307,12 @@ const structuredData = [
       }
 
       function refresh() {
-        if (!personalizedOnce) {
+        if (current === 'new' && feed) {
+          const sorted = [...wrappers].sort((a, b) => Number(b.dataset.ts || 0) - Number(a.dataset.ts || 0));
+          const frag = document.createDocumentFragment();
+          sorted.forEach((w) => frag.appendChild(w));
+          feed.appendChild(frag);
+        } else if (!personalizedOnce) {
           personalizeFeed();
           personalizedOnce = true;
         }
