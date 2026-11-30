@@ -2,8 +2,8 @@
   "id": "dji-cn",
   "name": "DJI",
   "slug": "dji-cn",
-  "logo_url": "/api/logo?d=dji.com",
-  "website_url": "https://store.dji.com/pages/deals",
+  "logo_url": "/api/logo?d=store.dji.com",
+  "website_url": "https://store.dji.com/",
   "country": "CN",
   "categories": [
     "tech-electronics"

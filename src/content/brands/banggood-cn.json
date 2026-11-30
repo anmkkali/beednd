@@ -3,7 +3,7 @@
   "name": "Banggood",
   "slug": "banggood-cn",
   "logo_url": "/api/logo?d=banggood.com",
-  "website_url": "https://www.banggood.com/FlashDeals.html",
+  "website_url": "https://www.banggood.com/",
   "country": "CN",
   "categories": [
     "tech-electronics"

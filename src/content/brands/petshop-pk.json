@@ -2,8 +2,8 @@
   "id": "petshop-pk",
   "name": "Petshop.pk",
   "slug": "petshop-pk",
-  "logo_url": "/api/logo?d=petshop.pk",
-  "website_url": "https://petshop.pk/",
+  "logo_url": "/api/logo?d=thepetshop.pk",
+  "website_url": "https://thepetshop.pk/",
   "country": "PK",
   "categories": [
     "pets"
