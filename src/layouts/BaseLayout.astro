@@ -182,7 +182,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       <LeftSidebar activeTopic={activeTopic} activeCategory={activeCategory} />
 
       <div class="flex min-w-0 flex-1 flex-col">
-        <main class={`mx-auto w-full flex-1 px-4 pb-20 pt-6 sm:px-6 lg:px-10 ${wideMain ? 'max-w-[1560px]' : 'max-w-6xl'}`} transition:animate="none">
+        <main class={`mx-auto w-full flex-1 px-4 pb-20 pt-6 sm:px-6 ${wideMain ? 'max-w-[1520px] lg:px-6' : 'max-w-6xl lg:px-10'}`} transition:animate="none">
           <slot />
           {showBottom && (
             <>
@@ -923,5 +923,42 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8854524426032804"
       crossorigin="anonymous"
     ></script>
+    <!-- Instant navigation: Speculation Rules prerender + pointer prefetch fallback -->
+    <script type="speculationrules" is:inline>
+      {
+        "prerender": [
+          {
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                { "not": { "href_matches": "/go/*" } },
+                { "not": { "href_matches": "/api/*" } }
+              ]
+            },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
+    <script is:inline>
+      (() => {
+        if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) return;
+        const seen = new Set();
+        const prefetch = (el) => {
+          const a = el && el.closest ? el.closest('a[href]') : null;
+          if (!a || a.target === '_blank') return;
+          const href = a.getAttribute('href') || '';
+          if (!href.startsWith('/') || href.startsWith('/go/') || href.startsWith('/api/') || href.startsWith('#')) return;
+          if (seen.has(href) || seen.size >= 12) return;
+          seen.add(href);
+          const link = document.createElement('link');
+          link.rel = 'prefetch';
+          link.href = href;
+          document.head.appendChild(link);
+        };
+        document.addEventListener('pointerenter', (e) => prefetch(e.target), { capture: true, passive: true });
+        document.addEventListener('touchstart', (e) => prefetch(e.target), { capture: true, passive: true });
+      })();
+    </script>
   </body>
 </html>
