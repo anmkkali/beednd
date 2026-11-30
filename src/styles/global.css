@@ -2,6 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Metric-matched fallback for EB Garamond so webfont swap never shifts h1/p layout (CLS = 0) */
+@font-face {
+  font-family: 'EB Garamond Fallback';
+  src: local('Georgia'), local('Times New Roman');
+  size-adjust: 90%;
+  ascent-override: 98%;
+  descent-override: 26%;
+  line-gap-override: 0%;
+}
+
+@layer base {
+  h1, h2, h3, .font-serif {
+    font-family: 'EB Garamond', 'EB Garamond Fallback', Georgia, serif;
+  }
+}
+
 @layer base {
   :root {
     /* Exact warm paper & carbon ink palette from attached Natural Muse / Brand Strategy references */

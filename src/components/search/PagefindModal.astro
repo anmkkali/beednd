@@ -32,26 +32,11 @@ const fashionSynonyms =
     </div>
 
     <!-- Search Results List -->
-    <div class="max-h-[68vh] space-y-6 overflow-y-auto p-4 sm:p-6">
+    <div class="max-h-[68vh] space-y-6 overflow-y-auto p-4 sm:p-6 [overflow-anchor:none]">
       <p id="search-loading" class="hidden py-6 text-center text-[13.5px] text-ink-muted">Loading search index...</p>
       <p id="search-empty" class="hidden py-12 text-center text-[15px] text-ink-muted">No matching brands or offers found for this query.</p>
 
-      <!-- DEALS GROUP -->
-      <div id="search-deals-group" class="search-group hidden">
-        <div class="mb-2.5 flex items-center justify-between px-2">
-          <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Discounts & Offers</p>
-          <span class="text-[11px] text-ink-muted">Filtered by country & city</span>
-        </div>
-        <div id="search-deals-list" class="divide-y editorial-rule border-y editorial-rule"></div>
-      </div>
-
-      <!-- BRANDS GROUP -->
-      <div id="search-brands-group" class="search-group hidden">
-        <p class="mb-2 px-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Brands</p>
-        <div id="search-brands-list" class="divide-y editorial-rule border-y editorial-rule"></div>
-      </div>
-
-      <!-- CATEGORIES GROUP -->
+      <!-- CATEGORIES GROUP (kept at top so dynamic deals/brands below never push it down and cause CLS) -->
       <div id="search-cats-group" class="search-group">
         <p class="mb-2 px-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Categories</p>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -67,6 +52,21 @@ const fashionSynonyms =
             </a>
           ))}
         </div>
+      </div>
+
+      <!-- DEALS GROUP -->
+      <div id="search-deals-group" class="search-group hidden">
+        <div class="mb-2.5 flex items-center justify-between px-2">
+          <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Discounts & Offers</p>
+          <span class="text-[11px] text-ink-muted">Filtered by country & city</span>
+        </div>
+        <div id="search-deals-list" class="divide-y editorial-rule border-y editorial-rule"></div>
+      </div>
+
+      <!-- BRANDS GROUP -->
+      <div id="search-brands-group" class="search-group hidden">
+        <p class="mb-2 px-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Brands</p>
+        <div id="search-brands-list" class="divide-y editorial-rule border-y editorial-rule"></div>
       </div>
 
       <!-- BLOG GROUP -->
