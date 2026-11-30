@@ -1,8 +1,8 @@
 {
   "id": "bol-nl-black-friday-week",
   "slug": "bol-nl-black-friday-week",
-  "title": "Bol.com: Black Friday Week Electronics, Toys & Home",
-  "short_description": "Widespread discounts across electronics, gaming, Philips home appliances, and toys across the Netherlands.",
+  "title": "bol.com December, Sinterklaas & Cyber Week Daily Deals: Up to 50% Off",
+  "short_description": "Save up to 50% on bol.com daily deals across toys, LEGO, electronics, perfume, books & games ahead of Sinterklaas (Dec 5) and Christmas, plus bol Select delivery perks.",
   "brand_id": "bol-com",
   "country": "NL",
   "cities": [
@@ -25,10 +25,10 @@
     "Exclusions and dates are set by the brand."
   ],
   "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
-  "source_url": "https://www.bol.com/",
-  "affiliate_url": "https://www.bol.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "end_date": "2026-12-26T23:59:00Z",
+  "source_url": "https://www.bol.com/nl/nl/m/acties/",
+  "affiliate_url": "https://www.bol.com/nl/nl/m/acties/",
+  "last_verified_at": "2026-12-01T01:05:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,

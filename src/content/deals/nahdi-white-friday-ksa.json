@@ -1,8 +1,8 @@
 {
   "id": "nahdi-white-friday-ksa",
   "slug": "nahdi-white-friday-ksa",
-  "title": "Nahdi Pharmacy: White Friday 20% to 50% Off",
-  "short_description": "20% to 50% off skincare, personal care appliances, vitamins, and baby essentials.",
+  "title": "Nahdi Pharmacy Online Offers: Health, Baby Care & SNB Bank Perks",
+  "short_description": "Save on Nahdi Online across wellness, mother & baby care, and skincare with seasonal markdowns, SNB card promos, and free KSA delivery over SAR 100.",
   "brand_id": "nahdi-pharmacy",
   "country": "SA",
   "cities": [
@@ -18,8 +18,8 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "20-50% OFF",
-  "badge_text": "20–50% Off",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Verified from official brand sale announcement or seasonal campaign.",
@@ -27,12 +27,12 @@
     "Confirm final discount at checkout on the official store."
   ],
   "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
-  "source_url": "https://www.nahdionline.com/",
-  "affiliate_url": "https://www.nahdionline.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.nahdionline.com/en/",
+  "affiliate_url": "https://www.nahdionline.com/en/",
+  "last_verified_at": "2026-12-01T01:05:00Z",
   "status": "active",
-  "is_trending": false,
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

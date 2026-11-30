@@ -1,8 +1,8 @@
 {
   "id": "sephora-uae-beauty-sale",
   "slug": "sephora-uae-beauty-sale",
-  "title": "Sephora UAE: White Friday Beauty & Skincare Offers",
-  "short_description": "Seasonal beauty markdowns, gift sets, and Beauty Pass offers across Sephora UAE.",
+  "title": "Sephora UAE Cyber Week & Holiday Gift Sets: Beauty Offers & Free Gifts",
+  "short_description": "Explore Sephora Middle East’s December holiday gift sets, seasonal beauty markdowns, and complimentary gift-with-purchase perks across UAE.",
   "brand_id": "sephora-uae",
   "country": "AE",
   "cities": [
@@ -19,17 +19,17 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up to 30% Off + Gifts",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
     "Verified from official brand seasonal campaign.",
     "Exclusions and dates are set by the brand."
   ],
   "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
-  "source_url": "https://www.sephora.ae/en/",
-  "affiliate_url": "https://www.sephora.ae/en/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "end_date": "2026-12-25T23:59:00Z",
+  "source_url": "https://www.sephora.ae/en/home/",
+  "affiliate_url": "https://www.sephora.ae/en/home/",
+  "last_verified_at": "2026-12-01T01:05:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
