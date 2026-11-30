@@ -2,14 +2,14 @@ import { jsonResponse, sendResendEmail } from './_resend.js';
 import { welcomeTemplate } from './_templates.js';
 
 const CAT_LABELS = {
-  'clothing-fashion': 'Clothing & Fashion',
+  'clothing-fashion': 'Fashion',
   footwear: 'Footwear',
   'kids-baby': 'Kids & Baby',
   'ai-tools': 'AI Tools',
   'tech-electronics': 'Tech & Electronics',
   'beauty-wellness': 'Beauty & Wellness',
   'food-dining': 'Food & Dining',
-  'health-labs': 'Health & Labs',
+  'health-labs': 'Health',
   'travel-lifestyle': 'Travel & Hotels',
   pets: 'Pets',
   'groceries-essentials': 'Groceries',

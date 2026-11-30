@@ -40,7 +40,7 @@ const withShoppingKinds = (category: Category): Category => ({ ...category, kind
 const baseCategories: Category[] = [
   {
     id: 'clothing-fashion',
-    name: 'Clothing & Fashion',
+    name: 'Fashion',
     icon: 'apparel',
     blurb: 'Menswear, womenswear and footwear. Pick a group, then narrow down to trousers, co-ord sets, unstitched and more.',
     groups: [
@@ -243,7 +243,7 @@ const baseCategories: Category[] = [
   },
   {
     id: 'health-labs',
-    name: 'Health & Labs',
+    name: 'Health',
     icon: 'health',
     blurb: 'Diagnostic laboratories, hospitals, clinics, and pharmacies with verified bank card discounts and member savings.',
     groups: [
