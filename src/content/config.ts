@@ -95,6 +95,8 @@ const brandsCollection = defineCollection({
     parent_company: z.string().optional(),
     headquarters: z.string().optional(),
     serving_regions: z.string().optional(),
+    target_audience: z.string().optional(),
+    customer_favorites: z.string().optional(),
     seo_title: z.string().optional(),
     seo_description: z.string().optional(),
     known_for: z.array(z.string()).default([]),

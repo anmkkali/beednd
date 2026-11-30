@@ -1,6 +1,6 @@
 {
   "id": "panco-tr",
-  "name": "Pan\u00e7o",
+  "name": "Panço",
   "slug": "panco-tr",
   "logo_url": "https://www.google.com/s2/favicons?domain=panco.com.tr&sz=128",
   "website_url": "https://www.panco.com.tr/",
@@ -8,11 +8,14 @@
   "categories": [
     "kids-baby"
   ],
-  "short_bio": "Pan\u00e7o is a retail brand popular with shoppers across Turkey, known for apparel, footwear, and seasonal collections. Shoppers follow Pan\u00e7o on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "short_bio": "Panço is a retail brand popular with shoppers across Turkey, known for apparel, footwear, and seasonal collections. Shoppers follow Panço on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
   "known_for": [
     "Apparel & fashion",
     "Seasonal collections",
     "Online & store deals"
   ],
-  "about": "Pan\u00e7o offers apparel, footwear, and seasonal collections tailored for customers in Turkey. Whenever Pan\u00e7o launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+  "about": "Panço offers apparel, footwear, and seasonal collections tailored for customers in Turkey. Whenever Panço launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here.\n\nDesigned for parents, growing families, and gift buyers across Istanbul (Turkey) looking for safe, comfortable, and budget-friendly essentials for newborns, toddlers, and juniors. Families frequently stock up on kids clothing, boys, girls, winter, eastern when seasonal offers go live.\n\nBundle pricing, multi-buy baby care promos, back-to-school markdowns, and seasonal family sales offer the strongest savings at Panço. BeeDND monitors Panço daily to keep active offers, seasonal markdowns, and verified store links organized in one place.",
+  "serving_regions": "Istanbul & online (Turkey)",
+  "target_audience": "Parents, growing families, and gift buyers across Istanbul (Turkey) looking for safe, comfortable, and budget-friendly essentials for newborns, toddlers, and juniors.",
+  "customer_favorites": "Families frequently stock up on kids clothing, boys, girls, winter, eastern when seasonal offers go live."
 }

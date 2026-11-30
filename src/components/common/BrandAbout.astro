@@ -11,6 +11,8 @@ interface Props {
     parent_company?: string;
     headquarters?: string;
     serving_regions?: string;
+    target_audience?: string;
+    customer_favorites?: string;
     known_for?: string[];
   };
   class?: string;
@@ -34,6 +36,7 @@ const categoryLine = brand.categories.map((c) => names[c] || c).join(' / ');
 const known = brand.known_for || [];
 const paragraphs = (brand.about || brand.short_bio).split(/\n\n+/).filter(Boolean);
 const hasFacts = Boolean(brand.founded_year || brand.parent_company || brand.headquarters || brand.serving_regions);
+const hasHighlights = Boolean(brand.target_audience || brand.customer_favorites);
 ---
 
 <section class:list={['border editorial-rule p-5 sm:p-7', className]} aria-labelledby="about-brand">
@@ -71,9 +74,26 @@ const hasFacts = Boolean(brand.founded_year || brand.parent_company || brand.hea
     </dl>
   )}
 
-  <div class="mt-3.5 max-w-3xl space-y-3 text-[15px] leading-relaxed text-ink-muted">
+  <div class="mt-4 max-w-4xl space-y-3 text-[15px] leading-relaxed text-ink-muted">
     {paragraphs.map((p) => <p>{p}</p>)}
   </div>
+
+  {hasHighlights && (
+    <div class="mt-5 grid grid-cols-1 gap-4 border-t editorial-rule pt-4 sm:grid-cols-2">
+      {brand.target_audience && (
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">Who Shops Here</p>
+          <p class="mt-1.5 text-[14px] leading-relaxed text-ink">{brand.target_audience}</p>
+        </div>
+      )}
+      {brand.customer_favorites && (
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">What Customers Love Most</p>
+          <p class="mt-1.5 text-[14px] leading-relaxed text-ink">{brand.customer_favorites}</p>
+        </div>
+      )}
+    </div>
+  )}
 
   {known.length > 0 && (
     <div class="mt-4 flex flex-wrap items-center gap-2">

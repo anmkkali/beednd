@@ -1,6 +1,6 @@
 {
   "id": "caff-nero-uk",
-  "name": "Caff\u00e8 Nero UK",
+  "name": "Caffè Nero UK",
   "slug": "caff-nero-uk",
   "logo_url": "https://www.google.com/s2/favicons?domain=caffenero.com&sz=128",
   "website_url": "https://www.caffenero.com/uk",
@@ -8,10 +8,13 @@
   "categories": [
     "food-dining"
   ],
-  "short_bio": "Caff\u00e8 Nero UK is a retail brand popular with shoppers across the United Kingdom, known for home textiles. Shoppers follow Caff\u00e8 Nero UK on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "short_bio": "Caffè Nero UK is a retail brand popular with shoppers across the United Kingdom, known for home textiles. Shoppers follow Caffè Nero UK on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
   "known_for": [
     "Home textiles",
     "App vouchers"
   ],
-  "about": "Caff\u00e8 Nero UK offers home textiles tailored for customers in the United Kingdom. Whenever Caff\u00e8 Nero UK launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+  "about": "Caffè Nero UK offers home textiles tailored for customers in the United Kingdom. Whenever Caffè Nero UK launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here.\n\nDesigned for foodies, families, office teams, and late-night diners across United Kingdom searching for quick delivery, dine-in combos, and weekday meal value. Customers gravitate toward all items paired with instant card discounts.\n\nStacking app-exclusive combo deals with partner bank credit/debit card discounts or subscription passes (like free-delivery memberships) yields the lowest per-order cost at Caffè Nero UK. BeeDND monitors Caffè Nero UK daily to keep active offers, seasonal markdowns, and verified store links organized in one place.",
+  "serving_regions": "United Kingdom (Online & Retail)",
+  "target_audience": "Foodies, families, office teams, and late-night diners across United Kingdom searching for quick delivery, dine-in combos, and weekday meal value.",
+  "customer_favorites": "Customers gravitate toward all items paired with instant card discounts."
 }

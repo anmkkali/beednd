@@ -1,6 +1,6 @@
 {
   "id": "prenatal-nl",
-  "name": "Pr\u00e9natal",
+  "name": "Prénatal",
   "slug": "prenatal-nl",
   "logo_url": "https://www.google.com/s2/favicons?domain=prenatal.nl&sz=128",
   "website_url": "https://www.prenatal.nl/aanbiedingen/",
@@ -8,11 +8,14 @@
   "categories": [
     "kids-baby"
   ],
-  "short_bio": "Pr\u00e9natal is a retail brand popular with shoppers across the Netherlands, known for apparel, footwear, and seasonal collections. Shoppers follow Pr\u00e9natal on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "short_bio": "Prénatal is a retail brand popular with shoppers across the Netherlands, known for apparel, footwear, and seasonal collections. Shoppers follow Prénatal on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
   "known_for": [
     "Apparel & fashion",
     "Seasonal collections",
     "Online & store deals"
   ],
-  "about": "Pr\u00e9natal offers apparel, footwear, and seasonal collections tailored for customers in the Netherlands. Whenever Pr\u00e9natal launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+  "about": "Prénatal offers apparel, footwear, and seasonal collections tailored for customers in the Netherlands. Whenever Prénatal launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here.\n\nDesigned for parents, growing families, and gift buyers across Amsterdam (Netherlands) looking for safe, comfortable, and budget-friendly essentials for newborns, toddlers, and juniors. Families frequently stock up on baby newborn, newborn, baby, baby care, toys when seasonal offers go live.\n\nBundle pricing, multi-buy baby care promos, back-to-school markdowns, and seasonal family sales offer the strongest savings at Prénatal. BeeDND monitors Prénatal daily to keep active offers, seasonal markdowns, and verified store links organized in one place.",
+  "serving_regions": "Amsterdam & online (Netherlands)",
+  "target_audience": "Parents, growing families, and gift buyers across Amsterdam (Netherlands) looking for safe, comfortable, and budget-friendly essentials for newborns, toddlers, and juniors.",
+  "customer_favorites": "Families frequently stock up on baby newborn, newborn, baby, baby care, toys when seasonal offers go live."
 }
