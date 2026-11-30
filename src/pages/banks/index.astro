@@ -52,7 +52,7 @@ const withoutOffers = rows.filter((row) => row.count === 0);
                 <p class="text-[13px] text-ink-muted">{countryByCode.get(bank.country)?.name || bank.country}</p>
               </div>
             </div>
-            <div class="mt-5 flex items-center gap-2">
+            <div class="mt-5 flex flex-wrap items-center gap-2">
               <BrandMark name={bank.name} logoUrl={bank.logo_url} size="sm" />
               {partners.map((brand) => (
                 <>
