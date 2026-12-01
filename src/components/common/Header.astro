@@ -23,7 +23,7 @@ const latest = activeSorted
 ---
 
 <header class="w-full border-b editorial-rule bg-base-950">
-  <div class="relative flex h-14 items-center justify-between px-2.5 sm:h-16 sm:px-5">
+  <div class="relative flex h-14 items-center justify-between px-2.5 sm:grid sm:h-16 sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:gap-2 sm:px-5">
     <!-- LEFT: Menu button (hamburger + Menu label) -->
     <div class="flex items-center gap-2">
       <button
@@ -39,47 +39,47 @@ const latest = activeSorted
     </div>
 
     <!-- CENTER: Brand Logo perfectly centered on desktop and mobile -->
-    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-auto">
+    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-auto sm:static sm:translate-x-0 sm:translate-y-0 sm:justify-self-center">
       <a href="/" class="flex items-center justify-center transition-opacity hover:opacity-85" aria-label="BeeDND home">
-        <Logo class="h-5 w-auto max-w-[104px] sm:h-7.5 sm:max-w-[170px]" />
+        <Logo class="h-5 w-auto max-w-[104px] sm:h-7.5 sm:max-w-[165px]" />
       </a>
     </div>
 
-    <!-- RIGHT: Expanding Search, Blog (Icon + Text), Cities, Country, Notifications -->
-    <div class="flex items-center gap-1 sm:gap-2">
-      <!-- Expanding search trigger: icon-only by default, expands on hover -->
+    <!-- RIGHT: Expanding Search (expands only on 2xl+ so it never overlaps logo on laptops), Blog, Cities, Country, Notifications -->
+    <div class="flex items-center justify-end gap-1 sm:gap-1.5">
+      <!-- Search trigger: icon-only on mobile & standard laptops, expands smoothly on 2xl+ monitors -->
       <button
         type="button"
         id="header-search-btn"
-        class="group flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border editorial-rule bg-base-900/60 text-ink transition-all duration-300 hover:border-ink/50 hover:bg-base-900 focus:outline-none sm:h-10 sm:w-10 sm:hover:w-56 sm:hover:justify-start sm:hover:px-3"
+        class="group flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border editorial-rule bg-base-900/60 text-ink transition-all duration-300 hover:border-ink/50 hover:bg-base-900 focus:outline-none sm:h-9 sm:w-9 lg:h-10 lg:w-10 2xl:hover:w-48 2xl:hover:justify-start 2xl:hover:px-3"
         aria-label="Search deals, brands and categories"
         title="Search (Ctrl+K)"
       >
         <Icon name="search" class="h-4 w-4 shrink-0 text-ink transition-transform group-hover:scale-105" />
-        <span class="hidden flex-1 truncate text-left text-[13px] text-ink-muted sm:group-hover:ml-2 sm:group-hover:inline sm:group-hover:text-ink" data-i18n="search_placeholder">Search deals...</span>
-        <kbd class="ml-2 hidden shrink-0 whitespace-nowrap rounded border editorial-rule bg-base-950/70 px-1.5 py-0.5 text-[10px] font-mono leading-none text-ink-muted sm:group-hover:inline-flex">Ctrl K</kbd>
+        <span class="hidden flex-1 truncate text-left text-[13px] text-ink-muted 2xl:group-hover:ml-2 2xl:group-hover:inline 2xl:group-hover:text-ink" data-i18n="search_placeholder">Search deals...</span>
+        <kbd class="ml-2 hidden shrink-0 whitespace-nowrap rounded border editorial-rule bg-base-950/70 px-1.5 py-0.5 text-[10px] font-mono leading-none text-ink-muted 2xl:group-hover:inline-flex">Ctrl K</kbd>
       </button>
 
       <!-- Blog button (desktop header; mobile has it in quickbar below) -->
       <a
         href="/blog"
-        class="btn-outline hidden sm:inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors sm:h-10 sm:px-3.5 sm:text-[13px]"
+        class="btn-outline hidden sm:inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors lg:h-10 lg:px-3 lg:text-[13px]"
         aria-label="Blog"
         title="Blog"
       >
         <Icon name="book" class="h-4 w-4 shrink-0 text-ink" />
-        <span data-i18n="blog">Blog</span>
+        <span class="hidden lg:inline" data-i18n="blog">Blog</span>
       </a>
 
       <!-- Cities dropdown (desktop header; mobile has it in quickbar below) -->
       <details class="relative hidden sm:block" data-dropdown>
         <summary
-          class="btn-outline flex h-9 cursor-pointer list-none items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors sm:h-10 sm:px-3 sm:text-[13px]"
+          class="btn-outline flex h-9 cursor-pointer list-none items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors lg:h-10 lg:px-3 lg:text-[13px]"
           title="Select city"
         >
           <Icon name="location" class="h-4 w-4 shrink-0 text-ink" />
-          <span class="hidden sm:inline" data-i18n="cities">Cities</span>
-          <Icon name="chevron" class="h-3.5 w-3.5 text-ink-muted" />
+          <span class="hidden lg:inline" data-i18n="cities">Cities</span>
+          <Icon name="chevron" class="hidden h-3.5 w-3.5 text-ink-muted lg:inline" />
         </summary>
         <div data-cities-panel class="absolute right-0 top-11 z-50 max-h-[70vh] w-64 overflow-y-auto border editorial-rule bg-base-950 shadow-xl sm:top-12"></div>
       </details>
@@ -87,12 +87,12 @@ const latest = activeSorted
       <!-- Searchable Country selector (desktop header; mobile has it in quickbar below) -->
       <details class="relative hidden shrink-0 sm:block" data-dropdown data-country-dropdown>
         <summary
-          class="btn-outline flex h-9 cursor-pointer list-none items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-medium transition-colors sm:h-10 sm:px-3 sm:text-[13px]"
+          class="btn-outline flex h-9 cursor-pointer list-none items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-medium transition-colors lg:h-10 lg:px-3 lg:text-[13px]"
           title="Change country"
         >
           <Icon name="globe" class="h-4 w-4 shrink-0 text-ink" />
-          <span data-country-label class="hidden max-w-[8.5rem] truncate md:inline">Detecting</span>
-          <Icon name="chevron" class="hidden h-3.5 w-3.5 text-ink-muted md:inline" />
+          <span data-country-label class="hidden max-w-[6.5rem] truncate xl:inline">Detecting</span>
+          <Icon name="chevron" class="hidden h-3.5 w-3.5 text-ink-muted xl:inline" />
         </summary>
         <div class="absolute right-0 top-11 z-50 w-72 border editorial-rule bg-base-950 shadow-xl sm:top-12">
           <div class="border-b editorial-rule p-2">
@@ -111,7 +111,7 @@ const latest = activeSorted
 
       <!-- Notification Bell -->
       <details class="relative shrink-0" data-dropdown data-bell>
-        <summary class="icon-btn relative h-8 w-8 cursor-pointer list-none rounded-full sm:h-10 sm:w-10" title="New discounts">
+        <summary class="icon-btn relative h-8 w-8 cursor-pointer list-none rounded-full sm:h-9 sm:w-9 lg:h-10 lg:w-10" title="New discounts">
           <Icon name="bell" class="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
           <span class="sr-only">New discounts</span>
           <span data-bell-badge aria-hidden="true" class="absolute -right-0.5 -top-0.5 flex h-4 min-w-[1.05rem] items-center justify-center rounded-full bg-red-600 px-1 text-[10px] font-bold leading-none text-white shadow-sm">
@@ -143,12 +143,12 @@ const latest = activeSorted
       <button
         type="button"
         data-notify-open
-        class="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded-full border editorial-rule p-0 text-[12.5px] font-medium text-ink transition-colors hover:bg-base-900 sm:h-10 sm:w-auto sm:px-3 sm:text-[13px]"
+        class="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded-full border editorial-rule p-0 text-[12.5px] font-medium text-ink transition-colors hover:bg-base-900 sm:h-9 sm:w-9 lg:h-10 lg:w-auto lg:px-3 lg:text-[13px]"
         title="Notify me by email when a brand drops a deal"
         aria-label="Notify me"
       >
         <Icon name="notify-alert" class="h-[17px] w-[17px] shrink-0" />
-        <span class="hidden sm:inline" data-i18n="notify_me">Notify me</span>
+        <span class="hidden lg:inline" data-i18n="notify_me">Notify me</span>
       </button>
     </div>
   </div>
