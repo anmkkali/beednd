@@ -1,0 +1,56 @@
+{
+  "id": "beyond-east-winter-sale",
+  "slug": "beyond-east-winter-sale",
+  "title": "Beyond East Pakistan: Winter & Seasonal Sale Up to 50% Off (Flat 35%+)",
+  "short_description": "Shop Beyond East's seasonal and December winter markdowns with flat 35% to 50% off on unstitched khaddar, linen, luxury pret, and embroidered festive wear.",
+  "brand_id": "beyond-east",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad",
+    "Faisalabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "seo_title": "Beyond East Sale & Voucher Codes (Dec 2026) — Flat 35% to 50% Off",
+  "seo_description": "Live Beyond East Pakistan Winter Sale: flat 35% to 50% off unstitched khaddar, linen & ready-to-wear pret online at beyondeast.com and in stores.",
+  "terms_and_conditions": [
+    "Discounts apply directly on marked items online at beyondeast.com and in Beyond East retail outlets.",
+    "Per Beyond East store policy, manual voucher codes do not stack on already-discounted sale items.",
+    "Availability and sizes vary by collection and city branch."
+  ],
+  "start_date": "2026-11-28T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.beyondeast.com/",
+  "affiliate_url": "https://www.beyondeast.com/",
+  "last_verified_at": "2026-12-02T03:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/images/logos/beyond-east.png",
+    "alt": "Beyond East Pakistan Winter & Seasonal Sale Up to 50% Off"
+  },
+  "tags": [
+    "women",
+    "unstitched",
+    "pret",
+    "khaddar",
+    "winter",
+    "beyond-east",
+    "pakistan"
+  ]
+}
