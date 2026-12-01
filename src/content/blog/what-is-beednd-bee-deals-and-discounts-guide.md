@@ -3,7 +3,7 @@ title: "What Is BeeDND (Bee Deals and Discounts / BDND)? Complete Guide to Verif
 description: "Discover how BeeDND (Bee Deals and Discounts / BDND) tracks real brand sales, promo codes, AI tool discounts, and bank card offers live across 18+ countries and 11 shopping categories."
 published_date: "2026-12-02T00:00:00Z"
 author: "BeeDND Team"
-hero_image: "/images/blog/beednd-about-hero.jpg"
+hero_image: "/images/blog/beednd-about-hero.webp"
 target_country: "GLOBAL"
 featured_deal_ids:
   - "sapphire-december-50-off"
