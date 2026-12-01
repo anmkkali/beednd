@@ -22,11 +22,11 @@
     "Confirm current credit limits and renewal terms before upgrading."
   ],
   "start_date": "2026-11-28T20:51:08Z",
-  "end_date": "2026-12-03T23:59:00Z",
+  "end_date": "2026-12-01T08:00:37Z",
   "source_url": "https://pika.art",
   "affiliate_url": "https://pika.art",
   "last_verified_at": "2026-11-30T17:36:06Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
