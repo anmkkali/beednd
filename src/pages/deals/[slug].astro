@@ -9,6 +9,7 @@ import AdSlot from '../../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 import { getBrandBlogs } from '../../utils/brandBlogs';
+import { expiryLabel } from '../../lib/deals';
 
 export async function getStaticPaths() {
   const deals = await getCollection('deals');
@@ -45,6 +46,8 @@ const displayBadge =
       ? `UP TO ${deal.numeric_discount_percent}% OFF`
       : 'SALE LIVE'
     : deal.discount_value;
+
+const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
 const dealFaqs = [
   {
@@ -157,9 +160,20 @@ const structuredData = [
         </div>
       </div>
 
-      <span class="editorial-pill px-4 py-1.5 text-[14px] font-semibold text-ink">
-        {displayBadge}
-      </span>
+      <div class="flex flex-wrap items-center gap-2">
+        <span
+          data-expiry
+          data-end={deal.end_date || ''}
+          data-limited={deal.limited_time ? 'true' : 'false'}
+          class="editorial-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-medium text-ink-muted"
+        >
+          <Icon name="clock" class="h-3.5 w-3.5 shrink-0" />
+          <span data-expiry-text>{expiry.label}</span>
+        </span>
+        <span class="editorial-pill px-4 py-1.5 text-[14px] font-semibold text-ink">
+          {displayBadge}
+        </span>
+      </div>
     </div>
 
     <h1 class="text-3xl sm:text-5xl leading-[1.06] text-ink">

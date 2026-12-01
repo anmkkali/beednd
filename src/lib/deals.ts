@@ -30,9 +30,16 @@ export const shortDate = (iso: string) =>
 
 export const expiryLabel = (end: string | null | undefined, limited: boolean, now = Date.now()) => {
   if (end) {
-    const days = Math.ceil((new Date(end).getTime() - now) / 86_400_000);
-    if (days < 0) return { label: 'Expired', expired: true };
-    if (days <= 30) return { label: days === 0 ? 'Expires today' : `Expires in ${days}d`, expired: false };
+    const ms = new Date(end).getTime();
+    if (!Number.isNaN(ms)) {
+      const days = Math.ceil((ms - now) / 86_400_000);
+      if (days < 0) return { label: `Ended ${shortDate(end)}`, expired: true };
+      if (days === 0) return { label: 'Ends Today', expired: false };
+      if (days <= 7) return { label: `Ends ${shortDate(end)} (${days}d left)`, expired: false };
+      return { label: `Ends ${shortDate(end)}`, expired: false };
+    }
   }
-  return limited ? { label: 'Limited time', expired: false } : { label: '', expired: false };
+  return limited
+    ? { label: 'While stocks last', expired: false }
+    : { label: 'Ongoing offer', expired: false };
 };

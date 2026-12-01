@@ -90,13 +90,24 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
           )}
         </div>
       </div>
-      <span class:list={['editorial-pill shrink-0 whitespace-nowrap px-2 py-0.5 text-right text-[11px] font-semibold leading-tight text-ink', deal.is_coming_soon && 'border-ink/40 bg-base-900']}>
-        {deal.is_coming_soon ? (
-          <span data-i18n="coming_soon">Discount Coming Soon</span>
-        ) : (
-          deal.badge_text || deal.discount_value
-        )}
-      </span>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <span
+          data-expiry
+          data-end={deal.end_date || ''}
+          data-limited={deal.limited_time ? 'true' : 'false'}
+          class="editorial-pill inline-flex items-center gap-1 whitespace-nowrap px-2 py-0.5 text-[10px] font-medium text-ink-muted"
+        >
+          <Icon name="clock" class="h-2.5 w-2.5 shrink-0" />
+          <span data-expiry-text>{expiry.label}</span>
+        </span>
+        <span class:list={['editorial-pill shrink-0 whitespace-nowrap px-2 py-0.5 text-right text-[11px] font-semibold leading-tight text-ink', deal.is_coming_soon && 'border-ink/40 bg-base-900']}>
+          {deal.is_coming_soon ? (
+            <span data-i18n="coming_soon">Discount Coming Soon</span>
+          ) : (
+            deal.badge_text || deal.discount_value
+          )}
+        </span>
+      </div>
     </div>
 
     <!-- Title -->
@@ -252,15 +263,26 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
       )}
     </div>
 
-    <!-- Col 3: Right action column — badge at top, View offer & promo code at bottom -->
+    <!-- Col 3: Right action column — validity + badge at top, View offer & promo code at bottom -->
     <div class="flex shrink-0 flex-col justify-between items-end self-stretch gap-2 min-w-[8.5rem]">
-      <span class:list={['editorial-pill whitespace-nowrap px-2.5 py-0.5 text-right text-[12px] font-semibold leading-tight text-ink', deal.is_coming_soon && 'border-ink/40 bg-base-900']}>
-        {deal.is_coming_soon ? (
-          <span data-i18n="coming_soon">Discount Coming Soon</span>
-        ) : (
-          deal.badge_text || deal.discount_value
-        )}
-      </span>
+      <div class="flex flex-wrap items-center justify-end gap-1.5">
+        <span
+          data-expiry
+          data-end={deal.end_date || ''}
+          data-limited={deal.limited_time ? 'true' : 'false'}
+          class="editorial-pill inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-0.5 text-[11px] font-medium text-ink-muted"
+        >
+          <Icon name="clock" class="h-3 w-3 shrink-0" />
+          <span data-expiry-text>{expiry.label}</span>
+        </span>
+        <span class:list={['editorial-pill whitespace-nowrap px-2.5 py-0.5 text-right text-[12px] font-semibold leading-tight text-ink', deal.is_coming_soon && 'border-ink/40 bg-base-900']}>
+          {deal.is_coming_soon ? (
+            <span data-i18n="coming_soon">Discount Coming Soon</span>
+          ) : (
+            deal.badge_text || deal.discount_value
+          )}
+        </span>
+      </div>
       <div class="mt-auto flex flex-wrap items-center justify-end gap-2">
         {deal.promo_code && (
           <button type="button" class="copy-code-btn btn-outline px-2.5 py-1 text-[11.5px] font-mono font-semibold tracking-wider" data-code={deal.promo_code}>
@@ -287,18 +309,23 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
     });
 
     document.querySelectorAll<HTMLElement>('[data-expiry]').forEach((el) => {
-      const end = el.dataset.end ? Date.parse(el.dataset.end) : NaN;
+      const endRaw = el.dataset.end || '';
+      const end = endRaw ? Date.parse(endRaw) : NaN;
       const limited = el.dataset.limited === 'true';
       let label = '';
       if (!Number.isNaN(end)) {
+        const dStr = new Date(end).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
         const days = Math.ceil((end - now) / DAY);
-        if (days < 0) label = 'Expired';
-        else if (days <= 30) label = days === 0 ? 'Expires today' : `Expires in ${days}d`;
+        if (days < 0) label = `Ended ${dStr}`;
+        else if (days === 0) label = 'Ends Today';
+        else if (days <= 7) label = `Ends ${dStr} (${days}d left)`;
+        else label = `Ends ${dStr}`;
+      } else {
+        label = limited ? 'While stocks last' : 'Ongoing offer';
       }
-      if (!label && limited) label = 'Limited time';
       const text = el.querySelector('[data-expiry-text]');
       if (text) text.textContent = label;
-      el.classList.toggle('hidden', !label);
+      el.classList.remove('hidden');
     });
 
     // Hide expired deal banners automatically from active feeds (but keep visible inside #expired-brand-deals)
