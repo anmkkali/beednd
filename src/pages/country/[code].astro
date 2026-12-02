@@ -14,26 +14,93 @@ export async function getStaticPaths() {
 
   const allBrands = await getCollection('brands');
   const brandMap = new Map(allBrands.map((b) => [b.data.id, b.data]));
+  const allBanks = await getCollection('banks');
 
   const focusCodes = new Set(['PK', 'US', 'GB', 'IN', 'AE', 'SA', 'TR', 'NL', 'DE', 'JP', 'CN', 'BD', 'ZA', 'NG', 'KE', 'SG', 'CA', 'AU']);
   return countries
     .filter((c) => focusCodes.has(c.code))
     .map((country) => {
       const countryDeals = allDeals.filter((d) => d.data.country === country.code || d.data.country === 'GLOBAL');
+      const localDealsCount = countryDeals.filter((d) => d.data.country === country.code).length;
       const localBrands = allBrands.filter((b) => b.data.country === country.code);
+      const countryBanks = allBanks.filter((b) => b.data.country === country.code);
       return {
         params: { code: country.code.toLowerCase() },
-        props: { country, deals: countryDeals, localBrands, brandMap },
+        props: { country, deals: countryDeals, localDealsCount, localBrands, countryBanks, brandMap },
       };
     });
 }
 
-const { country, deals, localBrands, brandMap } = Astro.props;
+const { country, deals, localDealsCount, localBrands, countryBanks, brandMap } = Astro.props;
+const codeLower = country.code.toLowerCase();
+const pageUrl = `https://beednd.com/country/${codeLower}/`;
+const topBrandNames = localBrands.slice(0, 4).map((b) => b.data.name).join(', ');
+const topCities = country.cities.slice(0, 4).join(', ');
+
+const seoTitle = `${country.name} Discounts, Promo Codes & Brand Deals (Dec 2026)`;
+const seoDescription = `Explore ${deals.length}+ verified ${country.name} discounts, promo codes, and seasonal sales${topBrandNames ? ` from ${topBrandNames}` : ''}${countryBanks.length > 0 ? ' plus local bank card offers' : ''} on BeeDND (Bee Deals and Discounts).`;
+
+const countryFaqs = [
+  {
+    q: `How do I find verified ${country.name} promo codes and discounts on BeeDND?`,
+    a: `BeeDND (Bee Deals and Discounts) lists ${deals.length}+ active offers for shoppers in ${country.name}, including ${localDealsCount > 0 ? `${localDealsCount} country-specific deals` : 'local store sales'} and global AI, software, and travel discounts. Click any offer to copy the promo code or go straight to the official store sale.`,
+  },
+  {
+    q: countryBanks.length > 0
+      ? `Which bank card discounts are available in ${country.name}?`
+      : `Are international online deals and AI tool discounts valid in ${country.name}?`,
+    a: countryBanks.length > 0
+      ? `Shoppers in ${country.name} can browse card offers from ${countryBanks.slice(0, 4).map((b) => b.data.name).join(', ')} directly on BeeDND, covering dining, groceries, fashion, and travel.`
+      : `Yes. Alongside local ${country.name} offers, this page includes verified global promo codes, software free trials, and hotel deals that work for shoppers in ${country.name}.`,
+  },
+  {
+    q: `Which cities and brands are covered in ${country.name}?`,
+    a: `BeeDND tracks deals across major hubs in ${country.name}${topCities ? ` including ${topCities}` : ''}${topBrandNames ? `, featuring brands such as ${topBrandNames}` : ''}. Offers are reviewed regularly and expired codes are filtered out automatically.`,
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${country.name} Discounts, Promo Codes & Brand Deals`,
+    description: seoDescription,
+    url: pageUrl,
+    inLanguage: 'en',
+    about: {
+      '@type': 'Country',
+      name: country.name,
+    },
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'BeeDND — Bee Deals and Discounts',
+      url: 'https://beednd.com',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },
+      { '@type': 'ListItem', position: 2, name: `${country.name} Deals`, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: countryFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
 ---
 
 <BaseLayout
-  title={`${country.name} Deals, Promo Codes & Brand Sales`}
-  description={`Discover verified ${country.name} deals, promo codes, and seasonal brand discounts across fashion, footwear, kids, tech, and AI tools on BeeDND.`}
+  title={seoTitle}
+  description={seoDescription}
+  structuredData={structuredData}
   ignoreMarket={true}
 >
   <div class="mb-6 border-b editorial-rule pb-6">
@@ -42,14 +109,34 @@ const { country, deals, localBrands, brandMap } = Astro.props;
       <span>/</span>
       <span class="text-ink">{country.name} Deals</span>
     </nav>
-    <h1 class="text-4xl leading-[1.02] text-ink sm:text-5xl">{country.name} Deals &amp; Discounts</h1>
-    <p class="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-ink-muted">
-      Verified seasonal sales, promo codes, and brand offers for shoppers in {country.name}.
+    <h1 class="text-4xl leading-[1.02] text-ink sm:text-5xl">{country.name} Discounts &amp; Deals</h1>
+    <p class="mt-2.5 max-w-3xl text-[15px] leading-relaxed text-ink-muted">
+      Verified seasonal sales, promo codes, and brand offers for shoppers in {country.name}
+      {topCities ? ` (${topCities})` : ''} — curated daily by <a href="/about" class="text-ink underline-offset-4 hover:underline">BeeDND (Bee Deals and Discounts)</a>.
     </p>
+
+    <div class="mt-4 flex flex-wrap items-center gap-2 text-[13px]">
+      <a href="#country-deals-feed" class="editorial-pill px-3 py-1 font-medium text-ink transition-colors hover:border-ink">
+        Active Offers ({deals.length})
+      </a>
+      {localBrands.length > 0 && (
+        <a href="#country-brands" class="editorial-pill px-3 py-1 font-medium text-ink transition-colors hover:border-ink">
+          Local Brands ({localBrands.length})
+        </a>
+      )}
+      {countryBanks.length > 0 && (
+        <a href="#country-banks" class="editorial-pill px-3 py-1 font-medium text-ink transition-colors hover:border-ink">
+          Bank Card Discounts ({countryBanks.length})
+        </a>
+      )}
+      <a href="#country-faqs" class="editorial-pill px-3 py-1 font-medium text-ink transition-colors hover:border-ink">
+        FAQs
+      </a>
+    </div>
   </div>
 
   {localBrands.length > 0 && (
-    <section class="mb-8">
+    <section id="country-brands" class="mb-8 scroll-mt-24">
       <h2 class="mb-3 text-2xl text-ink">Top {country.name} Brands</h2>
       <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-4">
         {localBrands.slice(0, 16).map((brand) => (
@@ -65,7 +152,27 @@ const { country, deals, localBrands, brandMap } = Astro.props;
     </section>
   )}
 
-  <section>
+  {countryBanks.length > 0 && (
+    <section id="country-banks" class="mb-8 scroll-mt-24">
+      <div class="mb-3 flex items-baseline justify-between gap-2">
+        <h2 class="text-2xl text-ink">Bank Card Discounts in {country.name}</h2>
+        <a href="/banks" class="text-[13px] font-medium text-ink-muted hover:text-ink hover:underline">View all banks &rarr;</a>
+      </div>
+      <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-4">
+        {countryBanks.map((bank) => (
+          <a
+            href={`/banks/${bank.data.short_code}/`}
+            class="flex items-center gap-3 border-b border-r editorial-rule p-3 transition-colors hover:bg-base-900/70 sm:p-4"
+          >
+            <BrandMark name={bank.data.name} logoUrl={bank.data.logo_url} size="sm" />
+            <span class="truncate text-[14px] font-semibold text-ink">{bank.data.name}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="mb-10">
     <h2 class="mb-3 text-2xl text-ink">Active Offers in {country.name}</h2>
     <div id="country-deals-feed" class="scroll-mt-24 border-t editorial-rule">
       {deals.map((deal) => (
@@ -77,5 +184,20 @@ const { country, deals, localBrands, brandMap } = Astro.props;
       ))}
     </div>
     <Pagination target="country-deals-feed" />
+  </section>
+
+  <section id="country-faqs" class="scroll-mt-24 border-t editorial-rule pt-8">
+    <h2 class="mb-4 text-2xl text-ink">{country.name} Deals &amp; Promo Codes FAQ</h2>
+    <div class="divide-y divide-[var(--border)] border-y editorial-rule">
+      {countryFaqs.map((item) => (
+        <details class="group py-4">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-semibold text-ink">
+            <span>{item.q}</span>
+            <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-2.5 max-w-3xl text-[14.5px] leading-relaxed text-ink-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
   </section>
 </BaseLayout>
