@@ -1,11 +1,15 @@
 {
   "id": "engine-brandwide-30-off",
   "slug": "engine-brandwide-30-off",
-  "title": "Engine: 30% Off the Entire Brand, In-Store and Online",
-  "short_description": "Engine is offering 30% off across the whole brand, in its stores and on its online store in Pakistan. Sale dates and exclusions are set by Engine, so confirm them on the official store.",
+  "title": "Engine Pakistan: Flat 30% Off Winter Collections (Men, Women, Boys & Girls)",
+  "short_description": "Engine Pakistan is offering Flat 30% Off on Winter Featured Collections across Men, Women, Boys & Girls including suede and leather jackets, knitwear, and western wear online and in stores.",
   "brand_id": "engine",
   "country": "PK",
-  "cities": [],
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -16,25 +20,26 @@
   ],
   "discount_type": "percentage",
   "discount_value": "30% OFF",
-  "badge_text": "30% off entire brand",
+  "badge_text": "Flat 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Applies to the whole brand, in stores and online, as announced by Engine.",
+    "Verified directly on engine.com.pk across Men, Women, Boys, and Girls Winter collections.",
     "Sale dates and exclusions are set by Engine and can change.",
     "Confirm the final price on the official store or at the outlet."
   ],
-  "start_date": "2026-11-21T10:00:00Z",
-  "end_date": null,
-  "source_url": "https://www.engine.com.pk",
-  "affiliate_url": "https://www.engine.com.pk",
-  "last_verified_at": "2026-11-21T10:00:00Z",
-  "status": "expired",
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.engine.com.pk/",
+  "affiliate_url": "https://www.engine.com.pk/",
+  "last_verified_at": "2026-12-02T21:08:00Z",
+  "status": "active",
   "is_trending": true,
+  "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=engine.com.pk&sz=128",
-    "alt": "Engine"
+    "src": "/images/logos/engine.png",
+    "alt": "Engine Pakistan Flat 30% Off Winter Collections"
   },
   "tags": [
     "men",
@@ -42,6 +47,7 @@
     "kids",
     "shirts",
     "trousers",
+    "jackets",
     "western",
     "winter"
   ]

@@ -49,6 +49,23 @@ const displayBadge =
 
 const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
+const isAI = deal.category === 'ai-tools';
+const isTravel = deal.category === 'travel-lifestyle';
+const isFreeOrTrial = deal.offer_kind === 'free' || deal.offer_kind === 'trial' || deal.offer_kind === 'credits' || /free|trial/i.test(displayBadge || '');
+const redeemText = isAI
+  ? isFreeOrTrial
+    ? `No code needed — activate the ${displayBadge.toLowerCase()} directly on ${brandLabel}'s official pricing page.`
+    : `No code needed — promotional pricing applies automatically on ${brandLabel}'s official checkout (toggle Annual billing for max savings).`
+  : deal.deal_type === 'bank-card'
+    ? `No code needed — pay with an eligible partner bank card at checkout to unlock the discount automatically.`
+    : isTravel
+      ? `No code needed — promotional fares and stay packages apply directly on ${brandLabel}'s official booking page.`
+      : deal.channels.includes('in-store')
+        ? `No code needed — discount is applied directly on store tags and online checkout.`
+        : `No code needed — markdown prices apply automatically on the official ${brandLabel} website.`;
+
+const ctaLabel = isAI ? (isFreeOrTrial ? 'Claim Free Plan' : 'Get Offer') : isTravel ? 'View Official Offer' : 'Visit Store';
+
 const dealFaqs = [
   {
     q: `How do I claim this ${brandLabel} ${displayBadge} offer?`,
@@ -206,7 +223,7 @@ const structuredData = [
       ) : (
         <div>
           <p class="text-[12px] font-semibold uppercase tracking-[0.15em] text-ink-muted">How to Redeem</p>
-          <p class="mt-1 text-[16px] font-semibold text-ink">No code needed — discount is applied directly on store tags.</p>
+          <p class="mt-1 text-[16px] font-semibold text-ink">{redeemText}</p>
         </div>
       )}
 
@@ -216,7 +233,7 @@ const structuredData = [
         rel="nofollow sponsored noopener noreferrer"
         class="btn-primary inline-flex shrink-0 items-center justify-center gap-2 px-6 py-3 text-[14px] font-semibold"
       >
-        <span>Visit Store</span>
+        <span>{ctaLabel}</span>
         <Icon name="arrow" class="h-4 w-4" />
       </a>
     </div>
@@ -244,13 +261,17 @@ const structuredData = [
       <h2 class="text-2xl text-ink mb-3">How to Claim This {brandLabel} Offer</h2>
       <div class="space-y-2.5 text-[15px] leading-relaxed text-ink-muted">
         <p>
-          This verified {brandLabel} promotion ({displayBadge}) is available {deal.channels.length === 2 ? 'both online and in-store' : deal.channels[0] === 'online' ? 'online' : 'in-store'} across {deal.cities.length > 0 ? deal.cities.join(', ') : countryLabel}.
+          This verified {brandLabel} {isAI ? 'offer' : 'promotion'} ({displayBadge}) is available {isAI ? 'online worldwide' : `${deal.channels.length === 2 ? 'both online and in-store' : deal.channels[0] === 'online' ? 'online' : 'in-store'} ${deal.cities.length > 0 ? `across ${deal.cities.join(', ')}` : deal.country === 'GLOBAL' ? 'worldwide' : `in ${countryLabel}`}`}.
           {deal.promo_code
             ? ` Copy the promo code ${deal.promo_code} above, proceed to the official ${brandLabel} checkout, and paste it in the discount or voucher box before paying.`
-            : ` No manual coupon code is required — click "Visit Store" to go straight to the official ${brandLabel} offer page where qualifying markdowns apply automatically.`}
+            : isAI
+              ? ` No manual coupon code is required — click "${ctaLabel}" above to go straight to ${brandLabel}'s official pricing or sign-up page.`
+              : ` No manual coupon code is required — click "${ctaLabel}" above to go straight to the official ${brandLabel} offer page where qualifying markdowns apply automatically.`}
         </p>
         <p>
-          Offer verified on {deal.last_verified_at.split('T')[0]}{deal.end_date ? ` and scheduled to remain valid through ${deal.end_date.split('T')[0]}` : ''}. To maximize savings, check if your bank card or loyalty membership stacks with this {brandLabel} promotion at checkout.
+          Offer verified on {deal.last_verified_at.split('T')[0]}{deal.end_date ? ` and scheduled to remain valid through ${deal.end_date.split('T')[0]}` : ''}. {isAI
+            ? `Check ${brandLabel}'s official pricing page for usage limits, student/startup credits, or annual billing discounts.`
+            : `To maximize savings, check if your bank card or loyalty membership stacks with this ${brandLabel} promotion at checkout.`}
         </p>
       </div>
     </div>

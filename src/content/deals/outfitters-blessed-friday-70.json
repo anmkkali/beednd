@@ -1,8 +1,8 @@
 {
   "id": "outfitters-blessed-friday-70",
   "slug": "outfitters-blessed-friday-70",
-  "title": "Outfitters: December Winter Sale Up to 70% Off",
-  "short_description": "Outfitters December winter sale is live with up to 70% off on jackets, sweaters, denim, knitwear, and youth fashion — online and in-store across Pakistan.",
+  "title": "Outfitters: Special Prices Flat 50% & 30% Off (+ 60% Off & Beyond)",
+  "short_description": "Outfitters Pakistan live Special Prices offer Flat 50% & 30% Off (plus 60% Off & Beyond clearance) on men's, women's, and juniors' tees, hoodies, outerwear, denim, and footwear.",
   "brand_id": "outfitters",
   "country": "PK",
   "cities": [
@@ -19,20 +19,21 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 70% OFF",
-  "badge_text": "Up to 70% Off",
-  "numeric_discount_percent": 70,
+  "discount_value": "FLAT 50% | 30% OFF",
+  "badge_text": "Flat 50% | 30% Off",
+  "numeric_discount_percent": 50,
+  "seo_title": "Outfitters Special Prices Flat 50% & 30% Off (Dec 2026) | Pakistan",
+  "seo_description": "Shop Outfitters Pakistan live Special Prices Flat 50% & 30% Off plus 60% Off & Beyond clearance on hoodies, jackets, denim & footwear.",
   "terms_and_conditions": [
-    "Verified from official Outfitters brand sale announcements and seasonal campaign.",
-    "Discount applies to selected styles — check product pages for exact savings.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official Outfitters store."
+    "Verified directly on outfitters.com.pk under Special Prices (Flat 50% | 30% Off) and 60% Off & Beyond.",
+    "Discount applies directly on marked styles — no promo code needed.",
+    "Dates, stock, and category exclusions are set by Outfitters Pakistan."
   ],
   "start_date": "2026-12-01T00:00:00Z",
   "end_date": "2026-12-31T23:59:00Z",
-  "source_url": "https://outfitters.com.pk/collections/sale",
-  "affiliate_url": "https://outfitters.com.pk/collections/sale",
-  "last_verified_at": "2026-12-01T00:00:00Z",
+  "source_url": "https://outfitters.com.pk/",
+  "affiliate_url": "https://outfitters.com.pk/",
+  "last_verified_at": "2026-12-02T21:05:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -40,7 +41,7 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=outfitters.com.pk&sz=128",
-    "alt": "Outfitters December Winter Sale Up to 70% Off"
+    "alt": "Outfitters Special Prices Flat 50% and 30% Off"
   },
   "tags": [
     "men",
@@ -52,7 +53,5 @@
     "knitwear",
     "winter",
     "december-sale"
-  ],
-  "seo_title": "Outfitters Winter & Blessed Friday Sale (Dec 2026) — Up to 70% Off",
-  "seo_description": "Shop Outfitters Pakistan December Winter Sale up to 70% off jackets, sweaters, hoodies & denim online and in-store across Lahore, Karachi & Islamabad."
+  ]
 }

@@ -23,17 +23,17 @@
     "Applies to selected men's casual shirts, oxford shirts, and western wear while stock lasts."
   ],
   "start_date": "2026-11-30T00:00:00Z",
-  "end_date": "2026-12-07T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://engine.com.pk/collections/men-flat-70-off",
   "affiliate_url": "https://engine.com.pk/collections/men-flat-70-off",
-  "last_verified_at": "2026-11-30T02:42:00Z",
+  "last_verified_at": "2026-12-02T21:08:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
-    "src": "/api/logo?d=engine.com.pk",
+    "src": "/images/logos/engine.png",
     "alt": "Engine"
   },
   "tags": [
