@@ -3,7 +3,7 @@ title: "When Fashion & Tech Brands Drop Their Biggest Discounts"
 description: "A clean month-by-month calendar for shopping clothing clearance events, software renewals, and seasonal store markdowns without overpaying."
 published_date: "2026-11-18T09:00:00Z"
 author: "BeeDND Team"
-hero_image: "/images/blog/uk-fashion.webp"
+hero_image: "/images/blog/seasonal-sale-calendar-figma.webp"
 target_country: "GLOBAL"
 featured_deal_ids: ["khaadi-summer-clearance-50-off", "nike-members-extra-25-off"]
 tags: ["shopping calendar", "fashion sales", "seasonal discounts"]

@@ -3,7 +3,7 @@ title: "Extended Cyber Monday Software & AI Deals Still Live Until December 7, 2
 description: "Missed Cyber Monday? Claim verified 50%–90% off extended Cyber Week software, AI, VPN, and hosting deals still live through December 7, 2026 — AppSumo, Surfshark, Hostinger, Cloudways, NordVPN, Adobe & ElevenLabs."
 published_date: "2026-12-01T00:40:00Z"
 author: "BeeDND Team"
-hero_image: "/images/blog/cyber-week-software-deals-dec-2026.webp"
+hero_image: "/images/blog/cyber-week-software-figma.webp"
 target_country: "GLOBAL"
 featured_deal_ids:
   - "appsumo-cyber-week-90-off"

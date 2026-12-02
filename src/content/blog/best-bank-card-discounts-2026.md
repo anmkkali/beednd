@@ -3,7 +3,7 @@ title: "Best Bank Card Discounts in Pakistan (2026): HBL vs Meezan vs Alfalah"
 description: "Comprehensive guide comparing the biggest dining, shopping, and fuel discounts on HBL, Meezan, and Bank Alfalah debit and credit cards."
 published_date: "2026-11-20T10:00:00Z"
 author: "BeeDND Team"
-hero_image: "/images/blog/bank-cards.webp"
+hero_image: "/images/blog/bank-cards-2026-figma.webp"
 target_country: "PK"
 featured_deal_ids: ["khaadi-summer-clearance-50-off", "sapphire-ready-to-wear-20-off"]
 tags: ["bank discounts", "hbl", "meezan", "alfalah", "credit cards", "pakistan shopping"]

@@ -3,7 +3,7 @@ title: "AI Models Compared 2026: Gemini vs Claude vs GPT — Coding, Speed, Stre
 description: "An honest breakdown of Gemini, Claude, and ChatGPT models in 2026: which model wins at coding, long-context research, creative writing, and where to claim free tiers."
 published_date: "2026-11-29"
 author: "BeeDND Team"
-hero_image: "/images/blog/ai-models-compare.svg"
+hero_image: "/images/blog/ai-models-compare-figma.webp"
 target_country: "GLOBAL"
 is_published: true
 tags:

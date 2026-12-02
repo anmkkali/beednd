@@ -3,7 +3,7 @@ title: "Upcoming Flagship Smartphones & Tech Launches: New Features, Specs & Pre
 description: "What to expect from upcoming Apple iPhone, Samsung Galaxy, and Google Pixel flagship launches — camera, AI chip upgrades, battery gains, and how to catch early trade-in discounts."
 published_date: "2026-11-29"
 author: "BeeDND Team"
-hero_image: "/images/blog/flagship-phones.svg"
+hero_image: "/images/blog/flagship-phones-figma.webp"
 target_country: "GLOBAL"
 is_published: true
 tags:

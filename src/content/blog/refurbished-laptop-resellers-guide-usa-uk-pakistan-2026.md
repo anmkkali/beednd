@@ -3,7 +3,7 @@ title: "Refurbished ThinkPad vs M1 MacBook Air Under $500 in 2026: Back Market &
 description: "Should you buy a refurbished M1 MacBook Air or an AMD Ryzen ThinkPad under $500? Real buyer pros/cons, Back Market condition tiers, and verified laptop deals."
 published_date: "2026-11-30"
 author: "BeeDND Team"
-hero_image: "/images/blog/refurbished-laptops-2026.webp"
+hero_image: "/images/blog/refurbished-laptops-figma.webp"
 target_country: "GLOBAL"
 is_published: true
 tags:
