@@ -1,0 +1,49 @@
+{
+  "id": "boyner-tr-winter-sale",
+  "slug": "boyner-tr-winter-sale",
+  "title": "Boyner Turkey December Winter & New Year Sale: Up to 50% Off",
+  "short_description": "Boyner Turkey December winter markdowns up to 50% off outerwear, Nike & Adidas sneakers, cosmetics, and Hopi Paracik bonus campaigns.",
+  "brand_id": "boyner",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Valid on selected winter collections at boyner.com.tr and Turkey stores.",
+    "Check Hopi app for extra Paracik bonus campaigns."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.boyner.com.tr/",
+  "affiliate_url": "https://www.boyner.com.tr/",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=boyner.com.tr&sz=128",
+    "alt": "Boyner Turkey Winter Sale Up to 50% Off"
+  },
+  "tags": [
+    "winter",
+    "sneakers",
+    "hopi",
+    "turkey"
+  ]
+}

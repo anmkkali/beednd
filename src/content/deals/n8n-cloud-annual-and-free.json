@@ -1,0 +1,46 @@
+{
+  "id": "n8n-cloud-annual-and-free",
+  "slug": "n8n-cloud-annual-and-free",
+  "title": "n8n AI Automation: Free Self-Hosted Edition + 20% Off Annual Cloud",
+  "short_description": "Run n8n AI workflow automation 100% free on your own server with the Community Edition, or save ~20% on n8n Cloud Starter & Pro with annual billing.",
+  "brand_id": "n8n",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off + Free",
+  "numeric_discount_percent": 20,
+  "seo_title": "n8n Pricing, Free Self-Hosted & 20% Annual Discount (Dec 2026)",
+  "seo_description": "Use n8n free self-hosted Community Edition or save ~20% on n8n Cloud annual billing for AI agents & workflow automation.",
+  "terms_and_conditions": [
+    "Self-hosted n8n Community Edition is free via Docker/npm.",
+    "Annual billing toggle on n8n.io/pricing reduces Cloud Starter & Pro plans by ~20%."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://n8n.io/pricing/",
+  "affiliate_url": "https://n8n.io/pricing/",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=n8n.io&sz=128",
+    "alt": "n8n Free Self-Hosted & 20% Off Cloud"
+  },
+  "tags": [
+    "ai-agents",
+    "automation",
+    "self-hosted",
+    "free-tier"
+  ]
+}

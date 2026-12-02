@@ -1,0 +1,52 @@
+{
+  "id": "argos-uk-christmas-sale",
+  "slug": "argos-uk-christmas-sale",
+  "title": "Argos UK Christmas Sale & Toy Offers: Up to 50% Off + Click & Collect",
+  "short_description": "Save up to 50% on Christmas toys, LEGO sets, PlayStation & Xbox bundles, smart home tech, and small appliances at Argos UK with same-day Click & Collect.",
+  "brand_id": "argos",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "seo_title": "Argos Christmas Sale & Toy Deals UK (Dec 2026) — Up to 50% Off",
+  "seo_description": "Shop Argos UK December Christmas deals up to 50% off toys, LEGO, gaming & tech with same-day Click & Collect.",
+  "terms_and_conditions": [
+    "Valid on selected Christmas clearance, toy multi-buys, and tech lines at argos.co.uk.",
+    "Earn and spend Nectar points on eligible UK orders."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.argos.co.uk/events/clearance",
+  "affiliate_url": "https://www.argos.co.uk/events/clearance",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=argos.co.uk&sz=128",
+    "alt": "Argos UK Christmas Sale Up to 50% Off"
+  },
+  "tags": [
+    "christmas",
+    "toys",
+    "tech",
+    "gaming",
+    "uk"
+  ]
+}

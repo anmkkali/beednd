@@ -1,0 +1,50 @@
+{
+  "id": "centrepoint-uae-festive-sale",
+  "slug": "centrepoint-uae-festive-sale",
+  "title": "Centrepoint UAE National Day & December Sale: Up to 60% Off",
+  "short_description": "Save up to 60% at Centrepoint UAE across Babyshop, Splash, Shoemart, and Lifestyle during UAE National Day and Dubai Shopping Festival season.",
+  "brand_id": "centrepoint",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Valid online at centrepointstores.com and UAE mall locations.",
+    "Earn and redeem Shukran loyalty points at checkout."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.centrepointstores.com/ae/en/",
+  "affiliate_url": "https://www.centrepointstores.com/ae/en/",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=centrepointstores.com&sz=128",
+    "alt": "Centrepoint UAE National Day & December Sale Up to 60% Off"
+  },
+  "tags": [
+    "national-day",
+    "dsf",
+    "babyshop",
+    "splash",
+    "uae"
+  ]
+}

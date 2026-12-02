@@ -1,0 +1,43 @@
+{
+  "id": "napkin-ai-free-starter",
+  "slug": "napkin-ai-free-starter",
+  "title": "Napkin AI: Free Starter Plan for Instant Text-to-Diagram Visuals",
+  "short_description": "Generate editable flowcharts, infographics, and slide diagrams from plain text for free on Napkin AI Starter, or save with annual Pro billing.",
+  "brand_id": "napkin-ai",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "freebie",
+  "discount_value": "FREE PLAN",
+  "badge_text": "Free Plan",
+  "terms_and_conditions": [
+    "Free Starter plan includes weekly AI visual credits and PNG/SVG export.",
+    "No credit card required to start on napkin.ai."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.napkin.ai/pricing",
+  "affiliate_url": "https://www.napkin.ai/pricing",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "free",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=napkin.ai&sz=128",
+    "alt": "Napkin AI Free Starter Plan"
+  },
+  "tags": [
+    "diagrams",
+    "infographics",
+    "free-tier",
+    "presentations"
+  ]
+}

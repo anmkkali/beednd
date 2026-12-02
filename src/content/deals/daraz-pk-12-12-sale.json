@@ -1,0 +1,51 @@
+{
+  "id": "daraz-pk-12-12-sale",
+  "slug": "daraz-pk-12-12-sale",
+  "title": "Daraz Pakistan 12.12 Grand Year-End Sale: Up to 80% Off + Bank Vouchers",
+  "short_description": "Shop Daraz Pakistan 12.12 Grand Year-End Sale with up to 80% off electronics, winter fashion & appliances plus HBL/Meezan/Easypaisa/JazzCash vouchers.",
+  "brand_id": "daraz",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 80% OFF",
+  "badge_text": "Up to 80% Off",
+  "numeric_discount_percent": 80,
+  "seo_title": "Daraz 12.12 Sale Pakistan (Dec 2026) — Up to 80% Off & Vouchers",
+  "seo_description": "Daraz Pakistan 12.12 Grand Year-End Sale: up to 80% off phones, fashion & home plus bank card, Easypaisa & JazzCash vouchers.",
+  "terms_and_conditions": [
+    "Collect Daraz platform vouchers and bank card discounts in the Daraz app before checkout.",
+    "12.12 deals include flash sales, Free Shipping promos, and partner wallet discounts."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-18T23:59:00Z",
+  "source_url": "https://www.daraz.pk/",
+  "affiliate_url": "https://www.daraz.pk/",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=daraz.pk&sz=128",
+    "alt": "Daraz Pakistan 12.12 Sale Up to 80% Off"
+  },
+  "tags": [
+    "12-12",
+    "daraz",
+    "electronics",
+    "fashion",
+    "pakistan"
+  ]
+}

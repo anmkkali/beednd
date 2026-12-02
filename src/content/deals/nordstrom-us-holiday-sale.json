@@ -1,0 +1,49 @@
+{
+  "id": "nordstrom-us-holiday-sale",
+  "slug": "nordstrom-us-holiday-sale",
+  "title": "Nordstrom US December Holiday & Designer Clearance: Up to 50% Off",
+  "short_description": "Save up to 50% on designer clothing, winter boots, handbags, and prestige beauty gift sets at Nordstrom US with free standard shipping & returns.",
+  "brand_id": "nordstrom",
+  "country": "US",
+  "cities": [
+    "Seattle",
+    "New York",
+    "Los Angeles"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Markdowns apply to selected designer and holiday clearance items.",
+    "Free standard shipping and returns on eligible US orders."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.nordstrom.com/browse/sale",
+  "affiliate_url": "https://www.nordstrom.com/browse/sale",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nordstrom.com&sz=128",
+    "alt": "Nordstrom US Holiday Sale Up to 50% Off"
+  },
+  "tags": [
+    "christmas",
+    "designer",
+    "footwear",
+    "us"
+  ]
+}

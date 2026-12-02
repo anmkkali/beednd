@@ -1,0 +1,49 @@
+{
+  "id": "marks-spencer-christmas-deals",
+  "slug": "marks-spencer-christmas-deals",
+  "title": "Marks & Spencer UK Christmas & Winter Sale: Up to 40% Off Fashion & Gifts",
+  "short_description": "Save up to 40% on M&S winter knitwear, partywear, cashmere, and festive gift hampers online at marksandspencer.com and across UK stores.",
+  "brand_id": "marks-spencer",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Valid on selected M&S winter fashion, homeware, and festive gift lines.",
+    "Check Sparks app for personalized extra rewards."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-26T23:59:00Z",
+  "source_url": "https://www.marksandspencer.com/l/offers",
+  "affiliate_url": "https://www.marksandspencer.com/l/offers",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=marksandspencer.com&sz=128",
+    "alt": "Marks & Spencer UK Christmas Sale Up to 40% Off"
+  },
+  "tags": [
+    "christmas",
+    "winter",
+    "fashion",
+    "uk"
+  ]
+}

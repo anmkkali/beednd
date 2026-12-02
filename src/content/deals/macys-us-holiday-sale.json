@@ -1,0 +1,50 @@
+{
+  "id": "macys-us-holiday-sale",
+  "slug": "macys-us-holiday-sale",
+  "title": "Macy's US Christmas & Holiday Gift Sale: Up to 60% Off Coats, Beauty & Home",
+  "short_description": "Shop Macy's December Holiday & 12 Days of Deals with up to 60% off winter coats, designer apparel, jewelry, and cosmetics gift sets across the US.",
+  "brand_id": "macys",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Chicago",
+    "Los Angeles"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Valid on selected holiday gift sets, winter outerwear, and clearance items at macys.com.",
+    "Star Rewards members earn bonus points on qualifying orders."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-25T23:59:00Z",
+  "source_url": "https://www.macys.com/shop/sale",
+  "affiliate_url": "https://www.macys.com/shop/sale",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=macys.com&sz=128",
+    "alt": "Macy's US Christmas & Holiday Sale Up to 60% Off"
+  },
+  "tags": [
+    "christmas",
+    "holiday",
+    "fashion",
+    "beauty",
+    "us"
+  ]
+}

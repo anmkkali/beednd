@@ -1,0 +1,44 @@
+{
+  "id": "capcut-pro-annual-discount",
+  "slug": "capcut-pro-annual-discount",
+  "title": "CapCut AI Video Editor: Free Plan + Save Up to 25% on Pro Annual",
+  "short_description": "Edit short-form videos free on CapCut or switch to CapCut Pro annual billing to save up to 25% on AI auto-captions, avatars, and 4K exports.",
+  "brand_id": "capcut",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Free tier includes core editing tools and templates.",
+    "Annual Pro billing cuts monthly cost by up to 25% depending on region."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.capcut.com/",
+  "affiliate_url": "https://www.capcut.com/",
+  "last_verified_at": "2026-12-02T05:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=capcut.com&sz=128",
+    "alt": "CapCut Pro Annual Discount Up to 25% Off"
+  },
+  "tags": [
+    "video-editing",
+    "ai-captions",
+    "free-plan",
+    "creators"
+  ]
+}

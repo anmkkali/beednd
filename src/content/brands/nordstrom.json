@@ -1,0 +1,28 @@
+{
+  "id": "nordstrom",
+  "name": "Nordstrom",
+  "slug": "nordstrom",
+  "logo_url": "https://www.google.com/s2/favicons?domain=nordstrom.com&sz=128",
+  "website_url": "https://www.nordstrom.com/browse/sale",
+  "country": "US",
+  "categories": [
+    "clothing-fashion",
+    "footwear",
+    "beauty-wellness"
+  ],
+  "short_bio": "Nordstrom is a premier US luxury and designer fashion retailer known for free shipping, Half-Yearly sales, holiday beauty exclusives, and top footwear brands.",
+  "founded_year": "1901",
+  "parent_company": "Nordstrom, Inc.",
+  "headquarters": "Seattle, Washington, USA",
+  "serving_regions": "United States, Canada & nordstrom.com",
+  "target_audience": "Luxury fashion, designer footwear, and prestige beauty shoppers in the US looking for curated designer markdowns and free returns.",
+  "customer_favorites": "Shoppers love Nordstrom designer handbags, UGG & On Running footwear, prestige beauty holiday sets, and Half-Yearly Sale clearance.",
+  "seo_title": "Nordstrom Holiday Sale & Clearance (Dec 2026) — Up to 50% Off",
+  "seo_description": "Shop Nordstrom US December Holiday & Year-End Sale up to 50% off designer fashion, UGG boots, beauty gift sets & free standard shipping.",
+  "known_for": [
+    "Designer Markdowns",
+    "Free Shipping & Returns",
+    "Nordy Club"
+  ],
+  "about": "Nordstrom (founded in 1901 in Seattle) is a leading American fashion specialty retailer carrying luxury apparel, designer shoes, handbags, and prestige skincare.\n\nShoppers enjoy free standard shipping and easy returns, plus Nordy Club rewards notes and up to 50% off during December Holiday and Half-Yearly clearance events."
+}
