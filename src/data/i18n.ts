@@ -45,7 +45,7 @@ export const UI_TRANSLATIONS: Record<LangCode, Record<string, string>> = {
     light_mode: 'Light mode',
     submit_deal: 'Submit deal',
     hero_badge: 'Live & verified daily',
-    hero_title: 'BeeDND: Real brand sales, live the moment they drop.',
+    hero_title: 'Real brand sales, live the moment they drop.',
     hero_subtitle: 'BeeDND (Bee Deals and Discounts · BDND) puts new brand sales, promo codes, and bank card offers live the moment they drop — matched to your country, city, and language with zero expired clutter.',
     read_blog: 'Read Blog',
     brands_with_offers: 'Brands with offers',
