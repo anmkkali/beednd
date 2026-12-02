@@ -74,11 +74,15 @@ const structuredData = [
     })),
   },
 ];
+const fallbackBrandTitle = `${brand.name} Discount Codes & Deals (Dec 2026) — ${topOffer}`;
+const fallbackBrandDesc = deals.length > 0
+  ? `${deals.length} verified ${brand.name} promo codes & sales in ${countryLabel} (Dec 2026), including ${topOffer}. ${brand.short_bio} Updated daily on BeeDND.`
+  : `${brand.name} deals, promo codes & seasonal sales in ${countryLabel} (Dec 2026). ${brand.short_bio} Track upcoming drops on BeeDND.`;
 ---
 
 <BaseLayout
-  title={brand.seo_title || `${brand.name} Discount Codes & Deals (Dec 2026) — ${topOffer} | ${countryLabel}`}
-  description={brand.seo_description || `Verified ${brand.name} promo codes, ${topOffer.toLowerCase()}, and seasonal offers in ${countryLabel} for Dec 2026. ${brand.short_bio} Updated daily on BeeDND.`}
+  title={brand.seo_title || fallbackBrandTitle}
+  description={brand.seo_description || fallbackBrandDesc}
   image={brand.banner_image}
   noindex={deals.length === 0 && expiredDeals.length === 0}
   ignoreMarket={true}

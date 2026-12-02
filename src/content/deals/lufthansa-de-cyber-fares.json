@@ -1,8 +1,8 @@
 {
   "id": "lufthansa-de-cyber-fares",
   "slug": "lufthansa-de-cyber-fares",
-  "title": "Lufthansa: Cyber Week & Winter Flight Offers",
-  "short_description": "Discounted economy and business fares on European and long-haul flights.",
+  "title": "Lufthansa Winter Flight Deals: Up to 20% Off Economy & Business Fares",
+  "short_description": "Save up to 20% on Lufthansa winter & holiday economy and business fares across European and long-haul routes from Germany.",
   "brand_id": "lufthansa",
   "country": "DE",
   "cities": [
@@ -18,18 +18,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "CYBER FARES",
-  "badge_text": "Flight Offers",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Verified from official Lufthansa seasonal flight campaign.",
+    "Fares vary by route, travel window, and cabin class."
   ],
   "start_date": "2026-11-23T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.lufthansa.com/",
   "affiliate_url": "https://www.lufthansa.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-03T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -41,5 +41,7 @@
   },
   "tags": [
     "flights"
-  ]
+  ],
+  "seo_title": "Lufthansa Flight Deals & Promo Codes (Dec 2026) — Up to 20% Off",
+  "seo_description": "Save up to 20% on Lufthansa winter & holiday flights from Berlin, Munich & Frankfurt. Verified Dec 2026 fares and booking terms on BeeDND."
 }

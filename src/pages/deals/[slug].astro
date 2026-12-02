@@ -114,11 +114,15 @@ const structuredData = [
     })),
   },
 ];
+const fallbackTitle = cleanTitle.length > 46
+  ? `${brandLabel} ${deal.badge_text || displayBadge} (Dec 2026) — ${countryLabel}`
+  : `${cleanTitle} (Dec 2026) — ${displayBadge}`;
+const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : ''}${deal.short_description} Verified ${brandLabel} (${displayBadge}) offer in ${countryLabel} on BeeDND.`;
 ---
 
 <BaseLayout
-  title={deal.seo_title || `${cleanTitle} (Dec 2026) — ${displayBadge} | ${countryLabel}`}
-  description={deal.seo_description || `${deal.short_description} Verified ${brandLabel} ${deal.badge_text || deal.discount_value} deal in ${countryLabel} — view terms, validity & store link on BeeDND.`}
+  title={deal.seo_title || fallbackTitle}
+  description={deal.seo_description || fallbackDesc}
   image={deal.banner_image}
   structuredData={structuredData}
 >
