@@ -1,0 +1,48 @@
+{
+  "id": "avari-hotels-pk-winter-staycation",
+  "slug": "avari-hotels-pk-winter-staycation",
+  "title": "Avari Hotels & Avari Xpress Pakistan: Weekend Staycations & Up to 30% Off",
+  "short_description": "Enjoy direct-booking weekend staycation packages and up to 30% off partner bank card dining & room deals at Avari Lahore, Karachi, and Avari Xpress Islamabad.",
+  "brand_id": "avari-hotels",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad",
+    "Multan"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Valid on direct bookings at avari.com and eligible partner bank cards at participating Avari properties."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.avari.com/",
+  "affiliate_url": "https://www.avari.com/",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=avari.com&sz=128",
+    "alt": "Avari Hotels Pakistan Deals"
+  },
+  "tags": [
+    "hotels",
+    "staycation",
+    "pakistan"
+  ]
+}

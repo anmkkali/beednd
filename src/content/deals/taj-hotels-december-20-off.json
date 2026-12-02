@@ -1,0 +1,48 @@
+{
+  "id": "taj-hotels-december-20-off",
+  "slug": "taj-hotels-december-20-off",
+  "title": "Taj Hotels India: \"A December to Remember\" 20% Off Breakfast-Inclusive Stays",
+  "short_description": "Save 20% on breakfast-inclusive luxury stays across Taj palaces, resorts, and city hotels in India, London, and Dubai through Dec 29, 2026.",
+  "brand_id": "taj-hotels",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "New Delhi",
+    "Jaipur",
+    "Udaipur",
+    "Goa"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off + Breakfast",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Valid for stays through Dec 29, 2026 at participating Taj Hotels properties."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-29T23:59:00Z",
+  "source_url": "https://www.tajhotels.com/en-in/offers",
+  "affiliate_url": "https://www.tajhotels.com/en-in/offers",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=tajhotels.com&sz=128",
+    "alt": "Taj Hotels December 20% Off"
+  },
+  "tags": [
+    "hotels",
+    "luxury",
+    "india"
+  ]
+}

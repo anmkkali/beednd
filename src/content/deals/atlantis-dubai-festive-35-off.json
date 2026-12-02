@@ -1,0 +1,46 @@
+{
+  "id": "atlantis-dubai-festive-35-off",
+  "slug": "atlantis-dubai-festive-35-off",
+  "title": "Atlantis Dubai (The Palm & The Royal): Up to 35% Off + Kids Stay & Dine Free",
+  "short_description": "Save up to 35% off rooms & suites at Atlantis, The Palm (and 20% off Atlantis The Royal) with unlimited Aquaventure access & kids stay free perks.",
+  "brand_id": "atlantis-dubai",
+  "country": "AE",
+  "cities": [
+    "Dubai"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "badge_text": "Up to 35% Off",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "Valid on selected winter & festive stays booked via atlantis.com/dubai.",
+    "Includes complimentary Aquaventure World & Lost Chambers Aquarium access."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.atlantis.com/dubai/reservations/special-offers",
+  "affiliate_url": "https://www.atlantis.com/dubai/reservations/special-offers",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=atlantis.com&sz=128",
+    "alt": "Atlantis Dubai Festive Offers Up to 35% Off"
+  },
+  "tags": [
+    "hotels",
+    "dubai",
+    "resorts",
+    "uae"
+  ]
+}

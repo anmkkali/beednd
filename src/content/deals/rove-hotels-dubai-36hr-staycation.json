@@ -1,0 +1,44 @@
+{
+  "id": "rove-hotels-dubai-36hr-staycation",
+  "slug": "rove-hotels-dubai-36hr-staycation",
+  "title": "Rove Hotels Dubai: 36-Hour Winter Staycation (9 AM Check-in to 9 PM Check-out)",
+  "short_description": "Get a full 36 hours in Downtown Dubai, Dubai Marina, or La Mer for the price of 1 night with Rove Hotels 9 AM early check-in & 9 PM late check-out.",
+  "brand_id": "rove-hotels",
+  "country": "AE",
+  "cities": [
+    "Dubai"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "freebie",
+  "discount_value": "36-HR STAY",
+  "badge_text": "36-Hr Staycation",
+  "terms_and_conditions": [
+    "Book the 36-Hour Staycation offer directly on rovehotels.com for December stays."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-25T23:59:00Z",
+  "source_url": "https://www.rovehotels.com/en/offers/",
+  "affiliate_url": "https://www.rovehotels.com/en/offers/",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=rovehotels.com&sz=128",
+    "alt": "Rove Hotels Dubai 36-Hour Staycation"
+  },
+  "tags": [
+    "hotels",
+    "dubai",
+    "staycation",
+    "uae"
+  ]
+}

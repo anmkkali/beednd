@@ -1,7 +1,7 @@
 {
   "id": "booking-us-black-friday-30",
   "slug": "booking-us-black-friday-30",
-  "title": "Booking.com: Black Friday Deals 30%+ Off Stays",
+  "title": "Booking.com US Winter & Holiday Getaway Deals: Up to 30% Off",
   "short_description": "30% or more off participating properties worldwide with Genius loyalty tier perks.",
   "brand_id": "booking-com-us",
   "country": "US",
@@ -22,10 +22,10 @@
     "Exclusions, caps, and validity are set by the brand or partner bank."
   ],
   "start_date": "2026-11-21T00:00:00Z",
-  "end_date": "2026-12-03T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.booking.com/",
   "affiliate_url": "https://www.booking.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-02T20:50:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,

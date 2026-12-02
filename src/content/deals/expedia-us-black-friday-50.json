@@ -1,7 +1,7 @@
 {
   "id": "expedia-us-black-friday-50",
   "slug": "expedia-us-black-friday-50",
-  "title": "Expedia: Black Friday & Travel Tuesday Up to 50% Off",
+  "title": "Expedia US Holiday Hotel & Flight Bundle Deals: Up to 50% Off",
   "short_description": "Up to 50%–50% off select hotel stays, flight+hotel bundles, and car rentals for One Key members.",
   "brand_id": "expedia",
   "country": "US",
@@ -22,10 +22,10 @@
     "Exclusions, caps, and validity are set by the brand or partner bank."
   ],
   "start_date": "2026-11-24T00:00:00Z",
-  "end_date": "2026-12-03T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.expedia.com/",
   "affiliate_url": "https://www.expedia.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-02T20:50:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,

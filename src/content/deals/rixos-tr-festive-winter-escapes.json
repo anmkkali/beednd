@@ -1,0 +1,46 @@
+{
+  "id": "rixos-tr-festive-winter-escapes",
+  "slug": "rixos-tr-festive-winter-escapes",
+  "title": "Rixos Hotels Turkey & UAE: Festive Winter & New Year Escapes Up to 30% Off",
+  "short_description": "Save up to 30% on December winter wellness weekends, all-inclusive family stays, and New Year gala packages at Rixos Antalya, Istanbul & UAE resorts.",
+  "brand_id": "rixos-hotels",
+  "country": "TR",
+  "cities": [
+    "Antalya",
+    "Istanbul",
+    "Bodrum"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Valid on selected Rixos winter and festive packages booked directly on rixos.com."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.rixos.com/en/offers",
+  "affiliate_url": "https://www.rixos.com/en/offers",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=rixos.com&sz=128",
+    "alt": "Rixos Hotels Winter Escapes"
+  },
+  "tags": [
+    "hotels",
+    "resorts",
+    "turkey"
+  ]
+}

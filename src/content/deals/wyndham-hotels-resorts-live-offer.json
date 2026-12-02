@@ -1,7 +1,7 @@
 {
   "id": "wyndham-hotels-resorts-live-offer",
   "slug": "wyndham-hotels-resorts-live-offer",
-  "title": "Wyndham Hotels & Resorts: Up to 15% Off Seasonal Sale",
+  "title": "Wyndham Hotels & Resorts US: Winter Member Deals Up to 20% Off",
   "short_description": "Verified active promotion detected on Wyndham Hotels & Resorts's official store (Save 15%). Confirm exclusions at checkout.",
   "brand_id": "wyndham-hotels-resorts",
   "country": "US",
@@ -22,10 +22,10 @@
     "Confirm final discount and exclusions on the official store."
   ],
   "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-11-27T21:06:17Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.wyndhamhotels.com/hotel-deals",
   "affiliate_url": "https://www.wyndhamhotels.com/hotel-deals",
-  "last_verified_at": "2026-11-27T19:48:38Z",
+  "last_verified_at": "2026-12-02T20:50:00Z",
   "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
@@ -36,6 +36,8 @@
     "alt": "Wyndham Hotels & Resorts"
   },
   "tags": [
-    "all-items"
+    "hotels",
+    "us",
+    "member-rate"
   ]
 }

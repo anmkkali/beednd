@@ -1,0 +1,48 @@
+{
+  "id": "ihg-us-holiday-saver-30",
+  "slug": "ihg-us-holiday-saver-30",
+  "title": "IHG & Holiday Inn US: Up to 30% Off Winter & Holiday Escapes",
+  "short_description": "Save up to 30% on Holiday Inn, Holiday Inn Express, Crowne Plaza, and InterContinental US & UK stays with IHG One Rewards Member Rates.",
+  "brand_id": "ihg",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Atlanta",
+    "Orlando",
+    "Dallas",
+    "Washington DC"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Valid for IHG One Rewards members booking advance winter & holiday rates on ihg.com."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.ihg.com/content/us/en/deals/hotel-offers",
+  "affiliate_url": "https://www.ihg.com/content/us/en/deals/hotel-offers",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ihg.com&sz=128",
+    "alt": "IHG Holiday Inn Winter Deals"
+  },
+  "tags": [
+    "hotels",
+    "us",
+    "holiday-inn"
+  ]
+}

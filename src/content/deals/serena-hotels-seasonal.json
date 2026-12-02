@@ -1,13 +1,17 @@
 {
   "id": "serena-hotels-seasonal",
   "slug": "serena-hotels-seasonal",
-  "title": "Serena Hotels: Seasonal Weekend & Extended Stay Packages",
-  "short_description": "Direct reservation weekend packages, extended stay benefits, and dining promotions across Pakistan.",
+  "title": "Serena Hotels Pakistan: Skardu, Hunza, Gilgit, Swat & Islamabad Winter Packages",
+  "short_description": "Direct-reservation winter heritage & weekend packages across Serena Islamabad, Gilgit, Hunza (Baltit), Shigar Fort, Khaplu Palace, Skardu & Swat.",
   "brand_id": "serena-hotels",
   "country": "PK",
   "cities": [
+    "Skardu",
+    "Hunza",
+    "Gilgit",
+    "Swat",
     "Islamabad",
-    "Lahore"
+    "Faisalabad"
   ],
   "areas": [],
   "branch_info": [],
@@ -26,12 +30,12 @@
     "Exclusions, caps, and validity are set by the brand or partner bank."
   ],
   "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-20T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.serenahotels.com/",
   "affiliate_url": "https://www.serenahotels.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-02T20:50:00Z",
   "status": "active",
-  "is_trending": false,
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "voucher",
@@ -40,6 +44,11 @@
     "alt": "Serena Hotels: Seasonal Weekend & Extended Stay Packages"
   },
   "tags": [
-    "hotels"
+    "hotels",
+    "skardu",
+    "hunza",
+    "gilgit-baltistan",
+    "swat",
+    "pakistan"
   ]
 }

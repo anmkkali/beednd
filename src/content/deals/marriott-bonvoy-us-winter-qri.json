@@ -1,0 +1,50 @@
+{
+  "id": "marriott-bonvoy-us-winter-qri",
+  "slug": "marriott-bonvoy-us-winter-qri",
+  "title": "Marriott Bonvoy US & Global: Up to 25% Off Member Rates & Winter Promo QRI",
+  "short_description": "Save up to 25% off US and international Marriott, Sheraton, Westin, and Courtyard stays with free Marriott Bonvoy Member Rates and seasonal promo code QRI.",
+  "brand_id": "marriott-bonvoy",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Miami",
+    "Los Angeles",
+    "Chicago",
+    "Las Vegas"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "promo_code": "QRI",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Log into a free Marriott Bonvoy account and enter promo code QRI under Special Rates or select Member Rate."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.marriott.com/offers.mi",
+  "affiliate_url": "https://www.marriott.com/offers.mi",
+  "last_verified_at": "2026-12-02T20:50:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=marriott.com&sz=128",
+    "alt": "Marriott Bonvoy Winter Promo QRI"
+  },
+  "tags": [
+    "hotels",
+    "us",
+    "member-rate",
+    "luxury"
+  ]
+}
