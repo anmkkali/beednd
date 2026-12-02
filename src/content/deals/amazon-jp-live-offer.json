@@ -1,0 +1,42 @@
+{
+  "id": "amazon-jp-live-offer",
+  "slug": "amazon-jp-live-offer",
+  "title": "Amazon Japan: Seasonal Offers on Toys & Games",
+  "short_description": "Verified active promotion detected on Amazon Japan's official store (Black Friday). Confirm exclusions at checkout.",
+  "brand_id": "amazon-jp",
+  "country": "JP",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "SEASONAL SALE",
+  "badge_text": "Sale Live",
+  "numeric_discount_percent": 0,
+  "terms_and_conditions": [
+    "Auto-verified from Amazon Japan official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-02T06:15:09Z",
+  "end_date": "2026-12-05T23:59:00Z",
+  "source_url": "https://www.amazon.co.jp/blackfriday",
+  "affiliate_url": "https://www.amazon.co.jp/blackfriday",
+  "last_verified_at": "2026-12-02T06:15:09Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=amazon.co.jp&sz=128",
+    "alt": "Amazon Japan"
+  },
+  "tags": [
+    "baby-newborn",
+    "toys"
+  ]
+}

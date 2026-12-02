@@ -21,9 +21,14 @@
   "source_url": "https://elevenlabs.io",
   "affiliate_url": "https://elevenlabs.io",
   "last_verified_at": "2026-11-17T09:00:00Z",
-  "status": "active",
-  "image": { "src": "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128", "alt": "ElevenLabs" },
-  "tags": ["voice"],
+  "status": "expired",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
+    "alt": "ElevenLabs"
+  },
+  "tags": [
+    "voice"
+  ],
   "offer_kind": "trial",
   "is_trending": true
 }
