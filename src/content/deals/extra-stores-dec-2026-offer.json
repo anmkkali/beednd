@@ -1,0 +1,48 @@
+{
+  "id": "extra-stores-dec-2026-offer",
+  "slug": "extra-stores-dec-2026-offer",
+  "title": "eXtra: Extra 20% off on top of White Friday prices, max SAR 250",
+  "short_description": "BSF credit cards only; min item value SAR 300; one transaction in store and one online per card; excludes Apple products, new flagship products, selected mobiles and tablets, window air conditioners, services, digital cards and gift cards, third party marketplace sellers; not valid on Apple...",
+  "brand_id": "extra-stores",
+  "country": "SA",
+  "cities": [
+    "Riyadh",
+    "Jeddah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified from eXtra's official offer page on Dec 3, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-03T00:00:00Z",
+  "end_date": "2026-12-05T23:59:00Z",
+  "source_url": "https://www.extra.com/en-sa/bsfterms",
+  "affiliate_url": "https://www.extra.com/en-sa/bsfterms",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=extra.com&sz=128",
+    "alt": "eXtra"
+  },
+  "tags": [
+    "extra-white-friday-sale",
+    "extra-discount-code-saudi-arabia",
+    "extra-promo-code-ksa"
+  ],
+  "seo_title": "eXtra 20% OFF (Dec 2026) & Sale",
+  "seo_description": "BSF credit cards only; min item value SAR 300; one transaction in store and one online per card; excludes Apple pro Verified Dec 2026 on BeeDND.",
+  "numeric_discount_percent": 20
+}

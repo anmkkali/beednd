@@ -1,0 +1,45 @@
+{
+  "id": "gap-dec-2026-offer",
+  "slug": "gap-dec-2026-offer",
+  "title": "Gap: GapCash $20 off $50 to $100 off $250; up to 50% off sitewide",
+  "short_description": "GapCash redeem Dec 2-7 2026: $20 off $50-$99.99, $40 off $100-$149.99, $60 off $150-$199.99, $80 off $200-$249.99, $100 off $250 or more, one coupon per transaction. Homepage also showed up to 50% off sitewide.",
+  "brand_id": "gap",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from Gap's official offer page on Dec 3, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-03T00:00:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
+  "source_url": "https://www.gap.com/customer-service/gapcash?cid=99996",
+  "affiliate_url": "https://www.gap.com/customer-service/gapcash?cid=99996",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=gap.com&sz=128",
+    "alt": "Gap"
+  },
+  "tags": [
+    "gap-promo-code",
+    "gap-sale-50-off",
+    "gapcash"
+  ],
+  "seo_title": "Gap UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "GapCash redeem Dec 2-7 2026: $20 off $50-$99.99, $40 off $100-$149.99, $60 off $150-$199.99, $80 off $200-$249.99,  Verified Dec 2026 on BeeDND.",
+  "numeric_discount_percent": 50
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mindful-chef-dec-2026-offer",
+  "slug": "mindful-chef-dec-2026-offer",
+  "title": "Mindful Chef: 30% off first 4 boxes plus free delivery on first box",
+  "short_description": "New customers only. Healthy recipe boxes, 2 to 5 recipes per box from a menu of 28, skip or cancel at any time. From GBP 3.15 per portion with discount, GBP 4.50 per portion for existing customers. No minimum spend shown on official site.",
+  "brand_id": "mindful-chef",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "30% OFF",
+  "badge_text": "30% Off",
+  "terms_and_conditions": [
+    "Verified from Mindful Chef's official offer page on Dec 3, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-03T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.mindfulchef.com/",
+  "affiliate_url": "https://www.mindfulchef.com/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=mindfulchef.com&sz=128",
+    "alt": "Mindful Chef"
+  },
+  "tags": [
+    "mindful-chef-discount-code",
+    "mindful-chef-promo-code",
+    "mindful-chef-coupon"
+  ],
+  "seo_title": "Mindful Chef 30% OFF (Dec 2026) & Sale",
+  "seo_description": "New customers only. Healthy recipe boxes, 2 to 5 recipes per box from a menu of 28, skip or cancel at any time. Fro Verified Dec 2026 on BeeDND.",
+  "numeric_discount_percent": 30
+}

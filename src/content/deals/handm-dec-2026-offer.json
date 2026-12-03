@@ -1,0 +1,45 @@
+{
+  "id": "handm-dec-2026-offer",
+  "slug": "handm-dec-2026-offer",
+  "title": "H&M: Sale up to 70% off; Last Chance examples up to 72% off",
+  "short_description": "Sale: 1640 products on Dec 3 2026, up to 70% off Last Chance, e.g. Flounce-Trimmed Strappy Dress $29.99 to $8.49, Bow-Detail Bandeau Dress $44.99 to $12.99. No code, prices as marked.",
+  "brand_id": "handm",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from H&M's official offer page on Dec 3, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-03T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www2.hm.com/en_us/women/sale/view-all.html",
+  "affiliate_url": "https://www2.hm.com/en_us/women/sale/view-all.html",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hm.com&sz=128",
+    "alt": "H&M"
+  },
+  "tags": [
+    "handm-promo-code",
+    "hm-sale",
+    "handm-discount-code"
+  ],
+  "seo_title": "H&M UP TO 70% OFF (Dec 2026) & Sale",
+  "seo_description": "Sale: 1640 products on Dec 3 2026, up to 70% off Last Chance, e.g. Flounce-Trimmed Strappy Dress $29.99 to $8.49, B Verified Dec 2026 on BeeDND.",
+  "numeric_discount_percent": 70
+}
