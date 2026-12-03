@@ -280,6 +280,44 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
       </div>
     </div>
 
+    {brand?.about && (
+      <div class="mt-8 border-t editorial-rule pt-6">
+        <div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="text-2xl text-ink">About {brandLabel}</h2>
+          <a href={`/brands/${deal.brand_id}/`} class="text-[13px] font-semibold text-ink hover:underline">
+            All {brandLabel} deals &amp; promo codes &rarr;
+          </a>
+        </div>
+        <div class="space-y-3 text-[15px] leading-relaxed text-ink-muted">
+          {brand.about.split('\n\n').slice(0, 2).map((para) => (
+            <p>{para}</p>
+          ))}
+        </div>
+        {(brand.founded_year || brand.headquarters || brand.serving_regions) && (
+          <dl class="mt-4 grid grid-cols-1 gap-3 border-t editorial-rule pt-4 text-[13.5px] sm:grid-cols-3">
+            {brand.founded_year && (
+              <div>
+                <dt class="text-ink-muted">Founded</dt>
+                <dd class="font-semibold text-ink">{brand.founded_year}</dd>
+              </div>
+            )}
+            {brand.headquarters && (
+              <div>
+                <dt class="text-ink-muted">Headquarters</dt>
+                <dd class="font-semibold text-ink">{brand.headquarters}</dd>
+              </div>
+            )}
+            {brand.serving_regions && (
+              <div>
+                <dt class="text-ink-muted">Regions</dt>
+                <dd class="font-semibold text-ink">{brand.serving_regions}</dd>
+              </div>
+            )}
+          </dl>
+        )}
+      </div>
+    )}
+
     <!-- Terms & Conditions -->
     <div class="mt-8 border-t editorial-rule pt-6">
       <h2 class="text-2xl text-ink mb-3">Terms & Conditions</h2>
