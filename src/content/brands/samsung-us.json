@@ -3,20 +3,29 @@
   "name": "Samsung US",
   "slug": "samsung-us",
   "logo_url": "https://www.google.com/s2/favicons?domain=samsung.com&sz=128",
-  "website_url": "https://www.samsung.com/us/offer/",
+  "website_url": "https://www.samsung.com/us/",
   "country": "US",
   "categories": [
     "tech-electronics"
   ],
-  "short_bio": "Samsung US is a retail brand popular with shoppers across the United States, known for smartphones, home appliances and home textiles. Shoppers follow Samsung US on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
-  "known_for": [
-    "Smartphones",
-    "Home appliances",
-    "Home textiles",
-    "Seasonal markdowns"
+  "short_bio": "Samsung US offers Galaxy smartphones, Fold/Flip devices, OLED TVs, tablets, and seasonal trade-in and holiday bundle savings.",
+  "about": "Samsung Electronics America offers Galaxy S and Galaxy Z Fold/Flip smartphones, Galaxy Watch wearables, QLED/OLED TVs, and home appliances.\n\nDuring December holiday events on samsung.com/us, US shoppers look for instant trade-in credits, education/workplace discounts, and bundle savings across phones and TVs.\n\nAlways verify live pricing and trade-in eligibility directly on samsung.com/us at checkout, as promotional e-vouchers and device discounts rotate frequently.\n\nBeeDND tracks Samsung US's official store offers and seasonal markdowns.",
+  "founded_year": "1969",
+  "parent_company": "Samsung Electronics",
+  "headquarters": "Ridgefield Park, New Jersey, USA",
+  "serving_regions": "United States",
+  "target_audience": "US tech buyers shopping Galaxy phones, TVs, tablets, and smartwatches with trade-in credits.",
+  "customer_favorites": "Galaxy Z Fold series, Galaxy S series, and Samsung OLED 4K TVs.",
+  "seo_title": "Samsung US Holiday Deals & Trade-In Offers (Dec 2026) — BeeDND",
+  "seo_description": "Check live Samsung US December holiday deals, Galaxy trade-in credits, and TV bundles directly on samsung.com/us via BeeDND.",
+  "seo_keywords": [
+    "samsung christmas deals 2026",
+    "samsung promo code us",
+    "samsung galaxy holiday sale"
   ],
-  "about": "Samsung US offers smartphones, home appliances and home textiles tailored for customers in the United States. Whenever Samsung US launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here.\n\nDesigned for tech enthusiasts, students, remote workers, gamers, and home upgraders in United States comparing specs, warranty coverage, and seasonal hardware discounts. Top-performing categories include all items, with trade-in bonuses and bank installment plans adding extra value.\n\nLook for flash deals, refurbished or open-box markdowns, student/education pricing, and zero-markup bank card offers when buying from Samsung US. BeeDND monitors Samsung US daily to keep active offers, seasonal markdowns, and verified store links organized in one place.",
-  "serving_regions": "United States (Online & Retail)",
-  "target_audience": "Tech enthusiasts, students, remote workers, gamers, and home upgraders in United States comparing specs, warranty coverage, and seasonal hardware discounts.",
-  "customer_favorites": "Top-performing categories include all items, with trade-in bonuses and bank installment plans adding extra value."
+  "known_for": [
+    "Galaxy Smartphones",
+    "QLED & OLED TVs",
+    "Instant Trade-In Credits"
+  ]
 }

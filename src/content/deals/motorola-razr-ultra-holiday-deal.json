@@ -1,0 +1,49 @@
+{
+  "id": "motorola-razr-ultra-holiday-deal",
+  "slug": "motorola-razr-ultra-holiday-deal",
+  "title": "Motorola Razr Ultra 2025 1TB: $800 Off Unlocked ($699.99, Was $1,499.99)",
+  "short_description": "Save $800 on the unlocked Motorola Razr Ultra 2025 1TB directly on motorola.com ($699.99 vs. $1,499.99 MSRP). No promo code needed.",
+  "brand_id": "motorola",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "$800 OFF",
+  "badge_text": "$800 Off",
+  "numeric_discount_percent": 53,
+  "terms_and_conditions": [
+    "Verified live on motorola.com US store (Dec 2026); $699.99 for unlocked 1TB model.",
+    "No free earbuds included on this listing; check live stock and shipping on motorola.com."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.motorola.com/us/",
+  "affiliate_url": "https://www.motorola.com/us/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=motorola.com&sz=128",
+    "alt": "Motorola"
+  },
+  "tags": [
+    "smartphones",
+    "foldables",
+    "christmas-deals"
+  ],
+  "seo_title": "Motorola Razr Ultra 2025 1TB Deal (Dec 2026) — $800 Off ($699.99)",
+  "seo_description": "Get the unlocked Motorola Razr Ultra 2025 1TB for $699.99 ($800 off $1,499.99 MSRP) on motorola.com US. Verified Dec 2026 on BeeDND."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bambu-lab-holiday-a1-mini-sale",
+  "slug": "bambu-lab-holiday-a1-mini-sale",
+  "title": "Bambu Lab Holiday Sale: A1 Mini $199, Bundle $219 & AMS Combo $399",
+  "short_description": "Bambu Lab's holiday sale runs Dec 1, 2026 to Jan 5, 2027 on the US store: A1 mini 3D printer for $199, accessory bundle $219, and AMS Lite Combo $399.",
+  "brand_id": "bambu-lab",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "FROM $199",
+  "badge_text": "From $199",
+  "terms_and_conditions": [
+    "Valid Dec 1, 2026 through Jan 5, 2027 on the official Bambu Lab US store.",
+    "Filament, spare nozzles, and shipping terms apply separately at checkout."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2027-01-05T23:59:00Z",
+  "source_url": "https://us.store.bambulab.com/",
+  "affiliate_url": "https://us.store.bambulab.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bambulab.com&sz=128",
+    "alt": "Bambu Lab"
+  },
+  "tags": [
+    "3d-printer",
+    "maker",
+    "christmas-deals"
+  ],
+  "seo_title": "Bambu Lab A1 Mini Holiday Deal (Dec 2026) — $199 / Combo $399",
+  "seo_description": "Save on Bambu Lab A1 mini ($199), Bundle ($219) & Combo ($399) from Dec 1, 2026 to Jan 5, 2027 on us.store.bambulab.com. Verified on BeeDND."
+}

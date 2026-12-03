@@ -1,0 +1,48 @@
+{
+  "id": "samsung-us-holiday-deals",
+  "slug": "samsung-us-holiday-deals",
+  "title": "Samsung US Holiday Tech & Galaxy Trade-In Offers (Verify Live Price)",
+  "short_description": "Explore Samsung US December holiday offers on Galaxy phones, TVs, and tablets with instant trade-in credits. Verify live pricing directly on samsung.com/us.",
+  "brand_id": "samsung-us",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "HOLIDAY OFFERS",
+  "badge_text": "Verify Live",
+  "terms_and_conditions": [
+    "Promotional pricing and e-voucher amounts rotate frequently; verify live price on samsung.com/us before checkout.",
+    "Trade-in credits require eligible device condition."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.samsung.com/us/shop/all-deals/",
+  "affiliate_url": "https://www.samsung.com/us/shop/all-deals/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=samsung.com&sz=128",
+    "alt": "Samsung US"
+  },
+  "tags": [
+    "galaxy",
+    "tvs",
+    "christmas-deals"
+  ],
+  "seo_title": "Samsung US Holiday Deals & Trade-In Credits (Dec 2026)",
+  "seo_description": "Check live Samsung US December holiday offers on Galaxy smartphones and OLED TVs. Always verify current trade-in pricing on samsung.com/us."
+}
