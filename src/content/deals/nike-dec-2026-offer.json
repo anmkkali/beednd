@@ -1,8 +1,8 @@
 {
   "id": "nike-dec-2026-offer",
   "slug": "nike-dec-2026-offer",
-  "title": "Nike: Up to 60% off Cyber Monday Sale plus extra 25% off select styles",
-  "short_description": "Cyber Monday Sale: up to 60% off select styles; extra 25% off select styles at checkout. Free shipping over $50 for Nike Members.",
+  "title": "Nike: Up to 50-60% off",
+  "short_description": "Cyber Monday sale up to 50% off plus extra 25% off select styles; student/military/first responder 10% off; free shipping over $50 for members",
   "brand_id": "nike",
   "country": "GLOBAL",
   "cities": [],
@@ -17,14 +17,14 @@
   "discount_value": "UP TO 60% OFF",
   "badge_text": "Up To 60% Off",
   "terms_and_conditions": [
-    "Verified from Nike's official offer page on Dec 3, 2026.",
+    "Verified from Nike's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
-  "source_url": "https://www.nike.com/w/cyber-monday-25-50-tight-trail-running-underwear-2vofpz3f27bz75jcnz9plcizpqs2",
-  "affiliate_url": "https://www.nike.com/w/cyber-monday-25-50-tight-trail-running-underwear-2vofpz3f27bz75jcnz9plcizpqs2",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-04T23:59:00Z",
+  "source_url": "https://www.nike.com/be/en/w/cyber-monday-pqs2",
+  "affiliate_url": "https://www.nike.com/be/en/w/cyber-monday-pqs2",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -36,11 +36,11 @@
   },
   "tags": [
     "nike-promo-code",
-    "nike-cyber-monday-sale",
-    "nike-sale-shoes"
+    "nike-discount-code",
+    "nike-cyber-monday-sale"
   ],
   "seo_title": "Nike UP TO 60% OFF (Dec 2026) — Code CYBER",
-  "seo_description": "Use code CYBER. Cyber Monday Sale: up to 60% off select styles; extra 25% off select styles at checkout. Free shipping over $50 for Verified Dec 2026 on BeeDND.",
+  "seo_description": "Use code CYBER. Cyber Monday sale up to 50% off plus extra 25% off select styles; student/military/first responder 10% off; free sh Verified Dec 4, 2026 on BeeD",
   "promo_code": "CYBER",
   "numeric_discount_percent": 60
 }

@@ -1,8 +1,8 @@
 {
   "id": "bolt-new-dec-2026-offer",
   "slug": "bolt-new-dec-2026-offer",
-  "title": "Bolt.new: 20% off all plans first 3 months; up to 28% off annual",
-  "short_description": "Pro $25/mo monthly; 20% off first 3 months via partner link up to $400 saving; free plan 1M tokens/mo; annual billing up to 28% off on official pricing; new users only for partner offer; no code to type discount auto-applied via partner link",
+  "title": "Bolt.new: Up to 28% off yearly billing",
+  "short_description": "Free plan $0 (1M tokens/month, 300K daily cap, 3 collaborators, Bolt branding). Pro $25/mo or $18/mo billed yearly (28% off, 10M tokens/month, rollover, custom domain). Teams $30/member/mo or $27/mo yearly. Enterprise custom. Partner links offer 20% off all plans for the first 3 months for n...",
   "brand_id": "bolt-new",
   "country": "GLOBAL",
   "cities": [],
@@ -14,32 +14,31 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up To 20% Off",
+  "discount_value": "UP TO 28% OFF",
+  "badge_text": "Up To 28% Off",
   "terms_and_conditions": [
-    "Verified from Bolt.new's official offer page on Dec 3, 2026.",
+    "Verified from Bolt.new's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": null,
-  "source_url": "https://www.joinsecret.com/bolt-new",
-  "affiliate_url": "https://www.joinsecret.com/bolt-new",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://bolt.new/pricing",
+  "affiliate_url": "https://bolt.new/pricing",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": false,
+  "limited_time": true,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=bolt.new&sz=128",
     "alt": "Bolt.new"
   },
   "tags": [
-    "bolt-new-discount",
-    "bolt-new-promo-code",
-    "bolt-new-coupon-code"
+    "bolt-new-discount-code",
+    "bolt-new-discount-code-bolt-new-pricing-bolt-new-free-plan-bolt-new-vs-lovable-bolt-new-promo-code-bolt-new-review-bolt-new-pro-price-how-to-use-bolt-new-bolt-new-tokens-bolt-new-vs-cursor-bolt-new-free-tokens-bolt-new-teams-pricing"
   ],
-  "seo_title": "Bolt.new UP TO 20% OFF (Dec 2026) & Sale",
-  "seo_description": "Pro $25/mo monthly; 20% off first 3 months via partner link up to $400 saving; free plan 1M tokens/mo; annual billi Verified Dec 2026 on BeeDND.",
-  "numeric_discount_percent": 20
+  "seo_title": "Bolt.new UP TO 28% OFF (Dec 2026) & Sale",
+  "seo_description": "Free plan $0 (1M tokens/month, 300K daily cap, 3 collaborators, Bolt branding). Pro $25/mo or $18/mo billed yearly  Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 28
 }

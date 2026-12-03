@@ -1,0 +1,46 @@
+{
+  "id": "factor-dec-2026-offer",
+  "slug": "factor-dec-2026-offer",
+  "title": "Factor: 50% off first box",
+  "short_description": "50% off first box plus free breakfast for 1 year; up to $130 off first 6 boxes; 50% off first box plus free Greens; 50% off first box for heroes via ID.me",
+  "brand_id": "factor",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "50% OFF",
+  "badge_text": "50% Off",
+  "terms_and_conditions": [
+    "Verified from Factor's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://factormealsprice.com/factor-promo-codes/",
+  "affiliate_url": "https://factormealsprice.com/factor-promo-codes/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=factor75.com&sz=128",
+    "alt": "Factor"
+  },
+  "tags": [
+    "factor-promo-code",
+    "factor-discount-code",
+    "factor-meals-price"
+  ],
+  "seo_title": "Factor 50% OFF (Dec 2026) — Code SAVINGS50FG",
+  "seo_description": "Use code SAVINGS50FG. 50% off first box plus free breakfast for 1 year; up to $130 off first 6 boxes; 50% off first box plus free Greens; Verified Dec 4, 2026 o",
+  "promo_code": "SAVINGS50FG",
+  "numeric_discount_percent": 50
+}

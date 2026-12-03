@@ -99,6 +99,7 @@ const brandsCollection = defineCollection({
     customer_favorites: z.string().optional(),
     seo_title: z.string().optional(),
     seo_description: z.string().optional(),
+    seo_keywords: z.array(z.string()).default([]).optional(),
     known_for: z.array(z.string()).default([]),
     return_policy_days: z.number().optional(),
     free_shipping_min_order: z.number().optional()

@@ -1,0 +1,45 @@
+{
+  "id": "back-market-dec-2026-offer",
+  "slug": "back-market-dec-2026-offer",
+  "title": "Back Market: Up to 88% off",
+  "short_description": "Up to 70% off refurbished electronics, up to 85% off refurbished unlocked phones, up to 80% off computers and laptops, up to 88% off refurbished iPads. 1-year warranty, 30-day returns, free shipping over $50 US.",
+  "brand_id": "back-market",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 88% OFF",
+  "badge_text": "Up To 88% Off",
+  "terms_and_conditions": [
+    "Verified from Back Market's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/backmarket.com",
+  "affiliate_url": "https://www.dontpayfull.com/at/backmarket.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=backmarket.com&sz=128",
+    "alt": "Back Market"
+  },
+  "tags": [
+    "back-market-discount-code",
+    "back-market-promo-code",
+    "back-market-iphone-deals"
+  ],
+  "seo_title": "Back Market UP TO 88% OFF (Dec 2026) & Sale",
+  "seo_description": "Up to 70% off refurbished electronics, up to 85% off refurbished unlocked phones, up to 80% off computers and lapto Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 88
+}

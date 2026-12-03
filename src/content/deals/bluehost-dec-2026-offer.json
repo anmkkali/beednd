@@ -1,14 +1,14 @@
 {
   "id": "bluehost-dec-2026-offer",
   "slug": "bluehost-dec-2026-offer",
-  "title": "Bluehost: Up to 81% off",
-  "short_description": "Starter shared hosting $1.99/mo on 36-month plan $71.64 upfront renews $8.99/mo; WordPress Starter $3.99/mo; Business $3.49-$6.99/mo; free domain first year free SSL and CDN; 30-day money-back guarantee; no code discount auto-applied",
+  "title": "Bluehost: Up to 81% off hosting",
+  "short_description": "One Site / Starter plan $1.99/mo on 36-month plan (renews $8.99/mo), free domain first year, free SSL and CDN. WordPress Starter $3.99/mo. Public pricing page shows up to 60% off; partner landing page shows up to 81% off. Coupon-site codes BHHOSTING10 / BHHOSTING15 not verified on the offici...",
   "brand_id": "bluehost",
   "country": "GLOBAL",
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "tech-electronics",
+  "category": "ai-tools",
   "deal_type": "online",
   "channels": [
     "online"
@@ -17,29 +17,28 @@
   "discount_value": "UP TO 81% OFF",
   "badge_text": "Up To 81% Off",
   "terms_and_conditions": [
-    "Verified from Bluehost's official offer page on Dec 3, 2026.",
+    "Verified from Bluehost's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": null,
-  "source_url": "https://cybernews.com/best-web-hosting/bluehost-review/black-friday-cyber-monday-deals/",
-  "affiliate_url": "https://cybernews.com/best-web-hosting/bluehost-review/black-friday-cyber-monday-deals/",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.bluehost.com/pricing",
+  "affiliate_url": "https://www.bluehost.com/pricing",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": false,
+  "limited_time": true,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=bluehost.com&sz=128",
     "alt": "Bluehost"
   },
   "tags": [
-    "bluehost-discount",
-    "bluehost-promo-code",
-    "bluehost-coupon-code"
+    "bluehost-discount-code",
+    "bluehost-discount-code-bluehost-pricing-bluehost-promo-code-bluehost-vs-hostinger-bluehost-free-domain-bluehost-wordpress-hosting-price-bluehost-review-bluehost-coupon-code-bluehost-renewal-price-how-to-use-bluehost-bluehost-black-friday-deal-bluehost-starter-plan"
   ],
   "seo_title": "Bluehost UP TO 81% OFF (Dec 2026) & Sale",
-  "seo_description": "Starter shared hosting $1.99/mo on 36-month plan $71.64 upfront renews $8.99/mo; WordPress Starter $3.99/mo; Busine Verified Dec 2026 on BeeDND.",
+  "seo_description": "One Site / Starter plan $1.99/mo on 36-month plan (renews $8.99/mo), free domain first year, free SSL and CDN. Word Verified Dec 4, 2026 on BeeDND.",
   "numeric_discount_percent": 81
 }

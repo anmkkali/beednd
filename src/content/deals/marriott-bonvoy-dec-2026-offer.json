@@ -1,0 +1,46 @@
+{
+  "id": "marriott-bonvoy-dec-2026-offer",
+  "slug": "marriott-bonvoy-dec-2026-offer",
+  "title": "Marriott: 10-20% off longer stays with code S6058; Bonvoy members extra 5%",
+  "short_description": "Stay longer and save: 10% off 3-night stays, 15% off 4-6 nights, 20% off 7+ nights with code S6058; Marriott Bonvoy members get an extra 5% off; book by Mar 28, 2027 for stays through Mar 31, 2027. Note: the Marriott Cyber Sale (up to 25% off) ended Dec 1, 2026",
+  "brand_id": "marriott-bonvoy",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "EXTRA 20% OFF",
+  "badge_text": "Extra 20% Off",
+  "terms_and_conditions": [
+    "Verified from Marriott's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-03-28T23:59:00Z",
+  "source_url": "https://www.cntraveler.com/story/marriott-coupon-codes",
+  "affiliate_url": "https://www.cntraveler.com/story/marriott-coupon-codes",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=marriott.com&sz=128",
+    "alt": "Marriott"
+  },
+  "tags": [
+    "marriott-promo-code",
+    "marriott-discount-code",
+    "marriott-bonvoy-promo-code"
+  ],
+  "seo_title": "Marriott EXTRA 20% OFF (Dec 2026) — Code S6058",
+  "seo_description": "Use code S6058. Stay longer and save: 10% off 3-night stays, 15% off 4-6 nights, 20% off 7+ nights with code S6058; Marriott Bonvoy Verified Dec 4, 2026 on BeeD",
+  "promo_code": "S6058",
+  "numeric_discount_percent": 20
+}

@@ -1,8 +1,8 @@
 {
   "id": "gamma-dec-2026-offer",
   "slug": "gamma-dec-2026-offer",
-  "title": "Gamma: 30% off first year annual; up to 28% off annual billing",
-  "short_description": "Plus Pro Ultra annual plans 30% off first year for new subscribers; standing annual saving Plus $9/mo billed yearly vs $12 monthly Pro $18 vs $25 Ultra $90 vs $100; free plan 400 credits; no code reported - check price at checkout",
+  "title": "Gamma: 30% off annual plans (limited time)",
+  "short_description": "Free plan $0 (400 one-time credits at signup, up to 10 slides per prompt, export to PDF/PPTX/PNG/Google Slides). Plus $9/mo billed yearly ($108/yr) or $12/mo monthly (1,500 credits/mo). Pro $18/mo billed yearly ($216/yr) or $25/mo monthly (4,000 credits/mo). Ultra $90/mo billed yearly or $10...",
   "brand_id": "gamma",
   "country": "GLOBAL",
   "cities": [],
@@ -14,17 +14,17 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up To 30% Off",
+  "discount_value": "30% OFF",
+  "badge_text": "30% Off",
   "terms_and_conditions": [
-    "Verified from Gamma's official offer page on Dec 3, 2026.",
+    "Verified from Gamma's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
   "end_date": "2026-12-04T23:59:00Z",
-  "source_url": "https://www.aipromonow.com/en/promos/gamma-black-friday-annual-30-off",
-  "affiliate_url": "https://www.aipromonow.com/en/promos/gamma-black-friday-annual-30-off",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "source_url": "https://gamma.app/pricing",
+  "affiliate_url": "https://gamma.app/pricing",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -35,11 +35,10 @@
     "alt": "Gamma"
   },
   "tags": [
-    "gamma-discount",
-    "gamma-promo-code",
-    "gamma-coupon-code"
+    "gamma-discount-code",
+    "gamma-discount-code-gamma-pricing-gamma-free-plan-gamma-vs-canva-gamma-promo-code-gamma-review-gamma-plus-price-how-to-use-gamma-gamma-ai-presentation-gamma-pro-price-gamma-credits-gamma-vs-beautiful-ai"
   ],
-  "seo_title": "Gamma UP TO 30% OFF (Dec 2026) & Sale",
-  "seo_description": "Plus Pro Ultra annual plans 30% off first year for new subscribers; standing annual saving Plus $9/mo billed yearly Verified Dec 2026 on BeeDND.",
+  "seo_title": "Gamma 30% OFF (Dec 2026) & Sale",
+  "seo_description": "Free plan $0 (400 one-time credits at signup, up to 10 slides per prompt, export to PDF/PPTX/PNG/Google Slides). Pl Verified Dec 4, 2026 on BeeDND.",
   "numeric_discount_percent": 30
 }

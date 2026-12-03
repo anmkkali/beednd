@@ -1,0 +1,45 @@
+{
+  "id": "nordstrom-dec-2026-offer",
+  "slug": "nordstrom-dec-2026-offer",
+  "title": "Nordstrom: Up to 80% off Designer Clearance",
+  "short_description": "Designer Clearance up to 80% off; sale and clearance up to 60-90% off; no public sitewide promo code (Nordstrom states it does not offer coupons); Nordy Club points; free shipping and returns",
+  "brand_id": "nordstrom",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 80% OFF",
+  "badge_text": "Up To 80% Off",
+  "terms_and_conditions": [
+    "Verified from Nordstrom's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.nordstrom.com/",
+  "affiliate_url": "https://www.nordstrom.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nordstrom.com&sz=128",
+    "alt": "Nordstrom"
+  },
+  "tags": [
+    "nordstrom-promo-code",
+    "nordstrom-discount-code",
+    "nordstrom-sale-clearance"
+  ],
+  "seo_title": "Nordstrom UP TO 80% OFF (Dec 2026) & Sale",
+  "seo_description": "Designer Clearance up to 80% off; sale and clearance up to 60-90% off; no public sitewide promo code (Nordstrom sta Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 80
+}

@@ -1,0 +1,50 @@
+{
+  "id": "albee-baby-dec-2026-offer",
+  "slug": "albee-baby-dec-2026-offer",
+  "title": "Albee Baby: Up to 65% off + 20% off select items",
+  "short_description": "Sale Collection up to 65% off baby gear; 20% off select items with code; also 30% off code BF30; free ground shipping over $99.",
+  "brand_id": "albee-baby",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "kids-baby",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 65% OFF",
+  "badge_text": "Up To 65% Off",
+  "terms_and_conditions": [
+    "Verified from Albee Baby's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-08T23:59:00Z",
+  "source_url": "https://www.albeebaby.com",
+  "affiliate_url": "https://www.albeebaby.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=albeebaby.com&sz=128",
+    "alt": "Albee Baby"
+  },
+  "tags": [
+    "albee-baby-sale",
+    "albee-baby-promo-code",
+    "albee-baby-coupon-code"
+  ],
+  "seo_title": "Albee Baby UP TO 65% OFF (Dec 2026) — Code BABY20",
+  "seo_description": "Use code BABY20. Sale Collection up to 65% off baby gear; 20% off select items with code; also 30% off code BF30; free ground shippi Verified Dec 4, 2026 on Bee",
+  "promo_code": "BABY20",
+  "numeric_discount_percent": 65
+}

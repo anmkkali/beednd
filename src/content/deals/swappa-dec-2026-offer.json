@@ -1,0 +1,50 @@
+{
+  "id": "swappa-dec-2026-offer",
+  "slug": "swappa-dec-2026-offer",
+  "title": "Swappa: Up to 60% below retail (marketplace)",
+  "short_description": "No sitewide sale; marketplace for used and refurbished phones, laptops, consoles and smartwatches, typically 40-60% below retail. Examples: iPhone 15 Pro unlocked from about $425. Buyers pay no fee, sellers pay 3%. Local pickup in 30+ US metros.",
+  "brand_id": "swappa",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up To 60% Off",
+  "terms_and_conditions": [
+    "Verified from Swappa's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://couponduos.com/stores/Swappa-coupon-codes",
+  "affiliate_url": "https://couponduos.com/stores/Swappa-coupon-codes",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=swappa.com&sz=128",
+    "alt": "Swappa"
+  },
+  "tags": [
+    "swappa-discount-code",
+    "swappa-promo-code",
+    "swappa-iphone-15-pro-price"
+  ],
+  "seo_title": "Swappa UP TO 60% OFF (Dec 2026) — Code SWEET",
+  "seo_description": "Use code SWEET. No sitewide sale; marketplace for used and refurbished phones, laptops, consoles and smartwatches, typically 40-60% Verified Dec 4, 2026 on BeeD",
+  "promo_code": "SWEET",
+  "numeric_discount_percent": 60
+}

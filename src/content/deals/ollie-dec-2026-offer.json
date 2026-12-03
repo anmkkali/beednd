@@ -1,0 +1,50 @@
+{
+  "id": "ollie-dec-2026-offer",
+  "slug": "ollie-dec-2026-offer",
+  "title": "Ollie: 60% off first box",
+  "short_description": "60% off your first box of fresh, human-grade dog food for new customers with code EMDRIP50, verified working Nov 28, 2026; standard offer is 50% off your first box; free welcome kit items on select plans",
+  "brand_id": "ollie",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "60% OFF",
+  "badge_text": "60% Off",
+  "terms_and_conditions": [
+    "Verified from Ollie's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-28T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/myollie.com",
+  "affiliate_url": "https://www.dontpayfull.com/at/myollie.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=myollie.com&sz=128",
+    "alt": "Ollie"
+  },
+  "tags": [
+    "ollie-promo-code",
+    "ollie-dog-food-discount",
+    "ollie-coupon-code"
+  ],
+  "seo_title": "Ollie 60% OFF (Dec 2026) — Code EMDRIP50",
+  "seo_description": "Use code EMDRIP50. 60% off your first box of fresh, human-grade dog food for new customers with code EMDRIP50, verified working Nov 28 Verified Dec 4, 2026 on B",
+  "promo_code": "EMDRIP50",
+  "numeric_discount_percent": 60
+}

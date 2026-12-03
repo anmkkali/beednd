@@ -1,30 +1,30 @@
 {
   "id": "adobe-dec-2026-offer",
   "slug": "adobe-dec-2026-offer",
-  "title": "Adobe: 57% off Creative Cloud Pro first year; up to 60% off Firefly",
-  "short_description": "Creative Cloud Pro Individuals $29.99/mo first year vs $69.99/mo; Students and Teachers 77% off $15.99/mo first year then $39.99/mo; Teams 55% off $44.99/mo per license first year; Firefly Pro 50% off $9.99/mo first 6 months; Firefly Pro Plus 60% off $19.99/mo first 6 months; no code",
+  "title": "Adobe Creative Cloud: 57% off Creative Cloud Pro first year",
+  "short_description": "Creative Cloud Pro $29.99/mo first year (was $69.99/mo), 57% off. Students and teachers 77% off, $15.99/mo first year. Teams 55% off, $44.99/mo per license. Firefly Pro 50% off first 6 months ($9.99/mo vs $19.99); Firefly Pro Plus 60% off ($19.99/mo vs $49.99). No code needed.",
   "brand_id": "adobe",
   "country": "GLOBAL",
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "tech-electronics",
+  "category": "ai-tools",
   "deal_type": "online",
   "channels": [
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 57% OFF",
-  "badge_text": "Up To 57% Off",
+  "discount_value": "57% OFF",
+  "badge_text": "57% Off",
   "terms_and_conditions": [
-    "Verified from Adobe's official offer page on Dec 3, 2026.",
+    "Verified from Adobe Creative Cloud's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
   "end_date": "2026-12-06T23:59:00Z",
-  "source_url": "https://www.adobe.com/products/special-offers.html?promoid=MH16SFKV&mv=other",
-  "affiliate_url": "https://www.adobe.com/products/special-offers.html?promoid=MH16SFKV&mv=other",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "source_url": "https://www.adobe.com/creativecloud/plans.html",
+  "affiliate_url": "https://www.adobe.com/creativecloud/plans.html",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -32,14 +32,13 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=adobe.com&sz=128",
-    "alt": "Adobe"
+    "alt": "Adobe Creative Cloud"
   },
   "tags": [
     "adobe-creative-cloud-discount",
-    "adobe-discount",
-    "adobe-promo-code"
+    "adobe-creative-cloud-discount-adobe-creative-cloud-pricing-adobe-student-discount-adobe-creative-cloud-free-trial-adobe-photoshop-price-adobe-creative-cloud-promo-code-adobe-black-friday-deal-adobe-creative-cloud-vs-canva-adobe-firefly-pricing-how-to-cancel-adobe-adobe-creative-cloud-for-teams-adobe-illustrator-price"
   ],
-  "seo_title": "Adobe UP TO 57% OFF (Dec 2026) & Sale",
-  "seo_description": "Creative Cloud Pro Individuals $29.99/mo first year vs $69.99/mo; Students and Teachers 77% off $15.99/mo first yea Verified Dec 2026 on BeeDND.",
+  "seo_title": "Adobe Creative Cloud 57% OFF (Dec 2026) & Sale",
+  "seo_description": "Creative Cloud Pro $29.99/mo first year (was $69.99/mo), 57% off. Students and teachers 77% off, $15.99/mo first ye Verified Dec 4, 2026 on BeeDND.",
   "numeric_discount_percent": 57
 }

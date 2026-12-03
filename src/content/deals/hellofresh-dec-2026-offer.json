@@ -1,0 +1,46 @@
+{
+  "id": "hellofresh-dec-2026-offer",
+  "slug": "hellofresh-dec-2026-offer",
+  "title": "HelloFresh: 50% off first box",
+  "short_description": "50% off first box plus free shipping plus 10% off next 8 boxes; up to 65% off first box; 16 free meals plus free dessert for life across 9 boxes for new subscriptions; 55% off first box for students and key workers and first responders",
+  "brand_id": "hellofresh",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "50% OFF",
+  "badge_text": "50% Off",
+  "terms_and_conditions": [
+    "Verified from HelloFresh's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.myshopfinder.com/coupons/hellofresh/",
+  "affiliate_url": "https://www.myshopfinder.com/coupons/hellofresh/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hellofresh.com&sz=128",
+    "alt": "HelloFresh"
+  },
+  "tags": [
+    "hellofresh-promo-code",
+    "hellofresh-discount-code",
+    "hellofresh-50-off-first-box"
+  ],
+  "seo_title": "HelloFresh 50% OFF (Dec 2026) — Code POGHF20727",
+  "seo_description": "Use code POGHF20727. 50% off first box plus free shipping plus 10% off next 8 boxes; up to 65% off first box; 16 free meals plus free de Verified Dec 4, 2026 on",
+  "promo_code": "POGHF20727",
+  "numeric_discount_percent": 50
+}

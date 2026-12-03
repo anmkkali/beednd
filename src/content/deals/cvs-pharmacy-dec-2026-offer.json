@@ -1,0 +1,50 @@
+{
+  "id": "cvs-pharmacy-dec-2026-offer",
+  "slug": "cvs-pharmacy-dec-2026-offer",
+  "title": "CVS Pharmacy: 50% off photo orders; 70% off posters",
+  "short_description": "50% off photo orders with code 50PHOTO, ends Dec 31, 2026; POSTER70 gives 70% off posters through Dec 31, 2026; ExtraCare members earn 2% back in ExtraBucks Rewards and get member-only coupons; ExtraCare+ members get 20% off CVS Health products and a $10 monthly bonus reward",
+  "brand_id": "cvs-pharmacy",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "50% OFF",
+  "badge_text": "50% Off",
+  "terms_and_conditions": [
+    "Verified from CVS Pharmacy's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/cvs.com",
+  "affiliate_url": "https://www.dontpayfull.com/at/cvs.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=cvs.com&sz=128",
+    "alt": "CVS Pharmacy"
+  },
+  "tags": [
+    "cvs-promo-code",
+    "cvs-coupon-code",
+    "cvs-discount-code"
+  ],
+  "seo_title": "CVS Pharmacy 50% OFF (Dec 2026) — Code 50PHOTO",
+  "seo_description": "Use code 50PHOTO. 50% off photo orders with code 50PHOTO, ends Dec 31, 2026; POSTER70 gives 70% off posters through Dec 31, 2026; Ext Verified Dec 4, 2026 on Be",
+  "promo_code": "50PHOTO",
+  "numeric_discount_percent": 50
+}

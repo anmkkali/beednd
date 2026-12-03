@@ -1,8 +1,8 @@
 {
   "id": "skechers-dec-2026-offer",
   "slug": "skechers-dec-2026-offer",
-  "title": "Skechers: Black Friday and Cyber Monday 30-50% off sitewide; Plus members extra 15% off with code",
-  "short_description": "Official Black Friday page: 30% off shoes, 40% off boots and slippers, 50% off clothing and accessories; Skechers Plus members get extra 15% off everything with code BF2026. Exclusions apply.",
+  "title": "Skechers: 30-50% off sitewide",
+  "short_description": "Black Friday sale 30-50% off sitewide; 30% off shoes; 40% off boots and slippers; 50% off clothing; Plus members extra 15% off with code; free shipping for Plus members",
   "brand_id": "skechers",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "50% OFF",
   "badge_text": "50% Off",
   "terms_and_conditions": [
-    "Verified from Skechers's official offer page on Dec 3, 2026.",
+    "Verified from Skechers's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": null,
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
   "source_url": "https://www.skechers.com/black-friday-cyber-deals/?start=0&sz=708",
   "affiliate_url": "https://www.skechers.com/black-friday-cyber-deals/?start=0&sz=708",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": false,
+  "limited_time": true,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=skechers.com&sz=128",
@@ -36,11 +36,11 @@
   },
   "tags": [
     "skechers-promo-code",
-    "skechers-sale-50-off",
-    "skechers-black-friday-sale"
+    "skechers-discount-code",
+    "skechers-sale-shoes"
   ],
   "seo_title": "Skechers 50% OFF (Dec 2026) — Code BF2026",
-  "seo_description": "Use code BF2026. Official Black Friday page: 30% off shoes, 40% off boots and slippers, 50% off clothing and accessories; Skechers P Verified Dec 2026 on BeeDND",
+  "seo_description": "Use code BF2026. Black Friday sale 30-50% off sitewide; 30% off shoes; 40% off boots and slippers; 50% off clothing; Plus members ex Verified Dec 4, 2026 on Bee",
   "promo_code": "BF2026",
   "numeric_discount_percent": 50
 }

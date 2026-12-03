@@ -57,6 +57,14 @@ const faqItems = [
 const structuredData = [
   {
     '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: brand.seo_title || `${brand.name} Discount Codes & Deals (Dec 2026)`,
+    description: brand.seo_description || brand.short_bio,
+    url: `https://beednd.com/brands/${brand.slug}/`,
+    ...(brand.seo_keywords?.length ? { keywords: brand.seo_keywords.join(', ') } : {}),
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },

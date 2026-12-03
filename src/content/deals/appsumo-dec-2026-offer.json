@@ -1,30 +1,30 @@
 {
   "id": "appsumo-dec-2026-offer",
   "slug": "appsumo-dec-2026-offer",
-  "title": "AppSumo: 19% off sitewide for Plus members; lifetime deals",
-  "short_description": "Black Friday Cyber Monday lifetime deals; general 10% off ended Dec 1 2026; Plus members 19% off until Dec 4 noon CT; examples Visby $71.10 lifetime RobinReach $71.10 lifetime ZeroWork $98.10 lifetime NeuronWriter $116.10 lifetime Poppy AI $260.10 lifetime; no code needed",
+  "title": "AppSumo: 10% off first purchase; Plus 19% off during sale",
+  "short_description": "Marketplace of lifetime software deals with 60-day refund on most. 10% off first purchase via email signup. AppSumo Plus membership: $12/mo, $99/yr or $199/yr Pro, 10% off every order plus $100/yr in coupons ($25 every 90 days) on annual plans. Plus members got 19% off until Dec 4 2026 at no...",
   "brand_id": "appsumo",
   "country": "GLOBAL",
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "tech-electronics",
+  "category": "ai-tools",
   "deal_type": "online",
   "channels": [
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "19% OFF",
-  "badge_text": "19% Off",
+  "discount_value": "10% OFF",
+  "badge_text": "10% Off",
   "terms_and_conditions": [
-    "Verified from AppSumo's official offer page on Dec 3, 2026.",
+    "Verified from AppSumo's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
   "end_date": "2026-12-04T23:59:00Z",
-  "source_url": "https://kripeshadwani.com/appsumo-black-friday-deals/",
-  "affiliate_url": "https://kripeshadwani.com/appsumo-black-friday-deals/",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "source_url": "https://appsumo.com",
+  "affiliate_url": "https://appsumo.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -35,11 +35,10 @@
     "alt": "AppSumo"
   },
   "tags": [
-    "appsumo-discount",
-    "appsumo-promo-code",
-    "appsumo-coupon-code"
+    "appsumo-discount-code",
+    "appsumo-discount-code-appsumo-lifetime-deals-appsumo-plus-discount-appsumo-promo-code-appsumo-deals-today-appsumo-free-appsumo-review-appsumo-black-friday-how-to-use-appsumo-appsumo-refund-policy-appsumo-plus-price-best-appsumo-deals"
   ],
-  "seo_title": "AppSumo 19% OFF (Dec 2026) & Sale",
-  "seo_description": "Black Friday Cyber Monday lifetime deals; general 10% off ended Dec 1 2026; Plus members 19% off until Dec 4 noon C Verified Dec 2026 on BeeDND.",
-  "numeric_discount_percent": 19
+  "seo_title": "AppSumo 10% OFF (Dec 2026) & Sale",
+  "seo_description": "Marketplace of lifetime software deals with 60-day refund on most. 10% off first purchase via email signup. AppSumo Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 10
 }

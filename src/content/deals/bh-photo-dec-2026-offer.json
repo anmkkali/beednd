@@ -1,0 +1,50 @@
+{
+  "id": "bh-photo-dec-2026-offer",
+  "slug": "bh-photo-dec-2026-offer",
+  "title": "B&H Photo: Up to 85% off",
+  "short_description": "Cyber Week Deal Zone, up to 85% off, 15000+ items: cameras, computers, lighting, pro audio, drones. Examples: Nikon Z8 $3197 save $1100; SanDisk 2TB Extreme Portable SSD $350 from $650; Canon EOS R5 $2399 save $900; Sony a7 IV $1998 save $500.",
+  "brand_id": "bh-photo",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 85% OFF",
+  "badge_text": "Up To 85% Off",
+  "terms_and_conditions": [
+    "Verified from B&H Photo's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-04T23:59:00Z",
+  "source_url": "https://www.dealnews.com/B-H-Photo-Video-Cyber-Week-Deals-Up-to-85-off-free-delivery-on-most-items/22458617.html",
+  "affiliate_url": "https://www.dealnews.com/B-H-Photo-Video-Cyber-Week-Deals-Up-to-85-off-free-delivery-on-most-items/22458617.html",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bhphotovideo.com&sz=128",
+    "alt": "B&H Photo"
+  },
+  "tags": [
+    "bh-photo-cyber-week-deals",
+    "bh-photo-discount-code",
+    "bh-photo-promo-code"
+  ],
+  "seo_title": "B&H Photo UP TO 85% OFF (Dec 2026) — Code CYBMONTH",
+  "seo_description": "Use code CYBMONTH. Cyber Week Deal Zone, up to 85% off, 15000+ items: cameras, computers, lighting, pro audio, drones. Examples: Nikon Verified Dec 4, 2026 on B",
+  "promo_code": "CYBMONTH",
+  "numeric_discount_percent": 85
+}

@@ -1,0 +1,44 @@
+{
+  "id": "build-a-bear-dec-2026-offer",
+  "slug": "build-a-bear-dec-2026-offer",
+  "title": "Build-A-Bear: Gift Sale: furry friend + clothing for $30",
+  "short_description": "Gift Sale: select furry friend plus select clothing for $30 through Dec 6, 2026; Stocking Stuffer Sale: 1 Mini Bean plus 1 bag charm plus 1 mystery plush for $30 through Dec 14, 2026; Pajama Shop 50% off matching pajamas through Dec 8, 2026. No public promo code on buildabear.com.",
+  "brand_id": "build-a-bear",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "kids-baby",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "$30 OFF",
+  "badge_text": "$30 Off",
+  "terms_and_conditions": [
+    "Verified from Build-A-Bear's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-14T23:59:00Z",
+  "source_url": "https://www.buildabear.com/promotion-terms",
+  "affiliate_url": "https://www.buildabear.com/promotion-terms",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=buildabear.com&sz=128",
+    "alt": "Build-A-Bear"
+  },
+  "tags": [
+    "build-a-bear-sale",
+    "build-a-bear-promo-code",
+    "build-a-bear-coupon"
+  ],
+  "seo_title": "Build-A-Bear $30 OFF (Dec 2026) & Sale",
+  "seo_description": "Gift Sale: select furry friend plus select clothing for $30 through Dec 6, 2026; Stocking Stuffer Sale: 1 Mini Bean Verified Dec 4, 2026 on BeeDND."
+}

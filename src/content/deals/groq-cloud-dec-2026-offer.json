@@ -1,0 +1,43 @@
+{
+  "id": "groq-cloud-dec-2026-offer",
+  "slug": "groq-cloud-dec-2026-offer",
+  "title": "Groq: Free tier $0 (no card needed); pay-as-you-go from $0.075 per 1M input tokens",
+  "short_description": "Free plan $0: API access to gpt-oss-120b, gpt-oss-20b, Qwen3.8-27B and Whisper, no credit card needed. Free tier limits from Dec 14 2026: 10 requests/min and 100 requests/day per free model (was 30/min and 1,000/day), 8,000 tokens/min and 200,000 tokens/day. Developer tier pay-as-you-go: gpt...",
+  "brand_id": "groq-cloud",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "$0 OFF",
+  "badge_text": "$0 Off",
+  "terms_and_conditions": [
+    "Verified from Groq's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-14T23:59:00Z",
+  "source_url": "https://console.groq.com/docs/rate-limits",
+  "affiliate_url": "https://console.groq.com/docs/rate-limits",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=groq.com&sz=128",
+    "alt": "Groq"
+  },
+  "tags": [
+    "groq-pricing",
+    "groq-pricing-groq-free-tier-groq-vs-openai-api-groq-api-pricing-groq-review-how-to-use-groq-groq-free-credits-groq-rate-limits-groq-vs-together-ai-groq-gpt-oss-pricing-groq-whisper-pricing-groq-developer-plan"
+  ],
+  "seo_title": "Groq $0 OFF (Dec 2026) & Sale",
+  "seo_description": "Free plan $0: API access to gpt-oss-120b, gpt-oss-20b, Qwen3.8-27B and Whisper, no credit card needed. Free tier li Verified Dec 4, 2026 on BeeDND."
+}
