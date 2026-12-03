@@ -1,7 +1,7 @@
 {
   "id": "amazon-ae-white-friday",
   "slug": "amazon-ae-white-friday",
-  "title": "Amazon UAE National Day & Year-End Deals: Up to 60% Off",
+  "title": "Amazon UAE White Friday, National Day & Year-End Deals: Up to 60% Off",
   "short_description": "Amazon.ae UAE National Day (Dec 2) and December year-end deals with up to 60% off on smartphones, perfumes, fashion, and Prime delivery across UAE.",
   "brand_id": "amazon-uae",
   "country": "AE",
@@ -30,7 +30,7 @@
   "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.amazon.ae/deals",
   "affiliate_url": "https://www.amazon.ae/deals",
-  "last_verified_at": "2026-12-01T01:35:00Z",
+  "last_verified_at": "2026-12-03T00:00:00Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -46,5 +46,7 @@
     "computers",
     "appliances",
     "audio"
-  ]
+  ],
+  "seo_title": "Amazon UAE White Friday & Year-End Deals (Dec 2026) — Up to 60% Off",
+  "seo_description": "Save up to 60% on Amazon UAE White Friday & December electronics, home & Prime bank card offers across Dubai & Abu Dhabi on BeeDND."
 }

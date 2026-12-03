@@ -1,7 +1,7 @@
 {
   "id": "albert-heijn-nl-bonus",
   "slug": "albert-heijn-nl-bonus",
-  "title": "Albert Heijn: Weekly Bonus & 1+1 Free Grocery Deals",
+  "title": "Albert Heijn Deals: Weekly Bonus & 1+1 Gratis Grocery Offers",
   "short_description": "Weekly Bonus offers and 1+1 Free promotions on fresh produce and household essentials.",
   "brand_id": "albert-heijn",
   "country": "NL",
@@ -25,10 +25,10 @@
     "Exclusions and dates are set by the brand."
   ],
   "start_date": "2026-11-23T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.ah.nl/bonus",
   "affiliate_url": "https://www.ah.nl/bonus",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-03T00:00:00Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -41,5 +41,7 @@
   "tags": [
     "supermarkets",
     "fresh"
-  ]
+  ],
+  "seo_title": "Albert Heijn Deals & Bonus 1+1 Gratis (Dec 2026) — Netherlands",
+  "seo_description": "Check this week's Albert Heijn deals, 1+1 Gratis Bonus offers, and December grocery discounts across Amsterdam, Rotterdam & the Netherlands on BeeDND."
 }

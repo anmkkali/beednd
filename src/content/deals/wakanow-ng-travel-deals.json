@@ -1,7 +1,7 @@
 {
   "id": "wakanow-ng-travel-deals",
   "slug": "wakanow-ng-travel-deals",
-  "title": "Wakanow: Black Friday Flight & Hotel Deals",
+  "title": "Wakanow Black Friday & December Flight & Hotel Deals (2026)",
   "short_description": "Discounted domestic and international flight & hotel packages from Nigeria.",
   "brand_id": "wakanow",
   "country": "NG",
@@ -25,10 +25,10 @@
     "Exclusions and dates are set by the brand."
   ],
   "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.wakanow.com/",
   "affiliate_url": "https://www.wakanow.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
+  "last_verified_at": "2026-12-03T00:00:00Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -41,5 +41,7 @@
   "tags": [
     "flights",
     "hotels"
-  ]
+  ],
+  "seo_title": "Wakanow Black Friday & December Flight Deals (2026) — Nigeria",
+  "seo_description": "Book discounted local and international flights, Lagos-London fares & holiday hotel packages with Wakanow December 2026 deals on BeeDND."
 }
