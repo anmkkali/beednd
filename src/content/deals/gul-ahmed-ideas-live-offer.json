@@ -1,0 +1,50 @@
+{
+  "id": "gul-ahmed-ideas-live-offer",
+  "slug": "gul-ahmed-ideas-live-offer",
+  "title": "Gul Ahmed Ideas: Flat 40% Off Sale",
+  "short_description": "Verified active promotion detected on Gul Ahmed Ideas's official store (Blessed Friday). Confirm exclusions at checkout.",
+  "brand_id": "gul-ahmed-ideas",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Rawalpindi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FLAT 40% OFF",
+  "badge_text": "Flat 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Auto-verified from Gul Ahmed Ideas official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-03T10:47:26Z",
+  "end_date": "2026-12-06T23:59:00Z",
+  "source_url": "https://www.gulahmedshop.com/collections/sale",
+  "affiliate_url": "https://www.gulahmedshop.com/collections/sale",
+  "last_verified_at": "2026-12-03T10:47:26Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=gulahmedshop.com&sz=128",
+    "alt": "Gul Ahmed Ideas"
+  },
+  "tags": [
+    "women",
+    "unstitched",
+    "pret",
+    "winter"
+  ]
+}

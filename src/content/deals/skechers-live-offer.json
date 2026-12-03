@@ -1,7 +1,7 @@
 {
   "id": "skechers-live-offer",
   "slug": "skechers-live-offer",
-  "title": "Skechers: Up to 50% Off on Footwear",
+  "title": "Skechers: Up to 20% Off Sale",
   "short_description": "Verified active promotion detected on Skechers's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
   "brand_id": "skechers",
   "country": "US",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Auto-verified from Skechers official sale page.",
     "Confirm final discount and exclusions on the official store."
   ],
   "start_date": "2026-11-25T07:59:59Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-06T23:59:00Z",
   "source_url": "https://www.skechers.com/sale/",
   "affiliate_url": "https://www.skechers.com/sale/",
-  "last_verified_at": "2026-12-02T06:15:09Z",
+  "last_verified_at": "2026-12-03T10:47:26Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

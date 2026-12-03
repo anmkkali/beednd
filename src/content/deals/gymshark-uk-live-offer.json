@@ -1,7 +1,7 @@
 {
   "id": "gymshark-uk-live-offer",
   "slug": "gymshark-uk-live-offer",
-  "title": "Gymshark UK: Up to 50% Off on Winter Wear",
+  "title": "Gymshark UK: Up to 12% Off Sale",
   "short_description": "Verified active promotion detected on Gymshark UK's official store (Black Friday). Confirm exclusions at checkout.",
   "brand_id": "gymshark-uk",
   "country": "GB",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 12% OFF",
+  "badge_text": "Up to 12% Off",
+  "numeric_discount_percent": 12,
   "terms_and_conditions": [
     "Auto-verified from Gymshark UK official sale page.",
     "Confirm final discount and exclusions on the official store."
   ],
   "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "end_date": "2026-12-06T23:59:00Z",
   "source_url": "https://uk.gymshark.com/collections/outlet",
   "affiliate_url": "https://uk.gymshark.com/collections/outlet",
-  "last_verified_at": "2026-12-02T06:15:09Z",
+  "last_verified_at": "2026-12-03T10:47:26Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
