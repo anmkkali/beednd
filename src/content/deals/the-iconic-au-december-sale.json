@@ -1,0 +1,50 @@
+{
+  "id": "the-iconic-au-december-sale",
+  "slug": "the-iconic-au-december-sale",
+  "title": "THE ICONIC Australia: Up to 50% Off Summer, Sneakers & Boxing Day Preview",
+  "short_description": "Save up to 50% on women's, men's, and kids' fashion, sneakers, and activewear on THE ICONIC Australia with fast delivery across Sydney, Melbourne & Brisbane.",
+  "brand_id": "the-iconic-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from official THE ICONIC Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.theiconic.com.au/",
+  "affiliate_url": "https://www.theiconic.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=theiconic.com.au&sz=128",
+    "alt": "THE ICONIC"
+  },
+  "tags": [
+    "fashion",
+    "sneakers",
+    "boxing-day"
+  ],
+  "seo_title": "THE ICONIC Promo Code & December Sale (2026) — Up to 50% Off AU",
+  "seo_description": "Shop up to 50% off THE ICONIC Australia December & Boxing Day preview deals on fashion, sneakers & activewear. Verified store link on BeeDND."
+}

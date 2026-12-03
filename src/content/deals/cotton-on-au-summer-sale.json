@@ -1,0 +1,51 @@
+{
+  "id": "cotton-on-au-summer-sale",
+  "slug": "cotton-on-au-summer-sale",
+  "title": "Cotton On Australia: Up to 50% Off Summer Fashion, Kids & Body",
+  "short_description": "Save up to 50% on Cotton On women's, men's, Kids, and Body summer essentials plus Perks member rewards across Australia.",
+  "brand_id": "cotton-on-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from official Cotton On Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://cottonon.com/AU/",
+  "affiliate_url": "https://cottonon.com/AU/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=cottonon.com&sz=128",
+    "alt": "Cotton On"
+  },
+  "tags": [
+    "fashion",
+    "kids",
+    "summer"
+  ],
+  "seo_title": "Cotton On Discount Code & December Sale (2026) — Up to 50% Off AU",
+  "seo_description": "Shop up to 50% off Cotton On Australia, Cotton On Kids & Body December summer sale offers on BeeDND."
+}

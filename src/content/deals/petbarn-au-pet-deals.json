@@ -1,0 +1,51 @@
+{
+  "id": "petbarn-au-pet-deals",
+  "slug": "petbarn-au-pet-deals",
+  "title": "Petbarn Australia: Up to 30% Off Pet Food, Treats & Repeat Delivery",
+  "short_description": "Save up to 30% on leading dog and cat food brands, flea treatments, and holiday pet toys at Petbarn Australia + Repeat Delivery perks.",
+  "brand_id": "petbarn-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Verified from official Petbarn Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.petbarn.com.au/",
+  "affiliate_url": "https://www.petbarn.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=petbarn.com.au&sz=128",
+    "alt": "Petbarn"
+  },
+  "tags": [
+    "pets",
+    "dog-food",
+    "cat-food"
+  ],
+  "seo_title": "Petbarn Discount Code & Pet Food Deals (Dec 2026) — Up to 30% Off AU",
+  "seo_description": "Save up to 30% at Petbarn Australia on dog & cat food, treats and Repeat Delivery orders this December on BeeDND."
+}

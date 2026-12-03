@@ -1,0 +1,51 @@
+{
+  "id": "chemist-warehouse-au-half-price",
+  "slug": "chemist-warehouse-au-half-price",
+  "title": "Chemist Warehouse: Up to 50% Off Vitamins, Skincare & Gift Fragrances",
+  "short_description": "Save up to 50% off RRP on Swisse & Blackmores vitamins, CeraVe skincare, and designer perfume gift sets in Chemist Warehouse's December catalogue.",
+  "brand_id": "chemist-warehouse-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from official Chemist Warehouse Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.chemistwarehouse.com.au/",
+  "affiliate_url": "https://www.chemistwarehouse.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=chemistwarehouse.com.au&sz=128",
+    "alt": "Chemist Warehouse"
+  },
+  "tags": [
+    "pharmacy",
+    "vitamins",
+    "skincare"
+  ],
+  "seo_title": "Chemist Warehouse Catalogue & 50% Off Deals (Dec 2026) — Australia",
+  "seo_description": "Get up to 50% off vitamins, skincare & fragrances in Chemist Warehouse Australia's December catalogue on BeeDND."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "david-jones-au-designer-sale",
+  "slug": "david-jones-au-designer-sale",
+  "title": "David Jones Australia: Up to 40% Off Designer Fashion, Beauty & Home",
+  "short_description": "Save up to 40% on selected designer apparel, footwear, beauty gift sets, and luxury homewares at David Jones Australia.",
+  "brand_id": "david-jones-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Verified from official David Jones Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.davidjones.com/",
+  "affiliate_url": "https://www.davidjones.com/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=davidjones.com&sz=128",
+    "alt": "David Jones"
+  },
+  "tags": [
+    "luxury",
+    "designer",
+    "boxing-day"
+  ],
+  "seo_title": "David Jones Boxing Day & December Sale (2026) — Up to 40% Off AU",
+  "seo_description": "Shop up to 40% off David Jones Australia designer fashion, beauty & homewares during December 2026 sales on BeeDND."
+}

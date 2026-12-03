@@ -1,0 +1,51 @@
+{
+  "id": "bunnings-au-summer-outdoor",
+  "slug": "bunnings-au-summer-outdoor",
+  "title": "Bunnings Warehouse: Summer BBQ, Outdoor Living & Tool Kit Specials",
+  "short_description": "Explore Bunnings Warehouse December specials on outdoor furniture, BBQs, Ryobi & Makita power tool kits, and Lowest Price Guarantee offers across AU.",
+  "brand_id": "bunnings-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Summer Specials",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Verified from official Bunnings Warehouse Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.bunnings.com.au/",
+  "affiliate_url": "https://www.bunnings.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bunnings.com.au&sz=128",
+    "alt": "Bunnings Warehouse"
+  },
+  "tags": [
+    "diy",
+    "tools",
+    "outdoor"
+  ],
+  "seo_title": "Bunnings Warehouse Summer & Tool Deals (Dec 2026) — Australia",
+  "seo_description": "Check Bunnings Warehouse December 2026 specials on BBQs, outdoor furniture & power tool kits across Australia on BeeDND."
+}

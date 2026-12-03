@@ -1,0 +1,51 @@
+{
+  "id": "jb-hi-fi-au-december-deals",
+  "slug": "jb-hi-fi-au-december-deals",
+  "title": "JB Hi-Fi Australia: Up to 35% Off December Tech, TVs, Audio & Gaming",
+  "short_description": "Save up to 35% in the JB Hi-Fi December catalogue across 4K TVs, laptops, wireless headphones, smartphones, and gaming bundles across Australia.",
+  "brand_id": "jb-hi-fi-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "badge_text": "Up to 35% Off",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "Verified from official JB Hi-Fi Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.jbhifi.com.au/",
+  "affiliate_url": "https://www.jbhifi.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=jbhifi.com.au&sz=128",
+    "alt": "JB Hi-Fi"
+  },
+  "tags": [
+    "electronics",
+    "gaming",
+    "laptops"
+  ],
+  "seo_title": "JB Hi-Fi Deals & Boxing Day Tech Sale (Dec 2026) — Up to 35% Off AU",
+  "seo_description": "Shop verified JB Hi-Fi Australia December catalogue & Boxing Day tech deals on TVs, laptops, headphones & gaming on BeeDND."
+}

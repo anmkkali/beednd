@@ -1,0 +1,50 @@
+{
+  "id": "qantas-au-flight-sale",
+  "slug": "qantas-au-flight-sale",
+  "title": "Qantas Australia: Domestic & International Flight Sale Up to 25% Off",
+  "short_description": "Book discounted Qantas domestic and international fares from Sydney, Melbourne, Brisbane & Perth including checked baggage and refreshments.",
+  "brand_id": "qantas-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Flight Sale",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Verified from official Qantas Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.qantas.com/au/en.html",
+  "affiliate_url": "https://www.qantas.com/au/en.html",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=qantas.com&sz=128",
+    "alt": "Qantas"
+  },
+  "tags": [
+    "flights",
+    "travel",
+    "qantas"
+  ],
+  "seo_title": "Qantas Flight Sale & Promo Fares (Dec 2026) — Up to 25% Off AU",
+  "seo_description": "Save up to 25% on Qantas Australia domestic and international flights this December 2026 on BeeDND."
+}

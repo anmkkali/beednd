@@ -1,0 +1,51 @@
+{
+  "id": "myer-au-december-sale",
+  "slug": "myer-au-december-sale",
+  "title": "Myer Australia: Up to 40% Off Fashion, Homewares, Toys & Beauty Gifts",
+  "short_description": "Save up to 40% on women's and men's fashion, home appliances, LEGO toys, and holiday beauty gift sets at Myer Australia.",
+  "brand_id": "myer-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Verified from official Myer Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.myer.com.au/",
+  "affiliate_url": "https://www.myer.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=myer.com.au&sz=128",
+    "alt": "Myer"
+  },
+  "tags": [
+    "department-store",
+    "beauty",
+    "boxing-day"
+  ],
+  "seo_title": "Myer Sale & Boxing Day Preview Deals (Dec 2026) — Up to 40% Off AU",
+  "seo_description": "Get up to 40% off Myer Australia December & Boxing Day Stocktake Sale offers on fashion, beauty & homewares on BeeDND."
+}

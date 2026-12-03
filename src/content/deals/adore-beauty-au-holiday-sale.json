@@ -1,0 +1,50 @@
+{
+  "id": "adore-beauty-au-holiday-sale",
+  "slug": "adore-beauty-au-holiday-sale",
+  "title": "Adore Beauty Australia: Up to 30% Off Skincare, Haircare & Gift Sets",
+  "short_description": "Save up to 30% on luxury skincare, Kerastase haircare, and holiday beauty gift sets at Adore Beauty Australia + bonus gifts with purchase.",
+  "brand_id": "adore-beauty-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Verified from official Adore Beauty Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.adorebeauty.com.au/",
+  "affiliate_url": "https://www.adorebeauty.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=adorebeauty.com.au&sz=128",
+    "alt": "Adore Beauty"
+  },
+  "tags": [
+    "beauty",
+    "skincare",
+    "haircare"
+  ],
+  "seo_title": "Adore Beauty Promo Code & December Sale (2026) — Up to 30% Off AU",
+  "seo_description": "Shop up to 30% off Adore Beauty Australia skincare, haircare & holiday gift sets with bonus samples on BeeDND."
+}

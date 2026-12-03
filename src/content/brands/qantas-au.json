@@ -1,0 +1,26 @@
+{
+  "id": "qantas-au",
+  "name": "Qantas",
+  "slug": "qantas-au",
+  "logo_url": "https://www.google.com/s2/favicons?domain=qantas.com&sz=128",
+  "website_url": "https://www.qantas.com/au/en.html",
+  "country": "AU",
+  "categories": [
+    "travel-lifestyle"
+  ],
+  "short_bio": "Qantas is Australia's national carrier offering domestic and international flights, holiday packages, and seasonal Red Tail seat sales.",
+  "about": "Qantas (founded in 1920 in Winton, Queensland, and headquartered in Sydney) is Australia's flagship airline connecting domestic hubs with Asia, Europe, and North America.\n\nThroughout December and the summer holiday season, Qantas runs Red Tail seat sales and Qantas Holidays hotel + flight bundles with up to 25% savings.\n\nQantas Frequent Flyer members can also earn and redeem points on flights, hotels, and partner cards.\n\nBeeDND tracks Qantas Australia flight sales and international fare drops.",
+  "founded_year": "1920",
+  "parent_company": "Qantas Airways Limited",
+  "headquarters": "Mascot, Sydney, Australia",
+  "serving_regions": "Australia & Worldwide",
+  "target_audience": "Shoppers across Sydney, Melbourne, Brisbane, Perth, and all of Australia looking for verified Qantas discounts.",
+  "customer_favorites": "Popular Qantas picks include Domestic & International Flights, Qantas Frequent Flyer, Red Tail Sales.",
+  "seo_title": "Qantas Flight Deals & Red Tail Sale (Dec 2026) — Up to 25% Off Fares",
+  "seo_description": "Find verified Qantas Australia December flight sales on Sydney, Melbourne, Brisbane, Bali, Tokyo & London routes on BeeDND.",
+  "known_for": [
+    "Domestic & International Flights",
+    "Qantas Frequent Flyer",
+    "Red Tail Sales"
+  ]
+}

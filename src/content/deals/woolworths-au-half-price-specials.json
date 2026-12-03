@@ -1,0 +1,51 @@
+{
+  "id": "woolworths-au-half-price-specials",
+  "slug": "woolworths-au-half-price-specials",
+  "title": "Woolworths Australia: Weekly Half-Price (50% Off) Grocery Specials",
+  "short_description": "Save 50% on hundreds of weekly half-price pantry, beverage, cleaning, and holiday entertaining items at Woolworths Australia + Everyday Rewards perks.",
+  "brand_id": "woolworths-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Half Price",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Verified from official Woolworths Australia seasonal campaign.",
+    "Discounts, stock availability, and exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.woolworths.com.au/",
+  "affiliate_url": "https://www.woolworths.com.au/",
+  "last_verified_at": "2026-12-03T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=woolworths.com.au&sz=128",
+    "alt": "Woolworths"
+  },
+  "tags": [
+    "groceries",
+    "supermarket",
+    "half-price"
+  ],
+  "seo_title": "Woolworths Half Price Specials This Week (Dec 2026) — 50% Off AU",
+  "seo_description": "Browse Woolworths Australia weekly half-price (50% off) specials & December catalogue deals across Sydney, Melbourne & Brisbane on BeeDND."
+}
