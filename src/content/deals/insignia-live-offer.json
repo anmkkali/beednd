@@ -1,7 +1,7 @@
 {
   "id": "insignia-live-offer",
   "slug": "insignia-live-offer",
-  "title": "Insignia: Flat 50% Off on Footwear",
+  "title": "Insignia: Up to 50% Off on Footwear",
   "short_description": "Verified active promotion detected on Insignia's official store (BLESSED FRIDAY). Confirm exclusions at checkout.",
   "brand_id": "insignia",
   "country": "PK",
@@ -14,8 +14,8 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 50% OFF",
-  "badge_text": "Flat 50% Off",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Auto-verified from Insignia official sale page.",
@@ -25,7 +25,7 @@
   "end_date": "2026-12-07T23:59:00Z",
   "source_url": "https://insignia.com.pk/",
   "affiliate_url": "https://insignia.com.pk/",
-  "last_verified_at": "2026-12-04T07:26:59Z",
+  "last_verified_at": "2026-12-04T17:29:55Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
