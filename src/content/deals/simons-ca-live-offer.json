@@ -2,7 +2,7 @@
   "id": "simons-ca-live-offer",
   "slug": "simons-ca-live-offer",
   "title": "Simons: Up to 40% Off Designer & Winter Apparel",
-  "short_description": "Verified CA promotion at Simons \u2014 up to 40% off designer & winter apparel. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified CA promotion at Simons — up to 40% off designer & winter apparel. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "simons-ca",
   "country": "CA",
   "cities": [],
@@ -38,6 +38,10 @@
   "tags": [
     "men",
     "women",
-    "winter"
+    "shirts",
+    "trousers",
+    "western",
+    "winter",
+    "formal"
   ]
 }

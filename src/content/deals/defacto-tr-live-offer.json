@@ -2,7 +2,7 @@
   "id": "defacto-tr-live-offer",
   "slug": "defacto-tr-live-offer",
   "title": "DeFacto: Up to 50% Off Winter Collection & Basics",
-  "short_description": "Verified TR promotion at DeFacto \u2014 up to 50% off winter collection & basics. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified TR promotion at DeFacto — up to 50% off winter collection & basics. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "defacto-tr",
   "country": "TR",
   "cities": [
@@ -43,6 +43,9 @@
   "tags": [
     "men",
     "women",
+    "shirts",
+    "trousers",
+    "western",
     "winter"
   ]
 }

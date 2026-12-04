@@ -2,7 +2,7 @@
   "id": "6thstreet-ae-live-offer",
   "slug": "6thstreet-ae-live-offer",
   "title": "6thStreet: Up to 60% Off Fashion, Bags & Streetwear",
-  "short_description": "Verified AE promotion at 6thStreet \u2014 up to 60% off fashion, bags & streetwear. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified AE promotion at 6thStreet — up to 60% off fashion, bags & streetwear. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "6thstreet-ae",
   "country": "AE",
   "cities": [
@@ -43,6 +43,10 @@
   "tags": [
     "men",
     "women",
-    "bags"
+    "shirts",
+    "trousers",
+    "western",
+    "bags",
+    "accessories"
   ]
 }

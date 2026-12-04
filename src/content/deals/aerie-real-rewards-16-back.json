@@ -21,7 +21,10 @@
   "bank_details": {
     "bank_id": "ae-real-rewards",
     "bank_name": "AE & Aerie Real Rewards Credit Card",
-    "eligible_cards": ["Real Rewards Credit Card", "Real Rewards Signature Visa"],
+    "eligible_cards": [
+      "Real Rewards Credit Card",
+      "Real Rewards Signature Visa"
+    ],
     "card_tier": "Store Credit Card",
     "cashback_percent": 16
   },
@@ -44,6 +47,12 @@
     "alt": "Aerie 16% Back Real Rewards"
   },
   "tags": [
+    "women",
+    "western",
+    "activewear",
+    "coord",
+    "winter",
+    "accessories",
     "cashback",
     "real rewards",
     "credit card",

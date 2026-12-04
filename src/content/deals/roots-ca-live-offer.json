@@ -2,7 +2,7 @@
   "id": "roots-ca-live-offer",
   "slug": "roots-ca-live-offer",
   "title": "Roots Canada: Up to 40% Off Cabin Sweats & Leather",
-  "short_description": "Verified CA promotion at Roots Canada \u2014 up to 40% off cabin sweats & leather. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified CA promotion at Roots Canada — up to 40% off cabin sweats & leather. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "roots-ca",
   "country": "CA",
   "cities": [],
@@ -38,6 +38,10 @@
   "tags": [
     "men",
     "women",
-    "winter"
+    "shirts",
+    "trousers",
+    "winter",
+    "activewear",
+    "bags"
   ]
 }

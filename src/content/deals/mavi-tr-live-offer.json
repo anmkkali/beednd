@@ -2,7 +2,7 @@
   "id": "mavi-tr-live-offer",
   "slug": "mavi-tr-live-offer",
   "title": "Mavi: Up to 40% Off Denim & Winter Jackets",
-  "short_description": "Verified TR promotion at Mavi \u2014 up to 40% off denim & winter jackets. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified TR promotion at Mavi — up to 40% off denim & winter jackets. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "mavi-tr",
   "country": "TR",
   "cities": [
@@ -43,7 +43,9 @@
   "tags": [
     "men",
     "women",
+    "shirts",
     "trousers",
+    "western",
     "winter"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "ounass-ae-live-offer",
   "slug": "ounass-ae-live-offer",
   "title": "Ounass: Up to 40% Off Designer Fashion & Accessories",
-  "short_description": "Verified AE promotion at Ounass \u2014 up to 40% off designer fashion & accessories. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified AE promotion at Ounass — up to 40% off designer fashion & accessories. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "ounass-ae",
   "country": "AE",
   "cities": [
@@ -43,7 +43,9 @@
   "tags": [
     "men",
     "women",
+    "western",
     "formal",
-    "bags"
+    "bags",
+    "accessories"
   ]
 }

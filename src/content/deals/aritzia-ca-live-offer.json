@@ -2,7 +2,7 @@
   "id": "aritzia-ca-live-offer",
   "slug": "aritzia-ca-live-offer",
   "title": "Aritzia: Up to 40% Off Winter & Clientele Sale",
-  "short_description": "Verified CA promotion at Aritzia \u2014 up to 40% off winter & clientele sale. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified CA promotion at Aritzia — up to 40% off winter & clientele sale. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "aritzia-ca",
   "country": "CA",
   "cities": [],
@@ -37,8 +37,10 @@
   },
   "tags": [
     "women",
-    "winter",
+    "western",
     "pret",
-    "trousers"
+    "trousers",
+    "winter",
+    "coord"
   ]
 }
