@@ -1,0 +1,49 @@
+{
+  "id": "misen-dec-2026-offer",
+  "slug": "misen-dec-2026-offer",
+  "title": "Misen: Up to 50% Off Select Tools + 10%-15% First Order",
+  "short_description": "Misen offers up to 50% off select chef knives, carbon nonstick pans, and kitchen tools plus 10%-15% off first orders via homepage newsletter.",
+  "brand_id": "misen",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified live on Misen's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://misen.com/",
+  "affiliate_url": "https://misen.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=misen.com&sz=128",
+    "alt": "Misen"
+  },
+  "tags": [
+    "chef-knives",
+    "misen-discount-code",
+    "misen-knife-sale"
+  ],
+  "seo_title": "Misen UP TO 50% OFF (Dec 2026)",
+  "seo_description": "Misen offers up to 50% off select chef knives, carbon nonstick pans, and kitchen tools plus 10%-15% off first orders via homepage  Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 50
+}

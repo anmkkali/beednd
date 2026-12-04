@@ -1,0 +1,49 @@
+{
+  "id": "allbirds-dec-2026-offer",
+  "slug": "allbirds-dec-2026-offer",
+  "title": "Allbirds: 15% Off Military/Student/Teacher + 10% Newsletter",
+  "short_description": "Allbirds offers 15% off for verified military, medical, students, and teachers via GovX, 10% off newsletter sign-up, and seasonal Sale tab markdowns.",
+  "brand_id": "allbirds",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "15% OFF + SALE",
+  "badge_text": "15% Off + Sale",
+  "terms_and_conditions": [
+    "Verified live on Allbirds's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.allbirds.com/",
+  "affiliate_url": "https://www.allbirds.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=allbirds.com&sz=128",
+    "alt": "Allbirds"
+  },
+  "tags": [
+    "allbirds-discount-code",
+    "allbirds-sale",
+    "allbirds-student-military-discount"
+  ],
+  "seo_title": "Allbirds 15% OFF + SALE (Dec 2026)",
+  "seo_description": "Allbirds offers 15% off for verified military, medical, students, and teachers via GovX, 10% off newsletter sign-up, and seasonal  Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 15
+}

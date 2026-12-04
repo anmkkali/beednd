@@ -1,0 +1,49 @@
+{
+  "id": "submagic-dec-2026-offer",
+  "slug": "submagic-dec-2026-offer",
+  "title": "Submagic: Up to 35% to 61% Off Annual Plans",
+  "short_description": "Submagic applies 35% to 61% savings directly when selecting annual billing across Starter, Pro, and Business tiers on submagic.co.",
+  "brand_id": "submagic",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 61% OFF",
+  "badge_text": "Up To 61% Off",
+  "terms_and_conditions": [
+    "Verified live on Submagic's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.submagic.co/",
+  "affiliate_url": "https://www.submagic.co/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=submagic.co&sz=128",
+    "alt": "Submagic"
+  },
+  "tags": [
+    "ai-captions-generator",
+    "submagic-discount-code",
+    "submagic-promo-code"
+  ],
+  "seo_title": "Submagic UP TO 61% OFF (Dec 2026)",
+  "seo_description": "Submagic applies 35% to 61% savings directly when selecting annual billing across Starter, Pro, and Business tiers on submagic.co. Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 61
+}

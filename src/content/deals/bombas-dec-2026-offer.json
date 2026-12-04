@@ -1,0 +1,49 @@
+{
+  "id": "bombas-dec-2026-offer",
+  "slug": "bombas-dec-2026-offer",
+  "title": "Bombas: 20% Off First Order + Multi-Pack & Last Chance Sale",
+  "short_description": "New Bombas customers get 20% off their first order by subscribing on bombas.com, plus built-in multi-pack bundle savings and Last Chance markdowns.",
+  "brand_id": "bombas",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified live on Bombas's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://bombas.com/",
+  "affiliate_url": "https://bombas.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bombas.com&sz=128",
+    "alt": "Bombas"
+  },
+  "tags": [
+    "bombas-20-off-promo-code",
+    "bombas-discount-code",
+    "bombas-last-chance-sale"
+  ],
+  "seo_title": "Bombas 20% OFF (Dec 2026)",
+  "seo_description": "New Bombas customers get 20% off their first order by subscribing on bombas.com, plus built-in multi-pack bundle savings and Last  Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 20
+}

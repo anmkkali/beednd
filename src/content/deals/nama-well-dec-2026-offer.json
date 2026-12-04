@@ -1,0 +1,50 @@
+{
+  "id": "nama-well-dec-2026-offer",
+  "slug": "nama-well-dec-2026-offer",
+  "title": "Nama Well: 10% Off with Partner Code QUEENCY10 (~$55 Off J2)",
+  "short_description": "Save 10% on Nama J2 and C2 cold-press juicers using partner code QUEENCY10 (~$55 off), or shop certified refurbished units on namawell.com.",
+  "brand_id": "nama-well",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "badge_text": "10% Off",
+  "terms_and_conditions": [
+    "Verified live on Nama Well's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://namawell.com/",
+  "affiliate_url": "https://namawell.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=namawell.com&sz=128",
+    "alt": "Nama Well"
+  },
+  "tags": [
+    "nama-j2-juicer-discount-code",
+    "nama-well-promo-code",
+    "cold-press-juicer-deals"
+  ],
+  "seo_title": "Nama Well 10% OFF (Dec 2026) — Code QUEENCY10",
+  "seo_description": "Save 10% on Nama J2 and C2 cold-press juicers using partner code QUEENCY10 (~$55 off), or shop certified refurbished units on nama Verified Dec 4, 2026 on BeeDN",
+  "promo_code": "QUEENCY10",
+  "numeric_discount_percent": 10
+}

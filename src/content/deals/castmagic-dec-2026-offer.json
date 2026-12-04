@@ -1,0 +1,49 @@
+{
+  "id": "castmagic-dec-2026-offer",
+  "slug": "castmagic-dec-2026-offer",
+  "title": "Castmagic: Up to 40% Off Annual Billing",
+  "short_description": "Castmagic reduces effective monthly pricing by roughly 40% when choosing annual prepayment on Hobby and Starter tiers.",
+  "brand_id": "castmagic",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up To 40% Off",
+  "terms_and_conditions": [
+    "Verified live on Castmagic's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.castmagic.io/",
+  "affiliate_url": "https://www.castmagic.io/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=castmagic.io&sz=128",
+    "alt": "Castmagic"
+  },
+  "tags": [
+    "ai-podcast-transcription-tool",
+    "castmagic-discount-code",
+    "castmagic-promo-code"
+  ],
+  "seo_title": "Castmagic UP TO 40% OFF (Dec 2026)",
+  "seo_description": "Castmagic reduces effective monthly pricing by roughly 40% when choosing annual prepayment on Hobby and Starter tiers. Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 40
+}

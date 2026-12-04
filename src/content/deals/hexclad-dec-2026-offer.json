@@ -1,0 +1,49 @@
+{
+  "id": "hexclad-dec-2026-offer",
+  "slug": "hexclad-dec-2026-offer",
+  "title": "HexClad: Up to 52% Off Holiday Sale + Extra 5%-10% Off",
+  "short_description": "HexClad Holiday Sale (started Dec 1, 2026) offers up to 50%-52% off hybrid cookware sets, pans, and Japanese Damascus knives plus extra 5%-10% checkout savings.",
+  "brand_id": "hexclad",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 52% OFF",
+  "badge_text": "Up To 52% Off",
+  "terms_and_conditions": [
+    "Verified live on HexClad's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://hexclad.com/",
+  "affiliate_url": "https://hexclad.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hexclad.com&sz=128",
+    "alt": "HexClad"
+  },
+  "tags": [
+    "damascus-kitchen-knives",
+    "hexclad-holiday-sale",
+    "hexclad-discount-code"
+  ],
+  "seo_title": "HexClad UP TO 52% OFF (Dec 2026)",
+  "seo_description": "HexClad Holiday Sale (started Dec 1, 2026) offers up to 50%-52% off hybrid cookware sets, pans, and Japanese Damascus knives plus  Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 52
+}

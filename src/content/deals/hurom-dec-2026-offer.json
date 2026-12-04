@@ -1,0 +1,49 @@
+{
+  "id": "hurom-dec-2026-offer",
+  "slug": "hurom-dec-2026-offer",
+  "title": "Hurom: Up to $150 Off Slow Juicers (H400 $849, H310 $399)",
+  "short_description": "Hurom Holiday Sale takes up to $150 off slow juicers including the H400 Easy Clean ($849 from $999) and compact H310 ($399) with free shipping.",
+  "brand_id": "hurom",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "$150 OFF",
+  "badge_text": "$150 Off",
+  "terms_and_conditions": [
+    "Verified live on Hurom's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.hurom.com/",
+  "affiliate_url": "https://www.hurom.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hurom.com&sz=128",
+    "alt": "Hurom"
+  },
+  "tags": [
+    "slow-juicer-machine",
+    "hurom-juicer-discount",
+    "hurom-h400-sale"
+  ],
+  "seo_title": "Hurom $150 OFF (Dec 2026)",
+  "seo_description": "Hurom Holiday Sale takes up to $150 off slow juicers including the H400 Easy Clean ($849 from $999) and compact H310 ($399) with f Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 15
+}

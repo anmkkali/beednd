@@ -1,0 +1,48 @@
+{
+  "id": "butcherbox-dec-2026-offer",
+  "slug": "butcherbox-dec-2026-offer",
+  "title": "ButcherBox: Free Protein for a Year (New Members) + Free Shipping",
+  "short_description": "ButcherBox new-member December 2026 homepage offer includes Free Protein for a Year on qualifying box subscriptions plus free continental US shipping.",
+  "brand_id": "butcherbox",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "freebie",
+  "discount_value": "FREE PROTEIN",
+  "badge_text": "Free Protein",
+  "terms_and_conditions": [
+    "Verified live on ButcherBox's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.butcherbox.com/",
+  "affiliate_url": "https://www.butcherbox.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=butcherbox.com&sz=128",
+    "alt": "ButcherBox"
+  },
+  "tags": [
+    "butcherbox-promo-code",
+    "butcherbox-free-meat-for-a-year",
+    "grass-fed-beef-delivery-deal"
+  ],
+  "seo_title": "ButcherBox FREE PROTEIN (Dec 2026)",
+  "seo_description": "ButcherBox new-member December 2026 homepage offer includes Free Protein for a Year on qualifying box subscriptions plus free cont Verified Dec 4, 2026 on BeeDN"
+}

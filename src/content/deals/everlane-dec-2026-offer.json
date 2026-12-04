@@ -1,0 +1,49 @@
+{
+  "id": "everlane-dec-2026-offer",
+  "slug": "everlane-dec-2026-offer",
+  "title": "Everlane: 15% Off First Order + Final Sale Markdowns",
+  "short_description": "Everlane offers a 15% off welcome code via newsletter sign-up alongside permanent Sale and Final Sale markdowns and free US shipping over $100.",
+  "brand_id": "everlane",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "15% OFF + SALE",
+  "badge_text": "15% Off + Sale",
+  "terms_and_conditions": [
+    "Verified live on Everlane's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.everlane.com/",
+  "affiliate_url": "https://www.everlane.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=everlane.com&sz=128",
+    "alt": "Everlane"
+  },
+  "tags": [
+    "everlane-discount-code",
+    "everlane-promo-code-15-off",
+    "everlane-final-sale"
+  ],
+  "seo_title": "Everlane 15% OFF + SALE (Dec 2026)",
+  "seo_description": "Everlane offers a 15% off welcome code via newsletter sign-up alongside permanent Sale and Final Sale markdowns and free US shippi Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 15
+}

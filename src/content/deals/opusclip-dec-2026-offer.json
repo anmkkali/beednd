@@ -1,0 +1,49 @@
+{
+  "id": "opusclip-dec-2026-offer",
+  "slug": "opusclip-dec-2026-offer",
+  "title": "OpusClip: Annual Plan Savings + Free Monthly Credits",
+  "short_description": "OpusClip offers a free tier with monthly credits (no card required) plus built-in annual billing savings on Pro plans.",
+  "brand_id": "opusclip",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "ANNUAL SAVINGS",
+  "badge_text": "Annual Savings",
+  "terms_and_conditions": [
+    "Verified live on OpusClip's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.opus.pro/",
+  "affiliate_url": "https://www.opus.pro/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=opus.pro&sz=128",
+    "alt": "OpusClip"
+  },
+  "tags": [
+    "ai-video-clipping-tool",
+    "opusclip-discount-code",
+    "opusclip-promo-code"
+  ],
+  "seo_title": "OpusClip ANNUAL SAVINGS (Dec 2026)",
+  "seo_description": "OpusClip offers a free tier with monthly credits (no card required) plus built-in annual billing savings on Pro plans. Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 20
+}

@@ -1,0 +1,49 @@
+{
+  "id": "writesonic-dec-2026-offer",
+  "slug": "writesonic-dec-2026-offer",
+  "title": "Writesonic: Up to 25% Off Annual Plans + Free Trial",
+  "short_description": "Writesonic offers up to 20% to 25% off on annual subscriptions plus a standard trial tier directly on writesonic.com.",
+  "brand_id": "writesonic",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up To 25% Off",
+  "terms_and_conditions": [
+    "Verified live on Writesonic's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://writesonic.com/",
+  "affiliate_url": "https://writesonic.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=writesonic.com&sz=128",
+    "alt": "Writesonic"
+  },
+  "tags": [
+    "ai-seo-writing-tool",
+    "writesonic-discount-code",
+    "writesonic-promo-code"
+  ],
+  "seo_title": "Writesonic UP TO 25% OFF (Dec 2026)",
+  "seo_description": "Writesonic offers up to 20% to 25% off on annual subscriptions plus a standard trial tier directly on writesonic.com. Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 25
+}

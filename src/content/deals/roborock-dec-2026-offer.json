@@ -1,0 +1,49 @@
+{
+  "id": "roborock-dec-2026-offer",
+  "slug": "roborock-dec-2026-offer",
+  "title": "Roborock: Up to $300 Trade-Up Off + 5% Newsletter Coupon",
+  "short_description": "Roborock official US store offers up to $300 trade-up savings on flagship robot vacuums plus a 5% newsletter subscription coupon on select models.",
+  "brand_id": "roborock",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO $300 OFF",
+  "badge_text": "Up To $300 Off",
+  "terms_and_conditions": [
+    "Verified live on Roborock's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://us.roborock.com/",
+  "affiliate_url": "https://us.roborock.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=roborock.com&sz=128",
+    "alt": "Roborock"
+  },
+  "tags": [
+    "robot-vacuum-and-mop",
+    "roborock-discount-code",
+    "roborock-holiday-sale"
+  ],
+  "seo_title": "Roborock UP TO $300 OFF (Dec 2026)",
+  "seo_description": "Roborock official US store offers up to $300 trade-up savings on flagship robot vacuums plus a 5% newsletter subscription coupon o Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 25
+}

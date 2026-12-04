@@ -1,0 +1,49 @@
+{
+  "id": "dreame-dec-2026-offer",
+  "slug": "dreame-dec-2026-offer",
+  "title": "Dreame: Up to 70% Off Holiday Sale + Extra 10% Member Coupon",
+  "short_description": "Dreame official US store features holiday markdowns on robot vacuums and wet-dry floor cleaners plus extra 10% member point coupons, free shipping, and 30-day returns.",
+  "brand_id": "dreame",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified live on Dreame's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.dreametech.com/",
+  "affiliate_url": "https://www.dreametech.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dreametech.com&sz=128",
+    "alt": "Dreame"
+  },
+  "tags": [
+    "smart-robot-vacuum",
+    "dreame-discount-code",
+    "dreame-holiday-sale"
+  ],
+  "seo_title": "Dreame UP TO 70% OFF (Dec 2026)",
+  "seo_description": "Dreame official US store features holiday markdowns on robot vacuums and wet-dry floor cleaners plus extra 10% member point coupon Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 70
+}

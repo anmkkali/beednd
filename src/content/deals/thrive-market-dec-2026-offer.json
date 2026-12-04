@@ -1,0 +1,49 @@
+{
+  "id": "thrive-market-dec-2026-offer",
+  "slug": "thrive-market-dec-2026-offer",
+  "title": "Thrive Market: Up to 25% Off Holiday Super Sale + Free Shipping $49+",
+  "short_description": "Thrive Market Holiday Super Sale cuts up to 25% off select organic pantry goods, plus annual member welcome gifts and free carbon-neutral shipping over $49.",
+  "brand_id": "thrive-market",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up To 25% Off",
+  "terms_and_conditions": [
+    "Verified live on Thrive Market's official US storefront on Dec 4, 2026.",
+    "Eligibility, shipping thresholds, and exclusions apply at checkout."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://thrivemarket.com/",
+  "affiliate_url": "https://thrivemarket.com/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=thrivemarket.com&sz=128",
+    "alt": "Thrive Market"
+  },
+  "tags": [
+    "thrive-market-promo-code",
+    "thrive-market-holiday-sale",
+    "organic-grocery-delivery-discount"
+  ],
+  "seo_title": "Thrive Market UP TO 25% OFF (Dec 2026)",
+  "seo_description": "Thrive Market Holiday Super Sale cuts up to 25% off select organic pantry goods, plus annual member welcome gifts and free carbon- Verified Dec 4, 2026 on BeeDN",
+  "numeric_discount_percent": 25
+}
