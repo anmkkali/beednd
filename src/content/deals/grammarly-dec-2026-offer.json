@@ -26,7 +26,7 @@
   "affiliate_url": "https://www.grammarly.com/plans",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "grammarly-discount-code",
-    "grammarly-discount-code-grammarly-pricing-grammarly-free-vs-pro-grammarly-vs-quillbot-grammarly-promo-code-grammarly-review-grammarly-pro-price-how-to-use-grammarly-grammarly-student-discount-grammarly-plagiarism-checker-grammarly-free-trial-grammarly-for-business"
+    "grammarly-pricing",
+    "grammarly-free-vs-pro"
   ],
   "seo_title": "Grammarly 50% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (spelling, grammar, punctuation fixes, tone detection, 100 AI prompts/month). Pro $12/member/mo billed Verified Dec 4, 2026 on BeeDND.",

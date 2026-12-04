@@ -1,0 +1,50 @@
+{
+  "id": "sastaticket-pk-dec-2026-offer",
+  "slug": "sastaticket-pk-dec-2026-offer",
+  "title": "Sastaticket.pk: Up to 15% Off",
+  "short_description": "BeeDND lists up to 15% off. App-exclusive: PKR 1000 on sign-up for your first app flight booking, and PKR 500 off first booking with code WELCOME in app listings. Sasta Cash rewards are earned on every flight booking and redeemed on the next trip. Flights, buses, hotels, Umrah and holiday pa...",
+  "brand_id": "sastaticket-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up To 15% Off",
+  "terms_and_conditions": [
+    "Verified from Sastaticket.pk's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.sastaticket.pk/web-to-app",
+  "affiliate_url": "https://www.sastaticket.pk/web-to-app",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=sastaticket.pk&sz=128",
+    "alt": "Sastaticket.pk"
+  },
+  "tags": [
+    "sastaticket-promo-code",
+    "sastaticket-discount-code",
+    "sastaticket-flight-ticket-price"
+  ],
+  "seo_title": "Sastaticket.pk UP TO 15% OFF (Dec 2026) — Code WELCOME",
+  "seo_description": "Use code WELCOME. BeeDND lists up to 15% off. App-exclusive: PKR 1000 on sign-up for your first app flight booking, and PKR 500 off f Verified Dec 4, 2026 on Be",
+  "promo_code": "WELCOME",
+  "numeric_discount_percent": 15
+}

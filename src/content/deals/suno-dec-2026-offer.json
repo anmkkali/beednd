@@ -26,7 +26,7 @@
   "affiliate_url": "https://suno.com/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "suno-discount-code",
-    "suno-discount-code-suno-pricing-suno-free-plan-suno-vs-udio-suno-promo-code-suno-review-suno-pro-price-how-to-use-suno-suno-commercial-use-suno-credits-suno-vs-mureka-suno-ai-music-generator"
+    "suno-pricing",
+    "suno-free-plan"
   ],
   "seo_title": "Suno 20% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (50 credits/day, v6-mini, no downloads, no commercial rights). Pro $10/mo or $8/mo billed yearly ($96/ Verified Dec 4, 2026 on BeeDND.",

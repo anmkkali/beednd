@@ -26,7 +26,7 @@
   "affiliate_url": "https://www.canva.com/pricing/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "canva-pro-discount-code",
-    "canva-pro-discount-code-canva-pricing-canva-free-vs-pro-canva-pro-free-trial-canva-for-education-free-canva-vs-adobe-express-canva-business-price-canva-promo-code-canva-review-how-to-use-canva-canva-templates-free-canva-pro-student-discount"
+    "canva-pricing",
+    "canva-free-vs-pro"
   ],
   "seo_title": "Canva 50% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (1.6M+ templates, 5GB storage). Pro $18/mo or $144/yr ($12/mo). Business $25/person/mo or $250/yr. 50% Verified Dec 4, 2026 on BeeDND.",

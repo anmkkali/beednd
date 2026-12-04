@@ -1,0 +1,49 @@
+{
+  "id": "kfc-pakistan-dec-2026-offer",
+  "slug": "kfc-pakistan-dec-2026-offer",
+  "title": "KFC Pakistan: Up to 20% Bank Off",
+  "short_description": "BeeDND lists up to 20% bank off. Everyday value: Krunch Burger Rs 310, Zinger Burger Rs 600, Family Festival 1 Rs 2450, Family Festival 3 Rs 2990, Value Bucket 9 pcs Rs 2050. Faysal Bank and NBP cards give Zinger plus Drink for Rs 400, was Rs 780.",
+  "brand_id": "kfc-pakistan",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up To 20% Off",
+  "terms_and_conditions": [
+    "Verified from KFC Pakistan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://foodadvisor.pk/brand/kfc",
+  "affiliate_url": "https://foodadvisor.pk/brand/kfc",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=kfcpakistan.com&sz=128",
+    "alt": "KFC Pakistan"
+  },
+  "tags": [
+    "kfc-pakistan-deals",
+    "kfc-pakistan-menu-price",
+    "kfc-zinger-burger-price-in-pakistan"
+  ],
+  "seo_title": "KFC Pakistan UP TO 20% OFF (Dec 2026) & Sale",
+  "seo_description": "BeeDND lists up to 20% bank off. Everyday value: Krunch Burger Rs 310, Zinger Burger Rs 600, Family Festival 1 Rs 2 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 20
+}

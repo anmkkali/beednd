@@ -1,11 +1,14 @@
 {
   "id": "namshi-ae-dec-2026-offer",
   "slug": "namshi-ae-dec-2026-offer",
-  "title": "Namshi: 20% off sitewide, max AED 50",
-  "short_description": "Code ANP13; also FIRST, 20% off first app order, max AED 75, min AED 100, new customers only, app only; free delivery on orders from AED 150 in UAE",
+  "title": "Namshi: 20% off first app order up to AED 75",
+  "short_description": "Official Namshi offer: FIRST gives 20% off first app order up to AED 75 on discountable items; minimum order AED 100; verified GCC or Egypt phone number required; app only. Sale collections up to 75% to 80% off in Dec 2026 listings.",
   "brand_id": "namshi-ae",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -14,33 +17,33 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "20% OFF",
-  "badge_text": "20% Off",
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up To 20% Off",
   "terms_and_conditions": [
-    "Verified from Namshi's official offer page on Dec 3, 2026.",
+    "Verified from Namshi's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": null,
-  "source_url": "https://www.namshi.com/uae-en/",
-  "affiliate_url": "https://www.namshi.com/uae-en/",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://help.namshi.com/portal/en/kb/namshi-first-purchase-terms-conditions",
+  "affiliate_url": "https://help.namshi.com/portal/en/kb/namshi-first-purchase-terms-conditions",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": false,
+  "limited_time": true,
   "offer_kind": "promo",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=namshi.com&sz=128",
+    "src": "/api/logo?d=namshi.com",
     "alt": "Namshi"
   },
   "tags": [
     "namshi-promo-code-uae",
-    "namshi-discount-code",
-    "namshi-sale"
+    "namshi-discount-code-uae",
+    "namshi-sale-uae"
   ],
-  "seo_title": "Namshi 20% OFF (Dec 2026) — Code ANP13",
-  "seo_description": "Use code ANP13. Code ANP13; also FIRST, 20% off first app order, max AED 75, min AED 100, new customers only, app only; free delive Verified Dec 2026 on BeeDND.",
-  "promo_code": "ANP13",
+  "seo_title": "Namshi UP TO 20% OFF (Dec 2026) — Code FIRST",
+  "seo_description": "Use code FIRST. Official Namshi offer: FIRST gives 20% off first app order up to AED 75 on discountable items; minimum order AED 10 Verified Dec 4, 2026 on BeeD",
+  "promo_code": "FIRST",
   "numeric_discount_percent": 20
 }

@@ -1,0 +1,49 @@
+{
+  "id": "mochi-shoes-dec-2026-offer",
+  "slug": "mochi-shoes-dec-2026-offer",
+  "title": "Mochi Shoes: Up to 50% off",
+  "short_description": "Womens formal shoes sale up to 50% off selected styles; 1 live offer validated 4 Dec 2026",
+  "brand_id": "mochi-shoes",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from Mochi Shoes's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.mochishoes.com/collections/women-formal-shoes-sale",
+  "affiliate_url": "https://www.mochishoes.com/collections/women-formal-shoes-sale",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=mochishoes.com&sz=128",
+    "alt": "Mochi Shoes"
+  },
+  "tags": [
+    "mochi-shoes-pakistan",
+    "mochi-shoes-sale",
+    "mochi-shoes-price-in-pakistan"
+  ],
+  "seo_title": "Mochi Shoes UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "Womens formal shoes sale up to 50% off selected styles; 1 live offer validated 4 Dec 2026 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 50
+}

@@ -26,7 +26,7 @@
   "affiliate_url": "https://www.adobe.com/creativecloud/plans.html",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "adobe-creative-cloud-discount",
-    "adobe-creative-cloud-discount-adobe-creative-cloud-pricing-adobe-student-discount-adobe-creative-cloud-free-trial-adobe-photoshop-price-adobe-creative-cloud-promo-code-adobe-black-friday-deal-adobe-creative-cloud-vs-canva-adobe-firefly-pricing-how-to-cancel-adobe-adobe-creative-cloud-for-teams-adobe-illustrator-price"
+    "adobe-creative-cloud-pricing",
+    "adobe-student-discount"
   ],
   "seo_title": "Adobe Creative Cloud 57% OFF (Dec 2026) & Sale",
   "seo_description": "Creative Cloud Pro $29.99/mo first year (was $69.99/mo), 57% off. Students and teachers 77% off, $15.99/mo first ye Verified Dec 4, 2026 on BeeDND.",

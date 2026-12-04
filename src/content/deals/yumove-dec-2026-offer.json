@@ -1,0 +1,49 @@
+{
+  "id": "yumove-dec-2026-offer",
+  "slug": "yumove-dec-2026-offer",
+  "title": "YuMOVE: 20% off orders",
+  "short_description": "20% off orders with code GIMME20; 50% off first 2 months of a new subscription; up to 60% off in the Black Friday sale; 30% off for students; free delivery on all orders",
+  "brand_id": "yumove",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified from YuMOVE's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-08T23:59:00Z",
+  "source_url": "https://us.hotcoupon.org/store/yumove-discount-codes",
+  "affiliate_url": "https://us.hotcoupon.org/store/yumove-discount-codes",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=yumove.co.uk&sz=128",
+    "alt": "YuMOVE"
+  },
+  "tags": [
+    "yumove-discount-code",
+    "yumove-promo-code",
+    "yumove-sale"
+  ],
+  "seo_title": "YuMOVE 20% OFF (Dec 2026) — Code GIMME20",
+  "seo_description": "Use code GIMME20. 20% off orders with code GIMME20; 50% off first 2 months of a new subscription; up to 60% off in the Black Friday s Verified Dec 4, 2026 on Be",
+  "promo_code": "GIMME20",
+  "numeric_discount_percent": 20
+}

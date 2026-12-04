@@ -4,8 +4,12 @@
   "title": "Adidas Kids: Up to 50% off + extra 15% off",
   "short_description": "End of Year Holiday Sale up to 50% off; extra 15% off with code; free shipping for adiClub members. Cyber extra 40% off ended Dec 2, 2026.",
   "brand_id": "adidas-kids-us",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "kids-baby",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.adidas.com/us/kids",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

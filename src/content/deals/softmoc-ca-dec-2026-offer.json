@@ -1,0 +1,49 @@
+{
+  "id": "softmoc-ca-dec-2026-offer",
+  "slug": "softmoc-ca-dec-2026-offer",
+  "title": "SoftMoc: Up to 75% off clearance styles",
+  "short_description": "Up to 75% off clearance styles; up to 40% off UGG to Dec 9, 2026; up to 60% off women's boots and sneakers to Dec 5, 2026; 10% off storewide with code COUPON10EXTRA; $20 off select items with COUPONBFVIP26; free standard shipping on most orders",
+  "brand_id": "softmoc-ca",
+  "country": "CA",
+  "cities": [
+    "Toronto",
+    "Vancouver"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 75% OFF",
+  "badge_text": "Up To 75% Off",
+  "terms_and_conditions": [
+    "Verified from SoftMoc's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-09T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/softmoc.com",
+  "affiliate_url": "https://www.dontpayfull.com/at/softmoc.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=softmoc.com&sz=128",
+    "alt": "SoftMoc"
+  },
+  "tags": [
+    "softmoc-canada-promo-code",
+    "softmoc-sale",
+    "softmoc-ugg-sale-canada"
+  ],
+  "seo_title": "SoftMoc UP TO 75% OFF (Dec 2026) — Code COUPON10EXTRA",
+  "seo_description": "Use code COUPON10EXTRA. Up to 75% off clearance styles; up to 40% off UGG to Dec 9, 2026; up to 60% off women's boots and sneakers to Dec 5 Verified Dec 4, 2026",
+  "promo_code": "COUPON10EXTRA",
+  "numeric_discount_percent": 75
+}

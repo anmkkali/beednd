@@ -1,0 +1,48 @@
+{
+  "id": "microless-ae-dec-2026-offer",
+  "slug": "microless-ae-dec-2026-offer",
+  "title": "Microless: Up to 70% off",
+  "short_description": "Up to 70% off all categories no code needed; up to 52% off computers and laptops; up to 56% off selected keyboards; up to 45% off selected laptops; free delivery on selected orders; Apple iPhones from AED 256",
+  "brand_id": "microless-ae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from Microless's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-30T23:59:00Z",
+  "source_url": "https://www.rezeem.ae/categories/computers-laptops-gaming",
+  "affiliate_url": "https://www.rezeem.ae/categories/computers-laptops-gaming",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=microless.com",
+    "alt": "Microless"
+  },
+  "tags": [
+    "microless-promo-code",
+    "microless-uae-discount-code",
+    "microless-offers"
+  ],
+  "seo_title": "Microless UP TO 70% OFF (Dec 2026) & Sale",
+  "seo_description": "Up to 70% off all categories no code needed; up to 52% off computers and laptops; up to 56% off selected keyboards; Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 70
+}

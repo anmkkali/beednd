@@ -1,0 +1,49 @@
+{
+  "id": "talabat-mart-ae-dec-2026-offer",
+  "slug": "talabat-mart-ae-dec-2026-offer",
+  "title": "Talabat Mart: Up to 50% off plus AED 30 off",
+  "short_description": "Talabat Mart is Talabat grocery arm in the Talabat app (no separate website): up to 50% off plus AED 30 off first grocery order with CAE30 min order AED 60; delivery in about 20 minutes; Talabat Pro waives delivery on Mart orders over AED 100",
+  "brand_id": "talabat-mart-ae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from Talabat Mart's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.coupon.ae/talabat",
+  "affiliate_url": "https://www.coupon.ae/talabat",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "/api/logo?d=talabat.com",
+    "alt": "Talabat Mart"
+  },
+  "tags": [
+    "talabat-mart-promo-code",
+    "talabat-mart-offers",
+    "talabat-mart-grocery-discount"
+  ],
+  "seo_title": "Talabat Mart UP TO 50% OFF (Dec 2026) — Code CAE30",
+  "seo_description": "Use code CAE30. Talabat Mart is Talabat grocery arm in the Talabat app (no separate website): up to 50% off plus AED 30 off first g Verified Dec 4, 2026 on BeeD",
+  "promo_code": "CAE30",
+  "numeric_discount_percent": 50
+}

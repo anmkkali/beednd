@@ -1,11 +1,15 @@
 {
   "id": "ihg-dec-2026-offer",
   "slug": "ihg-dec-2026-offer",
-  "title": "IHG: Up to 15% off for IHG One Rewards members; 3X bonus points",
+  "title": "IHG Hotels & Resorts: Up to 15% off for IHG One Rewards members; 3X bonus points",
   "short_description": "IHG One Rewards members save up to 15% when booking direct, plus earn 3X bonus points on stays through Dec 31, 2026. Note: the IHG Cyber Sale (up to 30% off) ended Dec 3, 2026, do not use it",
   "brand_id": "ihg",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "travel-lifestyle",
@@ -17,7 +21,7 @@
   "discount_value": "UP TO 15% OFF",
   "badge_text": "Up To 15% Off",
   "terms_and_conditions": [
-    "Verified from IHG's official offer page on Dec 4, 2026.",
+    "Verified from IHG Hotels & Resorts's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
   "start_date": "2026-12-04T00:00:00Z",
@@ -26,20 +30,20 @@
   "affiliate_url": "https://wanderful.com/ihg-rewards/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=ihg.com&sz=128",
-    "alt": "IHG"
+    "alt": "IHG Hotels & Resorts"
   },
   "tags": [
     "ihg-promo-code",
     "ihg-discount-code",
     "ihg-cyber-sale"
   ],
-  "seo_title": "IHG UP TO 15% OFF (Dec 2026) & Sale",
+  "seo_title": "IHG Hotels & Resorts UP TO 15% OFF (Dec 2026) & Sale",
   "seo_description": "IHG One Rewards members save up to 15% when booking direct, plus earn 3X bonus points on stays through Dec 31, 2026 Verified Dec 4, 2026 on BeeDND.",
   "numeric_discount_percent": 15
 }

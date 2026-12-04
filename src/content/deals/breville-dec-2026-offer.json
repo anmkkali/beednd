@@ -4,8 +4,12 @@
   "title": "Breville: Up to $1000 off",
   "short_description": "Cyber Monday sale: AU up to $1000 off selected products Nov 29-Dec 6 2026. US up to $300 off espresso machines: Oracle Jet $200 off, Bambino Plus $100 off, Barista Express Impress $150 off, Barista Express about 21% off $549.95, Bambino about 17% off $249.95. Newsletter 10% off first order....",
   "brand_id": "breville",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.breville.com/en-au/sales/cyber-monday",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",

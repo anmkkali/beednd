@@ -1,0 +1,48 @@
+{
+  "id": "center-parcs-uk-dec-2026-offer",
+  "slug": "center-parcs-uk-dec-2026-offer",
+  "title": "Center Parcs UK: Up to 37% off cycle hire and £50 off Repeat Guest",
+  "short_description": "Official Special Offers page: save up to 37% on cycle hire when added as part of the initial break booking; Repeat Guest Offer gives £50 off plus low deposit Price Promise no amendment fee and two free visitor day passes when you rebook within 31 days of returning home",
+  "brand_id": "center-parcs-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 37% OFF",
+  "badge_text": "Up To 37% Off",
+  "terms_and_conditions": [
+    "Verified from Center Parcs UK's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.centerparcs.co.uk/breaks-we-offer/special-offers.html",
+  "affiliate_url": "https://www.centerparcs.co.uk/breaks-we-offer/special-offers.html",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=centerparcs.co.uk&sz=128",
+    "alt": "Center Parcs UK"
+  },
+  "tags": [
+    "center-parcs-uk-discount-code",
+    "center-parcs-uk-offers",
+    "center-parcs-sherwood-forest-deals"
+  ],
+  "seo_title": "Center Parcs UK UP TO 37% OFF (Dec 2026) & Sale",
+  "seo_description": "Official Special Offers page: save up to 37% on cycle hire when added as part of the initial break booking; Repeat  Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 37
+}

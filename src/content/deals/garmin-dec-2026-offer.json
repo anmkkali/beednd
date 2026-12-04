@@ -4,8 +4,12 @@
   "title": "Garmin: Up to $250 off",
   "short_description": "Holiday Sale 2026 Nov 13-Dec 28 2026: fenix 8 save $250, Forerunner 965 $449.99 from $599.99, Forerunner 970 $649.99 from $749.99, Venu 4 save $100, vivoactive 6 save $50, Instinct 3 save $100, Venu X1 save $200, Edge 1050 save $100, inReach Mini 3 Plus save $100.",
   "brand_id": "garmin",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.garmin.com/en-IE/c/promotions/holiday-sale-emea/?FILTER_FEATURE_GIFTONSALEEMEA=true",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

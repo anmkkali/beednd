@@ -1,11 +1,15 @@
 {
   "id": "spot-tango-dec-2026-offer",
   "slug": "spot-tango-dec-2026-offer",
-  "title": "Spot and Tango: 50% off first order",
+  "title": "Spot & Tango: 50% off first order",
   "short_description": "50% off your first order of fresh or UnKibble dog food with code HELLO50; PETDAY50 also gives 50% off your first order; Facebook ads for Spot and Tango run a 50% off offer with code SPOT50",
   "brand_id": "spot-tango",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "pets",
@@ -17,7 +21,7 @@
   "discount_value": "50% OFF",
   "badge_text": "50% Off",
   "terms_and_conditions": [
-    "Verified from Spot and Tango's official offer page on Dec 4, 2026.",
+    "Verified from Spot & Tango's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
   "start_date": "2026-12-04T00:00:00Z",
@@ -26,20 +30,20 @@
   "affiliate_url": "https://hellosubscription.com/spot-and-tango-coupon/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=spotandtango.com&sz=128",
-    "alt": "Spot and Tango"
+    "alt": "Spot & Tango"
   },
   "tags": [
     "spot-and-tango-promo-code",
     "spot-and-tango-coupon-code",
     "spot-and-tango-discount-code"
   ],
-  "seo_title": "Spot and Tango 50% OFF (Dec 2026) — Code HELLO50",
+  "seo_title": "Spot & Tango 50% OFF (Dec 2026) — Code HELLO50",
   "seo_description": "Use code HELLO50. 50% off your first order of fresh or UnKibble dog food with code HELLO50; PETDAY50 also gives 50% off your first or Verified Dec 4, 2026 on Be",
   "promo_code": "HELLO50",
   "numeric_discount_percent": 50

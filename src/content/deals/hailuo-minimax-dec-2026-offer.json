@@ -1,7 +1,7 @@
 {
   "id": "hailuo-minimax-dec-2026-offer",
   "slug": "hailuo-minimax-dec-2026-offer",
-  "title": "Hailuo AI: 30% off Standard plan",
+  "title": "Hailuo AI (MiniMax): 30% off Standard plan",
   "short_description": "Free one-time trial credits (about 80-150 credits Hailuo models only). Standard $10.50/mo billed monthly (list $14.99) 1000 credits; Pro $38/mo; Master $89/mo; Max $216/mo. Yearly Standard $8.40/mo.",
   "brand_id": "hailuo-minimax",
   "country": "GLOBAL",
@@ -17,7 +17,7 @@
   "discount_value": "30% OFF",
   "badge_text": "30% Off",
   "terms_and_conditions": [
-    "Verified from Hailuo AI's official offer page on Dec 4, 2026.",
+    "Verified from Hailuo AI (MiniMax)'s official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
   "start_date": "2026-12-04T00:00:00Z",
@@ -26,20 +26,20 @@
   "affiliate_url": "https://genativity.com/guides/hailuo-ai-pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=hailuoai.video&sz=128",
-    "alt": "Hailuo AI"
+    "alt": "Hailuo AI (MiniMax)"
   },
   "tags": [
     "hailuo-ai-discount",
     "hailuo-ai-promo-code",
     "hailuo-ai-pricing"
   ],
-  "seo_title": "Hailuo AI 30% OFF (Dec 2026) & Sale",
+  "seo_title": "Hailuo AI (MiniMax) 30% OFF (Dec 2026) & Sale",
   "seo_description": "Free one-time trial credits (about 80-150 credits Hailuo models only). Standard $10.50/mo billed monthly (list $14. Verified Dec 4, 2026 on BeeDND.",
   "numeric_discount_percent": 30
 }

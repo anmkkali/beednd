@@ -4,8 +4,12 @@
   "title": "Peloton: Up to $1,300 off equipment",
   "short_description": "US Black Friday extended save up to $1,300 on equipment: $400 off Cross Training Bike; $900 off Cross Training Bike+; $700 off Tread Vision; $1,300 off Tread+ Vision; $200 off Tread Flex; $650 off Row+; 0% APR offer ends Jan 12 2027",
   "brand_id": "peloton",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/peloton",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

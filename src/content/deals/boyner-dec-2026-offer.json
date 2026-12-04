@@ -1,0 +1,47 @@
+{
+  "id": "boyner-dec-2026-offer",
+  "slug": "boyner-dec-2026-offer",
+  "title": "Boyner: TRY 1000 off orders over TRY 5000",
+  "short_description": "Masterpass-registered Silver-logo Mastercard: TRY 1000 off Boyner purchases of TRY 5000 or more in store, Boyner Online and Boyner Now; excludes cosmetics, electrical home appliances and accessories; coupon from Masterpass app or website; one use per code",
+  "brand_id": "boyner",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "TRY 1000 OFF",
+  "badge_text": "Try 1000 Off",
+  "terms_and_conditions": [
+    "Verified from Boyner's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.masterpassturkiye.com/en/campaign/turkish-lira-1000-discount-on-purchases-over-turkish-lira-5000-at-boyner-c7",
+  "affiliate_url": "https://www.masterpassturkiye.com/en/campaign/turkish-lira-1000-discount-on-purchases-over-turkish-lira-5000-at-boyner-c7",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=boyner.com.tr&sz=128",
+    "alt": "Boyner"
+  },
+  "tags": [
+    "boyner-discount-code",
+    "boyner-promo-code",
+    "boyner-coupon-code"
+  ],
+  "seo_title": "Boyner TRY 1000 OFF (Dec 2026) & Sale",
+  "seo_description": "Masterpass-registered Silver-logo Mastercard: TRY 1000 off Boyner purchases of TRY 5000 or more in store, Boyner On Verified Dec 4, 2026 on BeeDND."
+}

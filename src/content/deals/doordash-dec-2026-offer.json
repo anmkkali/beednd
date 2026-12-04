@@ -4,8 +4,12 @@
   "title": "DoorDash: 15% off first $15+ order",
   "short_description": "15% off first $15+ order max $10 off; 40% off first 2 orders; 50% off next 3 orders $15+ max $10 per order; free delivery on first order; DashPass free 30 days",
   "brand_id": "doordash",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "food-dining",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.dontpayfull.com/at/doordash.com",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

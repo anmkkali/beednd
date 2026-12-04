@@ -1,0 +1,49 @@
+{
+  "id": "westjet-ca-dec-2026-offer",
+  "slug": "westjet-ca-dec-2026-offer",
+  "title": "WestJet: Up to 15% off select Premium base fares",
+  "short_description": "Up to 15% off select Premium base fares with code 2X6F4NC, valid to Dec 31, 2026 (travel Dec 4, 2026-Oct 23, 2027); main 25% off sale code 7A3N7PY expired Dec 1, 2026; up to 20% off airport parking to Dec 31, 2026; 500 bonus WestJet Rewards points after first flight",
+  "brand_id": "westjet-ca",
+  "country": "CA",
+  "cities": [
+    "Toronto",
+    "Vancouver"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up To 15% Off",
+  "terms_and_conditions": [
+    "Verified from WestJet's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.westjet.com/en-ca/deals?i_cid=wj:wj-hp:notification-bell-2:ss-wj:premium-sale",
+  "affiliate_url": "https://www.westjet.com/en-ca/deals?i_cid=wj:wj-hp:notification-bell-2:ss-wj:premium-sale",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=westjet.com&sz=128",
+    "alt": "WestJet"
+  },
+  "tags": [
+    "westjet-promo-code-canada",
+    "westjet-sale-canada",
+    "westjet-discount-code"
+  ],
+  "seo_title": "WestJet UP TO 15% OFF (Dec 2026) — Code 2X6F4NC",
+  "seo_description": "Use code 2X6F4NC. Up to 15% off select Premium base fares with code 2X6F4NC, valid to Dec 31, 2026 (travel Dec 4, 2026-Oct 23, 2027); Verified Dec 4, 2026 on Be",
+  "promo_code": "2X6F4NC",
+  "numeric_discount_percent": 15
+}

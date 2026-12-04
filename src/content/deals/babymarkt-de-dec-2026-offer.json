@@ -1,0 +1,48 @@
+{
+  "id": "babymarkt-de-dec-2026-offer",
+  "slug": "babymarkt-de-dec-2026-offer",
+  "title": "babymarkt.de: Up to 70% off sale + 10% off newsletter signup",
+  "short_description": "Sale up to 70% off to Dec 31, 2026; 10% welcome voucher on newsletter signup (also 5 EUR voucher per some trackers); 20% off own brands to Dec 4, 2026; 15% off toys to Dec 7, 2026; up to 30% off car seats; free shipping over 40 EUR; free returns within 100 days",
+  "brand_id": "babymarkt-de",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "kids-baby",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from babymarkt.de's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.mydealz.de/gutscheine/babymarkt-de",
+  "affiliate_url": "https://www.mydealz.de/gutscheine/babymarkt-de",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=babymarkt.de&sz=128",
+    "alt": "babymarkt.de"
+  },
+  "tags": [
+    "babymarkt-gutschein",
+    "babymarkt-rabatt",
+    "babymarkt-sale"
+  ],
+  "seo_title": "babymarkt.de UP TO 70% OFF (Dec 2026) & Sale",
+  "seo_description": "Sale up to 70% off to Dec 31, 2026; 10% welcome voucher on newsletter signup (also 5 EUR voucher per some trackers) Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 70
+}

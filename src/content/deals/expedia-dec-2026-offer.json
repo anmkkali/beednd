@@ -4,8 +4,12 @@
   "title": "Expedia: Extra 10% off select app stays; up to 75% off Cyber Monday sale",
   "short_description": "Extra 10% off select hotel stays booked in the Expedia app with code CYBER; Cyber Monday sale saves up to 75% on select stays; One Key members save 10% or more on 100,000+ hotels",
   "brand_id": "expedia",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "travel-lifestyle",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.dealnews.com/Expedia-Travel-Tuesday-Deals-Up-to-50-off/22455254.html",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

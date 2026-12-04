@@ -1,0 +1,49 @@
+{
+  "id": "accessorize-dec-2026-offer",
+  "slug": "accessorize-dec-2026-offer",
+  "title": "Accessorize: 20% off",
+  "short_description": "Up to 70% off in the last chance sale; 20% off selected orders with code; 20% off first order when joining Treats; free standard delivery over 40 pounds",
+  "brand_id": "accessorize",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified from Accessorize's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-05T23:59:00Z",
+  "source_url": "https://us.hotcoupon.org/store/accessorize-uk-discount-codes",
+  "affiliate_url": "https://us.hotcoupon.org/store/accessorize-uk-discount-codes",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=accessorize.com&sz=128",
+    "alt": "Accessorize"
+  },
+  "tags": [
+    "accessorize-discount-code",
+    "accessorize-promo-code",
+    "accessorize-sale"
+  ],
+  "seo_title": "Accessorize 20% OFF (Dec 2026) — Code HELLOAGAIN20",
+  "seo_description": "Use code HELLOAGAIN20. Up to 70% off in the last chance sale; 20% off selected orders with code; 20% off first order when joining Treats;  Verified Dec 4, 2026 ",
+  "promo_code": "HELLOAGAIN20",
+  "numeric_discount_percent": 20
+}

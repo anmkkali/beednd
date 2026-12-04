@@ -4,8 +4,12 @@
   "title": "Micro Center: Up to 45% off",
   "short_description": "Cyber Week Nov 30-Dec 6 2026 in-store: Intel Core Ultra 7 270K Plus $219.99 from $349.99, AMD Ryzen 7 5800X3D $279.99 from $349.99, ASUS Prime Radeon RX 9070 XT $1049.99 from $1199.99, PowerSpec G765 Gaming PC $3299.99 from $3799.99, MSI Raider 16 Max HX OLED $2299.99 from $2999.99, Apple Ma...",
   "brand_id": "micro-center",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.microcenter.com/site/mc-news/article/micro-center-cyber-monday.aspx",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

@@ -4,8 +4,12 @@
   "title": "Gymshark: Up to 50% off plus extra 25% off",
   "short_description": "Black Friday / Cyber Week up to 50% off everything; extra 25% off with code; student discount stackable via Student Beans / UNiDAYS; 10% off first order",
   "brand_id": "gymshark",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.gymshark.com/pages/black-friday",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

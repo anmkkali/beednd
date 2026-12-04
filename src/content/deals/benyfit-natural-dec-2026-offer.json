@@ -1,8 +1,8 @@
 {
   "id": "benyfit-natural-dec-2026-offer",
   "slug": "benyfit-natural-dec-2026-offer",
-  "title": "Benyfit Natural: 20% off first order when you subscribe",
-  "short_description": "Raw dog food subscription, including Complete Range, Meat Feast 80-10-10, puppy food, treats, bones and supplements. Subscription page confirms 20% off first 2 boxes, then 5% off every box after, plus free treats in first box.",
+  "title": "Benyfit Natural: 15% off freeze-dried range",
+  "short_description": "15% off freeze-dried raw dog food and treats with code; 20% off first 2 subscription orders then 5% off every order; up to 40% off the puppy range",
   "brand_id": "benyfit-natural",
   "country": "GB",
   "cities": [
@@ -12,27 +12,27 @@
   "areas": [],
   "branch_info": [],
   "category": "pets",
-  "deal_type": "online",
+  "deal_type": "promo-code",
   "channels": [
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "20% OFF",
-  "badge_text": "20% Off",
+  "discount_value": "15% OFF",
+  "badge_text": "15% Off",
   "terms_and_conditions": [
-    "Verified from Benyfit Natural's official offer page on Dec 3, 2026.",
+    "Verified from Benyfit Natural's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": null,
-  "source_url": "https://benyfitnatural.co.uk/",
-  "affiliate_url": "https://benyfitnatural.co.uk/",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/benyfitnatural.co.uk",
+  "affiliate_url": "https://www.dontpayfull.com/at/benyfitnatural.co.uk",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": false,
-  "offer_kind": "discount",
+  "limited_time": true,
+  "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=benyfitnatural.co.uk&sz=128",
     "alt": "Benyfit Natural"
@@ -40,9 +40,10 @@
   "tags": [
     "benyfit-natural-discount-code",
     "benyfit-natural-promo-code",
-    "benyfit-natural-raw-dog-food-review"
+    "benyfit-natural-raw-dog-food"
   ],
-  "seo_title": "Benyfit Natural 20% OFF (Dec 2026) & Sale",
-  "seo_description": "Raw dog food subscription, including Complete Range, Meat Feast 80-10-10, puppy food, treats, bones and supplements Verified Dec 2026 on BeeDND.",
-  "numeric_discount_percent": 20
+  "seo_title": "Benyfit Natural 15% OFF (Dec 2026) — Code 15FREEZEDRIED",
+  "seo_description": "Use code 15FREEZEDRIED. 15% off freeze-dried raw dog food and treats with code; 20% off first 2 subscription orders then 5% off every order Verified Dec 4, 2026",
+  "promo_code": "15FREEZEDRIED",
+  "numeric_discount_percent": 15
 }

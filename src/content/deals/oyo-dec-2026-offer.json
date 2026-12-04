@@ -1,0 +1,50 @@
+{
+  "id": "oyo-dec-2026-offer",
+  "slug": "oyo-dec-2026-offer",
+  "title": "OYO: Up to 50% OFF",
+  "short_description": "OYOFESTIVE50 listed among live Dec 2026 codes; up to 86% off hotels in Pondicherry and up to 60% off 7-night bookings; 15% off first booking for new customers",
+  "brand_id": "oyo",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from OYO's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://in.comparetocoupon.com/stores/oyo",
+  "affiliate_url": "https://in.comparetocoupon.com/stores/oyo",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=oyorooms.com&sz=128",
+    "alt": "OYO"
+  },
+  "tags": [
+    "oyo-coupon-code",
+    "oyo-promo-code",
+    "oyo-offers-today"
+  ],
+  "seo_title": "OYO UP TO 50% OFF (Dec 2026) — Code OYOFESTIVE50",
+  "seo_description": "Use code OYOFESTIVE50. OYOFESTIVE50 listed among live Dec 2026 codes; up to 86% off hotels in Pondicherry and up to 60% off 7-night bookin Verified Dec 4, 2026 ",
+  "promo_code": "OYOFESTIVE50",
+  "numeric_discount_percent": 50
+}

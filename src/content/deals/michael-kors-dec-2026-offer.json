@@ -4,8 +4,12 @@
   "title": "Michael Kors: Up to 85% off Designer Sale plus 10% off first order",
   "short_description": "Designer Sale up to 85% off handbags shoes clothing no code needed; KORSVIP 10% off first purchase with code; student 10% off via UNiDAYS; free shipping over $75",
   "brand_id": "michael-kors",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://couponfollow.com/site/michaelkors.com",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

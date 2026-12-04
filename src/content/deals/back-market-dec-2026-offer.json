@@ -4,8 +4,12 @@
   "title": "Back Market: Up to 88% off",
   "short_description": "Up to 70% off refurbished electronics, up to 85% off refurbished unlocked phones, up to 80% off computers and laptops, up to 88% off refurbished iPads. 1-year warranty, 30-day returns, free shipping over $50 US.",
   "brand_id": "back-market",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -26,12 +30,12 @@
   "affiliate_url": "https://www.dontpayfull.com/at/backmarket.com",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=backmarket.com&sz=128",
+    "src": "/api/logo?d=backmarket.com",
     "alt": "Back Market"
   },
   "tags": [

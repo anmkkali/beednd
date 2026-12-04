@@ -1,0 +1,48 @@
+{
+  "id": "meituan-dec-2026-offer",
+  "slug": "meituan-dec-2026-offer",
+  "title": "Meituan: Up to 50% Off Dine-in",
+  "short_description": "Weekend Dine-in half-price coupons up to 50% off, max CNY 150, Fri-Sun; group-buy dine-in campaign May 17-Dec 31, 2026; Mastercard 5% cashback up to CNY 50 to Dec 31",
+  "brand_id": "meituan",
+  "country": "CN",
+  "cities": [
+    "Beijing",
+    "Shanghai"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from Meituan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://hkszlife.com/en/article/shenzhen-double11-dining-deals-2026",
+  "affiliate_url": "https://hkszlife.com/en/article/shenzhen-double11-dining-deals-2026",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=meituan.com&sz=128",
+    "alt": "Meituan"
+  },
+  "tags": [
+    "meituan-coupon",
+    "meituan-discount",
+    "meituan-promo-code"
+  ],
+  "seo_title": "Meituan UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "Weekend Dine-in half-price coupons up to 50% off, max CNY 150, Fri-Sun; group-buy dine-in campaign May 17-Dec 31, 2 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 50
+}

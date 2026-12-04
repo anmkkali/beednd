@@ -26,7 +26,7 @@
   "affiliate_url": "https://www.bluehost.com/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "bluehost-discount-code",
-    "bluehost-discount-code-bluehost-pricing-bluehost-promo-code-bluehost-vs-hostinger-bluehost-free-domain-bluehost-wordpress-hosting-price-bluehost-review-bluehost-coupon-code-bluehost-renewal-price-how-to-use-bluehost-bluehost-black-friday-deal-bluehost-starter-plan"
+    "bluehost-pricing",
+    "bluehost-promo-code"
   ],
   "seo_title": "Bluehost UP TO 81% OFF (Dec 2026) & Sale",
   "seo_description": "One Site / Starter plan $1.99/mo on 36-month plan (renews $8.99/mo), free domain first year, free SSL and CDN. Word Verified Dec 4, 2026 on BeeDND.",

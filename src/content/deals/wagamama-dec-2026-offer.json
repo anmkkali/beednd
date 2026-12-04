@@ -1,0 +1,48 @@
+{
+  "id": "wagamama-dec-2026-offer",
+  "slug": "wagamama-dec-2026-offer",
+  "title": "wagamama: 20% off",
+  "short_description": "20% off food for Blue Light Card holders any day and 20% off food and drink for verified students Sunday to Thursday via Soul Club app; no public promo code exists",
+  "brand_id": "wagamama",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified from wagamama's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.moneysavingexpert.com/deals/wagamama/",
+  "affiliate_url": "https://www.moneysavingexpert.com/deals/wagamama/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=wagamama.com&sz=128",
+    "alt": "wagamama"
+  },
+  "tags": [
+    "wagamama-discount-code",
+    "wagamama-promo-code",
+    "wagamama-student-discount"
+  ],
+  "seo_title": "wagamama 20% OFF (Dec 2026) & Sale",
+  "seo_description": "20% off food for Blue Light Card holders any day and 20% off food and drink for verified students Sunday to Thursda Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 20
+}

@@ -1,0 +1,49 @@
+{
+  "id": "chiltanpure-dec-2026-offer",
+  "slug": "chiltanpure-dec-2026-offer",
+  "title": "ChiltanPure: Up to 50% off",
+  "short_description": "Sitewide product markdowns up to 50% off; Taramira Shampoo Rs 600 vs Rs 1199",
+  "brand_id": "chiltanpure",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from ChiltanPure's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://chiltanpure.com/products/taramira-shampoo-price-in-pakistan",
+  "affiliate_url": "https://chiltanpure.com/products/taramira-shampoo-price-in-pakistan",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=chiltanpure.com&sz=128",
+    "alt": "ChiltanPure"
+  },
+  "tags": [
+    "chiltanpure-pakistan",
+    "chiltanpure-shampoo-price-in-pakistan",
+    "chiltanpure-products"
+  ],
+  "seo_title": "ChiltanPure UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "Sitewide product markdowns up to 50% off; Taramira Shampoo Rs 600 vs Rs 1199 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 50
+}

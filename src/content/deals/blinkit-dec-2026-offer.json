@@ -1,0 +1,50 @@
+{
+  "id": "blinkit-dec-2026-offer",
+  "slug": "blinkit-dec-2026-offer",
+  "title": "Blinkit: Up to 75% OFF",
+  "short_description": "Up to 75% off selected grocery, staples and personal care products, no code needed; free delivery on first 10 app orders; AXISNEO 10% off up to Rs 250 with Axis Neo card",
+  "brand_id": "blinkit",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 75% OFF",
+  "badge_text": "Up To 75% Off",
+  "terms_and_conditions": [
+    "Verified from Blinkit's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.couponpe.com/in/blinkit-coupons",
+  "affiliate_url": "https://www.couponpe.com/in/blinkit-coupons",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+    "alt": "Blinkit"
+  },
+  "tags": [
+    "blinkit-coupon-code",
+    "blinkit-promo-code",
+    "blinkit-offers-today"
+  ],
+  "seo_title": "Blinkit UP TO 75% OFF (Dec 2026) — Code AXISNEO",
+  "seo_description": "Use code AXISNEO. Up to 75% off selected grocery, staples and personal care products, no code needed; free delivery on first 10 app o Verified Dec 4, 2026 on Be",
+  "promo_code": "AXISNEO",
+  "numeric_discount_percent": 75
+}

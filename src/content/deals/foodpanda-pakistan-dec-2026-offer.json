@@ -1,0 +1,50 @@
+{
+  "id": "foodpanda-pakistan-dec-2026-offer",
+  "slug": "foodpanda-pakistan-dec-2026-offer",
+  "title": "foodpanda Pakistan: Up to 50% Off",
+  "short_description": "Up to 50% off Pau-Pau favourites and up to 65% off selected restaurant deals; 15% off pick-up. Bank card codes: ABL 30% off up to Rs 450 with code ABL30 on min order Rs 1400; Askari 30% off up to Rs 300 with Askari30 on min order Rs 1000; Mastercard 20% with MC20 and 30% with MC30; Visa firs...",
+  "brand_id": "foodpanda-pakistan",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from foodpanda Pakistan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-12-31T23:59:00Z",
+  "source_url": "https://www.picodi.com/pk/foodpanda",
+  "affiliate_url": "https://www.picodi.com/pk/foodpanda",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=foodpanda.pk&sz=128",
+    "alt": "foodpanda Pakistan"
+  },
+  "tags": [
+    "foodpanda-promo-code-pakistan",
+    "foodpanda-voucher-code-pakistan",
+    "foodpanda-discount-code"
+  ],
+  "seo_title": "foodpanda Pakistan UP TO 50% OFF (Dec 2026) — Code ABL30",
+  "seo_description": "Use code ABL30. Up to 50% off Pau-Pau favourites and up to 65% off selected restaurant deals; 15% off pick-up. Bank card codes: ABL Verified Dec 4, 2026 on BeeD",
+  "promo_code": "ABL30",
+  "numeric_discount_percent": 50
+}

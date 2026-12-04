@@ -26,7 +26,7 @@
   "affiliate_url": "https://github.com/features/copilot/plans",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "github-copilot-discount",
-    "github-copilot-discount-github-copilot-pricing-github-copilot-free-github-copilot-vs-cursor-github-copilot-student-discount-github-copilot-pro-price-github-copilot-review-github-copilot-free-trial-github-copilot-fusion-discount-how-to-use-github-copilot-github-copilot-business-pricing-github-copilot-vs-chatgpt"
+    "github-copilot-pricing",
+    "github-copilot-free"
   ],
   "seo_title": "GitHub Copilot 30% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (2,000 code completions/month). Pro $10/mo; Pro+ $39/mo; Max $100/mo; Business $19/user/mo; Enterprise Verified Dec 4, 2026 on BeeDND.",

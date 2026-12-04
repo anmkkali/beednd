@@ -1,0 +1,50 @@
+{
+  "id": "giva-dec-2026-offer",
+  "slug": "giva-dec-2026-offer",
+  "title": "GIVA: Up to 50% off",
+  "short_description": "Buy 2 get 3rd product at 50% off with COMBO50; 25% off on 2nd product with COMBO25; flat 28% off silver jewellery with Axis Bank card",
+  "brand_id": "giva",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from GIVA's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://cashkaro.com/stores/giva-coupons",
+  "affiliate_url": "https://cashkaro.com/stores/giva-coupons",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=giva.co&sz=128",
+    "alt": "GIVA"
+  },
+  "tags": [
+    "giva-coupon-code",
+    "giva-offers",
+    "giva-silver-jewellery"
+  ],
+  "seo_title": "GIVA UP TO 50% OFF (Dec 2026) — Code COMBO50",
+  "seo_description": "Use code COMBO50. Buy 2 get 3rd product at 50% off with COMBO50; 25% off on 2nd product with COMBO25; flat 28% off silver jewellery w Verified Dec 4, 2026 on Be",
+  "promo_code": "COMBO50",
+  "numeric_discount_percent": 50
+}

@@ -1,0 +1,49 @@
+{
+  "id": "superbalist-dec-2026-offer",
+  "slug": "superbalist-dec-2026-offer",
+  "title": "Superbalist: Up to 70% off",
+  "short_description": "End of Season Sale up to 70% off fashion, shoes, accessories and homeware on superbalist.com; first orders R400 off R1000 or more with code FIRSTBUY",
+  "brand_id": "superbalist",
+  "country": "ZA",
+  "cities": [
+    "Johannesburg",
+    "Cape Town"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from Superbalist's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://superbalist.com/sale&",
+  "affiliate_url": "https://superbalist.com/sale&",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=superbalist.com&sz=128",
+    "alt": "Superbalist"
+  },
+  "tags": [
+    "superbalist-promo-code",
+    "superbalist-coupon-code",
+    "superbalist-discount-code"
+  ],
+  "seo_title": "Superbalist UP TO 70% OFF (Dec 2026) — Code FIRSTBUY",
+  "seo_description": "Use code FIRSTBUY. End of Season Sale up to 70% off fashion, shoes, accessories and homeware on superbalist.com; first orders R400 off Verified Dec 4, 2026 on B",
+  "promo_code": "FIRSTBUY",
+  "numeric_discount_percent": 70
+}

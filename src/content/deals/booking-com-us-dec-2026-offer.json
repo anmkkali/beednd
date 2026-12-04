@@ -4,8 +4,12 @@
   "title": "Booking.com US: Up to 20% off for Genius members; $15 off new customers",
   "short_description": "Genius members save up to 20% on stays; Late Escape Deals save 15% or more; new customers get $15 off with code SOOTHE15",
   "brand_id": "booking-com-us",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "travel-lifestyle",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/booking-com",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

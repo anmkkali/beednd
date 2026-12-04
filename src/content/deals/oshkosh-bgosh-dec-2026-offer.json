@@ -4,8 +4,12 @@
   "title": "OshKosh B'gosh: 40% off almost everything + extra 20% off",
   "short_description": "40% off almost everything plus extra 20% off select styles; Buy 1 Get 2 Free jeans; up to 70% off clearance; free shipping on Carter's/OshKosh orders. Discounts are automatic markdowns, no public code. No expiry shown, live Dec 3, 2026.",
   "brand_id": "oshkosh-bgosh",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "kids-baby",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.saversprice.com/stores/oshkoshbgosh",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",

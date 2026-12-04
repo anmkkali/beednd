@@ -26,7 +26,7 @@
   "affiliate_url": "https://cursor.com/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "cursor-discount-code",
-    "cursor-discount-code-cursor-pricing-cursor-free-vs-plus-cursor-vs-github-copilot-cursor-premium-price-cursor-review-how-to-use-cursor-cursor-student-discount-cursor-pro-price-cursor-vs-windsurf-cursor-annual-discount-cursor-grok-build"
+    "cursor-pricing",
+    "cursor-free-vs-plus"
   ],
   "seo_title": "Cursor 17% OFF (Dec 2026) & Sale",
   "seo_description": "Now Grok Build; cursor.com/pricing redirects to grok.com/pricing. New customers buy through The X Subscription: Fre Verified Dec 4, 2026 on BeeDND.",

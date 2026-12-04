@@ -1,0 +1,48 @@
+{
+  "id": "john-lewis-dec-2026-offer",
+  "slug": "john-lewis-dec-2026-offer",
+  "title": "John Lewis: 20% off selected products",
+  "short_description": "20% off selected products until 7 December 2026 on the official site; up to 30% off across fashion; up to 20% off furniture and home accessories; free delivery over 50 pounds",
+  "brand_id": "john-lewis",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified from John Lewis's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
+  "source_url": "https://www.johnlewis.com/browse/black-friday/home-furniture-offers/all-accessories-stationery-gifting-offers/john-lewis/4+/_/N-7mjxZ1z141ilZ6qpe",
+  "affiliate_url": "https://www.johnlewis.com/browse/black-friday/home-furniture-offers/all-accessories-stationery-gifting-offers/john-lewis/4+/_/N-7mjxZ1z141ilZ6qpe",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=johnlewis.com&sz=128",
+    "alt": "John Lewis"
+  },
+  "tags": [
+    "john-lewis-discount-code",
+    "john-lewis-promo-code",
+    "john-lewis-sale"
+  ],
+  "seo_title": "John Lewis 20% OFF (Dec 2026) & Sale",
+  "seo_description": "20% off selected products until 7 December 2026 on the official site; up to 30% off across fashion; up to 20% off f Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 20
+}

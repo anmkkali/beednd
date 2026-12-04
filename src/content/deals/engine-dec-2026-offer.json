@@ -1,0 +1,49 @@
+{
+  "id": "engine-dec-2026-offer",
+  "slug": "engine-dec-2026-offer",
+  "title": "Engine: Up to 70% off",
+  "short_description": "Sale live 4 Dec 2026, up to 70% off, average 48% off, 5439 items on sale, 70% of sale items at least half price; median sale price Rs 2250",
+  "brand_id": "engine",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from Engine's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://saleshubpk.com/brand/engine",
+  "affiliate_url": "https://saleshubpk.com/brand/engine",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/images/logos/engine.png",
+    "alt": "Engine"
+  },
+  "tags": [
+    "engine-sale-pakistan",
+    "engine-sale",
+    "engine-discount-code"
+  ],
+  "seo_title": "Engine UP TO 70% OFF (Dec 2026) & Sale",
+  "seo_description": "Sale live 4 Dec 2026, up to 70% off, average 48% off, 5439 items on sale, 70% of sale items at least half price; me Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 70
+}

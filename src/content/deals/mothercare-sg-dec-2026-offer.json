@@ -1,0 +1,47 @@
+{
+  "id": "mothercare-sg-dec-2026-offer",
+  "slug": "mothercare-sg-dec-2026-offer",
+  "title": "Mothercare Singapore: Up to 80% off",
+  "short_description": "Year End Sale Nov 12, 2026 to Jan 3, 2027, up to 80% off, Starbuys Buy 1 Get 1 at 50% off; e.g. Cybex Sirona Ti Plus S$659 (usual S$999), Cybex Cloud T S$299 (usual S$499)",
+  "brand_id": "mothercare-sg",
+  "country": "SG",
+  "cities": [
+    "Singapore"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "kids-baby",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 80% OFF",
+  "badge_text": "Up To 80% Off",
+  "terms_and_conditions": [
+    "Verified from Mothercare Singapore's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-03T23:59:00Z",
+  "source_url": "https://www.mothercare.com.sg",
+  "affiliate_url": "https://www.mothercare.com.sg",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=mothercare.com.sg&sz=128",
+    "alt": "Mothercare Singapore"
+  },
+  "tags": [
+    "mothercare-singapore-sale",
+    "mothercare-promo-code-singapore",
+    "mothercare-discount-code"
+  ],
+  "seo_title": "Mothercare Singapore UP TO 80% OFF (Dec 2026) & Sale",
+  "seo_description": "Year End Sale Nov 12, 2026 to Jan 3, 2027, up to 80% off, Starbuys Buy 1 Get 1 at 50% off; e.g. Cybex Sirona Ti Plu Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 80
+}

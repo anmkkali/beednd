@@ -4,8 +4,12 @@
   "title": "The Ordinary: 50% off Holiday Bundle",
   "short_description": "Holiday Bundle 50% off through Jan 1 2027; 10% off first order with email signup; free Natural Moisturizing Factors + HA gift on orders over $20",
   "brand_id": "the-ordinary",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://promosearcher.co.uk/store/the-ordinary",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

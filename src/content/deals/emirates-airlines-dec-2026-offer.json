@@ -1,0 +1,49 @@
+{
+  "id": "emirates-airlines-dec-2026-offer",
+  "slug": "emirates-airlines-dec-2026-offer",
+  "title": "Emirates Airlines: 10% off",
+  "short_description": "10% off eligible flight bookings with code BEBAC26; student discount 10% off Economy and Business with code STUDENT; up to USD 100-170 off select flights; codes listed Dec 1-3 2026, verify at checkout",
+  "brand_id": "emirates-airlines",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "badge_text": "10% Off",
+  "terms_and_conditions": [
+    "Verified from Emirates Airlines's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.coupons-promo-code.com/coupons/emirates/",
+  "affiliate_url": "https://www.coupons-promo-code.com/coupons/emirates/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=emirates.com&sz=128",
+    "alt": "Emirates Airlines"
+  },
+  "tags": [
+    "emirates-promo-code",
+    "emirates-discount-code",
+    "emirates-student-discount"
+  ],
+  "seo_title": "Emirates Airlines 10% OFF (Dec 2026) — Code BEBAC26",
+  "seo_description": "Use code BEBAC26. 10% off eligible flight bookings with code BEBAC26; student discount 10% off Economy and Business with code STUDENT Verified Dec 4, 2026 on Be",
+  "promo_code": "BEBAC26",
+  "numeric_discount_percent": 10
+}

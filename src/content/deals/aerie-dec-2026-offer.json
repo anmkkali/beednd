@@ -4,8 +4,12 @@
   "title": "Aerie: Up to 70% off clearance",
   "short_description": "Cyber Sale up to 50% off everything; up to 70% off clearance; up to 50% off bras; 10% off email sign-up; 20% off first order with Real Rewards credit card",
   "brand_id": "aerie",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.savings.com/coupons/aerie",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

@@ -4,8 +4,12 @@
   "title": "Skechers: 30-50% off sitewide",
   "short_description": "Black Friday sale 30-50% off sitewide; 30% off shoes; 40% off boots and slippers; 50% off clothing; Plus members extra 15% off with code; free shipping for Plus members",
   "brand_id": "skechers",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "footwear",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.skechers.com/black-friday-cyber-deals/?start=0&sz=708",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

@@ -26,7 +26,7 @@
   "affiliate_url": "https://www.descript.com/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "descript-discount-code",
-    "descript-discount-code-descript-promo-code-descript-pricing-descript-free-plan-descript-vs-capcut-descript-review-descript-student-discount-descript-coupon-code-descript-hobbyist-vs-creator-how-to-use-descript-descript-ai-features-descript-for-podcast"
+    "descript-promo-code",
+    "descript-pricing"
   ],
   "seo_title": "Descript UP TO 35% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (100 credits, 60 media min/month). Hobbyist $24/mo monthly or $16/mo billed yearly; Creator $35/mo or  Verified Dec 4, 2026 on BeeDND.",

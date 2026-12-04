@@ -1,0 +1,49 @@
+{
+  "id": "aldo-ca-dec-2026-offer",
+  "slug": "aldo-ca-dec-2026-offer",
+  "title": "ALDO Canada: Up to 70% off selected shoes, boots and heels",
+  "short_description": "Up to 70% off selected shoes, boots and heels; extra 20% off full-price with code TEL20 to Dec 28, 2026; extra 30% off select sale styles with VIP30 to Dec 28, 2026; 20% off $125+ with TREAT to Dec 19, 2026; 15% off email signup; free shipping over $99",
+  "brand_id": "aldo-ca",
+  "country": "CA",
+  "cities": [
+    "Toronto",
+    "Vancouver"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from ALDO Canada's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-28T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/aldoshoes.ca",
+  "affiliate_url": "https://www.dontpayfull.com/at/aldoshoes.ca",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aldoshoes.com&sz=128",
+    "alt": "ALDO Canada"
+  },
+  "tags": [
+    "aldo-canada-promo-code",
+    "aldo-shoes-canada-sale",
+    "aldo-boots-sale-canada"
+  ],
+  "seo_title": "ALDO Canada UP TO 70% OFF (Dec 2026) — Code TEL20",
+  "seo_description": "Use code TEL20. Up to 70% off selected shoes, boots and heels; extra 20% off full-price with code TEL20 to Dec 28, 2026; extra 30%  Verified Dec 4, 2026 on BeeD",
+  "promo_code": "TEL20",
+  "numeric_discount_percent": 70
+}

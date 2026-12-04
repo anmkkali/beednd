@@ -26,7 +26,7 @@
   "affiliate_url": "https://gamma.app/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "gamma-discount-code",
-    "gamma-discount-code-gamma-pricing-gamma-free-plan-gamma-vs-canva-gamma-promo-code-gamma-review-gamma-plus-price-how-to-use-gamma-gamma-ai-presentation-gamma-pro-price-gamma-credits-gamma-vs-beautiful-ai"
+    "gamma-pricing",
+    "gamma-free-plan"
   ],
   "seo_title": "Gamma 30% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (400 one-time credits at signup, up to 10 slides per prompt, export to PDF/PPTX/PNG/Google Slides). Pl Verified Dec 4, 2026 on BeeDND.",

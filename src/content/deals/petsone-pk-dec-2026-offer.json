@@ -1,0 +1,49 @@
+{
+  "id": "petsone-pk-dec-2026-offer",
+  "slug": "petsone-pk-dec-2026-offer",
+  "title": "PetsOne.pk: Up to 25% Off",
+  "short_description": "BeeDND lists up to 25% off. Live product markdowns on petsone.pk include Carnaval wet cat food Rs 1200 down to Rs 690, Petline cat food Rs 6800 down to Rs 3910, and Dome-Shaped Large Cat House Rs 4650 down to Rs 3100. Extra 5% off at checkout when paying by bank transfer. No promo code found.",
+  "brand_id": "petsone-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up To 25% Off",
+  "terms_and_conditions": [
+    "Verified from PetsOne.pk's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://petsone.pk/product/carnaval-premium-adult-chunks-in-gravy-wet-cat-food-400-grams/?attribute_pa_flavor=salmon&add-to-cart=3511593",
+  "affiliate_url": "https://petsone.pk/product/carnaval-premium-adult-chunks-in-gravy-wet-cat-food-400-grams/?attribute_pa_flavor=salmon&add-to-cart=3511593",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=petsone.pk&sz=128",
+    "alt": "PetsOne.pk"
+  },
+  "tags": [
+    "petsone-pakistan",
+    "petsone-cat-food-price-in-pakistan",
+    "petsone-dog-food-price"
+  ],
+  "seo_title": "PetsOne.pk UP TO 25% OFF (Dec 2026) & Sale",
+  "seo_description": "BeeDND lists up to 25% off. Live product markdowns on petsone.pk include Carnaval wet cat food Rs 1200 down to Rs 6 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 25
+}

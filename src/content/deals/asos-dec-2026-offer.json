@@ -1,11 +1,14 @@
 {
   "id": "asos-dec-2026-offer",
   "slug": "asos-dec-2026-offer",
-  "title": "ASOS: Up to 60% off clearance; 20% off selected styles with code",
-  "short_description": "Women's Last Chance Sale / Clearance: 327 styles on Dec 3 2026, e.g. Nike Air Max $190 to $68, ASOS DESIGN dresses $47.99 to $29.99. Code TREAT gives 20% off selected styles.",
+  "title": "ASOS: 20% off first order",
+  "short_description": "20% off first order with code JUSTFORYOU; up to 80% off in the sale; 15% off first order for new customers with NEWHERE; 10% off for students via SheerID",
   "brand_id": "asos",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -14,19 +17,19 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 60% OFF",
-  "badge_text": "Up To 60% Off",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
   "terms_and_conditions": [
-    "Verified from ASOS's official offer page on Dec 3, 2026.",
+    "Verified from ASOS's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": "2026-12-19T23:59:00Z",
-  "source_url": "https://www.asos.com/us/women/sale/last-chance-to-buy/cat/?cid=19596",
-  "affiliate_url": "https://www.asos.com/us/women/sale/last-chance-to-buy/cat/?cid=19596",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-27T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/asos.com",
+  "affiliate_url": "https://www.dontpayfull.com/at/asos.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",
@@ -36,11 +39,11 @@
   },
   "tags": [
     "asos-discount-code",
-    "asos-sale",
-    "asos-promo-code-20-off"
+    "asos-promo-code",
+    "asos-sale"
   ],
-  "seo_title": "ASOS UP TO 60% OFF (Dec 2026) — Code TREAT",
-  "seo_description": "Use code TREAT. Women's Last Chance Sale / Clearance: 327 styles on Dec 3 2026, e.g. Nike Air Max $190 to $68, ASOS DESIGN dresses  Verified Dec 2026 on BeeDND.",
-  "promo_code": "TREAT",
-  "numeric_discount_percent": 60
+  "seo_title": "ASOS 20% OFF (Dec 2026) — Code JUSTFORYOU",
+  "seo_description": "Use code JUSTFORYOU. 20% off first order with code JUSTFORYOU; up to 80% off in the sale; 15% off first order for new customers with NEW Verified Dec 4, 2026 on",
+  "promo_code": "JUSTFORYOU",
+  "numeric_discount_percent": 20
 }

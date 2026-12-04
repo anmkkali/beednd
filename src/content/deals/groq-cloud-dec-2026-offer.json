@@ -26,17 +26,18 @@
   "affiliate_url": "https://console.groq.com/docs/rate-limits",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=groq.com&sz=128",
+    "src": "/api/logo?d=groq.com",
     "alt": "Groq"
   },
   "tags": [
     "groq-pricing",
-    "groq-pricing-groq-free-tier-groq-vs-openai-api-groq-api-pricing-groq-review-how-to-use-groq-groq-free-credits-groq-rate-limits-groq-vs-together-ai-groq-gpt-oss-pricing-groq-whisper-pricing-groq-developer-plan"
+    "groq-free-tier",
+    "groq-vs-openai-api"
   ],
   "seo_title": "Groq $0 OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0: API access to gpt-oss-120b, gpt-oss-20b, Qwen3.8-27B and Whisper, no credit card needed. Free tier li Verified Dec 4, 2026 on BeeDND."

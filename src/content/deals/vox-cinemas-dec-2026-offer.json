@@ -1,0 +1,47 @@
+{
+  "id": "vox-cinemas-dec-2026-offer",
+  "slug": "vox-cinemas-dec-2026-offer",
+  "title": "VOX Cinemas: Buy 1 Get 1 Free",
+  "short_description": "Buy 1 Get 1 Free movie tickets with eligible bank cards (HSBC, Standard Chartered, FAB, Emirates NBD, Arab Bank); 50% off tickets with Mashreq cards; 20% off student tickets; 25% off food and drinks with eligible cards; festive ticket plus hot chocolate and candy cane AED 40 from Dec 8 2026",
+  "brand_id": "vox-cinemas",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "BOGO / 1+1",
+  "badge_text": "Bogo / 1+1",
+  "terms_and_conditions": [
+    "Verified from VOX Cinemas's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://grabonuae.ae/vox-cinemas-coupons/",
+  "affiliate_url": "https://grabonuae.ae/vox-cinemas-coupons/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=voxcinemas.com&sz=128",
+    "alt": "VOX Cinemas"
+  },
+  "tags": [
+    "vox-cinemas-offers",
+    "vox-cinemas-promo-code",
+    "vox-cinemas-tickets"
+  ],
+  "seo_title": "VOX Cinemas BOGO / 1+1 (Dec 2026) & Sale",
+  "seo_description": "Buy 1 Get 1 Free movie tickets with eligible bank cards (HSBC, Standard Chartered, FAB, Emirates NBD, Arab Bank); 5 Verified Dec 4, 2026 on BeeDND."
+}

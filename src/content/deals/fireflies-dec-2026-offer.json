@@ -26,7 +26,7 @@
   "affiliate_url": "https://fireflies.ai/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "fireflies-ai-discount-code",
-    "fireflies-ai-discount-code-fireflies-ai-pricing-fireflies-ai-free-plan-fireflies-ai-vs-otter-fireflies-ai-promo-code-fireflies-ai-review-fireflies-ai-pro-price-how-to-use-fireflies-ai-fireflies-ai-meeting-notes-fireflies-ai-business-plan-fireflies-ai-student-discount-fireflies-ai-integrations"
+    "fireflies-ai-pricing",
+    "fireflies-ai-free-plan"
   ],
   "seo_title": "Fireflies.ai UP TO 44% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (400 min storage/team, 20 AI credits, unlimited transcription with auto-join condition). Pro $10/seat/ Verified Dec 4, 2026 on BeeDND.",

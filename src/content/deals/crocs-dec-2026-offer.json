@@ -4,8 +4,12 @@
   "title": "Crocs: Up to 60% off",
   "short_description": "Cyber Week up to 60% off outlet styles plus extra 20% off select styles; 15% off Crocs Club sign-up; free shipping over $44.99",
   "brand_id": "crocs",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "footwear",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.crocs.com/c/outlet?lifestyle[0]=Slides",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

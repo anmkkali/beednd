@@ -4,8 +4,12 @@
   "title": "Old Navy Kids: 50-60% off everything + extra 20% off $100+",
   "short_description": "50-60% off everything online; extra 20% off $100+ with code ENJOY, valid Dec 3-5, 2026, ends Dec 6, 2026; kids/baby styles from $5; clearance up to 75% off; free shipping $50+ for Encore members.",
   "brand_id": "old-navy-kids",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "kids-baby",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.codesthatwork.com/stores/oldnavy",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

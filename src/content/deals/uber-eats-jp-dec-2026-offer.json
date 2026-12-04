@@ -1,0 +1,48 @@
+{
+  "id": "uber-eats-jp-dec-2026-offer",
+  "slug": "uber-eats-jp-dec-2026-offer",
+  "title": "Uber Eats Japan: Up to Yen 5,000 off",
+  "short_description": "Uber Japan code JPRFTSEND26 up to Yen 5,000 off one trip, valid for trips starting before Dec 31, 2026, 23:55, email-targeted; general 60% off first 2 orders up to $20, expires Dec 3 / Dec 9, 2026, US-centric sources",
+  "brand_id": "uber-eats-jp",
+  "country": "JP",
+  "cities": [
+    "Tokyo",
+    "Osaka"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Verified Offer",
+  "terms_and_conditions": [
+    "Verified from Uber Eats Japan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.uber.com/jp/en/blog/courier-session-based-rft/",
+  "affiliate_url": "https://www.uber.com/jp/en/blog/courier-session-based-rft/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ubereats.com&sz=128",
+    "alt": "Uber Eats Japan"
+  },
+  "tags": [
+    "uber-eats-japan-promo-code",
+    "uber-eats-japan-discount",
+    "uber-eats-japan-coupon"
+  ],
+  "seo_title": "Uber Eats Japan VERIFIED OFFER (Dec 2026) — Code JPRFTSEND26",
+  "seo_description": "Use code JPRFTSEND26. Uber Japan code JPRFTSEND26 up to Yen 5,000 off one trip, valid for trips starting before Dec 31, 2026, 23:55, emai Verified Dec 4, 2026 o",
+  "promo_code": "JPRFTSEND26"
+}

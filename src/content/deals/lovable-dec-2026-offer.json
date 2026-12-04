@@ -26,7 +26,7 @@
   "affiliate_url": "https://lovable.dev/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "lovable-discount-code",
-    "lovable-discount-code-lovable-pricing-lovable-free-plan-lovable-vs-bolt-new-lovable-student-discount-lovable-promo-code-lovable-review-how-to-use-lovable-lovable-pro-price-lovable-credits-lovable-vs-v0-lovable-app-builder"
+    "lovable-pricing",
+    "lovable-free-plan"
   ],
   "seo_title": "Lovable 50% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (5 build credits/day, cap 30/month). Pro $25/mo or $21/mo billed yearly ($250/yr, 100 credits). Busine Verified Dec 4, 2026 on BeeDND.",

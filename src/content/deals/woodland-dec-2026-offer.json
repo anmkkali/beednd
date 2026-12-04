@@ -1,0 +1,49 @@
+{
+  "id": "woodland-dec-2026-offer",
+  "slug": "woodland-dec-2026-offer",
+  "title": "Woodland: Up to 66% off",
+  "short_description": "Up to 66% off Woodsports; up to 60% off chinos; up to 50% off mens casual footwear; 10% off sale items on first order",
+  "brand_id": "woodland",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 66% OFF",
+  "badge_text": "Up To 66% Off",
+  "terms_and_conditions": [
+    "Verified from Woodland's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.picodi.com/in/woodland",
+  "affiliate_url": "https://www.picodi.com/in/woodland",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=woodlandworldwide.com&sz=128",
+    "alt": "Woodland"
+  },
+  "tags": [
+    "woodland-coupon-code",
+    "woodland-offers",
+    "woodland-shoes"
+  ],
+  "seo_title": "Woodland UP TO 66% OFF (Dec 2026) & Sale",
+  "seo_description": "Up to 66% off Woodsports; up to 60% off chinos; up to 50% off mens casual footwear; 10% off sale items on first ord Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 66
+}

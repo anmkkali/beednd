@@ -4,8 +4,12 @@
   "title": "Instacart: $50 off first order",
   "short_description": "$50 off your first Instacart order with code DD8CE07, for new customers, verified Nov 16, 2026; also $0 delivery fee on your first 3 qualifying orders, and 40% off your first 2 orders up to $15",
   "brand_id": "instacart",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "groceries-essentials",
@@ -26,12 +30,12 @@
   "affiliate_url": "https://slickdeals.net/f/20318832-50-off-your-first-instacart-order-with-code-dd8ce07-ends-dec-8?src=SiteSearchV2Algo&p=187917795",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=instacart.com&sz=128",
+    "src": "/api/logo?d=instacart.com",
     "alt": "Instacart"
   },
   "tags": [

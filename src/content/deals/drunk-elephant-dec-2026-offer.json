@@ -4,8 +4,12 @@
   "title": "Drunk Elephant: 30% off all kits",
   "short_description": "30% off all kits Dec 2 2026 to Jan 1 2027 no minimum excludes gift cards and bundles; 20% off Kamo Triple-Peptide Cover Drops plus full-size moisturizer; 15% off first order with email signup; 10% off Subscribe to Save",
   "brand_id": "drunk-elephant",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/drunk-elephant",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

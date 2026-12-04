@@ -1,0 +1,45 @@
+{
+  "id": "gamma-app-dec-2026-offer",
+  "slug": "gamma-app-dec-2026-offer",
+  "title": "Gamma: Up to 30% Off Annual Plans",
+  "short_description": "Black Friday sale up to 30% off first year of annual Plus, Pro or Ultra plans for new subscribers; Plus $7/mo was $10/mo, Pro $14/mo was $20/mo; auto-applied",
+  "brand_id": "gamma-app",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up To 30% Off",
+  "terms_and_conditions": [
+    "Verified from Gamma's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-04T23:59:00Z",
+  "source_url": "https://bmahali.com/gamma-black-friday/",
+  "affiliate_url": "https://bmahali.com/gamma-black-friday/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=gamma.app",
+    "alt": "Gamma"
+  },
+  "tags": [
+    "gamma-app-promo-code",
+    "gamma-ai-promo-code",
+    "gamma-discount-code"
+  ],
+  "seo_title": "Gamma UP TO 30% OFF (Dec 2026) & Sale",
+  "seo_description": "Black Friday sale up to 30% off first year of annual Plus, Pro or Ultra plans for new subscribers; Plus $7/mo was $ Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 30
+}

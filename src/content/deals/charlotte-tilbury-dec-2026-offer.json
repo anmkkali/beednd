@@ -4,8 +4,12 @@
   "title": "Charlotte Tilbury: 15% off first order",
   "short_description": "15% off first order for new customers; 25% off sitewide Black Friday sale; 20% off for students via UNiDAYS",
   "brand_id": "charlotte-tilbury",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://neveenwood.com/charlotte-tilbury-discount-code/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

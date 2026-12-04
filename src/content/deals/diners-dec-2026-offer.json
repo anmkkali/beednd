@@ -1,0 +1,49 @@
+{
+  "id": "diners-dec-2026-offer",
+  "slug": "diners-dec-2026-offer",
+  "title": "Diners: Up to 50% off",
+  "short_description": "Blessed Friday Sale at flat 20%, 40% and 50% off marked men's clothing; free delivery over Rs 1500; checked 3 Dec 2026",
+  "brand_id": "diners",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from Diners's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.brandtijara.com/brands/diners",
+  "affiliate_url": "https://www.brandtijara.com/brands/diners",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=diners.com.pk&sz=128",
+    "alt": "Diners"
+  },
+  "tags": [
+    "diners-sale-pakistan",
+    "diners-sale",
+    "diners-discount-code"
+  ],
+  "seo_title": "Diners UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "Blessed Friday Sale at flat 20%, 40% and 50% off marked men's clothing; free delivery over Rs 1500; checked 3 Dec 2 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 50
+}

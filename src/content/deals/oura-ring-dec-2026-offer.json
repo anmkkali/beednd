@@ -4,12 +4,8 @@
   "title": "Oura Ring: Up to 30% off; $100 off",
   "short_description": "Black Friday/Cyber Monday sale extended for US only Nov 19-Dec 6 2026: $100 off Oura Ring 5 plus free shipping; Oura Ring 4 Gold 30% off, Stealth 30% off, $50-$100 off select Ring 4 styles; Ring 4 Ceramic $100 off Midnight and Cloud; 1 month free Oura Membership with Ring 5; ID.me 10% off Ri...",
   "brand_id": "oura-ring",
-  "country": "US",
-  "cities": [
-    "New York",
-    "Los Angeles",
-    "Chicago"
-  ],
+  "country": "GLOBAL",
+  "cities": [],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -30,12 +26,12 @@
   "affiliate_url": "https://support.ouraring.com/hc/en-us/articles/10880167822995-Promotions",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=ouraring.com&sz=128",
+    "src": "/api/logo?d=ouraring.com",
     "alt": "Oura Ring"
   },
   "tags": [

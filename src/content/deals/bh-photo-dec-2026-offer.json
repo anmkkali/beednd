@@ -30,12 +30,12 @@
   "affiliate_url": "https://www.dealnews.com/B-H-Photo-Video-Cyber-Week-Deals-Up-to-85-off-free-delivery-on-most-items/22458617.html",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=bhphotovideo.com&sz=128",
+    "src": "/api/logo?d=bhphotovideo.com",
     "alt": "B&H Photo"
   },
   "tags": [

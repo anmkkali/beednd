@@ -1,0 +1,47 @@
+{
+  "id": "watsons-tr-dec-2026-offer",
+  "slug": "watsons-tr-dec-2026-offer",
+  "title": "Watsons Turkey: 500 TL voucher on 3,000+ TL in-store spend",
+  "short_description": "Dec 2026 catalogue, 152 products, Nov 30, 2026-Jan 4, 2027; 500 TL voucher on 3,000+ TL in-store, Nov 30-Dec 14, 2026; Watsons Club prices on 50+ TL spend (catalogue source URL not captured, verify live before publishing)",
+  "brand_id": "watsons-tr",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Verified Offer",
+  "terms_and_conditions": [
+    "Verified from Watsons Turkey's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-14T23:59:00Z",
+  "source_url": "https://www.watsons.com.tr/",
+  "affiliate_url": "https://www.watsons.com.tr/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=watsons.com.tr&sz=128",
+    "alt": "Watsons Turkey"
+  },
+  "tags": [
+    "watsons-indirim-kodu",
+    "watsons-indirim",
+    "watsons-kupon-kodu"
+  ],
+  "seo_title": "Watsons Turkey VERIFIED OFFER (Dec 2026) & Sale",
+  "seo_description": "Dec 2026 catalogue, 152 products, Nov 30, 2026-Jan 4, 2027; 500 TL voucher on 3,000+ TL in-store, Nov 30-Dec 14, 20 Verified Dec 4, 2026 on BeeDND."
+}

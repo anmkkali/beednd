@@ -1,0 +1,47 @@
+{
+  "id": "giffgaff-dec-2026-offer",
+  "slug": "giffgaff-dec-2026-offer",
+  "title": "giffgaff: Unlimited data for GBP 15 per month",
+  "short_description": "Unlimited data for GBP 15 a month on an 18 month plan; also free SIM delivery and GBP 5 referral credit",
+  "brand_id": "giffgaff",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Verified Offer",
+  "terms_and_conditions": [
+    "Verified from giffgaff's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.everysaving.co.uk/shop/giffgaff.com",
+  "affiliate_url": "https://www.everysaving.co.uk/shop/giffgaff.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=giffgaff.com&sz=128",
+    "alt": "giffgaff"
+  },
+  "tags": [
+    "giffgaff-discount-code",
+    "giffgaff-sim-only-deals",
+    "giffgaff-unlimited-data"
+  ],
+  "seo_title": "giffgaff VERIFIED OFFER (Dec 2026) & Sale",
+  "seo_description": "Unlimited data for GBP 15 a month on an 18 month plan; also free SIM delivery and GBP 5 referral credit Verified Dec 4, 2026 on BeeDND."
+}

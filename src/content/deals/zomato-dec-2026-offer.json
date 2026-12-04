@@ -1,0 +1,49 @@
+{
+  "id": "zomato-dec-2026-offer",
+  "slug": "zomato-dec-2026-offer",
+  "title": "Zomato: Flat Rs 150 OFF",
+  "short_description": "GET150 flat Rs 150 off food delivery orders; TRYNEW up to 60% off orders above Rs 199; Gold members up to 30% extra off at partner restaurants; first order flat Rs 100 off above Rs 199",
+  "brand_id": "zomato",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "RS 150 OFF",
+  "badge_text": "Rs 150 Off",
+  "terms_and_conditions": [
+    "Verified from Zomato's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.grabon.in/zomato-coupons/",
+  "affiliate_url": "https://www.grabon.in/zomato-coupons/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=zomato.com&sz=128",
+    "alt": "Zomato"
+  },
+  "tags": [
+    "zomato-coupon-code",
+    "zomato-promo-code",
+    "zomato-offers-today"
+  ],
+  "seo_title": "Zomato RS 150 OFF (Dec 2026) — Code GET150",
+  "seo_description": "Use code GET150. GET150 flat Rs 150 off food delivery orders; TRYNEW up to 60% off orders above Rs 199; Gold members up to 30% extra Verified Dec 4, 2026 on Bee",
+  "promo_code": "GET150"
+}

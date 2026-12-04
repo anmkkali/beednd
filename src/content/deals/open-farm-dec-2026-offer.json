@@ -1,8 +1,8 @@
 {
   "id": "open-farm-dec-2026-offer",
   "slug": "open-farm-dec-2026-offer",
-  "title": "Open Farm: 25% off first Autoship order",
-  "short_description": "Dog and cat food via Autoship subscription, including kibble, wet food, freeze dried raw, treats and supplements. Max discount $30 USD / $40 CAD. Combines with 5% Autoship savings. Not valid on bundle products. One per person/household. First purchase only. 5% off every Autoship order after,...",
+  "title": "Open Farm: 20% Off First Order",
+  "short_description": "20% off first order for new customers; 25% off first Autoship up to $30; Black Friday 35% off first Autoship and 30% off first order ended Dec 2, 2026",
   "brand_id": "open-farm",
   "country": "GLOBAL",
   "cities": [],
@@ -14,19 +14,19 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "25% OFF",
-  "badge_text": "25% Off",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
   "terms_and_conditions": [
-    "Verified from Open Farm's official offer page on Dec 3, 2026.",
+    "Verified from Open Farm's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
   "end_date": null,
-  "source_url": "https://openfarmpet.com/pages/autoship-subscription",
-  "affiliate_url": "https://openfarmpet.com/pages/autoship-subscription",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "source_url": "https://dealhack.com/coupons/open-farm",
+  "affiliate_url": "https://dealhack.com/coupons/open-farm",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "promo",
@@ -35,12 +35,12 @@
     "alt": "Open Farm"
   },
   "tags": [
-    "open-farm-discount-code",
     "open-farm-promo-code",
+    "open-farm-discount-code",
     "open-farm-coupon"
   ],
-  "seo_title": "Open Farm 25% OFF (Dec 2026) — Code AUTOSHIP25",
-  "seo_description": "Use code AUTOSHIP25. Dog and cat food via Autoship subscription, including kibble, wet food, freeze dried raw, treats and supplements. M Verified Dec 2026 on Be",
-  "promo_code": "AUTOSHIP25",
-  "numeric_discount_percent": 25
+  "seo_title": "Open Farm 20% OFF (Dec 2026) — Code DMHELLO20",
+  "seo_description": "Use code DMHELLO20. 20% off first order for new customers; 25% off first Autoship up to $30; Black Friday 35% off first Autoship and 30 Verified Dec 4, 2026 on ",
+  "promo_code": "DMHELLO20",
+  "numeric_discount_percent": 20
 }

@@ -4,8 +4,12 @@
   "title": "Logitech: Up to 40% off",
   "short_description": "Special Offers page, 69 products up to 40% off: MX Master 4 Developer Edition $119.99, MX Ergo S $99.99, clearance up to 33% off. Newsletter 15% off, text alerts 15% off, student/educator/heroes 20% off. Europe Unlock More promotion Nov 23-Dec 6 2026 with free gift per order tier.",
   "brand_id": "logitech",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.logitech.com/en-gb/shop/deals",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",

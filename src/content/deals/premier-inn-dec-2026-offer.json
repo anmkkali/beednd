@@ -1,0 +1,48 @@
+{
+  "id": "premier-inn-dec-2026-offer",
+  "slug": "premier-inn-dec-2026-offer",
+  "title": "Premier Inn: Free breakfast",
+  "short_description": "Free breakfast for all guests when booking standard rate stays in the UK for stays 13 Nov 2026 to 28 Feb 2027",
+  "brand_id": "premier-inn",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "FREE PERK",
+  "badge_text": "Free Perk",
+  "terms_and_conditions": [
+    "Verified from Premier Inn's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-25T23:59:00Z",
+  "source_url": "https://www.dontpayfull.com/at/premierinn.com",
+  "affiliate_url": "https://www.dontpayfull.com/at/premierinn.com",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=premierinn.com&sz=128",
+    "alt": "Premier Inn"
+  },
+  "tags": [
+    "premier-inn-discount-code",
+    "premier-inn-promo-code",
+    "premier-inn-voucher-code"
+  ],
+  "seo_title": "Premier Inn FREE PERK (Dec 2026) — Code FREEBREAKFAST",
+  "seo_description": "Use code FREEBREAKFAST. Free breakfast for all guests when booking standard rate stays in the UK for stays 13 Nov 2026 to 28 Feb 2027 Verified Dec 4, 2026 on Be",
+  "promo_code": "FREEBREAKFAST"
+}

@@ -26,7 +26,7 @@
   "affiliate_url": "https://appsumo.com",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "appsumo-discount-code",
-    "appsumo-discount-code-appsumo-lifetime-deals-appsumo-plus-discount-appsumo-promo-code-appsumo-deals-today-appsumo-free-appsumo-review-appsumo-black-friday-how-to-use-appsumo-appsumo-refund-policy-appsumo-plus-price-best-appsumo-deals"
+    "appsumo-lifetime-deals",
+    "appsumo-plus-discount"
   ],
   "seo_title": "AppSumo 10% OFF (Dec 2026) & Sale",
   "seo_description": "Marketplace of lifetime software deals with 60-day refund on most. 10% off first purchase via email signup. AppSumo Verified Dec 4, 2026 on BeeDND.",

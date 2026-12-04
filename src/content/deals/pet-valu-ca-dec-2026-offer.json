@@ -1,0 +1,48 @@
+{
+  "id": "pet-valu-ca-dec-2026-offer",
+  "slug": "pet-valu-ca-dec-2026-offer",
+  "title": "Pet Valu: Up to 35% off AutoShip",
+  "short_description": "AutoShip up to 35% off select food and treats to Jan 6, 2027; 25% off all dog and cat toys to Dec 9, 2026; 20% off first treats order to Jan 6, 2027; free shipping over $49; 10% off treats with first My Pets profile; 10% off Seniors Day last Thursday of the month",
+  "brand_id": "pet-valu-ca",
+  "country": "CA",
+  "cities": [
+    "Toronto",
+    "Vancouver"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "badge_text": "Up To 35% Off",
+  "terms_and_conditions": [
+    "Verified from Pet Valu's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-06T23:59:00Z",
+  "source_url": "https://www.everysaving.ca/coupons/petvalu.ca",
+  "affiliate_url": "https://www.everysaving.ca/coupons/petvalu.ca",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=petvalu.ca&sz=128",
+    "alt": "Pet Valu"
+  },
+  "tags": [
+    "pet-valu-canada-promo-code",
+    "pet-valu-sale",
+    "pet-valu-dog-food-prices-canada"
+  ],
+  "seo_title": "Pet Valu UP TO 35% OFF (Dec 2026) & Sale",
+  "seo_description": "AutoShip up to 35% off select food and treats to Jan 6, 2027; 25% off all dog and cat toys to Dec 9, 2026; 20% off  Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 35
+}

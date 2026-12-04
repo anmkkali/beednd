@@ -4,8 +4,12 @@
   "title": "J.Crew: 40% off plus extra 40% off sale",
   "short_description": "40% off nearly entire site; extra 40% off sale styles with code; up to 60% off sale; 15% off student/teacher",
   "brand_id": "j-crew",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/j.crew",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

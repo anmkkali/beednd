@@ -4,8 +4,12 @@
   "title": "Clinique: 30% off sitewide",
   "short_description": "30% off sitewide Cyber Week sale no code needed; 35% off for Smart Rewards members; free 4-piece gift with $75+ order; Holiday Blockbuster 9-piece set for $69",
   "brand_id": "clinique",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://tickedcodes.com/coupons/clinique/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

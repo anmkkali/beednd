@@ -4,8 +4,12 @@
   "title": "Gap: Up to 50% off plus extra 30% off",
   "short_description": "Up to 50% off everything; extra 30% off online with code; GapCash $20 off $50 to $100 off $250 redeem Dec 2-7 2026; student 15% off; military 10% off",
   "brand_id": "gap",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.saversprice.com/stores/gap",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

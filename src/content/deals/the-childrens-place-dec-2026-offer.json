@@ -4,8 +4,12 @@
   "title": "The Children's Place: Holiday favorites 60-80% off + 70% off clearance",
   "short_description": "Holiday favorites 60-80% off; 70% off clearance; extra 20% off clearance with code ends Dec 7, 2026; free shipping code FREESHIP; free shipping $30+.",
   "brand_id": "the-childrens-place",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "kids-baby",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.dontpayfull.com/at/childrensplace.com",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

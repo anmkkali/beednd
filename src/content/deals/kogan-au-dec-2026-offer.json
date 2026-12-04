@@ -1,0 +1,49 @@
+{
+  "id": "kogan-au-dec-2026-offer",
+  "slug": "kogan-au-dec-2026-offer",
+  "title": "Kogan: Up to 65% off selected products",
+  "short_description": "Black Friday extended up to 65% off selected products; $5 off first app order with code APPLOVE to Dec 21, 2026; 10% off smartphones to Dec 14, 2026; 15% off iPhones to Dec 14, 2026; 5% off Dyson; Kogan Mobile 365-day 900GB plan $199",
+  "brand_id": "kogan-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 65% OFF",
+  "badge_text": "Up To 65% Off",
+  "terms_and_conditions": [
+    "Verified from Kogan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-21T23:59:00Z",
+  "source_url": "https://www.cuponation.com.au/kogan-promo-code",
+  "affiliate_url": "https://www.cuponation.com.au/kogan-promo-code",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=kogan.com&sz=128",
+    "alt": "Kogan"
+  },
+  "tags": [
+    "kogan-australia-promo-code",
+    "kogan-sale",
+    "kogan-black-friday-sale"
+  ],
+  "seo_title": "Kogan UP TO 65% OFF (Dec 2026) — Code APPLOVE",
+  "seo_description": "Use code APPLOVE. Black Friday extended up to 65% off selected products; $5 off first app order with code APPLOVE to Dec 21, 2026; 10 Verified Dec 4, 2026 on Be",
+  "promo_code": "APPLOVE",
+  "numeric_discount_percent": 65
+}

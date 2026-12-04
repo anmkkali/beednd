@@ -26,7 +26,7 @@
   "affiliate_url": "https://copy.ai/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "copy-ai-discount-code",
-    "copy-ai-discount-code-copy-ai-pricing-copy-ai-free-plan-copy-ai-vs-jasper-copy-ai-promo-code-copy-ai-review-copy-ai-chat-price-how-to-use-copy-ai-copy-ai-for-marketing-copy-ai-free-trial-copy-ai-growth-plan-copy-ai-alternatives"
+    "copy-ai-pricing",
+    "copy-ai-free-plan"
   ],
   "seo_title": "Copy.ai 20% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan discontinued (removed June 2026, per help centre). Chat plan $29/mo or $24/mo billed yearly ($288/yr, 5 s Verified Dec 4, 2026 on BeeDND.",

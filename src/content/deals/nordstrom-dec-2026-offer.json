@@ -4,8 +4,12 @@
   "title": "Nordstrom: Up to 80% off Designer Clearance",
   "short_description": "Designer Clearance up to 80% off; sale and clearance up to 60-90% off; no public sitewide promo code (Nordstrom states it does not offer coupons); Nordy Club points; free shipping and returns",
   "brand_id": "nordstrom",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.nordstrom.com/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",

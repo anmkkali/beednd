@@ -26,7 +26,7 @@
   "affiliate_url": "https://www.notion.com/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "notion-discount-code",
-    "notion-discount-code-notion-pricing-notion-free-plan-notion-plus-vs-business-notion-student-discount-notion-ai-pricing-notion-vs-obsidian-notion-review-notion-for-startups-free-how-to-use-notion-notion-templates-free-notion-business-price"
+    "notion-pricing",
+    "notion-free-plan"
   ],
   "seo_title": "Notion UP TO 20% OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (limited Notion AI trial). Plus $10/seat/mo billed yearly ($12 monthly). Business $20/seat/mo billed y Verified Dec 4, 2026 on BeeDND.",

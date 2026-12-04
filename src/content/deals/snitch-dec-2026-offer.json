@@ -1,0 +1,50 @@
+{
+  "id": "snitch-dec-2026-offer",
+  "slug": "snitch-dec-2026-offer",
+  "title": "Snitch: Up to 60% off",
+  "short_description": "Up to 60% off fashion and apparel; 15% off sitewide with FLAT15; 10% off on all products with SHOP10",
+  "brand_id": "snitch",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up To 60% Off",
+  "terms_and_conditions": [
+    "Verified from Snitch's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://zoutons.com/snitch-coupons",
+  "affiliate_url": "https://zoutons.com/snitch-coupons",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=snitch.com&sz=128",
+    "alt": "Snitch"
+  },
+  "tags": [
+    "snitch-coupon-code",
+    "snitch-offers",
+    "snitch-shirts"
+  ],
+  "seo_title": "Snitch UP TO 60% OFF (Dec 2026) — Code FLAT15",
+  "seo_description": "Use code FLAT15. Up to 60% off fashion and apparel; 15% off sitewide with FLAT15; 10% off on all products with SHOP10 Verified Dec 4, 2026 on BeeDND.",
+  "promo_code": "FLAT15",
+  "numeric_discount_percent": 60
+}

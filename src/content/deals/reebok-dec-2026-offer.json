@@ -4,8 +4,12 @@
   "title": "Reebok: Up to 60% off sale",
   "short_description": "Sale up to 60% off select styles ends Dec 14 2026; 15% off first order; 30% off student/teacher; free shipping $75+",
   "brand_id": "reebok",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "footwear",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.reebok.com/collections/sale",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

@@ -1,0 +1,49 @@
+{
+  "id": "foodpanda-dec-2026-offer",
+  "slug": "foodpanda-dec-2026-offer",
+  "title": "foodpanda Pakistan: 30 percent off with ABL30",
+  "short_description": "30 percent off up to Rs 450 per transaction with Allied Bank Visa Infinite and Visa Premium cards; min order Rs 1400; code ABL30; food and Panda Mart orders",
+  "brand_id": "foodpanda",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Verified Offer",
+  "terms_and_conditions": [
+    "Verified from foodpanda Pakistan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-12-31T23:59:00Z",
+  "source_url": "https://saleboard.pk/brand/foodpanda",
+  "affiliate_url": "https://saleboard.pk/brand/foodpanda",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=foodpanda.pk&sz=128",
+    "alt": "foodpanda Pakistan"
+  },
+  "tags": [
+    "foodpanda-promo-code-pakistan",
+    "foodpanda-discount-code",
+    "foodpanda-voucher"
+  ],
+  "seo_title": "foodpanda Pakistan VERIFIED OFFER (Dec 2026) — Code ABL30",
+  "seo_description": "Use code ABL30. 30 percent off up to Rs 450 per transaction with Allied Bank Visa Infinite and Visa Premium cards; min order Rs 140 Verified Dec 4, 2026 on BeeD",
+  "promo_code": "ABL30"
+}

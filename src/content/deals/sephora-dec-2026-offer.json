@@ -1,11 +1,15 @@
 {
   "id": "sephora-dec-2026-offer",
   "slug": "sephora-dec-2026-offer",
-  "title": "Sephora: Buy 3 get 1 free Sephora Collection face sheet masks; 25% off first purchase with new Sephora credit card",
-  "short_description": "Buy 3 get 1 free on select Sephora Collection face sheet masks, in store and online. 25% off first purchase with a new Sephora credit card. Free shipping for Beauty Insiders. No sitewide code listed on sephora.com on Dec 1 2026.",
+  "title": "Sephora: Up to 50% Off Select Beauty",
+  "short_description": "Up to 50% off select beauty plus earn 500 points on $75+ for Rewards members; free gift with $30+ orders, free shipping for Beauty Insiders, 5% off Auto-Replenish",
   "brand_id": "sephora",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -14,21 +18,21 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "25% OFF",
-  "badge_text": "25% Off",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Sephora's official offer page on Dec 3, 2026.",
+    "Verified from Sephora's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": "2027-12-31T23:59:00Z",
-  "source_url": "https://www.sephora.com",
-  "affiliate_url": "https://www.sephora.com",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.codesthatwork.com/stores/sephora",
+  "affiliate_url": "https://www.codesthatwork.com/stores/sephora",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=sephora.com&sz=128",
@@ -36,10 +40,10 @@
   },
   "tags": [
     "sephora-promo-code",
-    "sephora-sale",
-    "sephora-coupon-code"
+    "sephora-coupon",
+    "sephora-discount-code"
   ],
-  "seo_title": "Sephora 25% OFF (Dec 2026) & Sale",
-  "seo_description": "Buy 3 get 1 free on select Sephora Collection face sheet masks, in store and online. 25% off first purchase with a  Verified Dec 2026 on BeeDND.",
-  "numeric_discount_percent": 25
+  "seo_title": "Sephora UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "Up to 50% off select beauty plus earn 500 points on $75+ for Rewards members; free gift with $30+ orders, free ship Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 50
 }

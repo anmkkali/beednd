@@ -4,8 +4,12 @@
   "title": "e.l.f. Cosmetics: 40% off orders $35+",
   "short_description": "40% off orders $35+ Black Friday sale; up to 33% off makeup; up to 22% off Halo Glow; $4 off Halo Glow Skin Tint SPF 50; 15% off first order",
   "brand_id": "e-l-f-cosmetics",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/elf-cosmetics",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

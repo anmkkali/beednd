@@ -1,0 +1,49 @@
+{
+  "id": "nandos-pk-dec-2026-offer",
+  "slug": "nandos-pk-dec-2026-offer",
+  "title": "Nando's Pakistan: Up to 50% Off",
+  "short_description": "Up to 50% off with Bank Alfalah Premier Visa Infinite cards on dine-in, Mon to Thu, cap Rs 50000, till 31 Dec 2026; 40% off with Askari World and Signature cards. Menu: 1/4 Chicken plus 2 sides Rs 1360; 1/2 Chicken plus 2 sides Rs 2020; Full Chicken Rs 2750; Full Chicken plus 4 sides Rs 3990.",
+  "brand_id": "nandos-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up To 50% Off",
+  "terms_and_conditions": [
+    "Verified from Nando's Pakistan's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://saleboard.pk/brand/nandos",
+  "affiliate_url": "https://saleboard.pk/brand/nandos",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nandos.com.pk&sz=128",
+    "alt": "Nando's Pakistan"
+  },
+  "tags": [
+    "nandos-pakistan-menu-price",
+    "nandos-pakistan-deals",
+    "nandos-peri-peri-chicken-price-in-pakistan"
+  ],
+  "seo_title": "Nando's Pakistan UP TO 50% OFF (Dec 2026) & Sale",
+  "seo_description": "Up to 50% off with Bank Alfalah Premier Visa Infinite cards on dine-in, Mon to Thu, cap Rs 50000, till 31 Dec 2026; Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 50
+}

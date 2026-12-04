@@ -1,0 +1,50 @@
+{
+  "id": "akasa-air-dec-2026-offer",
+  "slug": "akasa-air-dec-2026-offer",
+  "title": "Akasa Air: Up to 15% OFF",
+  "short_description": "FLYMORE up to 15% off basic fare for logged-in customers; WEEKEND up to 15% off weekend travel; AKASAFAM up to 15% off family bookings; students flat 7% off",
+  "brand_id": "akasa-air",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up To 15% Off",
+  "terms_and_conditions": [
+    "Verified from Akasa Air's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://yepcodes.com/store/akasa-air",
+  "affiliate_url": "https://yepcodes.com/store/akasa-air",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=akasaair.com&sz=128",
+    "alt": "Akasa Air"
+  },
+  "tags": [
+    "akasa-air-promo-code",
+    "akasa-air-coupon-code",
+    "akasa-air-offers"
+  ],
+  "seo_title": "Akasa Air UP TO 15% OFF (Dec 2026) — Code FLYMORE",
+  "seo_description": "Use code FLYMORE. FLYMORE up to 15% off basic fare for logged-in customers; WEEKEND up to 15% off weekend travel; AKASAFAM up to 15%  Verified Dec 4, 2026 on Be",
+  "promo_code": "FLYMORE",
+  "numeric_discount_percent": 15
+}

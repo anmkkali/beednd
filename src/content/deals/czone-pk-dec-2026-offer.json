@@ -1,0 +1,49 @@
+{
+  "id": "czone-pk-dec-2026-offer",
+  "slug": "czone-pk-dec-2026-offer",
+  "title": "Czone: Up to 9% off on listed laptops",
+  "short_description": "NOTE: BeeDND lists Czone as Fashion but official czone.com.pk is Computer Zone Karachi selling laptops monitors and tech not fashion; live price cuts seen on laptops e.g. Apple MacBook Pro 14 Rs 719999 vs Rs 790000 9% off; no named sale and no promo code found",
+  "brand_id": "czone-pk",
+  "country": "PK",
+  "cities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 9% OFF",
+  "badge_text": "Up To 9% Off",
+  "terms_and_conditions": [
+    "Verified from Czone's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.czone.com.pk/laptops-pakistan-ppt.74.aspx?sf=12808&sort=3",
+  "affiliate_url": "https://www.czone.com.pk/laptops-pakistan-ppt.74.aspx?sf=12808&sort=3",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/api/logo?d=czone.com.pk",
+    "alt": "Czone"
+  },
+  "tags": [
+    "czone-laptop-price-in-pakistan",
+    "czone-pakistan",
+    "czone-sale"
+  ],
+  "seo_title": "Czone UP TO 9% OFF (Dec 2026) & Sale",
+  "seo_description": "NOTE: BeeDND lists Czone as Fashion but official czone.com.pk is Computer Zone Karachi selling laptops monitors and Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 9
+}

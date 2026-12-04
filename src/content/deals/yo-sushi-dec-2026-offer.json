@@ -1,0 +1,48 @@
+{
+  "id": "yo-sushi-dec-2026-offer",
+  "slug": "yo-sushi-dec-2026-offer",
+  "title": "YO! Sushi: 25% off for students",
+  "short_description": "25% off your total bill for verified students via UNiDAYS Monday to Friday; also GBP 10 welcome voucher via free Love Club and 20% off for Blue Light Card holders",
+  "brand_id": "yo-sushi",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "25% OFF",
+  "badge_text": "25% Off",
+  "terms_and_conditions": [
+    "Verified from YO! Sushi's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.moneysavingexpert.com/deals/yo-sushi/",
+  "affiliate_url": "https://www.moneysavingexpert.com/deals/yo-sushi/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=yosushi.com&sz=128",
+    "alt": "YO! Sushi"
+  },
+  "tags": [
+    "yo-sushi-discount-code",
+    "yo-sushi-promo-code",
+    "yo-sushi-voucher-code"
+  ],
+  "seo_title": "YO! Sushi 25% OFF (Dec 2026) & Sale",
+  "seo_description": "25% off your total bill for verified students via UNiDAYS Monday to Friday; also GBP 10 welcome voucher via free Lo Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 25
+}

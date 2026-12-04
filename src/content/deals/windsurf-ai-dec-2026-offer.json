@@ -14,8 +14,8 @@
     "online"
   ],
   "discount_type": "fixed_amount",
-  "discount_value": "FREE TRIAL / PERK",
-  "badge_text": "Free Trial / Perk",
+  "discount_value": "FREE PERK",
+  "badge_text": "Free Perk",
   "terms_and_conditions": [
     "Verified from Windsurf's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
@@ -26,12 +26,12 @@
   "affiliate_url": "https://codeindex.ai/blog/windsurf-pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=windsurf.com&sz=128",
+    "src": "/api/logo?d=windsurf.com",
     "alt": "Windsurf"
   },
   "tags": [
@@ -39,6 +39,6 @@
     "windsurf-promo-code",
     "windsurf-pricing"
   ],
-  "seo_title": "Windsurf FREE TRIAL / PERK (Dec 2026) & Sale",
+  "seo_title": "Windsurf FREE PERK (Dec 2026) & Sale",
   "seo_description": "Windsurf is now Devin Desktop (renamed June 2 2026 by Cognition; windsurf.com/pricing redirects to devin.ai/pricing Verified Dec 4, 2026 on BeeDND."
 }

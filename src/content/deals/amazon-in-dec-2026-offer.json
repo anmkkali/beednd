@@ -1,0 +1,49 @@
+{
+  "id": "amazon-in-dec-2026-offer",
+  "slug": "amazon-in-dec-2026-offer",
+  "title": "Amazon India: Up to 90% off",
+  "short_description": "Deal of the Day up to 90% off electronics, fashion, home and more; Blockbuster Deals on Appliances live to Dec 6 2026 with up to 65% off; up to 80% off fashion and beauty, up to 40% off mobiles plus 10% bank discount; Amazon Fresh up to 75% off groceries. No public typed code, discounts appl...",
+  "brand_id": "amazon-in",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 90% OFF",
+  "badge_text": "Up To 90% Off",
+  "terms_and_conditions": [
+    "Verified from Amazon India's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.grabon.in/amazon-coupons/",
+  "affiliate_url": "https://www.grabon.in/amazon-coupons/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+    "alt": "Amazon India"
+  },
+  "tags": [
+    "amazon-india-coupon-code",
+    "amazon-india-sale-today",
+    "amazon-india-deals-today"
+  ],
+  "seo_title": "Amazon India UP TO 90% OFF (Dec 2026) & Sale",
+  "seo_description": "Deal of the Day up to 90% off electronics, fashion, home and more; Blockbuster Deals on Appliances live to Dec 6 20 Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 90
+}

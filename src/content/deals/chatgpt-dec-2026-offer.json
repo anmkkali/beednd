@@ -26,7 +26,7 @@
   "affiliate_url": "https://chatgpt.com/pricing",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
@@ -36,7 +36,8 @@
   },
   "tags": [
     "chatgpt-plus-discount",
-    "chatgpt-plus-discount-chatgpt-pricing-chatgpt-free-vs-plus-chatgpt-go-price-chatgpt-student-discount-chatgpt-plus-free-trial-chatgpt-vs-claude-chatgpt-pro-price-chatgpt-business-pricing-how-to-use-chatgpt-chatgpt-review-chatgpt-for-students-free"
+    "chatgpt-pricing",
+    "chatgpt-free-vs-plus"
   ],
   "seo_title": "ChatGPT $0 OFF (Dec 2026) & Sale",
   "seo_description": "Free plan $0 (unlimited text chats with GPT-6, limited uploads/images/voice). Go $8/mo. Plus $20/mo, no annual opti Verified Dec 4, 2026 on BeeDND."

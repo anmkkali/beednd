@@ -1,11 +1,14 @@
 {
   "id": "noon-dec-2026-offer",
   "slug": "noon-dec-2026-offer",
-  "title": "Noon: Up to 80% off",
-  "short_description": "Yellow Friday Clearance Dec 1 to Dec 4 2026; code AUC64, 10% cashback for new customers max AED 50, 5% for existing max AED 10; also APPLIANCE10, extra 10% on appliances max AED 150",
+  "title": "Noon: Extra 10% off + Up to 85% off",
+  "short_description": "Extra 10% off sitewide with code PALM on top of deals up to 85% off, max AED/SAR 100 for new users and 75 for existing, valid to Dec 30 2026; also BURJ gives 10% cashback to Dec 31 2026",
   "brand_id": "noon",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -14,19 +17,19 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 80% OFF",
-  "badge_text": "Up To 80% Off",
+  "discount_value": "UP TO 10% OFF",
+  "badge_text": "Up To 10% Off",
   "terms_and_conditions": [
-    "Verified from Noon's official offer page on Dec 3, 2026.",
+    "Verified from Noon's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": "2026-12-04T23:59:00Z",
-  "source_url": "https://www.noon.com/uae-en/",
-  "affiliate_url": "https://www.noon.com/uae-en/",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-30T23:59:00Z",
+  "source_url": "https://www.nooncode.ae/limited-time-noon-coupon-code/",
+  "affiliate_url": "https://www.nooncode.ae/limited-time-noon-coupon-code/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",
@@ -35,12 +38,12 @@
     "alt": "Noon"
   },
   "tags": [
-    "noon-coupon-code-uae",
-    "noon-discount-code",
-    "noon-yellow-friday-sale"
+    "noon-promo-code",
+    "noon-coupon-code",
+    "noon-offers-uae"
   ],
-  "seo_title": "Noon UP TO 80% OFF (Dec 2026) — Code AUC64",
-  "seo_description": "Use code AUC64. Yellow Friday Clearance Dec 1 to Dec 4 2026; code AUC64, 10% cashback for new customers max AED 50, 5% for existing Verified Dec 2026 on BeeDND.",
-  "promo_code": "AUC64",
-  "numeric_discount_percent": 80
+  "seo_title": "Noon UP TO 10% OFF (Dec 2026) — Code PALM",
+  "seo_description": "Use code PALM. Extra 10% off sitewide with code PALM on top of deals up to 85% off, max AED/SAR 100 for new users and 75 for exist Verified Dec 4, 2026 on BeeDN",
+  "promo_code": "PALM",
+  "numeric_discount_percent": 10
 }

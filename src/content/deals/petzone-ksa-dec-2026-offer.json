@@ -1,0 +1,49 @@
+{
+  "id": "petzone-ksa-dec-2026-offer",
+  "slug": "petzone-ksa-dec-2026-offer",
+  "title": "Petzone KSA: Up to 30% off with code; 20% off selected products",
+  "short_description": "Same retailer as Petzone UAE, different country site on petzone.com/ksa/en. Product examples show 20% off, example Royal Canin Maxi Adult and Revolution parasiticide. Code PAPS reported Nov 27 2026 as up to 30% off in Saudi Arabia and UAE. Free delivery in Riyadh from SAR 200.",
+  "brand_id": "petzone-ksa",
+  "country": "SA",
+  "cities": [
+    "Riyadh",
+    "Jeddah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up To 30% Off",
+  "terms_and_conditions": [
+    "Verified from Petzone KSA's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://petzone.com/ksa/en/catalog/product/view/id/69051/s/royal-canin-maxi-adult-dog-dry-food/",
+  "affiliate_url": "https://petzone.com/ksa/en/catalog/product/view/id/69051/s/royal-canin-maxi-adult-dog-dry-food/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=petzone.com&sz=128",
+    "alt": "Petzone KSA"
+  },
+  "tags": [
+    "petzone-ksa-discount-code",
+    "petzone-saudi-arabia-sale",
+    "petzone-promo-code-ksa"
+  ],
+  "seo_title": "Petzone KSA UP TO 30% OFF (Dec 2026) — Code PAPS",
+  "seo_description": "Use code PAPS. Same retailer as Petzone UAE, different country site on petzone.com/ksa/en. Product examples show 20% off, example  Verified Dec 4, 2026 on BeeDN",
+  "promo_code": "PAPS",
+  "numeric_discount_percent": 30
+}

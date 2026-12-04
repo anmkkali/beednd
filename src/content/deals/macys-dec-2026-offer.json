@@ -4,8 +4,12 @@
   "title": "Macy's: Extra 10-30% off",
   "short_description": "Friends and Family sale extra 10-30% off select departments with code; up to 70% off party styles; $20 Star Money per $100 spent; 25% off email sign-up",
   "brand_id": "macys",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.macys.com/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

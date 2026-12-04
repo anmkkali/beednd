@@ -4,8 +4,12 @@
   "title": "HelloFresh: 50% off first box",
   "short_description": "50% off first box plus free shipping plus 10% off next 8 boxes; up to 65% off first box; 16 free meals plus free dessert for life across 9 boxes for new subscriptions; 55% off first box for students and key workers and first responders",
   "brand_id": "hellofresh",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "food-dining",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://www.myshopfinder.com/coupons/hellofresh/",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",

@@ -26,12 +26,12 @@
   "affiliate_url": "https://better-design.com/blog/v0-by-vercel",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=v0.app&sz=128",
+    "src": "https://www.google.com/s2/favicons?domain=v0.dev&sz=128",
     "alt": "v0 by Vercel"
   },
   "tags": [

@@ -4,8 +4,12 @@
   "title": "Glossier: Up to 50% off select favorites",
   "short_description": "End of Season Sale up to 50% off select favorites; 15% off first order; 20% student discount; free standard shipping on $40+ orders",
   "brand_id": "glossier",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/glossier",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

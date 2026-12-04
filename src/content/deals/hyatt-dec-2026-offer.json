@@ -4,8 +4,12 @@
   "title": "World of Hyatt: Year-End Savings: members up to 25% off, non-members up to 20% off",
   "short_description": "World of Hyatt Year-End Savings: members save up to 25% off, non-members up to 20% off; book by Dec 8, 2026 for stays Oct 31, 2026 to Apr 30, 2027; Inclusive Collection resorts up to 40% off, book by Dec 8, 2026",
   "brand_id": "hyatt",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "travel-lifestyle",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/hyatt",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",

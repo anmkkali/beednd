@@ -1,0 +1,48 @@
+{
+  "id": "rixos-hotels-dec-2026-offer",
+  "slug": "rixos-hotels-dec-2026-offer",
+  "title": "Rixos Hotels: 20% privileges",
+  "short_description": "Autumn Family Escape at Rixos Park Belek with 20% privileges, Anjana Spa, kids activities and theme park fun; Black Friday up to 30% off ended Dec 3, 2026 so it is NOT used here",
+  "brand_id": "rixos-hotels",
+  "country": "TR",
+  "cities": [
+    "Istanbul",
+    "Ankara"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off",
+  "terms_and_conditions": [
+    "Verified from Rixos Hotels's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://allinclusive-collection.com/hotel/rixos-park-belek-the-land-of-legends-access/",
+  "affiliate_url": "https://allinclusive-collection.com/hotel/rixos-park-belek-the-land-of-legends-access/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=rixos.com&sz=128",
+    "alt": "Rixos Hotels"
+  },
+  "tags": [
+    "rixos-hotels-discount",
+    "rixos-promo-code",
+    "rixos-hotels-turkey"
+  ],
+  "seo_title": "Rixos Hotels 20% OFF (Dec 2026) & Sale",
+  "seo_description": "Autumn Family Escape at Rixos Park Belek with 20% privileges, Anjana Spa, kids activities and theme park fun; Black Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 20
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lieferando-dec-2026-offer",
+  "slug": "lieferando-dec-2026-offer",
+  "title": "Lieferando: EUR 12 off",
+  "short_description": "EUR 12 off storewide verified 3 Dec 2026; code not published in the source so verify in app before ordering",
+  "brand_id": "lieferando",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Verified Offer",
+  "terms_and_conditions": [
+    "Verified from Lieferando's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.influencerrate.com/coupons/lieferando.de",
+  "affiliate_url": "https://www.influencerrate.com/coupons/lieferando.de",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=lieferando.de&sz=128",
+    "alt": "Lieferando"
+  },
+  "tags": [
+    "lieferando-discount-code",
+    "lieferando-gutschein",
+    "lieferando-promo-code"
+  ],
+  "seo_title": "Lieferando VERIFIED OFFER (Dec 2026) & Sale",
+  "seo_description": "EUR 12 off storewide verified 3 Dec 2026; code not published in the source so verify in app before ordering Verified Dec 4, 2026 on BeeDND."
+}

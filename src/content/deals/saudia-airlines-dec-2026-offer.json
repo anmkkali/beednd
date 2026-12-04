@@ -1,0 +1,48 @@
+{
+  "id": "saudia-airlines-dec-2026-offer",
+  "slug": "saudia-airlines-dec-2026-offer",
+  "title": "Saudia Airlines: 40% off Flight + Hotel",
+  "short_description": "Flight + Hotel packages up to 40% off plus extra 10% off on Saudia Holidays; Dream Offer up to 50% off selected international fares; Wego code WEGOLOVESBACK gives 2.5% off up to USD 7 on Saudia bookings",
+  "brand_id": "saudia-airlines",
+  "country": "SA",
+  "cities": [
+    "Riyadh",
+    "Jeddah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "40% OFF",
+  "badge_text": "40% Off",
+  "terms_and_conditions": [
+    "Verified from Saudia Airlines's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.barakatalan.com/store/saudia-airlines-coupons/",
+  "affiliate_url": "https://www.barakatalan.com/store/saudia-airlines-coupons/",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=saudia.com&sz=128",
+    "alt": "Saudia Airlines"
+  },
+  "tags": [
+    "saudia-promo-code",
+    "saudia-airlines-offers",
+    "saudia-flight-deals"
+  ],
+  "seo_title": "Saudia Airlines 40% OFF (Dec 2026) & Sale",
+  "seo_description": "Flight + Hotel packages up to 40% off plus extra 10% off on Saudia Holidays; Dream Offer up to 50% off selected int Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 40
+}

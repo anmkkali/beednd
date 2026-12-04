@@ -2,7 +2,7 @@
   "id": "oddbox-dec-2026-offer",
   "slug": "oddbox-dec-2026-offer",
   "title": "Oddbox: 50% off first box",
-  "short_description": "New customers only; seasonal rescued fruit and veg box; excludes Fruit Booster box add-ons and delivery charges; delivers to 70% of the UK; check postcode before ordering",
+  "short_description": "50% off your first fruit and veg box with code; boxes from GBP 11.49 plus GBP 1.99 delivery",
   "brand_id": "oddbox",
   "country": "GB",
   "cities": [
@@ -12,7 +12,7 @@
   "areas": [],
   "branch_info": [],
   "category": "groceries-essentials",
-  "deal_type": "online",
+  "deal_type": "promo-code",
   "channels": [
     "online"
   ],
@@ -20,19 +20,19 @@
   "discount_value": "50% OFF",
   "badge_text": "50% Off",
   "terms_and_conditions": [
-    "Verified from Oddbox's official offer page on Dec 3, 2026.",
+    "Verified from Oddbox's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-03T00:00:00Z",
-  "end_date": null,
-  "source_url": "https://www.oddbox.co.uk/wonky-fruit-veg",
-  "affiliate_url": "https://www.oddbox.co.uk/wonky-fruit-veg",
-  "last_verified_at": "2026-12-03T00:00:00Z",
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.oddbox.co.uk/ppc-v1",
+  "affiliate_url": "https://www.oddbox.co.uk/ppc-v1",
+  "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": false,
-  "offer_kind": "discount",
+  "limited_time": true,
+  "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=oddbox.co.uk&sz=128",
     "alt": "Oddbox"
@@ -40,9 +40,10 @@
   "tags": [
     "oddbox-discount-code",
     "oddbox-promo-code",
-    "oddbox-coupon"
+    "oddbox-voucher-code"
   ],
-  "seo_title": "Oddbox 50% OFF (Dec 2026) & Sale",
-  "seo_description": "New customers only; seasonal rescued fruit and veg box; excludes Fruit Booster box add-ons and delivery charges; de Verified Dec 2026 on BeeDND.",
+  "seo_title": "Oddbox 50% OFF (Dec 2026) — Code SAVEVEG50",
+  "seo_description": "Use code SAVEVEG50. 50% off your first fruit and veg box with code; boxes from GBP 11.49 plus GBP 1.99 delivery Verified Dec 4, 2026 on BeeDND.",
+  "promo_code": "SAVEVEG50",
   "numeric_discount_percent": 50
 }

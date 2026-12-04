@@ -1,0 +1,48 @@
+{
+  "id": "hobbs-dec-2026-offer",
+  "slug": "hobbs-dec-2026-offer",
+  "title": "Hobbs: Up to 70% off sale",
+  "short_description": "Up to 70% off selected pieces in the sale; 15% off first full-price order with email sign-up; free UK delivery over 150 pounds; 25% off selected categories in the sale",
+  "brand_id": "hobbs",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from Hobbs's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.vouchercloud.com/hobbs-vouchers",
+  "affiliate_url": "https://www.vouchercloud.com/hobbs-vouchers",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hobbs.com&sz=128",
+    "alt": "Hobbs"
+  },
+  "tags": [
+    "hobbs-discount-code",
+    "hobbs-promo-code",
+    "hobbs-sale"
+  ],
+  "seo_title": "Hobbs UP TO 70% OFF (Dec 2026) & Sale",
+  "seo_description": "Up to 70% off selected pieces in the sale; 15% off first full-price order with email sign-up; free UK delivery over Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 70
+}

@@ -1,0 +1,49 @@
+{
+  "id": "carrefour-ke-dec-2026-offer",
+  "slug": "carrefour-ke-dec-2026-offer",
+  "title": "Carrefour Kenya: Up to 70% off",
+  "short_description": "Red November up to 70% off, 25% off selected Carrefour-brand products; Mastercard code MA20, KES 800 off spend KES 4,000+, KES 1,500 off spend KES 7,500+, valid May 22 to Dec 31, 2026",
+  "brand_id": "carrefour-ke",
+  "country": "KE",
+  "cities": [
+    "Nairobi",
+    "Mombasa"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up To 70% Off",
+  "terms_and_conditions": [
+    "Verified from Carrefour Kenya's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.carrefour.ke",
+  "affiliate_url": "https://www.carrefour.ke",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.ke&sz=128",
+    "alt": "Carrefour Kenya"
+  },
+  "tags": [
+    "carrefour-kenya-offers",
+    "carrefour-kenya-sale",
+    "carrefour-kenya-promo-code"
+  ],
+  "seo_title": "Carrefour Kenya UP TO 70% OFF (Dec 2026) — Code MA20",
+  "seo_description": "Use code MA20. Red November up to 70% off, 25% off selected Carrefour-brand products; Mastercard code MA20, KES 800 off spend KES  Verified Dec 4, 2026 on BeeDN",
+  "promo_code": "MA20",
+  "numeric_discount_percent": 70
+}

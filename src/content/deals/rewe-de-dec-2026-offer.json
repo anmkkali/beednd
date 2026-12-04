@@ -1,0 +1,48 @@
+{
+  "id": "rewe-de-dec-2026-offer",
+  "slug": "rewe-de-dec-2026-offer",
+  "title": "REWE: Up to 51% off weekly deals + 6 EUR off first order",
+  "short_description": "Weekly prospekt Nov 30-Dec 6, 2026 with deals to Dec 5, 2026; up to 51% off many offers to Jan 1, 2027; 6 EUR off first order for new customers to Jan 2, 2027; 20% off app orders; REWE Bonus Advent calendar Dec 1-24, 2026 with daily coupons in the app; gift cards up to 20% off from Dec 7, 2026",
+  "brand_id": "rewe-de",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 51% OFF",
+  "badge_text": "Up To 51% Off",
+  "terms_and_conditions": [
+    "Verified from REWE's official offer page on Dec 4, 2026.",
+    "Eligibility, stock, and brand exclusions apply on the official store."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-01T23:59:00Z",
+  "source_url": "https://www.picodi.com/de/rewe",
+  "affiliate_url": "https://www.picodi.com/de/rewe",
+  "last_verified_at": "2026-12-04T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=rewe.de&sz=128",
+    "alt": "REWE"
+  },
+  "tags": [
+    "rewe-gutschein",
+    "rewe-angebote",
+    "rewe-prospekt"
+  ],
+  "seo_title": "REWE UP TO 51% OFF (Dec 2026) & Sale",
+  "seo_description": "Weekly prospekt Nov 30-Dec 6, 2026 with deals to Dec 5, 2026; up to 51% off many offers to Jan 1, 2027; 6 EUR off f Verified Dec 4, 2026 on BeeDND.",
+  "numeric_discount_percent": 51
+}

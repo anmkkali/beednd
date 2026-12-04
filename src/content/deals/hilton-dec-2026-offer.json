@@ -4,8 +4,12 @@
   "title": "Hilton: Hilton Sale: save 20% US/Canada, up to 30% Latin America/Caribbean, up to 25% Asia Pacific",
   "short_description": "The Hilton Sale saves 20% on stays in the US and Canada for Hilton Honors members, up to 30% in Latin America and the Caribbean, up to 25% in Asia Pacific; book by Dec 22, 2026 for stays through Apr 2, 2027",
   "brand_id": "hilton",
-  "country": "GLOBAL",
-  "cities": [],
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "travel-lifestyle",
@@ -26,7 +30,7 @@
   "affiliate_url": "https://dealhack.com/coupons/hilton",
   "last_verified_at": "2026-12-04T00:00:00Z",
   "status": "active",
-  "is_trending": true,
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "discount",
