@@ -1,0 +1,41 @@
+{
+  "id": "booking-com-live-offer",
+  "slug": "booking-com-live-offer",
+  "title": "Booking.com: Up to 15% Off Sale",
+  "short_description": "Verified active promotion detected on Booking.com's official store (15% off). Confirm exclusions at checkout.",
+  "brand_id": "booking-com",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up to 15% Off",
+  "numeric_discount_percent": 15,
+  "terms_and_conditions": [
+    "Auto-verified from Booking.com official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-04T07:26:59Z",
+  "end_date": "2026-12-07T23:59:00Z",
+  "source_url": "https://www.booking.com/dealspage.html",
+  "affiliate_url": "https://www.booking.com/dealspage.html",
+  "last_verified_at": "2026-12-04T07:26:59Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=booking.com&sz=128",
+    "alt": "Booking.com"
+  },
+  "tags": [
+    "all-items"
+  ]
+}

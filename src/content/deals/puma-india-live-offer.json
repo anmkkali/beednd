@@ -1,7 +1,7 @@
 {
   "id": "puma-india-live-offer",
   "slug": "puma-india-live-offer",
-  "title": "Puma India: Flat 5% Off on Footwear",
+  "title": "Puma India: Up to 5% Off on Footwear",
   "short_description": "Verified active promotion detected on Puma India's official store (5% OFF). Confirm exclusions at checkout.",
   "brand_id": "puma-india",
   "country": "IN",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 5% OFF",
-  "badge_text": "Flat 5% Off",
+  "discount_value": "UP TO 5% OFF",
+  "badge_text": "Up to 5% Off",
   "numeric_discount_percent": 5,
   "terms_and_conditions": [
     "Auto-verified from Puma India official sale page.",
     "Confirm final discount and exclusions on the official store."
   ],
   "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "end_date": "2026-12-07T23:59:00Z",
   "source_url": "https://in.puma.com/in/en",
   "affiliate_url": "https://in.puma.com/in/en",
-  "last_verified_at": "2026-12-03T10:47:26Z",
+  "last_verified_at": "2026-12-04T07:26:59Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

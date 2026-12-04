@@ -1,0 +1,19 @@
+{
+  "id": "booking-com",
+  "name": "Booking.com",
+  "slug": "booking-com",
+  "logo_url": "https://www.google.com/s2/favicons?domain=booking.com&sz=128",
+  "website_url": "https://www.booking.com/dealspage.html",
+  "country": "GB",
+  "categories": [
+    "travel-lifestyle"
+  ],
+  "short_bio": "Booking.com is a retail brand popular with shoppers across the United Kingdom, known for hotel stays, cat food & litter and home textiles. Shoppers follow Booking.com on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Hotel stays",
+    "Cat food & litter",
+    "Home textiles",
+    "Seasonal fares"
+  ],
+  "about": "Booking.com offers hotel stays, cat food & litter and home textiles tailored for customers in the United Kingdom. Whenever Booking.com launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}
