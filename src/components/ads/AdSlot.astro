@@ -6,6 +6,8 @@ interface Props {
 }
 
 const { slotType = 'leaderboard' } = Astro.props;
+// Keep all ad slot positions intact in the template, hidden until AdSense is approved and live ad units are inserted.
+const adsLive = false;
 const size = {
   leaderboard: { box: 'my-6 w-full min-h-[100px] sm:min-h-[90px]', text: 'Banner ad space  728 x 90' },
   infeed: { box: 'my-6 w-full min-h-[120px]', text: 'In-feed ad space  responsive' },
@@ -14,10 +16,15 @@ const size = {
 }[slotType];
 ---
 
-<aside
-  aria-label="Advertisement"
-  class={`flex flex-col items-center justify-center border border-dashed editorial-rule-strong px-4 text-center ${size.box}`}
->
-  <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ink-muted">Advertisement</span>
-  <span class="mt-1 text-[13px] text-ink-muted">{size.text}</span>
-</aside>
+{adsLive ? (
+  <aside
+    aria-label="Advertisement"
+    data-ad-slot={slotType}
+    class={`flex flex-col items-center justify-center border border-dashed editorial-rule-strong px-4 text-center ${size.box}`}
+  >
+    <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ink-muted">Advertisement</span>
+    <span class="mt-1 text-[13px] text-ink-muted">{size.text}</span>
+  </aside>
+) : (
+  <div data-ad-slot={slotType} class="hidden" aria-hidden="true" />
+)}
