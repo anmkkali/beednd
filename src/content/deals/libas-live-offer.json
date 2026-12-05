@@ -1,7 +1,7 @@
 {
   "id": "libas-live-offer",
   "slug": "libas-live-offer",
-  "title": "Libas: Flat 70% Off Sale",
+  "title": "Libas: Up to 70% Off Sale",
   "short_description": "Verified active promotion detected on Libas's official store (Black Friday). Confirm exclusions at checkout.",
   "brand_id": "libas",
   "country": "IN",
@@ -20,8 +20,8 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 70% OFF",
-  "badge_text": "Flat 70% Off",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up to 70% Off",
   "numeric_discount_percent": 70,
   "terms_and_conditions": [
     "Auto-verified from Libas official sale page.",
@@ -31,7 +31,7 @@
   "end_date": "2026-12-08T23:59:00Z",
   "source_url": "https://www.libas.in/collections/sale",
   "affiliate_url": "https://www.libas.in/collections/sale",
-  "last_verified_at": "2026-12-05T11:16:38Z",
+  "last_verified_at": "2026-12-05T19:37:51Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
