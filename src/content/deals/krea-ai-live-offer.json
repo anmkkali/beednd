@@ -16,7 +16,7 @@
   "discount_type": "freebie",
   "discount_value": "FREE TRIAL",
   "badge_text": "Free Trial",
-  "numeric_discount_percent": 50,
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Verified directly from Krea AI's official pricing page.",
     "Free tier credit limits and Pro renewal pricing apply."
@@ -25,7 +25,7 @@
   "end_date": "2026-12-08T23:59:00Z",
   "source_url": "https://www.krea.ai/pricing",
   "affiliate_url": "https://www.krea.ai/pricing",
-  "last_verified_at": "2026-12-05T00:19:06Z",
+  "last_verified_at": "2026-12-05T11:16:38Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
