@@ -43,7 +43,13 @@ const structuredData = [
     '@type': 'BlogPosting',
     headline: post.data.title,
     description: post.data.description,
-    image: absHero,
+    image: {
+      '@type': 'ImageObject',
+      url: absHero,
+      width: 1200,
+      height: 450,
+      caption: post.data.title,
+    },
     datePublished: post.data.published_date,
     dateModified: post.data.published_date,
     mainEntityOfPage: canonicalPostUrl,
@@ -105,8 +111,8 @@ const structuredData = [
       <img
         src={post.data.hero_image}
         alt={post.data.title}
-        width="1024"
-        height="384"
+        width="1200"
+        height="450"
         class="block h-full w-full object-cover"
         loading="eager"
         fetchpriority="high"
