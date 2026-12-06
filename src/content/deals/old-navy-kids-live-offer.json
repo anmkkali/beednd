@@ -1,7 +1,7 @@
 {
   "id": "old-navy-kids-live-offer",
   "slug": "old-navy-kids-live-offer",
-  "title": "Old Navy Kids: Up to 30% Off on Boys Apparel",
+  "title": "Old Navy Kids: Up to 60% Off on Boys Apparel",
   "short_description": "Seasonal markdowns up to 60% off kids clothing & seasonal styles at Old Navy Kids. Valid on selected lines online and at participating US stores.",
   "brand_id": "old-navy-kids",
   "country": "US",
@@ -21,9 +21,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
-  "numeric_discount_percent": 30,
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
   "terms_and_conditions": [
     "Valid on selected kids clothing & seasonal styles at Old Navy Kids.",
     "Confirm eligible sizes, styles, and delivery thresholds on the official store."
@@ -32,7 +32,7 @@
   "end_date": "2026-12-09T23:59:00Z",
   "source_url": "https://oldnavy.gap.com/browse/category.do?cid=6172",
   "affiliate_url": "https://oldnavy.gap.com/browse/category.do?cid=6172",
-  "last_verified_at": "2026-12-06T01:57:12Z",
+  "last_verified_at": "2026-12-06T11:02:15Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
