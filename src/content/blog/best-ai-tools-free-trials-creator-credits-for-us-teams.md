@@ -3,7 +3,7 @@ title: "Best AI Tools Free Trials & Creator Credits for US Teams"
 description: "Verified USA ai tools deals and seasonal discounts across Bluehost, Bolt.new, Gamma, Groq. Updated 2026-12-02 on BeeDND."
 published_date: "2026-12-02"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/ai-tools.jpg"
+hero_image: "/images/blog/ai-tools.webp"
 target_country: "US"
 is_published: true
 tags:

@@ -3,7 +3,7 @@ title: "UK Footwear & Winter Boot Deals: Clarks, Skechers & More"
 description: "Verified UK footwear deals and seasonal discounts across Dr. Martens. Updated 2026-12-04 on BeeDND."
 published_date: "2026-12-04"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/us-shopping.jpg"
+hero_image: "/images/blog/uk-footwear-boots-2026.webp"
 target_country: "GB"
 is_published: true
 tags:

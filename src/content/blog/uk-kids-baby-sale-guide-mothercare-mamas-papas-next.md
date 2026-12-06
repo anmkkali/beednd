@@ -3,7 +3,7 @@ title: "UK Kids & Baby Sale Guide: Mothercare, Mamas & Papas & Next"
 description: "Verified UK kids baby deals and seasonal discounts across MORI, Mini Boden, JoJo Maman Bébé, Mothercare UK. Updated 2026-11-30 on BeeDND."
 published_date: "2026-11-30"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/kids-winter.jpg"
+hero_image: "/images/blog/kids-winter-figma.webp"
 target_country: "GB"
 is_published: true
 tags:

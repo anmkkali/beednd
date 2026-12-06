@@ -3,7 +3,7 @@ title: "Saudi Arabia Kids & Baby Offers: Babyshop, Mumzworld & FirstCry"
 description: "Verified Saudi Arabia kids baby deals and seasonal discounts across Mothercare Saudi Arabia, Babyshop Saudi Arabia, Mamas & Papas KSA, Hops and Pops. Updated 2026-12-05 on BeeDND."
 published_date: "2026-12-05"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/kids-winter.jpg"
+hero_image: "/images/blog/kids-winter.webp"
 target_country: "SA"
 is_published: true
 tags:

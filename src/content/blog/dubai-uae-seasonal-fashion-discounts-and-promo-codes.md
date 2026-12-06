@@ -3,7 +3,7 @@ title: "Dubai & UAE Seasonal Fashion Discounts and Promo Codes"
 description: "Verified UAE clothing fashion deals and seasonal discounts across 6thStreet, Centrepoint, Namshi, Ounass UAE. Updated 2026-12-03 on BeeDND."
 published_date: "2026-12-03"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/uk-fashion.jpg"
+hero_image: "/images/blog/dubai-shopping.webp"
 target_country: "AE"
 is_published: true
 tags:
