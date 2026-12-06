@@ -34,12 +34,18 @@ export async function onRequestPost({ request, env }) {
   try {
     const body = await request.json();
     const name = String(body.name || '').trim().slice(0, 120);
-    const email = String(body.email || '').trim().toLowerCase().slice(0, 180);
+    const rawEmail = String(body.email || '').trim().toLowerCase().slice(0, 180);
+    const whatsapp = String(body.whatsapp || '').replace(/[^\d+]/g, '').slice(0, 20);
     const page = String(body.page || '').trim().slice(0, 400);
 
-    if (!name || !/^\S+@\S+\.\S+$/.test(email)) {
-      return jsonResponse({ error: 'Valid name and email are required.' }, 400);
+    const hasValidEmail = /^\S+@\S+\.\S+$/.test(rawEmail);
+    const hasValidWhatsapp = /^\+?\d{8,15}$/.test(whatsapp);
+
+    if (!name || (!hasValidEmail && !hasValidWhatsapp)) {
+      return jsonResponse({ error: 'Valid name and at least an email or WhatsApp number are required.' }, 400);
     }
+
+    const dbEmailKey = hasValidEmail ? rawEmail : `wa:${whatsapp}`;
 
     const rawBrands = Array.isArray(body.brands) && body.brands.length
       ? body.brands
@@ -60,11 +66,15 @@ export async function onRequestPost({ request, env }) {
     if (env.DB) {
       for (const item of resolved) {
         await env.DB.prepare(
-          `INSERT INTO subscribers (name, email, brand, category, page, created_at)
-           VALUES (?1, ?2, ?3, ?4, ?5, ?6)
-           ON CONFLICT(email, brand) DO UPDATE SET name = excluded.name, category = excluded.category, page = excluded.page`
+          `INSERT INTO subscribers (name, email, whatsapp, brand, category, page, created_at)
+           VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+           ON CONFLICT(email, brand) DO UPDATE SET
+             name = excluded.name,
+             whatsapp = COALESCE(NULLIF(excluded.whatsapp, ''), subscribers.whatsapp),
+             category = excluded.category,
+             page = excluded.page`
         )
-          .bind(name, email, item.id, item.category, page, now)
+          .bind(name, dbEmailKey, whatsapp, item.id, item.category, page, now)
           .run();
       }
     }
@@ -78,20 +88,44 @@ export async function onRequestPost({ request, env }) {
         ? brandNames[0]
         : `${brandNames[0]} + ${brandNames.length - 1} more`;
 
-    await sendResendEmail(env.RESEND_API_KEY, {
-      from: 'BeeDND Drops <drops@beednd.com>',
-      to: email,
-      replyTo: 'hey@beednd.com',
-      subject: `You're subscribed to BeeDND deal alerts (${subjectBrand})`,
-      html: welcomeTemplate({
-        name,
-        brandLabel: brandNames.join(', '),
-        brandNames: resolved[0]?.id === 'any' ? [] : brandNames,
-        categoryLabel: categoryLabels.join(', '),
-      }),
-    });
+    if (hasValidEmail) {
+      await sendResendEmail(env.RESEND_API_KEY, {
+        from: 'BeeDND Drops <drops@beednd.com>',
+        to: rawEmail,
+        replyTo: 'hey@beednd.com',
+        subject: `You're subscribed to BeeDND deal alerts (${subjectBrand})`,
+        html: welcomeTemplate({
+          name,
+          brandLabel: brandNames.join(', '),
+          brandNames: resolved[0]?.id === 'any' ? [] : brandNames,
+          categoryLabel: categoryLabels.join(', '),
+        }),
+      });
+    }
 
-    return jsonResponse({ ok: true, brands: brandNames, count: brandNames.length });
+    if (hasValidWhatsapp && env.WHATSAPP_TOKEN && env.WHATSAPP_PHONE_NUMBER_ID) {
+      try {
+        const toWa = whatsapp.replace(/^\+/, '');
+        await fetch(`https://graph.facebook.com/v21.0/${env.WHATSAPP_PHONE_NUMBER_ID}/messages`, {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${env.WHATSAPP_TOKEN}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            messaging_product: 'whatsapp',
+            to: toWa,
+            type: 'template',
+            template: {
+              name: env.WHATSAPP_TEMPLATE_NAME || 'hello_world',
+              language: { code: 'en_US' },
+            },
+          }),
+        });
+      } catch {}
+    }
+
+    return jsonResponse({ ok: true, brands: brandNames, count: brandNames.length, hasEmail: hasValidEmail, hasWhatsapp: hasValidWhatsapp });
   } catch (err) {
     return jsonResponse({ error: err?.message || 'Failed to subscribe.' }, 500);
   }

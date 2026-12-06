@@ -45,10 +45,10 @@ const categoryTags = [
     </button>
     <div class="flex items-center gap-2 text-ink">
       <Icon name="bell" class="h-5 w-5" />
-      <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Email alerts</p>
+      <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Alerts</p>
     </div>
     <h2 id="notify-title" class="mt-2 text-[32px] leading-tight text-ink">Get told when a brand has a new discount</h2>
-    <p class="mt-2 text-[14.5px] leading-relaxed text-ink-muted">Pick up to 6 brands (or any brand) and we will email you when new discounts are listed.</p>
+    <p class="mt-2 text-[14.5px] leading-relaxed text-ink-muted">Pick up to 6 brands (or any brand) and enter your email, WhatsApp, or both for instant deal alerts.</p>
 
     <form id="notify-form" class="mt-5 space-y-3" data-endpoint={subscribeEndpoint} novalidate>
       <div class="space-y-2">
@@ -112,10 +112,16 @@ const categoryTags = [
         Your name
         <input name="name" type="text" required autocomplete="name" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
       </label>
-      <label class="block text-[13.5px] font-semibold text-ink">
-        Email
-        <input name="email" type="email" required autocomplete="email" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
-      </label>
+      <div class="grid gap-3 sm:grid-cols-2">
+        <label class="block text-[13.5px] font-semibold text-ink">
+          Email <span class="font-normal text-ink-muted">(or WhatsApp)</span>
+          <input name="email" type="email" autocomplete="email" placeholder="you@example.com" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted/60 focus:border-ink focus:outline-none" />
+        </label>
+        <label class="block text-[13.5px] font-semibold text-ink">
+          WhatsApp <span class="font-normal text-ink-muted">(with country code)</span>
+          <input name="whatsapp" type="tel" autocomplete="tel" placeholder="+92 300 1234567" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted/60 focus:border-ink focus:outline-none" />
+        </label>
+      </div>
 
       <button type="submit" id="notify-submit-btn" class="btn-primary w-full px-4 py-3 text-[14px] font-semibold">Notify me</button>
       <p id="notify-message" class="hidden text-[14px] leading-relaxed" role="status"></p>
@@ -384,7 +390,7 @@ const categoryTags = [
     message?.classList.add('hidden');
     modal?.classList.remove('hidden');
     modal?.classList.add('flex');
-    window.setTimeout(() => form?.querySelector<HTMLInputElement>('input[name="name"]')?.focus(), 10);
+    window.setTimeout(() => brandSearch?.focus(), 10);
   }
 
   brandSearch?.addEventListener('focus', () => renderSuggestions(true));
@@ -447,13 +453,25 @@ const categoryTags = [
     const data = new FormData(form);
     const name = String(data.get('name') || '').trim();
     const email = String(data.get('email') || '').trim();
-    if (!name || !/^\S+@\S+\.\S+$/.test(email)) {
-      show('Please enter your name and a valid email address.', false);
+    const whatsappRaw = String(data.get('whatsapp') || '').trim();
+    const whatsapp = whatsappRaw.replace(/[^\d+]/g, '');
+    const hasValidEmail = /^\S+@\S+\.\S+$/.test(email);
+    const hasValidWhatsapp = /^\+?\d{8,15}$/.test(whatsapp);
+    if (!name || (!hasValidEmail && !hasValidWhatsapp)) {
+      show('Please enter your name and at least one valid Email or WhatsApp number (with country code).', false);
+      return;
+    }
+    if (email && !hasValidEmail) {
+      show('Please enter a valid email address or leave it blank if using WhatsApp only.', false);
+      return;
+    }
+    if (whatsappRaw && !hasValidWhatsapp) {
+      show('Please enter a valid WhatsApp number with country code (e.g. +923001234567).', false);
       return;
     }
     const endpoint = form.dataset.endpoint;
     if (!endpoint) {
-      show('Email alerts are not switched on yet. Please check back soon.', false);
+      show('Alerts are not switched on yet. Please check back soon.', false);
       return;
     }
     if (submitBtn) {
@@ -465,12 +483,15 @@ const categoryTags = [
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name, email, brands: brandIds, brand: brandIds[0], page: location.href }),
+        body: JSON.stringify({ name, email, whatsapp, brands: brandIds, brand: brandIds[0], page: location.href }),
       });
       if (!response.ok) throw new Error(String(response.status));
       const label = selectedBrands.length ? selectedBrands.map((b) => b.name).join(', ') : 'all top brands';
       if (successText) {
-        successText.textContent = `We'll notify ${email} as soon as ${label} drops a new discount — and we've just sent a welcome email with live deals to your inbox.`;
+        const channels = [hasValidEmail ? email : '', hasValidWhatsapp ? `WhatsApp (${whatsapp})` : ''].filter(Boolean).join(' and ');
+        successText.textContent = hasValidEmail
+          ? `We'll notify ${channels} as soon as ${label} drops a new discount — and we've just sent a welcome email with live deals to your inbox.`
+          : `You're on the WhatsApp alerts list (${whatsapp}) for ${label} — you'll get notified when new discounts go live.`;
       }
       form.classList.add('hidden');
       successBox?.classList.remove('hidden');
