@@ -1,0 +1,49 @@
+{
+  "id": "boots-uk-star-gifts-2026",
+  "slug": "boots-uk-star-gifts-2026",
+  "title": "Boots UK: Christmas Star Gifts & Up to 50% Off Beauty Gift Sets",
+  "short_description": "Shop Boots UK weekly Christmas Star Gifts and seasonal beauty, fragrance, and skincare gift set markdowns online and in-store.",
+  "brand_id": "boots-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "STAR GIFTS",
+  "badge_text": "Star Gifts",
+  "terms_and_conditions": [
+    "Verified live from official store campaign on Dec 6, 2026.",
+    "Prices, stock, and store exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.boots.com/",
+  "affiliate_url": "https://www.boots.com/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=boots.com&sz=128",
+    "alt": "Boots UK"
+  },
+  "tags": [
+    "beauty",
+    "christmas-deals",
+    "star-gifts"
+  ],
+  "seo_title": "Boots Christmas Star Gifts & 50% Off Gift Sets (Dec 2026) — UK",
+  "seo_description": "Shop Boots UK Christmas Star Gifts up to 50% off fragrance, No7 skincare & holiday beauty gift sets on BeeDND.",
+  "numeric_discount_percent": 50
+}

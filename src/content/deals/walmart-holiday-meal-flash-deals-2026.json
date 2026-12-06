@@ -1,0 +1,49 @@
+{
+  "id": "walmart-holiday-meal-flash-deals-2026",
+  "slug": "walmart-holiday-meal-flash-deals-2026",
+  "title": "Walmart US: $35 Holiday Meal Basket & Rolling Christmas Flash Deals",
+  "short_description": "Walmart US offers its $35 Holiday Meal Basket through Dec 24, 2026 alongside rolling flash holiday deals and Christmas tree/decor markdowns.",
+  "brand_id": "walmart",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "$35 MEAL BASKET",
+  "badge_text": "$35 Meal Basket",
+  "terms_and_conditions": [
+    "Verified live from official store campaign on Dec 6, 2026.",
+    "Prices, stock, and store exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.walmart.com/",
+  "affiliate_url": "https://www.walmart.com/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=walmart.com&sz=128",
+    "alt": "Walmart US"
+  },
+  "tags": [
+    "groceries",
+    "christmas-deals",
+    "holiday-meal"
+  ],
+  "seo_title": "Walmart $35 Holiday Meal Basket & Christmas Deals (Dec 2026)",
+  "seo_description": "Get Walmart US's $35 Holiday Meal Basket (through Dec 24) and rolling Christmas flash deals on decor & gifts on BeeDND."
+}

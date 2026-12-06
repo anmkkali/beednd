@@ -1,0 +1,51 @@
+{
+  "id": "john-lewis-uk-christmas-2026",
+  "slug": "john-lewis-uk-christmas-2026",
+  "title": "John Lewis UK: Christmas Shop Offers on Tech, Homeware & Beauty Gifts",
+  "short_description": "Browse John Lewis & Partners UK December Christmas Shop special offers across homeware, fragrance gift sets, toys, and electricals.",
+  "brand_id": "john-lewis",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "CHRISTMAS SHOP",
+  "badge_text": "Christmas Shop",
+  "terms_and_conditions": [
+    "Verified live from official store campaign on Dec 6, 2026.",
+    "Prices, stock, and store exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.johnlewis.com/",
+  "affiliate_url": "https://www.johnlewis.com/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=johnlewis.com&sz=128",
+    "alt": "John Lewis UK"
+  },
+  "tags": [
+    "women",
+    "men",
+    "winter",
+    "accessories",
+    "christmas-deals"
+  ],
+  "seo_title": "John Lewis Christmas Deals & Festive Offers (Dec 2026) — UK",
+  "seo_description": "Explore John Lewis UK Christmas Shop special offers across gifts, beauty, homeware & fashion for December 2026 on BeeDND.",
+  "numeric_discount_percent": 25
+}

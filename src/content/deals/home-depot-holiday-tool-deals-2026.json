@@ -1,0 +1,50 @@
+{
+  "id": "home-depot-holiday-tool-deals-2026",
+  "slug": "home-depot-holiday-tool-deals-2026",
+  "title": "The Home Depot US: Holiday Decor, Smart Lights & DeWalt/Milwaukee Tool Bundles",
+  "short_description": "Save on DeWalt, Milwaukee, and Ryobi holiday tool gift bundles, smart string lights, and seasonal Christmas decor on homedepot.com.",
+  "brand_id": "home-depot",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "TOOL BUNDLES",
+  "badge_text": "Tool Bundles",
+  "terms_and_conditions": [
+    "Verified live from official store campaign on Dec 6, 2026.",
+    "Prices, stock, and store exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.homedepot.com/",
+  "affiliate_url": "https://www.homedepot.com/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=homedepot.com&sz=128",
+    "alt": "The Home Depot US"
+  },
+  "tags": [
+    "tools",
+    "christmas-deals",
+    "smart-home"
+  ],
+  "seo_title": "Home Depot Christmas Deals & Tool Bundles (Dec 2026) — US",
+  "seo_description": "Save on DeWalt, Milwaukee & Ryobi tool gift bundles, smart string lights, and holiday decor at The Home Depot US on BeeDND.",
+  "numeric_discount_percent": 30
+}

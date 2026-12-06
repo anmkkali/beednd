@@ -1,0 +1,49 @@
+{
+  "id": "currys-uk-christmas-tech-2026",
+  "slug": "currys-uk-christmas-tech-2026",
+  "title": "Currys UK: Christmas Shop & Festive Tech Deals on TVs, Laptops & Audio",
+  "short_description": "Shop Currys UK December festive tech deals on 4K TVs, laptops, coffee machines, and headphones with Price Promise & Click & Collect.",
+  "brand_id": "currys",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FESTIVE TECH",
+  "badge_text": "Festive Tech",
+  "terms_and_conditions": [
+    "Verified live from official store campaign on Dec 6, 2026.",
+    "Prices, stock, and store exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.currys.co.uk/",
+  "affiliate_url": "https://www.currys.co.uk/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=currys.co.uk&sz=128",
+    "alt": "Currys UK"
+  },
+  "tags": [
+    "electronics",
+    "laptops",
+    "christmas-deals"
+  ],
+  "seo_title": "Currys Christmas Tech Deals & Laptop Sale (Dec 2026) — UK",
+  "seo_description": "Save on 4K TVs, laptops, kitchen tech & headphones in Currys UK's December Christmas Shop deals on BeeDND.",
+  "numeric_discount_percent": 30
+}

@@ -1,0 +1,50 @@
+{
+  "id": "best-buy-24-days-christmas-2026",
+  "slug": "best-buy-24-days-christmas-2026",
+  "title": "Best Buy US: \"24 Days of More\" Daily Christmas Tech & Apple Deals",
+  "short_description": "Best Buy's 24 Days of More runs Dec 1–24, 2026 with daily rotating holiday markdowns on Apple devices, 4K TVs, laptops, and gaming gifts.",
+  "brand_id": "best-buy",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "24 DAYS OF DEALS",
+  "badge_text": "24 Days Of Deals",
+  "terms_and_conditions": [
+    "Verified live from official store campaign on Dec 6, 2026.",
+    "Prices, stock, and store exclusions are set by the retailer."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.bestbuy.com/",
+  "affiliate_url": "https://www.bestbuy.com/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bestbuy.com&sz=128",
+    "alt": "Best Buy US"
+  },
+  "tags": [
+    "christmas-deals",
+    "electronics",
+    "laptops"
+  ],
+  "seo_title": "Best Buy 24 Days of More Christmas Tech Deals (Dec 2026)",
+  "seo_description": "Shop Best Buy US \"24 Days of More\" daily Christmas deals (Dec 1-24, 2026) on Apple, TVs, laptops & gaming gifts on BeeDND.",
+  "numeric_discount_percent": 35
+}
