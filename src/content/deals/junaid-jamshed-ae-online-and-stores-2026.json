@@ -1,0 +1,68 @@
+{
+  "id": "junaid-jamshed-ae-online-and-stores-2026",
+  "slug": "junaid-jamshed-ae-online-and-stores-2026",
+  "title": "J. Junaid Jamshed UAE (jdot.ae): Online Store & Dubai / Abu Dhabi Mall Collections",
+  "short_description": "Shop J. Junaid Jamshed UAE online at jdot.ae or in-store across Dubai (Meena Bazaar, Oasis Mall), Sharjah, and Abu Dhabi (Al Wahda Mall).",
+  "brand_id": "junaid-jamshed",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [
+    "Bur Dubai",
+    "Al Quoz",
+    "Al Wahda"
+  ],
+  "branch_info": [
+    {
+      "branch_name": "J. Meena Bazaar Dubai",
+      "address": "Shop G/14, Jumma Al Majid Building, Al Fahidi Street, Bur Dubai"
+    },
+    {
+      "branch_name": "J. Oasis Mall Dubai",
+      "address": "First Floor, Oasis Mall, Sheikh Zayed Road, Al Quoz, Dubai"
+    },
+    {
+      "branch_name": "J. Al Wahda Mall Abu Dhabi",
+      "address": "Shop 151, Ground Floor, Al Wahda Mall, Abu Dhabi"
+    }
+  ],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "UAE STORE",
+  "badge_text": "UAE & Dubai",
+  "terms_and_conditions": [
+    "Official UAE online storefront jdot.ae and UAE mall outlets verified Dec 6, 2026.",
+    "Seasonal promotions and stock vary between jdot.ae and UAE retail outlets."
+  ],
+  "start_date": "2026-12-06T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://jdot.ae/",
+  "affiliate_url": "https://jdot.ae/",
+  "last_verified_at": "2026-12-06T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=junaidjamshed.com&sz=128",
+    "alt": "J. Junaid Jamshed UAE"
+  },
+  "tags": [
+    "men",
+    "women",
+    "fragrances",
+    "uae",
+    "dubai"
+  ],
+  "seo_title": "J. Junaid Jamshed UAE (jdot.ae) & Dubai Store Offers (Dec 2026)",
+  "seo_description": "Shop J. Junaid Jamshed UAE online at jdot.ae or visit Dubai, Sharjah, and Abu Dhabi outlets listed on BeeDND."
+}
