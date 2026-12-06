@@ -36,6 +36,9 @@ export async function onRequestPost({ request, env }) {
     const name = String(body.name || '').trim().slice(0, 120);
     const rawEmail = String(body.email || '').trim().toLowerCase().slice(0, 180);
     const whatsapp = String(body.whatsapp || '').replace(/[^\d+]/g, '').slice(0, 20);
+    const selectedCategory = String(body.category || '').trim().slice(0, 60);
+    const cleanSelectedCategory = selectedCategory && selectedCategory !== 'all' ? selectedCategory : '';
+    const interests = String(body.interests || '').trim().slice(0, 300);
     const page = String(body.page || '').trim().slice(0, 400);
 
     const hasValidEmail = /^\S+@\S+\.\S+$/.test(rawEmail);
@@ -65,23 +68,25 @@ export async function onRequestPost({ request, env }) {
 
     if (env.DB) {
       for (const item of resolved) {
+        const effectiveCategory = item.category || cleanSelectedCategory;
         await env.DB.prepare(
-          `INSERT INTO subscribers (name, email, whatsapp, brand, category, page, created_at)
-           VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+          `INSERT INTO subscribers (name, email, whatsapp, brand, category, interests, page, created_at)
+           VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)
            ON CONFLICT(email, brand) DO UPDATE SET
              name = excluded.name,
              whatsapp = COALESCE(NULLIF(excluded.whatsapp, ''), subscribers.whatsapp),
-             category = excluded.category,
+             category = COALESCE(NULLIF(excluded.category, ''), subscribers.category),
+             interests = COALESCE(NULLIF(excluded.interests, ''), subscribers.interests),
              page = excluded.page`
         )
-          .bind(name, dbEmailKey, whatsapp, item.id, item.category, page, now)
+          .bind(name, dbEmailKey, whatsapp, item.id, effectiveCategory, interests, page, now)
           .run();
       }
     }
 
     const brandNames = resolved.map((r) => r.brandName);
     const categoryLabels = Array.from(
-      new Set(resolved.map((r) => CAT_LABELS[r.category]).filter(Boolean))
+      new Set(resolved.map((r) => CAT_LABELS[r.category || cleanSelectedCategory]).filter(Boolean))
     );
     const subjectBrand =
       brandNames.length === 1

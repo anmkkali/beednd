@@ -112,16 +112,14 @@ const categoryTags = [
         Your name
         <input name="name" type="text" required autocomplete="name" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink focus:border-ink focus:outline-none" />
       </label>
-      <div class="grid gap-3 sm:grid-cols-2">
-        <label class="block text-[13.5px] font-semibold text-ink">
-          Email <span class="font-normal text-ink-muted">(or WhatsApp)</span>
-          <input name="email" type="email" autocomplete="email" placeholder="you@example.com" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted/60 focus:border-ink focus:outline-none" />
-        </label>
-        <label class="block text-[13.5px] font-semibold text-ink">
-          WhatsApp <span class="font-normal text-ink-muted">(with country code)</span>
-          <input name="whatsapp" type="tel" autocomplete="tel" placeholder="+92 300 1234567" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted/60 focus:border-ink focus:outline-none" />
-        </label>
-      </div>
+      <label class="block text-[13.5px] font-semibold text-ink">
+        Email
+        <input name="email" type="email" autocomplete="email" placeholder="you@example.com" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted/60 focus:border-ink focus:outline-none" />
+      </label>
+      <label class="block text-[13.5px] font-semibold text-ink">
+        WhatsApp <span class="font-normal text-ink-muted">(with country code — optional if Email given)</span>
+        <input name="whatsapp" type="tel" autocomplete="tel" placeholder="+92 300 1234567" class="mt-1 w-full border editorial-rule bg-transparent px-3 py-2.5 text-[15px] font-normal text-ink placeholder:text-ink-muted/60 focus:border-ink focus:outline-none" />
+      </label>
 
       <button type="submit" id="notify-submit-btn" class="btn-primary w-full px-4 py-3 text-[14px] font-semibold">Notify me</button>
       <p id="notify-message" class="hidden text-[14px] leading-relaxed" role="status"></p>
@@ -426,13 +424,65 @@ const categoryTags = [
     renderSuggestions(true);
   });
 
+  const INTEREST_STORAGE_KEY = 'beednd_interests';
+
+  function trackCurrentPageInterest() {
+    try {
+      const pathMatch = location.pathname.match(/^\/category\/([^/]+)/);
+      const linkMatch = document.querySelector('main a[href^="/category/"]')?.getAttribute('href')?.match(/^\/category\/([^/]+)/);
+      const cat = (pathMatch?.[1] || linkMatch?.[1] || '').trim();
+      if (!cat || cat === 'all') return;
+      const raw = localStorage.getItem(INTEREST_STORAGE_KEY);
+      const counts: Record<string, number> = raw ? JSON.parse(raw) : {};
+      counts[cat] = (counts[cat] || 0) + 1;
+      localStorage.setItem(INTEREST_STORAGE_KEY, JSON.stringify(counts));
+    } catch {}
+  }
+
+  function getBrowsedInterests(): string {
+    try {
+      const raw = localStorage.getItem(INTEREST_STORAGE_KEY);
+      if (!raw) return '';
+      const counts: Record<string, number> = JSON.parse(raw);
+      return Object.entries(counts)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 5)
+        .map(([cat, count]) => `${cat}:${count}`)
+        .join(', ');
+    } catch {
+      return '';
+    }
+  }
+
+  trackCurrentPageInterest();
   window.addEventListener('dealssite:market-updated', filterNotifyBrands);
-  document.addEventListener('astro:page-load', filterNotifyBrands);
+  document.addEventListener('astro:page-load', () => {
+    filterNotifyBrands();
+    trackCurrentPageInterest();
+  });
 
   function close() {
+    renderSuggestions(false);
     modal?.classList.add('hidden');
     modal?.classList.remove('flex');
   }
+
+  function isInsideBrandPicker(target: EventTarget | null): boolean {
+    const el = target as HTMLElement | null;
+    if (!el) return false;
+    return Boolean(
+      el.closest('#notify-brand-search') ||
+      el.closest('#notify-brand-clear') ||
+      el.closest('#notify-brand-suggestions') ||
+      el.closest('#notify-category-tags')
+    );
+  }
+
+  form?.addEventListener('focusin', (event) => {
+    if (!isInsideBrandPicker(event.target)) {
+      renderSuggestions(false);
+    }
+  });
 
   document.addEventListener('click', (event) => {
     const trigger = (event.target as HTMLElement).closest<HTMLElement>('[data-notify-open]');
@@ -441,8 +491,15 @@ const categoryTags = [
       document.querySelectorAll('details[data-dropdown][open]').forEach((d) => d.removeAttribute('open'));
       document.documentElement.removeAttribute('data-sidebar-open');
       open(trigger.dataset.brand);
+      return;
     }
-    if ((event.target as HTMLElement).closest('[data-notify-close]') || event.target === modal) close();
+    if ((event.target as HTMLElement).closest('[data-notify-close]') || event.target === modal) {
+      close();
+      return;
+    }
+    if (modal && !modal.classList.contains('hidden') && !isInsideBrandPicker(event.target)) {
+      renderSuggestions(false);
+    }
   });
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') close();
@@ -480,10 +537,20 @@ const categoryTags = [
     }
     try {
       const brandIds = selectedBrands.length ? selectedBrands.map((b) => b.id) : ['any'];
+      const interests = getBrowsedInterests();
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name, email, whatsapp, brands: brandIds, brand: brandIds[0], page: location.href }),
+        body: JSON.stringify({
+          name,
+          email,
+          whatsapp,
+          brands: brandIds,
+          brand: brandIds[0],
+          category: activeCategory,
+          interests,
+          page: location.href,
+        }),
       });
       if (!response.ok) throw new Error(String(response.status));
       const label = selectedBrands.length ? selectedBrands.map((b) => b.name).join(', ') : 'all top brands';
