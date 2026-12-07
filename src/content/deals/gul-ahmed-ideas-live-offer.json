@@ -1,7 +1,7 @@
 {
   "id": "gul-ahmed-ideas-live-offer",
   "slug": "gul-ahmed-ideas-live-offer",
-  "title": "Gul Ahmed Ideas: Flat 40% Off on Trousers & Denim",
+  "title": "Gul Ahmed Ideas: Up to 70% Off on Winter Wear",
   "short_description": "Verified active promotion detected on Gul Ahmed Ideas's official store (Blessed Friday). Confirm exclusions at checkout.",
   "brand_id": "gul-ahmed-ideas",
   "country": "PK",
@@ -20,9 +20,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 40% OFF",
-  "badge_text": "Flat 40% Off",
-  "numeric_discount_percent": 40,
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up to 70% Off",
+  "numeric_discount_percent": 70,
   "terms_and_conditions": [
     "Auto-verified from Gul Ahmed Ideas official sale page.",
     "Confirm final discount and exclusions on the official store."
@@ -31,7 +31,7 @@
   "end_date": "2026-12-10T23:59:00Z",
   "source_url": "https://www.gulahmedshop.com/collections/sale",
   "affiliate_url": "https://www.gulahmedshop.com/collections/sale",
-  "last_verified_at": "2026-12-07T02:09:31Z",
+  "last_verified_at": "2026-12-07T12:17:31Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
