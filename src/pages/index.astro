@@ -242,6 +242,7 @@ const structuredData = [
           data-kind={dealKind(deal.data)}
           data-category={deal.data.category}
           data-trending={deal.data.is_trending ? 'true' : 'false'}
+          data-product-gadget={deal.data.affiliate_url?.includes('wholesale-') ? 'true' : 'false'}
           data-has-bank={deal.data.bank_details || deal.data.deal_type === 'bank-card' ? 'true' : 'false'}
           data-has-discount={(deal.data.numeric_discount_percent || 0) > 0 || /%|\boff\b|\bflat\b/i.test(deal.data.discount_value || '') ? 'true' : 'false'}
           data-ts={Date.parse(deal.data.last_verified_at) || 0}
@@ -314,17 +315,38 @@ const structuredData = [
         try {
           const rot = (Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1) % 1000;
           sessionStorage.setItem('beednd_feed_rot', String(rot));
-          const trending: HTMLElement[] = [];
+          const brandTrending: HTMLElement[] = [];
+          const gadgetTrending: HTMLElement[] = [];
           const regular: HTMLElement[] = [];
           wrappers.forEach((w) => {
-            if (w.dataset.trending === 'true') trending.push(w);
-            else regular.push(w);
+            if (w.dataset.trending === 'true') {
+              if (w.dataset.productGadget === 'true') gadgetTrending.push(w);
+              else brandTrending.push(w);
+            } else {
+              regular.push(w);
+            }
           });
-          if (trending.length > 1) {
-            const offset = (rot * 3) % trending.length;
-            const rotated = [...trending.slice(offset), ...trending.slice(0, offset)];
+          if (brandTrending.length > 1 || gadgetTrending.length > 0) {
+            const bOff = brandTrending.length > 1 ? (rot * 3) % brandTrending.length : 0;
+            const gOff = gadgetTrending.length > 1 ? rot % gadgetTrending.length : 0;
+            const rotBrands = [...brandTrending.slice(bOff), ...brandTrending.slice(0, bOff)];
+            const rotGadgets = [...gadgetTrending.slice(gOff), ...gadgetTrending.slice(0, gOff)];
+
+            // Interleave 1 product-gadget deal after every 3 regular brand deals so they never cluster together
+            const merged: HTMLElement[] = [];
+            let gi = 0;
+            for (let i = 0; i < rotBrands.length; i++) {
+              merged.push(rotBrands[i]);
+              if ((i + 1) % 3 === 0 && gi < rotGadgets.length) {
+                merged.push(rotGadgets[gi++]);
+              }
+            }
+            while (gi < rotGadgets.length) {
+              merged.push(rotGadgets[gi++]);
+            }
+
             const frag = document.createDocumentFragment();
-            rotated.forEach((w) => frag.appendChild(w));
+            merged.forEach((w) => frag.appendChild(w));
             regular.forEach((w) => frag.appendChild(w));
             feed.appendChild(frag);
           }
