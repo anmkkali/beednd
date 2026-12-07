@@ -1,0 +1,50 @@
+{
+  "id": "reebok-ae-free-delivery-250-aed",
+  "slug": "reebok-ae-free-delivery-250-aed",
+  "title": "Reebok UAE: Free Delivery on Orders Above 250 AED + Online Markdowns",
+  "short_description": "Shop Reebok UAE footwear, sportswear, and training gear with free delivery across Dubai, Abu Dhabi & Sharjah on orders over 250 AED.",
+  "brand_id": "reebok",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "free_shipping",
+  "discount_value": "FREE SHIPPING 250+ AED",
+  "badge_text": "Free UAE Ship",
+  "terms_and_conditions": [
+    "Free delivery in UAE applies automatically on Reebok online orders above 250 AED.",
+    "Verified Dec 7, 2026."
+  ],
+  "start_date": "2026-12-07T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.reebok.ae/",
+  "affiliate_url": "https://ficca2021.com/g/5w9ljoiuz8629f9736b6f3199c6ed1/?i=3",
+  "last_verified_at": "2026-12-07T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "free",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=reebok.com&sz=128",
+    "alt": "Reebok UAE"
+  },
+  "tags": [
+    "footwear",
+    "sportswear",
+    "sneakers",
+    "uae",
+    "free-shipping"
+  ],
+  "seo_title": "Reebok UAE Promo Offers & Free Delivery Above 250 AED (Dec 2026)",
+  "seo_description": "Get free UAE delivery on Reebok orders over 250 AED plus seasonal footwear & sportswear markdowns on BeeDND."
+}
