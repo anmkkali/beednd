@@ -6,7 +6,8 @@
   "website_url": "https://www.cloudways.com",
   "country": "GLOBAL",
   "categories": [
-    "tech-electronics"
+    "tech-electronics",
+    "ai-tools"
   ],
   "short_bio": "Cloudways delivers managed cloud hosting on DigitalOcean, AWS, and Google Cloud for agencies and developers, featuring 80% off Cyber Week promos.",
   "known_for": [

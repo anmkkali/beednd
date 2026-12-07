@@ -1,0 +1,47 @@
+{
+  "id": "redmagic-global-welcome-and-student-bundles",
+  "slug": "redmagic-global-welcome-and-student-bundles",
+  "title": "REDMAGIC Global: Newsletter Welcome Offer, 5% Student Discount & Holiday Bundles",
+  "short_description": "Save on REDMAGIC gaming smartphones and Astra tablets with regional newsletter welcome coupons ($15 / €10 / AED 35 off), 5% Student Beans savings, and accessory bundles.",
+  "brand_id": "redmagic",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5%–$15 OFF + BUNDLES",
+  "numeric_discount_percent": 5,
+  "badge_text": "Bundles + 5% Edu",
+  "terms_and_conditions": [
+    "Newsletter subscribers unlock a regional welcome coupon (e.g. $15 / €10 / AED 35 off) on global.redmagic.gg.",
+    "Verified students get 5% off via Student Beans; seasonal hardware + cooler bundles apply automatically. Verified Dec 7, 2026."
+  ],
+  "start_date": "2026-12-07T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://global.redmagic.gg/",
+  "affiliate_url": "https://yyczo.com/g/qmttmvxh1u629f9736b656637026d8/",
+  "last_verified_at": "2026-12-07T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=redmagic.gg&sz=128",
+    "alt": "REDMAGIC"
+  },
+  "tags": [
+    "gaming",
+    "smartphones",
+    "tablets",
+    "student-discount",
+    "bundles"
+  ],
+  "seo_title": "REDMAGIC Global Welcome Offer, 5% Student Discount & Bundles (Dec 2026)",
+  "seo_description": "Claim REDMAGIC welcome coupons, 5% student discounts, and gaming phone accessory bundles on global.redmagic.gg via BeeDND."
+}
