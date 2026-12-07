@@ -1,0 +1,52 @@
+{
+  "id": "bec-and-bridge-au-welcome-25-off",
+  "slug": "bec-and-bridge-au-welcome-25-off",
+  "title": "Bec + Bridge Australia: $25 Off First Order Welcome Offer & Student Discount",
+  "short_description": "Sign up for Bec + Bridge's official newsletter or SMS alerts to unlock $25 off your first order, plus verified Student Beans perks in Australia.",
+  "brand_id": "bec-and-bridge",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "$25 OFF",
+  "badge_text": "$25 Welcome",
+  "terms_and_conditions": [
+    "New email/SMS subscribers receive a $25 welcome discount toward their first qualifying order on becandbridge.com.au.",
+    "Eligible students can also verify via Student Beans for student-only savings.",
+    "Verified Dec 7, 2026."
+  ],
+  "start_date": "2026-12-07T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.becandbridge.com.au/",
+  "affiliate_url": "https://www.becandbridge.com.au/",
+  "last_verified_at": "2026-12-07T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=becandbridge.com.au&sz=128",
+    "alt": "Bec + Bridge Australia"
+  },
+  "tags": [
+    "women",
+    "dresses",
+    "fashion",
+    "australia",
+    "welcome-offer"
+  ],
+  "seo_title": "Bec and Bridge Discount Code Australia — $25 Off & Student Perks (2026)",
+  "seo_description": "Unlock $25 off your first Bec + Bridge order via newsletter/SMS signup plus Student Beans discounts in Australia on BeeDND."
+}

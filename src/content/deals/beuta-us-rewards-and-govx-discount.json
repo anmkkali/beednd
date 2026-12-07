@@ -1,0 +1,52 @@
+{
+  "id": "beuta-us-rewards-and-govx-discount",
+  "slug": "beuta-us-rewards-and-govx-discount",
+  "title": "Beuta US: Up to $40 Off with Beuta Bucks Rewards + GOVX Military Discount",
+  "short_description": "Earn 5 Beuta Bucks per $1 spent to redeem $5 to $40 off landscape edging orders on beuta.com, plus verified GOVX discounts for military and first responders.",
+  "brand_id": "beuta",
+  "country": "US",
+  "cities": [
+    "Dallas",
+    "Chicago",
+    "Atlanta",
+    "Phoenix"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "UP TO $40 OFF",
+  "badge_text": "Rewards + GOVX",
+  "terms_and_conditions": [
+    "Beuta Bucks members earn 5 points per $1 spent and redeem 500–4,000 points for $5–$40 off.",
+    "Verified military, veterans, and first responders can apply GOVX discount directly at checkout on beuta.com.",
+    "Verified Dec 7, 2026."
+  ],
+  "start_date": "2026-12-07T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.beuta.com/",
+  "affiliate_url": "https://www.beuta.com/",
+  "last_verified_at": "2026-12-07T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=beuta.com&sz=128",
+    "alt": "Beuta US"
+  },
+  "tags": [
+    "garden",
+    "home",
+    "usa",
+    "rewards",
+    "govx"
+  ],
+  "seo_title": "Beuta Discount Code, Beuta Bucks & GOVX Savings (Dec 2026)",
+  "seo_description": "Save up to $40 off Beuta landscape edging with Beuta Bucks rewards and GOVX verification on beuta.com via BeeDND."
+}

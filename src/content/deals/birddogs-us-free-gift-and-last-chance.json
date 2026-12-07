@@ -1,0 +1,52 @@
+{
+  "id": "birddogs-us-free-gift-and-last-chance",
+  "slug": "birddogs-us-free-gift-and-last-chance",
+  "title": "Birddogs US: Last Chance Markdowns, Welcome Offer & Free Gift Cart Promos",
+  "short_description": "Save on Birddogs men's shorts and pants with Weekly Bird email/SMS welcome offers, automatic free-gift cart promos, Last Chance markdowns, and free US shipping over $150.",
+  "brand_id": "birddogs",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Austin"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "freebie",
+  "discount_value": "FREE GIFT + SALE",
+  "badge_text": "Free Gift + Sale",
+  "terms_and_conditions": [
+    "Join Weekly Bird newsletter/SMS on birddogs.com for introductory welcome perks.",
+    "Automatic free-gift bundles and Last Chance clearance prices apply directly on qualifying US orders.",
+    "Free standard US shipping on qualifying orders over $150. Verified Dec 7, 2026."
+  ],
+  "start_date": "2026-12-07T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.birddogs.com/",
+  "affiliate_url": "https://www.birddogs.com/",
+  "last_verified_at": "2026-12-07T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "free",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=birddogs.com&sz=128",
+    "alt": "Birddogs US"
+  },
+  "tags": [
+    "men",
+    "shorts",
+    "pants",
+    "athleisure",
+    "free-gift"
+  ],
+  "seo_title": "Birddogs Coupon & Free Gift Offers (Dec 2026) — BeeDND",
+  "seo_description": "Explore Birddogs US welcome perks, Last Chance markdowns, and automatic free-gift cart promotions on BeeDND."
+}
