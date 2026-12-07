@@ -420,6 +420,56 @@ html[data-theme='dark'] .theme-icon-moon {
   color: rgb(217 119 6);
 }
 
+.editorial-prose .editorial-product-img {
+  width: 100%;
+  aspect-ratio: 12 / 5;
+  object-fit: cover;
+  border: 1px solid rgb(var(--rule));
+  margin: 1rem 0 1.25rem;
+  display: block;
+}
+
+.editorial-prose .editorial-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1rem 0 1.75rem;
+}
+
+.editorial-prose .editorial-deal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: rgb(var(--ink));
+  color: rgb(var(--base-950));
+  padding: 0.5rem 0.95rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.editorial-prose .editorial-deal-btn:hover {
+  opacity: 0.88;
+}
+
+.editorial-prose .editorial-deal-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgb(var(--rule));
+  color: rgb(var(--ink));
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.editorial-prose .editorial-deal-btn-secondary:hover {
+  background-color: rgb(var(--base-900));
+}
+
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
