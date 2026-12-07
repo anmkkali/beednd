@@ -1,0 +1,47 @@
+{
+  "id": "tiqets-global-city-pass-and-attraction-deals",
+  "slug": "tiqets-global-city-pass-and-attraction-deals",
+  "title": "Tiqets Global: Up to 25% Off Skip-the-Line Attraction Tickets & City Passes",
+  "short_description": "Save on instant mobile tickets and city combo passes for Dubai, London, Paris, Rome, and New York attractions on Tiqets.",
+  "brand_id": "tiqets",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "numeric_discount_percent": 25,
+  "badge_text": "Combo Passes",
+  "terms_and_conditions": [
+    "Combo pass savings apply automatically when bundling participating city attractions on tiqets.com.",
+    "Verified Dec 8, 2026."
+  ],
+  "start_date": "2026-12-08T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.tiqets.com/",
+  "affiliate_url": "https://tiqets.tpx.lt/BgB5PPLm",
+  "last_verified_at": "2026-12-08T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=tiqets.com&sz=128",
+    "alt": "Tiqets"
+  },
+  "tags": [
+    "travel",
+    "tickets",
+    "museums",
+    "city-pass",
+    "global"
+  ],
+  "seo_title": "Tiqets Attraction Discounts & City Combo Passes (Dec 2026)",
+  "seo_description": "Save up to 25% on skip-the-line attraction tickets and city passes across Dubai, London, Europe & US on Tiqets."
+}
