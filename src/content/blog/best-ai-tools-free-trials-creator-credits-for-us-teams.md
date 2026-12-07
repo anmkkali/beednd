@@ -52,6 +52,18 @@ Instead of paying for five overlapping tools on day one, map each stage of your 
 ### 4. Fast AI Inference & Internal Automations (`Groq`)
 - Developers building internal Slack bots, summarizers, or customer support helpers can run open-weight models on **[Groq](/brands/groq/)**'s free API tier before moving to paid throughput.
 
+### 5. Meeting Notes & Transcription (`Notta AI`)
+- If your US team runs daily Zoom or Google Meet calls, **[Notta AI](/brands/notta-ai/)** offers a free starter tier (120 minutes/month, 3-minute per-recording cap) so you can test bilingual transcription accuracy before upgrading to annual Pro.
+
+---
+
+## Honest Limitations of Free AI Tiers (What Founders Usually Hit First)
+
+1. **Daily Token & Recording Caps:** Free plans on Bolt.new, Lovable, and Kling AI reset daily or monthly — great for prototyping, but frustrating mid-sprint if a client demo is due in two hours.
+2. **Watermarks & Export Locks:** Video generators like Kling AI often add a watermark or limit 1080p/pro-mode exports on free credits; budget for a single paid month only when exporting final client assets.
+3. **Hosting Renewal Jumps:** Intro hosting promos (such as Bluehost's first-term discounts) jump to standard annual rates upon renewal. If your team prefers predictable pay-as-you-go cloud scaling, compare **[Cloudways](/brands/cloudways/)** (3-day no-card trial).
+4. **Data Privacy on Free Tiers:** Before pasting sensitive customer data or proprietary code into any free AI tool, check whether the free plan uses prompts for model training — most providers reserve zero-data-retention guarantees for paid Team/Enterprise tiers.
+
 ---
 
 ## 5 Ways US Teams Save More When Upgrading to Paid Plans
@@ -64,13 +76,16 @@ Instead of paying for five overlapping tools on day one, map each stage of your 
 
 ---
 
-## Frequently Asked Questions
+## Frequently Asked Questions (People Also Ask)
 
 ### Do AI tool free trials in the US require a credit card?
 Platforms like **Systeme.io**, **Gamma**, **Groq**, **Bolt.new**, and **Lovable** offer true free tiers with no credit card required to start. Hosting trials or intro promos (such as Bluehost) normally require a payment method at checkout and renew at standard rates unless canceled or switched to annual terms.
 
 ### Can small teams use free-tier outputs commercially?
 Most free tiers allow commercial use of websites, decks, and code you build, though AI image/video generators sometimes reserve watermark-free exports or commercial licensing for paid tiers — always check each tool's current terms page before client delivery.
+
+### What is the best free all-in-one marketing tool for a solo US founder?
+**Systeme.io** stands out because its permanent $0/month tier includes 2,000 email contacts, 3 sales funnels, and 1 course without requiring a credit card.
 
 ### Where can I track newly dropped AI tool discounts?
 Visit BeeDND's **[AI Tools category](/categories/ai-tools/)** or subscribe via **Notify me** for instant alerts when verified AI software deals or extended trials launch.

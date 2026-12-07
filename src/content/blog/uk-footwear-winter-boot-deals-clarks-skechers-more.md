@@ -45,6 +45,15 @@ When buying everyday trainers in the UK, compare the official brand's own **Memb
 
 ---
 
+## Honest Limitations & Outlet Traps UK Buyers Should Watch
+
+1. **Outlet Sizes Disappear Fast in UK 6–9:** Popular adult sizes (UK 6, 7, 8, and 9) often sell out within hours of a 40%–50% markdown. Use the size filter first before falling in love with a colorway.
+2. **Return Postage Charges on Discounted Pairs:** While Nike and Adidas give free returns to signed-in members, some UK footwear outlets charge **£2.99–£4.95** for return courier labels unless you drop the parcel off at a physical high-street store. Always check the returns FAQ before ordering two sizes to compare fit.
+3. **Water-Resistant vs. Waterproof (Gore-Tex):** A "water-resistant" suede or synthetic boot handles light drizzle, not deep puddles or slush. Look specifically for **Gore-Tex**, **sealed seams**, or **full-grain waxed leather** if walking outdoors daily.
+4. **Break-In Time on Leather Boots:** Goodyear-welted boots like Dr. Martens 1460s take 1–2 weeks to soften. Thick wool socks and heel grips save your ankles far more than sizing up too far.
+
+---
+
 ## 5 UK Footwear Shopping Tips for December & Boxing Day
 
 1. **Buy Classic Full-Price Icons with Welcome/Student Codes, Buy Seasonal Colors on Sale:** Classic black 1460 Dr. Martens or core Nike Air Force 1s almost never go 40% off — use 10% welcome/student codes or UK bank cashback for those, and save 40%–50% deals for seasonal boots and trainers.
@@ -55,13 +64,22 @@ When buying everyday trainers in the UK, compare the official brand's own **Memb
 
 ---
 
-## Frequently Asked Questions
+## Frequently Asked Questions (People Also Ask)
 
 ### Do Dr. Martens UK 10% student or welcome codes work on outlet items?
 Usually 10% welcome and student codes apply to **full-price** items only and exclude already-reduced outlet pairs — always test in the checkout box just in case, or use them on core classics.
 
 ### When do UK winter boot sales drop deepest?
 Pre-Christmas clearances start around **Dec 12–18**, while the deepest size-remaining markdowns hit on **Boxing Day (Dec 26)** through **January 10**.
+
+### Are Clarks Kids school shoes discounted in December?
+Yes, Clarks Kids seasonal styles and select winter boots drop by up to 30% in December and late January, though classic plain black term-time school shoes usually see smaller markdowns than winter ankle boots.
+
+### Can I return online Nike or Dr. Martens sale orders to a UK store?
+In most cases yes — returning online orders to a physical high-street branch is free and gets your refund processed faster than postal returns (bring your order confirmation email).
+
+### Are Skechers discounted in UK Boxing Day sales?
+Yes, Skechers Arch Fit and slip-in walking trainers regularly see 30%–40% markdowns across both Skechers UK and partner retailers like Sports Direct and Schuh during Boxing Day.
 
 ### Where can I see all active UK deals on BeeDND?
 Visit BeeDND's **[UK Deals Hub](/country/gb/)** to browse verified UK footwear, fashion, kids, and electronics discounts.

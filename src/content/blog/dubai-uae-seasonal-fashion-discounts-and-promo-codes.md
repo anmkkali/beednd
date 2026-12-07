@@ -49,22 +49,38 @@ For Pakistani and South Asian eastern wear, kurtas, and perfumes, **[J. Junaid J
 
 ---
 
+## Honest Limitations & UAE Fashion Sale Traps to Avoid
+
+1. **Inflated "Before" Prices on Multi-Brand Aggregators:** During DSF and White Friday, some third-party sellers raise list prices right before applying a "50% off" badge. Always compare the final AED price on 6thStreet, Namshi, and the brand's own UAE site (such as Zara or Mango UAE).
+2. **Promo Code Exclusions on New Arrivals & Luxury Watches:** Extra 10%–15% bank codes and influencer codes frequently exclude fine jewelry, Apple/Garmin smartwatches, and newly dropped seasonal capsules.
+3. **Final-Sale & Opened-Perfume Return Restrictions:** While clothing and sneakers qualify for 14-day courier returns across Dubai, Abu Dhabi, and Sharjah, opened fragrances, swimwear, and clearance accessories are almost always non-returnable.
+4. **Same-Day Delivery Cutoffs:** Ounass's 2-hour Dubai delivery and Namshi's same-day service only apply if you order before the afternoon cutoff window and select an eligible warehouse SKU.
+
+---
+
 ## How UAE Shoppers Stack Bank Cards & Loyalty Perks
 
 1. **Check UAE Bank Card Promos Before Checkout:** Banks like **[Emirates NBD](/banks/emirates-nbd/)**, **[ADCB](/banks/adcb/)**, **[FAB](/banks/fab/)**, **[Mashreq](/banks/mashreq/)**, and **[Dubai Islamic Bank](/banks/dib/)** regularly run 10%–20% instant discount days on Noon, Namshi, Ounass, and Talabat.
 2. **Use Shukran & Amber Loyalty Accounts:** Always log in to your **Shukran** (Centrepoint/Splash) or **Amber** (Ounass/Bloomingdale's) account before paying — you earn points even on discounted items.
 3. **Compare AED Prices Across 6thStreet vs. Namshi:** For identical Nike, Puma, or Aldo SKUs, both platforms often run different weekend promo codes — checking both takes 30 seconds and frequently saves an extra AED 40–100.
 4. **Watch Free Delivery Minimums:** Most UAE fashion portals offer free delivery over AED 100–200; adding a small accessory or basics pack often costs less than paying the standard AED 15–20 courier fee.
+5. **Use Tabby or Tamara Only for Planned Purchases:** Split-payment apps sometimes run AED 25–50 partner promo codes on weekends, which is a nice bonus if you were already paying in full on schedule.
 
 ---
 
-## Frequently Asked Questions
+## Frequently Asked Questions (People Also Ask)
 
 ### When is the best time to shop fashion sales in Dubai and UAE?
 The two deepest discount periods are **White Friday / 12.12 (late Nov–mid Dec)** and **Dubai Shopping Festival (mid Dec–late Jan)**, followed by Ramadan/Eid and Summer Surprises clearances.
 
 ### Can I return sale items at 6thStreet, Namshi, and Ounass?
 Yes — most major UAE fashion platforms allow 14-day returns (free courier pickup in Dubai/Abu Dhabi) on seasonal sale items, except final-clearance lingerie, swimwear, or opened fragrances. Always check the product badge before checkout.
+
+### Which UAE bank cards give the best shopping discounts?
+Emirates NBD, ADCB, FAB, and Mashreq cards consistently offer the widest instant-discount calendar across Namshi, Noon, Ounass, and Talabat, typically saving 10%–20% above a AED 200–300 minimum spend.
+
+### Is shopping on 6thStreet or Namshi cheaper during DSF?
+Both match prices on major Adidas, Nike, and Puma lines, so the winner depends on which app currently has an extra 10%–15% checkout code or UAE bank offer active that weekend.
 
 ### How do I get notified when UAE fashion brands drop new codes?
 Browse BeeDND's **[UAE Deals Page](/country/ae/)** or click **Notify me** in the top bar and pick your favorite UAE brands for Email or WhatsApp alerts.

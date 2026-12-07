@@ -49,6 +49,15 @@ For UK nursery runs, **[JoJo Maman Bébé](/brands/jojo-maman-bebe/)** fleece-li
 
 ---
 
+## Honest Limitations & Sizing Traps for UK Parents
+
+1. **TOG Ratings & Seasonality:** When buying discounted MORI or JoJo Maman Bébé sleeping bags, match the TOG weight to your home's bedroom temperature (**2.5 TOG** for standard 16–20°C UK winter rooms, **1.0 TOG** for warmer summer months) rather than grabbing whatever weight is deepest on sale.
+2. **Next Clearance Delivery & Returns:** Next charges a small standard delivery/return fee on clearance orders unless you collect and return in-store — factoring £4.95 into small £15 orders matters.
+3. **Car Seat Safety & Ex-Display Warnings:** Never buy a second-hand or unverified car seat just for a discount; stick to new, sealed ISOFIX seats from authorized UK stockists like Mothercare at Boots or Mamas & Papas so crash-history and UK R129/i-Size certification are guaranteed.
+4. **Fast-Selling Age Brackets:** Newborn (0–3m) and toddler (2–3y, 3–4y) sizes vanish fastest in Mini Boden and Next sales. Filtering by exact age before browsing saves 20 minutes of clicking sold-out listings.
+
+---
+
 ## 4 Smart Ways UK Parents Stretch Their Budget
 
 1. **Always Stack Boots Advantage Card on Mothercare Purchases:** Check the Boots app for personalized Parenting Club offers before checking out on Mothercare prams, monitors, or clothing.
@@ -58,13 +67,19 @@ For UK nursery runs, **[JoJo Maman Bébé](/brands/jojo-maman-bebe/)** fleece-li
 
 ---
 
-## Frequently Asked Questions
+## Frequently Asked Questions (People Also Ask)
 
 ### When does Next UK VIP / Boxing Day Kids Sale start?
 Next typically opens VIP early-access clearance slots around **December 21–24**, followed by the public **Boxing Day sale on December 26** both online and in UK stores.
 
 ### Can I return sale kids clothes if the size doesn't fit?
 Yes — MORI, Mini Boden, JoJo Maman Bébé, Boots/Mothercare, and Clarks all offer standard UK distance-selling returns on online sale orders (usually 28–35 days, often extended through mid-January for December gifts).
+
+### Is Boots Parenting Club worth joining for Mothercare UK deals?
+Yes, it is free with a Boots Advantage Card and frequently gives extra points per £1 spent on baby toiletries, nappies, and Mothercare essentials, stacking directly with seasonal sales.
+
+### Do MORI bamboo sleepsuits shrink in the wash?
+If washed at 30°C and line-dried rather than tumble-dried on high heat, MORI's bamboo-cotton blend holds its shape well and lasts through multiple siblings.
 
 ### Where can I find more UK deals on BeeDND?
 Visit BeeDND's **[UK Deals Hub](/country/gb/)** to filter live UK kids, footwear, fashion, and supermarket offers.

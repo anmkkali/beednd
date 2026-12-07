@@ -6,19 +6,36 @@ import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => data.is_published);
-  return posts.map((post) => ({
-    params: { slug: post.slug },
-    props: {
-      post,
-      relatedPosts: posts
-        .filter((p) => p.slug !== post.slug)
-        .sort((a, b) => b.data.published_date.localeCompare(a.data.published_date))
-        .slice(0, 3),
-    },
-  }));
+  const allDeals = await getCollection('deals');
+  const allBrands = await getCollection('brands');
+  const dealById = new Map(allDeals.map((d) => [d.data.id, d]));
+  const dealBySlug = new Map(allDeals.map((d) => [d.data.slug, d]));
+  const brandById = new Map(allBrands.map((b) => [b.data.id, b]));
+
+  return posts.map((post) => {
+    const featuredDeals = (post.data.featured_deal_ids || [])
+      .map((key) => dealById.get(key) || dealBySlug.get(key))
+      .filter(Boolean)
+      .map((deal) => ({
+        deal,
+        brand: brandById.get(deal.data.brand_id) || null,
+      }));
+
+    return {
+      params: { slug: post.slug },
+      props: {
+        post,
+        featuredDeals,
+        relatedPosts: posts
+          .filter((p) => p.slug !== post.slug)
+          .sort((a, b) => b.data.published_date.localeCompare(a.data.published_date))
+          .slice(0, 3),
+      },
+    };
+  });
 }
 
-const { post, relatedPosts } = Astro.props;
+const { post, featuredDeals = [], relatedPosts } = Astro.props;
 const { Content } = await post.render();
 
 const canonicalPostUrl = `https://beednd.com/blog/${post.slug}/`;
@@ -139,6 +156,55 @@ const structuredData = [
     <div class="editorial-prose max-w-none">
       <Content />
     </div>
+
+    {featuredDeals.length > 0 && (
+      <section class="mt-10 border-t editorial-rule pt-7" aria-label="Featured verified deals">
+        <div class="mb-4 flex items-baseline justify-between gap-3">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Verified Offers</p>
+            <h2 class="mt-0.5 text-2xl text-ink">Deals &amp; Brands Mentioned in This Guide</h2>
+          </div>
+          <a href="/trending/" class="text-[13px] font-semibold text-ink hover:underline">Browse all deals →</a>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          {featuredDeals.map(({ deal, brand }) => (
+            <div class="flex flex-col justify-between border editorial-rule bg-base-900/40 p-4 transition-colors hover:bg-base-900/70">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11.5px] font-semibold uppercase tracking-[0.12em] text-amber-400">
+                    {brand ? brand.data.name : deal.data.brand_id}
+                  </span>
+                  {deal.data.discount_value && (
+                    <span class="border editorial-rule px-2 py-0.5 text-[11px] font-semibold text-ink">
+                      {deal.data.discount_value}
+                    </span>
+                  )}
+                </div>
+                <h3 class="mt-1.5 text-[17px] leading-snug text-ink">{deal.data.title}</h3>
+                <p class="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink-muted">{deal.data.short_description}</p>
+              </div>
+              <div class="mt-4 flex flex-wrap items-center gap-2.5 pt-2">
+                <a
+                  href={`/deals/${deal.slug}/`}
+                  class="inline-flex items-center gap-1.5 bg-ink px-3.5 py-1.5 text-[12.5px] font-semibold text-base-950 transition-opacity hover:opacity-90"
+                >
+                  View Offer
+                  <Icon name="arrow" class="h-3.5 w-3.5" />
+                </a>
+                {brand && (
+                  <a
+                    href={`/brands/${brand.slug}/`}
+                    class="inline-flex items-center border editorial-rule px-3 py-1.5 text-[12.5px] font-medium text-ink transition-colors hover:bg-base-900"
+                  >
+                    All {brand.data.name} Deals
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
 
     <section class="mt-10 border-t editorial-rule pt-6" aria-label="Frequently Asked Questions">
       <h2 class="text-2xl text-ink">Frequently Asked Questions</h2>
