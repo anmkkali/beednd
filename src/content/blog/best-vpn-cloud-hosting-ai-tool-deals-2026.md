@@ -11,6 +11,7 @@ featured_deal_ids:
   - "cloudways-dec-2026-offer"
   - "systeme-io-free-plan-and-annual-discount"
   - "notta-ai-free-plan-and-annual-discount"
+  - "invideo-ai-free-plan-and-annual-discount"
 tags:
   - "vpn deals"
   - "nordvpn discount"

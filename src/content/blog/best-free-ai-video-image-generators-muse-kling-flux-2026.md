@@ -5,6 +5,10 @@ published_date: "2026-11-29"
 author: "BeeDND Team"
 hero_image: "/images/blog/ai-video-gen-figma.webp"
 target_country: "GLOBAL"
+featured_deal_ids:
+  - "invideo-ai-free-plan-and-annual-discount"
+  - "notta-ai-free-plan-and-annual-discount"
+  - "systeme-io-free-plan-and-annual-discount"
 is_published: true
 tags:
   - ai video
@@ -17,6 +21,7 @@ AI video and image generators have shifted from expensive waitlists to generous 
 
 ## Top AI Video Generators with Free Access
 
+- **InVideo AI:** Turns a single text prompt into a full scripted, voice-narrated, and stock-edited video on a free starter tier, with up to 20% off annual plans ([View InVideo AI Deal](/deals/invideo-ai-free-plan-and-annual-discount/)).
 - **Muse AI:** Offers clean video hosting, AI-powered video indexing, and ad-free embeds with a free starter plan for creators.
 - **Kling & Hailuo AI (MiniMax):** Provide free starter credits to test realistic physics, camera motion, and human movement in short clips.
 - **Runway & Luma Dream Machine:** Best for controlled motion brushes, image-to-video transitions, and starter trial credits.
