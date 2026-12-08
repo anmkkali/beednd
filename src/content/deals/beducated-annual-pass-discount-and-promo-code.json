@@ -1,0 +1,48 @@
+{
+  "id": "beducated-annual-pass-discount-and-promo-code",
+  "slug": "beducated-annual-pass-discount-and-promo-code",
+  "title": "Beducated: Up to 60% Off Annual Pass + Free Trial & Promo Savings (2026)",
+  "short_description": "Save up to 60% on the Beducated Annual Pass compared to monthly billing, or start with a free trial to explore 100+ expert-led courses.",
+  "brand_id": "beducated",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Annual Pass automatically discounts the per-month rate by up to 60% vs monthly billing.",
+    "Free trial / sample lesson availability and creator promo codes are subject to official Beducated checkout terms.",
+    "Verified Dec 2026 via Beducated official pricing."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://beducated.com/",
+  "affiliate_url": "https://beducated.com/",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=beducated.com&sz=128",
+    "alt": "Beducated Annual Pass Discount and Promo Code"
+  },
+  "tags": [
+    "wellness",
+    "courses",
+    "promo-code",
+    "annual-pass",
+    "free-trial"
+  ],
+  "seo_title": "Beducated Promo Code & Discount (Dec 2026) — Up to 60% Off Annual Pass",
+  "seo_description": "Get up to 60% off Beducated Annual Pass, check free trial access, and save on 100+ expert-led intimacy and relationship courses in 2026."
+}

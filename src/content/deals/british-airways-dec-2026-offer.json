@@ -1,0 +1,50 @@
+{
+  "id": "british-airways-dec-2026-offer",
+  "slug": "british-airways-dec-2026-offer",
+  "title": "British Airways: December Flight + Holiday Package Deals & Avios Savings (2026)",
+  "short_description": "Save on British Airways Holidays flight + hotel packages, European city breaks, and long-haul fares departing London Heathrow & Gatwick this December 2026.",
+  "brand_id": "british-airways",
+  "country": "GB",
+  "cities": [
+    "London"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FLIGHT + HOTEL DEALS",
+  "badge_text": "Holiday Deals",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Verified Dec 2026 via British Airways Holidays official portal.",
+    "Bundling flights with hotels or car hire unlocks package savings and bonus Tier Points / Avios on eligible bookings.",
+    "Travel dates, deposit rules, and cabin availability are governed by British Airways terms."
+  ],
+  "start_date": "2026-12-03T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.britishairways.com/en-gb/holidays",
+  "affiliate_url": "https://www.britishairways.com/en-gb/holidays",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=britishairways.com&sz=128",
+    "alt": "British Airways December 2026 Flight and Holiday Deals"
+  },
+  "tags": [
+    "flights",
+    "hotels",
+    "holidays",
+    "uk-travel",
+    "avios"
+  ],
+  "seo_title": "British Airways Promo Code & December 2026 Sale — Flight + Hotel Deals",
+  "seo_description": "Explore active British Airways December 2026 flight deals, London Heathrow & Gatwick holiday packages, and Executive Club Avios savings."
+}
