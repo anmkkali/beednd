@@ -139,54 +139,69 @@ const structuredData = [
 <BaseLayout
   title="BeeDND — Bee Deals and Discounts | Promo Codes & Sales"
   description="BeeDND (Bee Deals and Discounts) curates verified global deals, promo codes, store sales, and bank discounts on top fashion, footwear, kids, tech, and AI brands worldwide."
+  image="/images/blog/beednd-about-hero.webp"
+  preloadImage="/images/blog/beednd-about-hero.webp"
   structuredData={structuredData}
 >
-  <section class="mb-8 border-b editorial-rule pb-8">
-    <div class="mb-3 flex flex-wrap items-center justify-between gap-2 text-[13px] text-ink-muted">
-      <span class="editorial-pill px-3 py-0.5 font-medium text-ink text-[12.5px]" data-i18n="hero_badge">Live &amp; verified daily</span>
-      <span id="hero-market-caption" class="font-medium text-[13px]">Offers for your location</span>
-    </div>
-    <!-- Two-column layout: text left, right reserved for future graphic -->
-    <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-10">
-      <div class="lg:max-w-[55%]">
-        <h1 class="text-[32px] font-serif leading-[1.08] text-ink sm:text-[46px] lg:text-[58px]" data-i18n="hero_title">Real brand sales, live the moment they drop.</h1>
-        <p class="mt-3 max-w-lg text-[14px] leading-relaxed text-ink-muted sm:mt-4 sm:text-[15.5px]" data-i18n="hero_subtitle">
-          BeeDND (Bee Deals and Discounts · BDND) puts new brand sales, promo codes, and bank card offers live the moment they drop — matched to your country, city, and language with zero expired clutter.
-        </p>
-        <div class="mt-4 flex flex-wrap items-center gap-2.5 sm:mt-5 sm:gap-3">
-          <a href="/brands/" class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold">
-            <span data-i18n="browse_brands">Browse Brands</span>
-            <Icon name="arrow" class="h-4 w-4" />
-          </a>
-          <a href="/blog/" class="btn-outline inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold" data-i18n="read_blog">Read Blog</a>
-        </div>
+  <section class="relative mb-6 overflow-hidden border editorial-rule bg-[#fdfaf2] dark:bg-base-900">
+    <!-- Animated BeeDND hero WebP (right-aligned mascot, clean left negative space) -->
+    <img
+      src="/images/blog/beednd-about-hero.webp"
+      alt="BeeDND (Bee Deals and Discounts) live verified brand sales, promo codes, and bank card offers"
+      title="BeeDND — Bee Deals and Discounts Live Offers"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="pointer-events-none absolute inset-0 h-full w-full object-cover object-right opacity-35 sm:opacity-55 lg:opacity-95"
+    />
+    <!-- Soft gradient overlay on left so hero text stays razor-sharp in light & dark mode -->
+    <div
+      class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#fdfaf2]/95 via-[#fdfaf2]/82 to-transparent dark:from-base-950/95 dark:via-base-950/85 dark:to-base-950/35"
+      aria-hidden="true"
+    ></div>
+
+    <div class="relative z-10 flex flex-col justify-center p-5 sm:p-7 lg:min-h-[300px] lg:max-w-[60%] lg:p-9">
+      <div class="mb-3 flex flex-wrap items-center gap-3 text-[12.5px] text-ink-muted">
+        <span class="editorial-pill bg-base-950/80 px-3 py-0.5 font-medium text-ink text-[12px]" data-i18n="hero_badge">Live &amp; verified daily</span>
+        <span id="hero-market-caption" class="font-medium text-[12.5px]">Offers for your location</span>
       </div>
-      <!-- Right side: reserved for future graphic / illustration -->
-      <div class="hidden lg:block lg:flex-1 lg:min-h-[160px]" aria-hidden="true"></div>
+      <h1 class="text-[28px] font-serif leading-[1.08] text-ink sm:text-[40px] lg:text-[48px]" data-i18n="hero_title">Real brand sales, live the moment they drop.</h1>
+      <p class="mt-2.5 max-w-lg text-[13.5px] leading-relaxed text-ink-muted sm:mt-3 sm:text-[15px]" data-i18n="hero_subtitle">
+        BeeDND (Bee Deals and Discounts · BDND) puts new brand sales, promo codes, and bank card offers live the moment they drop — matched to your country, city, and language with zero expired clutter.
+      </p>
+      <div class="mt-4 flex flex-wrap items-center gap-2.5 sm:mt-5">
+        <a href="/brands/" class="btn-primary inline-flex items-center gap-2 px-4 py-2 text-[13px] font-semibold sm:px-5 sm:py-2.5 sm:text-[13.5px]">
+          <span data-i18n="browse_brands">Browse Brands</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </a>
+        <a href="/blog/" class="btn-outline bg-base-950/75 inline-flex items-center gap-2 px-4 py-2 text-[13px] font-semibold sm:px-5 sm:py-2.5 sm:text-[13.5px]" data-i18n="read_blog">Read Blog</a>
+      </div>
     </div>
   </section>
 
   <!-- Leaderboard Ad: Placed below Hero heading & description -->
-  <div class="my-6">
+  <div class="my-4">
     <AdSlot slotType="leaderboard" />
   </div>
 
   <section class="mb-4" aria-labelledby="brands-heading">
-    <div class="mb-5 flex items-end justify-between gap-4 border-b editorial-rule pb-3">
+    <div class="mb-3 flex items-end justify-between gap-4 border-b editorial-rule pb-2">
       <div>
-        <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="brands_with_offers">Brands with offers</p>
-        <h2 id="brands-heading" class="mt-1 text-3xl text-ink sm:text-4xl" data-i18n="shop_by_brand">Shop by brand</h2>
+        <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="brands_with_offers">Brands with offers</p>
+        <h2 id="brands-heading" class="mt-0.5 text-2xl text-ink sm:text-[26px]" data-i18n="shop_by_brand">Shop by brand</h2>
       </div>
-      <div class="flex items-center gap-2">
-        <button type="button" data-brand-prev class="icon-btn border editorial-rule inline-flex" aria-label="Previous brands" title="Previous brands">
-          <Icon name="arrow" class="h-4 w-4 rotate-180" />
+      <div class="flex items-center gap-1.5">
+        <button type="button" data-brand-prev class="icon-btn border editorial-rule inline-flex h-8 w-8" aria-label="Previous brands" title="Previous brands">
+          <Icon name="arrow" class="h-3.5 w-3.5 rotate-180" />
         </button>
-        <button type="button" data-brand-next class="icon-btn border editorial-rule inline-flex" aria-label="Next brands" title="Next brands">
-          <Icon name="arrow" class="h-4 w-4" />
+        <button type="button" data-brand-next class="icon-btn border editorial-rule inline-flex h-8 w-8" aria-label="Next brands" title="Next brands">
+          <Icon name="arrow" class="h-3.5 w-3.5" />
         </button>
-        <a href="/brands/" class="inline-flex items-center gap-1.5 whitespace-nowrap text-[14px] sm:ml-1 font-semibold text-ink hover:underline">
+        <a href="/brands/" class="inline-flex items-center gap-1 whitespace-nowrap text-[13px] sm:ml-1 font-semibold text-ink hover:underline">
           <span data-i18n="all_brands">All brands</span>
-          <Icon name="arrow" class="h-4 w-4" />
+          <Icon name="arrow" class="h-3.5 w-3.5" />
         </a>
       </div>
     </div>
@@ -196,14 +211,14 @@ const structuredData = [
           href={`/brands/${brand.data.slug}`}
           data-market={brand.data.country}
           data-brand-card
-          class="group flex shrink-0 items-center justify-between gap-3 border-b border-r editorial-rule px-3.5 py-2.5 transition-colors hover:bg-base-900/70 sm:px-4 sm:py-3 min-w-[11rem] sm:min-w-[13.5rem]"
+          class="group flex shrink-0 items-center justify-between gap-2.5 border-b border-r editorial-rule px-3 py-2 transition-colors hover:bg-base-900/70 sm:px-3.5 sm:py-2 min-w-[9.5rem] sm:min-w-[11.5rem]"
         >
-          <div class="flex items-center gap-2.5 min-w-0">
+          <div class="flex items-center gap-2 min-w-0">
             <BrandMark name={brand.data.name} logoUrl={brand.data.logo_url} size="sm" />
-            <span class="truncate text-[14px] font-semibold text-ink group-hover:underline sm:text-[14.5px]">{brand.data.name}</span>
+            <span class="truncate text-[13px] font-semibold text-ink group-hover:underline sm:text-[13.5px]">{brand.data.name}</span>
           </div>
           {brandHighlight.get(brand.data.id) && (
-            <span class="editorial-pill shrink-0 whitespace-nowrap px-2 py-0.5 text-[10.5px] font-semibold text-ink">{brandHighlight.get(brand.data.id)}</span>
+            <span class="editorial-pill shrink-0 whitespace-nowrap px-1.5 py-0.5 text-[10px] font-semibold text-ink">{brandHighlight.get(brand.data.id)}</span>
           )}
         </a>
       ))}
