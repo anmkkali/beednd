@@ -159,21 +159,21 @@ const fashionSynonyms =
     const matchedDeals: SearchPayload['d'] = [];
     for (let i = 0; i < indexData.d.length && matchedDeals.length < 30; i++) {
       const row = indexData.d[i];
-      if (!marketAllowed(row[3])) continue;
+      if (!row[0] || !marketAllowed(row[3])) continue;
       if (!query || row[6].includes(query)) matchedDeals.push(row);
     }
 
     const matchedBrands: SearchPayload['b'] = [];
     for (let i = 0; i < indexData.b.length && matchedBrands.length < 24; i++) {
       const row = indexData.b[i];
-      if (!marketAllowed(row[2])) continue;
+      if (!row[0] || !marketAllowed(row[2])) continue;
       if (!query || row[3].includes(query)) matchedBrands.push(row);
     }
 
     const matchedPosts: SearchPayload['p'] = [];
     for (let i = 0; i < indexData.p.length && matchedPosts.length < 12; i++) {
       const row = indexData.p[i];
-      if (!marketAllowed(row[2])) continue;
+      if (!row[0] || !marketAllowed(row[2])) continue;
       if (!query || row[3].includes(query)) matchedPosts.push(row);
     }
 

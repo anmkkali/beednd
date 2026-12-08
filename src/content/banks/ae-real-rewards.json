@@ -1,0 +1,11 @@
+{
+  "id": "ae-real-rewards",
+  "name": "AE & Aerie Real Rewards Credit Card",
+  "short_code": "ae-real-rewards",
+  "country": "US",
+  "logo_url": "https://www.google.com/s2/favicons?domain=ae.com&sz=128",
+  "website_url": "https://www.ae.com/us/en/c/real-rewards",
+  "supported_card_tiers": [
+    "Store Credit Card"
+  ]
+}
