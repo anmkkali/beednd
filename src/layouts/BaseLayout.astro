@@ -90,7 +90,9 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href={fontsUrl} />
+    <link rel="preload" as="style" href={fontsUrl} />
+    <link rel="stylesheet" href={fontsUrl} media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href={fontsUrl} /></noscript>
 
     <!-- Runs before first paint: theme, sidebar state and country, so nothing flashes or shifts -->
     <script is:inline>

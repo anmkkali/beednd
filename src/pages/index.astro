@@ -315,6 +315,8 @@ const structuredData = [
         try {
           const rot = (Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1) % 1000;
           sessionStorage.setItem('beednd_feed_rot', String(rot));
+          // Keep SSR order on first cold paint to prevent Mobile CLS; rotate on subsequent visits
+          if (rot <= 1) return;
           const brandTrending: HTMLElement[] = [];
           const gadgetTrending: HTMLElement[] = [];
           const regular: HTMLElement[] = [];
