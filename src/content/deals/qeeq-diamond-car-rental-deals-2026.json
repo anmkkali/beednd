@@ -1,0 +1,47 @@
+{
+  "id": "qeeq-diamond-car-rental-deals-2026",
+  "slug": "qeeq-diamond-car-rental-deals-2026",
+  "title": "QEEQ: Up to 25% Off Car Rentals + Diamond Membership 3-Day Free Trial (2026)",
+  "short_description": "Save 20%–25% on prepaid car rentals worldwide with QEEQ Diamond Membership, free Price Drop Protector, and 3-day free trial access.",
+  "brand_id": "qeeq",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "Diamond Membership offers a 3-day free trial and 20%–25% discounts on eligible prepaid car rentals.",
+    "Free Price Drop Protector automatically rebooks lower rates where eligible.",
+    "Verified Dec 2026 via QEEQ official partner program."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.qeeq.com/",
+  "affiliate_url": "https://qeeq.tpx.lt/6dmhCsO4",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=qeeq.com&sz=128",
+    "alt": "QEEQ Car Rental and Diamond Membership Deals 2026"
+  },
+  "tags": [
+    "car-rental",
+    "diamond-membership",
+    "free-trial",
+    "travel"
+  ],
+  "seo_title": "QEEQ Coupon Code & Diamond Membership Deals (Dec 2026) — Up to 25% Off",
+  "seo_description": "Save up to 25% on prepaid car rentals with QEEQ Diamond Membership, try the 3-day free trial, and get Price Drop Protection worldwide."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "economybookings-global-car-rental-deals-2026",
+  "slug": "economybookings-global-car-rental-deals-2026",
+  "title": "EconomyBookings: Up to 35% Off Seasonal Car Rentals + 5% Newsletter Promo (2026)",
+  "short_description": "Compare 800+ car rental suppliers worldwide on EconomyBookings with 10%–35% seasonal destination discounts plus 5% off via email signup.",
+  "brand_id": "economybookings",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "badge_text": "Up to 35% Off",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "Seasonal and destination markdowns (10%–35% off) apply automatically on eligible pickup locations.",
+    "5% newsletter promo code applies to eligible bookings via EconomyBookings email signup.",
+    "Verified Dec 2026 via EconomyBookings official partner program."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.economybookings.com/",
+  "affiliate_url": "https://economybookings.tpx.lt/lJelgV9M",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=economybookings.com&sz=128",
+    "alt": "EconomyBookings Car Rental Deals 2026"
+  },
+  "tags": [
+    "car-rental",
+    "airport-pickup",
+    "travel",
+    "global-deals"
+  ],
+  "seo_title": "EconomyBookings Promo Code & Car Rental Deals (Dec 2026) — Up to 35% Off",
+  "seo_description": "Save up to 35% on global airport and city car rentals with EconomyBookings seasonal deals and 5% off email promo code in December 2026."
+}

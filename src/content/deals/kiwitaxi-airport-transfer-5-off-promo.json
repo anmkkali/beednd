@@ -1,0 +1,48 @@
+{
+  "id": "kiwitaxi-airport-transfer-5-off-promo",
+  "slug": "kiwitaxi-airport-transfer-5-off-promo",
+  "title": "Kiwitaxi: 5% Off Private Airport Transfers Worldwide (Code: 24TPO5)",
+  "short_description": "Save 5% on fixed-price private airport pickups and hotel transfers across 100+ countries with Kiwitaxi promo code 24TPO5 or JOY5.",
+  "brand_id": "kiwitaxi",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5% OFF",
+  "badge_text": "5% Off Code",
+  "numeric_discount_percent": 5,
+  "promo_code": "24TPO5",
+  "terms_and_conditions": [
+    "Apply promo code 24TPO5 (or JOY5 for first-time bookings) on the Kiwitaxi checkout page.",
+    "Valid on eligible online airport and intercity transfer bookings through Dec 31, 2026.",
+    "Verified Dec 2026 via Kiwitaxi official Travelpayouts partner program."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.kiwitaxi.com/",
+  "affiliate_url": "https://kiwitaxi.tpx.lt/aoQcKfGT",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=kiwitaxi.com&sz=128",
+    "alt": "Kiwitaxi Airport Transfer Promo Code 24TPO5"
+  },
+  "tags": [
+    "airport-transfer",
+    "taxi",
+    "promo-code",
+    "travel"
+  ],
+  "seo_title": "Kiwitaxi Promo Code 24TPO5 (Dec 2026) — 5% Off Airport Transfers",
+  "seo_description": "Use Kiwitaxi promo code 24TPO5 for 5% off fixed-price private airport transfers across 100+ countries in December 2026."
+}
