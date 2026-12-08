@@ -392,6 +392,35 @@ html[data-theme='dark'] .theme-icon-moon {
   border-right: 0;
 }
 
+.editorial-prose td:last-child a[href^="/deals/"],
+.editorial-prose td:last-child a[href^="/brands/"],
+.editorial-prose td:last-child a[href^="/country/"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background-color: rgb(var(--ink));
+  color: rgb(var(--base-950));
+  padding: 0.38rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.editorial-prose td:last-child a[href^="/deals/"]::after,
+.editorial-prose td:last-child a[href^="/brands/"]::after,
+.editorial-prose td:last-child a[href^="/country/"]::after {
+  content: " →";
+}
+
+.editorial-prose td:last-child a[href^="/deals/"]:hover,
+.editorial-prose td:last-child a[href^="/brands/"]:hover,
+.editorial-prose td:last-child a[href^="/country/"]:hover {
+  opacity: 0.86;
+}
+
 .editorial-prose tbody tr:nth-child(even) {
   background: rgb(var(--base-900) / 0.32);
 }
