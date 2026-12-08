@@ -41,7 +41,7 @@ const withoutOffers = rows.filter((row) => row.count === 0);
       <div class="grid border-l border-t editorial-rule sm:grid-cols-2 lg:grid-cols-3">
         {withOffers.map(({ bank, count, partners }) => (
           <a
-            href={`/banks/${bank.short_code}`}
+            href={`/banks/${bank.short_code}/`}
             data-market={bank.country}
             class="group flex flex-col justify-between border-b border-r editorial-rule p-5 transition-colors hover:bg-base-900/70"
           >
@@ -77,7 +77,7 @@ const withoutOffers = rows.filter((row) => row.count === 0);
     <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-3 lg:grid-cols-4">
       {withoutOffers.map(({ bank }) => (
         <a
-          href={`/banks/${bank.short_code}`}
+          href={`/banks/${bank.short_code}/`}
           data-market={bank.country}
           class="flex items-center gap-3 border-b border-r editorial-rule p-4 transition-colors hover:bg-base-900/70"
         >

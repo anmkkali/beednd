@@ -34,7 +34,7 @@ const { bank, deals, partners, brandMap } = Astro.props;
     <nav class="mb-4 flex items-center gap-2 text-[13.5px] text-ink-muted" aria-label="Breadcrumb">
       <a href="/" class="hover:text-ink hover:underline">Home</a>
       <span>/</span>
-      <a href="/banks" class="hover:text-ink hover:underline">Bank deals</a>
+      <a href="/banks/" class="hover:text-ink hover:underline">Bank deals</a>
       <span>/</span>
       <span class="text-ink">{bank.name}</span>
     </nav>
@@ -61,7 +61,7 @@ const { bank, deals, partners, brandMap } = Astro.props;
         {partners.map((brand) => (
           <>
             <span class="text-[12px] text-ink-muted" aria-hidden="true">x</span>
-            <a href={`/brands/${brand!.slug}`} aria-label={brand!.name}>
+            <a href={`/brands/${brand!.slug}/`} aria-label={brand!.name}>
               <BrandMark name={brand!.name} logoUrl={brand!.logo_url} size="sm" />
             </a>
           </>

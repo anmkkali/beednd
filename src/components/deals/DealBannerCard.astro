@@ -80,10 +80,10 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
     <!-- Top row: Brand logo + name on left (zero overlap), Discount badge on right -->
     <div class="flex items-center justify-between gap-2">
       <div class="flex items-center gap-2 min-w-0">
-        <a href={`/brands/${deal.brand_id}`} aria-label={`${brandName} deals`} class="shrink-0">
+        <a href={`/brands/${deal.brand_id}/`} aria-label={`${brandName} deals`} class="shrink-0">
           <BrandMark name={brandName} logoUrl={brandLogo} size="sm" />
         </a>
-        <a href={`/brands/${deal.brand_id}`} class="font-bold text-[13px] text-ink truncate">{brandName}</a>
+        <a href={`/brands/${deal.brand_id}/`} class="font-bold text-[13px] text-ink truncate">{brandName}</a>
       </div>
       <span class:list={['editorial-pill shrink-0 whitespace-nowrap px-2.5 py-0.5 text-right text-[11px] font-semibold leading-tight text-ink', deal.is_coming_soon && 'border-ink/40 bg-base-900']}>
         {deal.is_coming_soon ? (
@@ -96,7 +96,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
     <!-- Title -->
     <h3 class="text-[14.5px] font-semibold leading-snug text-ink">
-      <a href={`/deals/${deal.slug}`} class="underline-offset-2 hover:underline line-clamp-2">{deal.title}</a>
+      <a href={`/deals/${deal.slug}/`} class="underline-offset-2 hover:underline line-clamp-2">{deal.title}</a>
     </h3>
 
     <!-- Description (compact) -->
@@ -162,7 +162,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
             {deal.promo_code}
           </button>
         )}
-        <a href={`/deals/${deal.slug}`} class="btn-primary inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-1 text-[11.5px] font-semibold">
+        <a href={`/deals/${deal.slug}/`} class="btn-primary inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-1 text-[11.5px] font-semibold">
           <span data-i18n="view_offer">View offer</span>
           <Icon name="arrow" class="h-2.5 w-2.5" />
         </a>
@@ -173,19 +173,19 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
   <!-- Desktop layout (sm:flex) — 3-column perfected layout -->
   <div class="hidden sm:flex items-stretch gap-4">
     <div class="flex w-11 shrink-0 flex-col items-center gap-1.5 self-start">
-      <a href={`/brands/${deal.brand_id}`} aria-label={`${brandName} deals`}>
+      <a href={`/brands/${deal.brand_id}/`} aria-label={`${brandName} deals`}>
         <BrandMark name={brandName} logoUrl={brandLogo} size="sm" />
       </a>
       {bank && (
         <>
           <span class="text-[10px] leading-none text-ink-muted" aria-hidden="true">x</span>
-          <a href={`/banks/${bank.data.short_code}`} aria-label={`${bank.data.name} offers`}>
+          <a href={`/banks/${bank.data.short_code}/`} aria-label={`${bank.data.name} offers`}>
             <BrandMark name={bank.data.name} logoUrl={bank.data.logo_url} size="sm" />
           </a>
         </>
       )}
       {brandDealCount > 1 && (
-        <a href={`/brands/${deal.brand_id}`} class="editorial-pill hidden whitespace-nowrap px-1.5 py-0.2 text-[10px] font-semibold text-ink-muted hover:text-ink sm:inline-block">
+        <a href={`/brands/${deal.brand_id}/`} class="editorial-pill hidden whitespace-nowrap px-1.5 py-0.2 text-[10px] font-semibold text-ink-muted hover:text-ink sm:inline-block">
           +{brandDealCount - 1}
         </a>
       )}
@@ -195,7 +195,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
     <div class="min-w-0 flex-1">
       <!-- Meta line: brand, tag, status icons -->
       <div class="mb-1 flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[12px] text-ink-muted">
-        <a href={`/brands/${deal.brand_id}`} class="font-bold text-ink hover:underline">{brandName}</a>
+        <a href={`/brands/${deal.brand_id}/`} class="font-bold text-ink hover:underline">{brandName}</a>
         {deal.is_sponsored && <span class="border border-ink px-1.5 py-0.2 text-[9.5px] font-semibold uppercase tracking-[0.1em] text-ink">Sponsored</span>}
         <span
           data-new-badge
@@ -236,7 +236,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
       <!-- Title -->
       <h3 class="text-[18px] font-semibold leading-snug text-ink">
-        <a href={`/deals/${deal.slug}`} class="underline-offset-2 hover:underline">{deal.title}</a>
+        <a href={`/deals/${deal.slug}/`} class="underline-offset-2 hover:underline">{deal.title}</a>
       </h3>
 
       <p class="mt-1 line-clamp-2 max-w-3xl text-[13.5px] leading-relaxed text-ink-muted">{deal.short_description}</p>
@@ -245,7 +245,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
       {(deal.bank_details || (deal.cities && deal.cities.length > 0)) && (
         <div class="mt-2 flex flex-wrap items-center gap-3 text-[12px] text-ink-muted">
           {deal.bank_details && (
-            <a href={`/banks/${deal.bank_details.bank_id}`} class="inline-flex items-center gap-1 text-ink hover:underline">
+            <a href={`/banks/${deal.bank_details.bank_id}/`} class="inline-flex items-center gap-1 text-ink hover:underline">
               <Icon name="card" class="h-3.5 w-3.5" />
               {deal.bank_details.bank_id.toUpperCase()} +{deal.bank_details.cashback_percent}% off
             </a>
@@ -286,7 +286,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
             {deal.promo_code}
           </button>
         )}
-        <a href={`/deals/${deal.slug}`} class="btn-primary inline-flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 text-[12px] font-semibold">
+        <a href={`/deals/${deal.slug}/`} class="btn-primary inline-flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 text-[12px] font-semibold">
           <span data-i18n="view_offer">View offer</span>
           <Icon name="arrow" class="h-3 w-3" />
         </a>

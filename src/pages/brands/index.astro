@@ -72,7 +72,7 @@ const grouped = categories.map((cat) => {
               {catBrands.length}
             </span>
           </div>
-          <a href={`/categories/${category.id}`} class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-ink hover:underline">
+          <a href={`/categories/${category.id}/`} class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-ink hover:underline">
             <span>View {category.name} offers</span>
             <Icon name="arrow" class="h-3.5 w-3.5" />
           </a>
@@ -81,7 +81,7 @@ const grouped = categories.map((cat) => {
         <div class="grid grid-cols-1 border-l border-t editorial-rule sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {catBrands.map((brand) => (
             <a
-              href={`/brands/${brand.data.slug}`}
+              href={`/brands/${brand.data.slug}/`}
               data-market={brand.data.country}
               data-brand-item
               class="group flex flex-col justify-between border-b border-r editorial-rule p-4 transition-colors hover:bg-base-900/70"

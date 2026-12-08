@@ -42,7 +42,7 @@ const fashionSynonyms =
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
           {categories.map((category) => (
             <a
-              href={`/categories/${category.id}`}
+              href={`/categories/${category.id}/`}
               data-search-cat
               data-search-term={`${category.name} ${category.groups.map((g) => g.label).join(' ')} ${category.id === 'clothing-fashion' ? fashionSynonyms : ''}`.toLowerCase()}
               class="flex items-center gap-2 border editorial-rule px-3 py-2 text-[13px] font-medium text-ink hover:bg-base-900 transition-colors"
@@ -181,7 +181,7 @@ const fashionSynonyms =
       dealsList.innerHTML = matchedDeals
         .map(
           ([slug, title, brandName, , badge, citiesLabel, , logoUrl]) =>
-            `<a href="/deals/${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-3 hover:bg-base-900 transition-colors">` +
+            `<a href="/deals/${esc(slug)}/" class="flex items-center justify-between gap-3 px-3 py-3 hover:bg-base-900 transition-colors">` +
             `<div class="flex items-center gap-3 min-w-0">${brandAvatar(brandName, logoUrl)}<div class="min-w-0">` +
             `<div class="flex items-center gap-2"><span class="text-[11.5px] font-bold uppercase tracking-wider text-ink-muted">${esc(brandName)}</span>` +
             (citiesLabel ? `<span class="hidden items-center gap-1 text-[11px] text-ink-muted sm:inline-flex">${esc(citiesLabel)}</span>` : '') +
@@ -196,7 +196,7 @@ const fashionSynonyms =
       brandsList.innerHTML = matchedBrands
         .map(
           ([slug, name, country, , logoUrl]) =>
-            `<a href="/brands/${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-2.5 hover:bg-base-900 transition-colors">` +
+            `<a href="/brands/${esc(slug)}/" class="flex items-center justify-between gap-3 px-3 py-2.5 hover:bg-base-900 transition-colors">` +
             `<span class="flex items-center gap-3">${brandAvatar(name, logoUrl)}<span class="text-[14.5px] font-semibold text-ink">${esc(name)}</span>` +
             (country && country !== 'GLOBAL' ? `<span class="text-[11px] font-medium text-ink-muted border editorial-rule px-1.5 py-0.2 rounded">${esc(country)}</span>` : '') +
             `</span><span class="text-ink-muted text-[13px]">&rarr;</span></a>`
@@ -209,7 +209,7 @@ const fashionSynonyms =
       postsList.innerHTML = matchedPosts
         .map(
           ([slug, title]) =>
-            `<a href="/blog/${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-2.5 text-[14px] text-ink hover:bg-base-900 transition-colors">` +
+            `<a href="/blog/${esc(slug)}/" class="flex items-center justify-between gap-3 px-3 py-2.5 text-[14px] text-ink hover:bg-base-900 transition-colors">` +
             `<span class="truncate">${esc(title)}</span><span class="text-ink-muted text-[13px]">&rarr;</span></a>`
         )
         .join('');

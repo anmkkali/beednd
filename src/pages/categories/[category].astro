@@ -107,7 +107,7 @@ const topCatBrands = categoryBrands.slice(0, 5).map((b) => b.data.name).join(', 
       <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-4">
         {categoryBrands.map((brand) => (
           <a
-            href={`/brands/${brand.data.slug}`}
+            href={`/brands/${brand.data.slug}/`}
             data-cat-brand
             data-market={brand.data.country}
             data-brand-tokens={brandTokensMap.get(brand.data.id) || ''}

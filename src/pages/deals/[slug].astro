@@ -130,11 +130,11 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
   <nav class="mb-6 flex flex-wrap items-center gap-2 text-[13px] text-ink-muted" aria-label="Breadcrumb">
     <a href="/" class="hover:text-ink hover:underline">Home</a>
     <span>/</span>
-    <a href={`/categories/${deal.category}`} class="capitalize hover:text-ink hover:underline">
+    <a href={`/categories/${deal.category}/`} class="capitalize hover:text-ink hover:underline">
       {deal.category.replaceAll('-', ' ')}
     </a>
     <span>/</span>
-    <a href={`/brands/${deal.brand_id}`} class="hover:text-ink hover:underline">
+    <a href={`/brands/${deal.brand_id}/`} class="hover:text-ink hover:underline">
       {brand?.name || deal.brand_id}
     </a>
   </nav>
@@ -163,7 +163,7 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
           <Icon name="clock" class="h-4 w-4 shrink-0" />
           <span><strong>Offer Expired:</strong> This promotion has ended. Check {brand?.name || deal.brand_id} for new live offers.</span>
         </div>
-        <a href={`/brands/${deal.brand_id}`} class="btn-primary px-3 py-1.5 text-[12px] font-semibold">
+        <a href={`/brands/${deal.brand_id}/`} class="btn-primary px-3 py-1.5 text-[12px] font-semibold">
           View Current Offers
         </a>
       </div>
@@ -172,7 +172,7 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
       <div class="flex items-center gap-4">
         <BrandMark name={brand?.name || deal.brand_id} logoUrl={brand?.logo_url} size="md" />
         <div>
-          <a href={`/brands/${deal.brand_id}`} class="text-[15px] font-semibold uppercase tracking-[0.1em] text-ink hover:underline">
+          <a href={`/brands/${deal.brand_id}/`} class="text-[15px] font-semibold uppercase tracking-[0.1em] text-ink hover:underline">
             {brand?.name || deal.brand_id}
           </a>
           <p class="text-[13px] text-ink-muted">
@@ -253,7 +253,7 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
           <span class="text-ink-muted">
             Eligible cards: <strong class="text-ink">{deal.bank_details.eligible_cards.join(', ')}</strong>
           </span>
-          <a href={`/banks/${deal.bank_details.bank_id}`} class="font-semibold text-ink hover:underline">
+          <a href={`/banks/${deal.bank_details.bank_id}/`} class="font-semibold text-ink hover:underline">
             View all {deal.bank_details.bank_id.toUpperCase()} bank deals →
           </a>
         </div>
