@@ -1,0 +1,18 @@
+{
+  "id": "easemytrip",
+  "name": "EaseMyTrip",
+  "slug": "easemytrip",
+  "logo_url": "https://www.google.com/s2/favicons?domain=easemytrip.com&sz=128",
+  "website_url": "https://www.easemytrip.com/",
+  "country": "IN",
+  "categories": [
+    "travel-lifestyle"
+  ],
+  "short_bio": "EaseMyTrip is a retail brand popular with shoppers across India, known for hotel stays and flight bookings. Shoppers follow EaseMyTrip on BeeDND for verified seasonal markdowns, promo codes, and official store offers.",
+  "known_for": [
+    "Hotel stays",
+    "Flight bookings",
+    "Seasonal fares"
+  ],
+  "about": "EaseMyTrip offers hotel stays and flight bookings tailored for customers in India. Whenever EaseMyTrip launches a seasonal sale, clearance event, or verified promo code, BeeDND lists the active offer details and official store link here."
+}
