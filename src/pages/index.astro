@@ -7,7 +7,7 @@ import Icon from '../components/common/Icon.astro';
 import AdSlot from '../components/ads/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { dealKind } from '../lib/deals';
-import { categoryById } from '../data/taxonomy';
+import { categories, categoryById } from '../data/taxonomy';
 
 const nowMs = Date.now();
 const allDeals = (await getCollection('deals', ({ data }) => data.status === 'active'))
@@ -245,10 +245,10 @@ const structuredData = [
   </section>
 
   <section aria-labelledby="deals-heading">
-    <div class="mb-3 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+    <div class="mb-2 flex flex-col justify-between gap-2.5 lg:flex-row lg:items-end">
       <div>
-        <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="verified_markdowns">Verified markdowns</p>
-        <h2 id="deals-heading" class="mt-1 text-4xl text-ink" data-i18n="active_offers">Active offers</h2>
+        <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="verified_markdowns">Verified markdowns</p>
+        <h2 id="deals-heading" class="mt-0.5 text-2xl text-ink sm:text-3xl" data-i18n="active_offers">Active offers</h2>
       </div>
       <div class="flex gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible" id="deal-type-filters">
         {filterPills.map((filter) => (
@@ -257,7 +257,7 @@ const structuredData = [
             data-type-filter={filter.value}
             aria-pressed={filter.value === 'all'}
             class:list={[
-              'editorial-pill shrink-0 whitespace-nowrap px-3 py-1 text-[12.5px] font-medium transition-colors sm:px-3.5 sm:py-1.5 sm:text-[13.5px]',
+              'editorial-pill shrink-0 whitespace-nowrap px-2.5 py-1 text-[11.5px] font-medium transition-colors sm:px-3 sm:py-1 sm:text-[13px]',
               filter.value === 'all' ? 'btn-primary' : 'text-ink-muted hover:text-ink',
             ]}
           >
@@ -266,6 +266,18 @@ const structuredData = [
         ))}
       </div>
     </div>
+
+    <!-- Compact horizontal category strip for quick Mobile & Desktop browsing without opening menu -->
+    <nav aria-label="Categories" class="mb-2.5 flex gap-1.5 overflow-x-auto pb-1.5">
+      {categories.map((cat) => (
+        <a
+          href={`/categories/${cat.id}/`}
+          class="editorial-pill shrink-0 whitespace-nowrap px-2.5 py-0.5 text-[11px] font-medium text-ink-muted transition-colors hover:border-ink hover:text-ink sm:text-[12px]"
+        >
+          {cat.name}
+        </a>
+      ))}
+    </nav>
 
     <div id="deal-feed" class="scroll-mt-24 border-t editorial-rule">
       {homeDeals.map((deal) => (
@@ -277,6 +289,7 @@ const structuredData = [
           data-category={deal.data.category}
           data-trending={deal.data.is_trending ? 'true' : 'false'}
           data-product-gadget={deal.data.affiliate_url?.includes('wholesale-') ? 'true' : 'false'}
+          data-affiliate={deal.data.affiliate_url && deal.data.affiliate_url !== deal.data.source_url ? 'true' : 'false'}
           data-has-bank={deal.data.bank_details || deal.data.deal_type === 'bank-card' ? 'true' : 'false'}
           data-has-discount={(deal.data.numeric_discount_percent || 0) > 0 || /%|\boff\b|\bflat\b/i.test(deal.data.discount_value || '') ? 'true' : 'false'}
           data-ts={Date.parse(deal.data.last_verified_at) || 0}
@@ -331,6 +344,15 @@ const structuredData = [
 
       let current = 'all';
       let personalizedOnce = false;
+      const visitRot = (() => {
+        try {
+          const r = (Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1) % 1000;
+          sessionStorage.setItem('beednd_feed_rot', String(r));
+          return r;
+        } catch {
+          return 1;
+        }
+      })();
 
       function matches(wrapper: HTMLElement, type: string) {
         if (type === 'all') return true;
@@ -344,49 +366,77 @@ const structuredData = [
         return wrapper.dataset.dealType === type;
       }
 
+      function diversifyByCategory(items: HTMLElement[]) {
+        const buckets = new Map<string, HTMLElement[]>();
+        for (const el of items) {
+          const cat = el.dataset.category || 'other';
+          if (!buckets.has(cat)) buckets.set(cat, []);
+          buckets.get(cat)!.push(el);
+        }
+        const queues = Array.from(buckets.values());
+        const out: HTMLElement[] = [];
+        let added = true;
+        while (added) {
+          added = false;
+          for (const q of queues) {
+            if (q.length) {
+              out.push(q.shift()!);
+              added = true;
+            }
+          }
+        }
+        return out;
+      }
+
       function rotateTrendingOnVisit() {
         if (!feed || current === 'new') return;
-        try {
-          const rot = (Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1) % 1000;
-          sessionStorage.setItem('beednd_feed_rot', String(rot));
-          // Keep SSR order on first cold paint to prevent Mobile CLS; rotate on subsequent visits
-          if (rot <= 1) return;
-          const brandTrending: HTMLElement[] = [];
-          const gadgetTrending: HTMLElement[] = [];
-          const regular: HTMLElement[] = [];
-          wrappers.forEach((w) => {
-            if (w.dataset.trending === 'true') {
-              if (w.dataset.productGadget === 'true') gadgetTrending.push(w);
-              else brandTrending.push(w);
-            } else {
-              regular.push(w);
-            }
-          });
-          if (brandTrending.length > 1 || gadgetTrending.length > 0) {
-            const bOff = brandTrending.length > 1 ? (rot * 3) % brandTrending.length : 0;
-            const gOff = gadgetTrending.length > 1 ? rot % gadgetTrending.length : 0;
-            const rotBrands = [...brandTrending.slice(bOff), ...brandTrending.slice(0, bOff)];
-            const rotGadgets = [...gadgetTrending.slice(gOff), ...gadgetTrending.slice(0, gOff)];
-
-            // Interleave 1 product-gadget deal after every 3 regular brand deals so they never cluster together
-            const merged: HTMLElement[] = [];
-            let gi = 0;
-            for (let i = 0; i < rotBrands.length; i++) {
-              merged.push(rotBrands[i]);
-              if ((i + 1) % 3 === 0 && gi < rotGadgets.length) {
-                merged.push(rotGadgets[gi++]);
-              }
-            }
-            while (gi < rotGadgets.length) {
-              merged.push(rotGadgets[gi++]);
-            }
-
-            const frag = document.createDocumentFragment();
-            merged.forEach((w) => frag.appendChild(w));
-            regular.forEach((w) => frag.appendChild(w));
-            feed.appendChild(frag);
+        // Keep SSR order on first cold paint to prevent Mobile CLS; rotate on subsequent visits
+        if (visitRot <= 1) return;
+        const brandTrending: HTMLElement[] = [];
+        const affTrending: HTMLElement[] = [];
+        const gadgetTrending: HTMLElement[] = [];
+        const regular: HTMLElement[] = [];
+        wrappers.forEach((w) => {
+          if (w.dataset.trending === 'true') {
+            if (w.dataset.productGadget === 'true') gadgetTrending.push(w);
+            else if (w.dataset.affiliate === 'true') affTrending.push(w);
+            else brandTrending.push(w);
+          } else {
+            regular.push(w);
           }
-        } catch {}
+        });
+        const divBrands = diversifyByCategory(brandTrending);
+        const divAffs = diversifyByCategory(affTrending);
+        const bOff = divBrands.length > 1 ? (visitRot * 2) % divBrands.length : 0;
+        const aOff = divAffs.length > 1 ? (visitRot * 2) % divAffs.length : 0;
+        const gOff = gadgetTrending.length > 1 ? visitRot % gadgetTrending.length : 0;
+        const rotBrands = [...divBrands.slice(bOff), ...divBrands.slice(0, bOff)];
+        const rotAffs = [...divAffs.slice(aOff), ...divAffs.slice(0, aOff)];
+        const rotGadgets = [...gadgetTrending.slice(gOff), ...gadgetTrending.slice(0, gOff)];
+
+        // Mix diverse brands + affiliate deals prominently, with 1 gadget every 3 regular items
+        const merged: HTMLElement[] = [];
+        let bi = 0;
+        let ai = 0;
+        let gi = 0;
+        let slot = 0;
+        while (bi < rotBrands.length || ai < rotAffs.length) {
+          if (ai < rotAffs.length && (slot % 2 === 1 || bi >= rotBrands.length)) {
+            merged.push(rotAffs[ai++]);
+          } else if (bi < rotBrands.length) {
+            merged.push(rotBrands[bi++]);
+          }
+          slot++;
+          if (slot % 4 === 0 && gi < rotGadgets.length) {
+            merged.push(rotGadgets[gi++]);
+          }
+        }
+        while (gi < rotGadgets.length) merged.push(rotGadgets[gi++]);
+
+        const frag = document.createDocumentFragment();
+        merged.forEach((w) => frag.appendChild(w));
+        diversifyByCategory(regular).forEach((w) => frag.appendChild(w));
+        feed.appendChild(frag);
       }
 
       function personalizeFeed() {
@@ -422,9 +472,14 @@ const structuredData = [
 
       function refresh() {
         if (current === 'new' && feed) {
-          const sorted = [...wrappers].sort((a, b) => Number(b.dataset.ts || 0) - Number(a.dataset.ts || 0));
+          const sorted = diversifyByCategory([...wrappers].sort((a, b) => Number(b.dataset.ts || 0) - Number(a.dataset.ts || 0)));
+          const newOnly = sorted.filter((w) => matches(w, 'new'));
+          const rest = sorted.filter((w) => !matches(w, 'new'));
+          const off = visitRot > 1 && newOnly.length > 1 ? ((visitRot - 1) * 3) % newOnly.length : 0;
+          const rotNew = [...newOnly.slice(off), ...newOnly.slice(0, off)];
           const frag = document.createDocumentFragment();
-          sorted.forEach((w) => frag.appendChild(w));
+          rotNew.forEach((w) => frag.appendChild(w));
+          rest.forEach((w) => frag.appendChild(w));
           feed.appendChild(frag);
         } else if (!personalizedOnce) {
           rotateTrendingOnVisit();
@@ -450,6 +505,12 @@ const structuredData = [
       buttons.forEach((button) =>
         button.addEventListener('click', () => {
           current = button.dataset.typeFilter || 'all';
+          try {
+            const url = new URL(window.location.href);
+            if (current === 'all') url.searchParams.delete('type');
+            else url.searchParams.set('type', current);
+            window.history.replaceState(null, '', url.toString());
+          } catch {}
           buttons.forEach((b) => {
             const active = b.dataset.typeFilter === current;
             b.classList.toggle('btn-primary', active);
