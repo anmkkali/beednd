@@ -26,7 +26,7 @@ Below is BeeDND's complete breakdown of verified US AI tools offers live right n
 | **[Bolt.new](/brands/bolt/)** | Full-stack AI Web & App Coding in Browser | **Free Tier** + up to 28% off yearly billing | [View Bolt.new Deals](/brands/bolt/) |
 | **[Systeme.io](/brands/systeme-io/)** | Funnels, Email Automation & Online Courses | **Free Forever Plan** ($0/mo, 2,000 contacts) + 2 months free yearly | [View Systeme.io Deals](/brands/systeme-io/) |
 | **[Gamma](/brands/gamma/)** | AI Pitch Decks, Docs & Microsites | **Free Tier** with starter AI credits | [View Gamma Deals](/brands/gamma/) |
-| **[Groq](/brands/groq/)** | Ultra-Fast LLM Inference & API Testing | **Free Developer Tier** with generous rate limits | [View Groq Deals](/brands/groq/) |
+| **[Groq](/brands/groq-cloud/)** | Ultra-Fast LLM Inference & API Testing | **Free Developer Tier** with generous rate limits | [View Groq Deals](/brands/groq-cloud/) |
 | **[Kling AI](/brands/kling-ai/)** | AI Video Generation & Motion Clips | **Free Daily Credits** for testing video prompts | [View Kling AI Deals](/brands/kling-ai/) |
 | **[Lovable](/brands/lovable/)** | Prompt-to-Product React & Supabase Apps | **Free Daily Prompt Credits** | [View Lovable Deals](/brands/lovable/) |
 
@@ -50,7 +50,7 @@ Instead of paying for five overlapping tools on day one, map each stage of your 
 - **[Kling AI](/brands/kling-ai/)** gives creators daily free credits to test product teasers and social reels before committing to a monthly video plan.
 
 ### 4. Fast AI Inference & Internal Automations (`Groq`)
-- Developers building internal Slack bots, summarizers, or customer support helpers can run open-weight models on **[Groq](/brands/groq/)**'s free API tier before moving to paid throughput.
+- Developers building internal Slack bots, summarizers, or customer support helpers can run open-weight models on **[Groq](/brands/groq-cloud/)**'s free API tier before moving to paid throughput.
 
 ### 5. Meeting Notes & Transcription (`Notta AI`)
 - If your US team runs daily Zoom or Google Meet calls, **[Notta AI](/brands/notta-ai/)** offers a free starter tier (120 minutes/month, 3-minute per-recording cap) so you can test bilingual transcription accuracy before upgrading to annual Pro.

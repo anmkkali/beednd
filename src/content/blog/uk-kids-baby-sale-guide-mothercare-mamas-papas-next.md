@@ -20,19 +20,19 @@ UK parents shopping for winter baby sleepsuits, organic cotton layers, prams, an
 
 | Brand | Best For | Verified UK Offer | Where Valid |
 |---|---|---|---|
-| **[MORI](/brands/mori/)** | Organic Bamboo & Cotton Baby Sleepsuits & Sleeping Bags | **Up to 60% Off** seasonal markdowns | Online & UK stockists |
+| **[MORI](/brands/mori-uk/)** | Organic Bamboo & Cotton Baby Sleepsuits & Sleeping Bags | **Up to 60% Off** seasonal markdowns | Online & UK stockists |
 | **[Mini Boden](/brands/mini-boden/)** | Durable Kids Coats, Knitwear & Party Dresses | **Up to 40% Off** seasonal styles | Official UK store |
 | **[JoJo Maman Bébé](/brands/jojo-maman-bebe/)** | Waterproof Puddle Suits, Maternity & Baby Gifts | **Up to 35% Off** selected lines | Online & UK stores |
 | **[Mothercare UK](/brands/mothercare-uk/)** | Prams, Car Seats, Nursery & Multipacks (via Boots) | **Up to 35% Off** baby & nursery gear | Online & participating UK stores |
-| **[Clarks Kids](/brands/clarks-kids/)** | School Shoes, First Walkers & Winter Boots | **Up to 30% Off** seasonal footwear | Online & UK branches |
-| **[Next Kids](/brands/next-kids/)** | Everyday Multipacks, Winter Coats & Occasionwear | **Up to 30% Off** clearance & VIP slots | Online & UK stores |
+| **[Clarks Kids](/brands/clarks-kids-uk/)** | School Shoes, First Walkers & Winter Boots | **Up to 30% Off** seasonal footwear | Online & UK branches |
+| **[Next Kids](/brands/next-kids-uk/)** | Everyday Multipacks, Winter Coats & Occasionwear | **Up to 30% Off** clearance & VIP slots | Online & UK stores |
 
 ---
 
 ## Brand-by-Brand UK Breakdown: What to Buy Where
 
 ### 1. MORI — Best for Newborn Sleepwear & Gift Sets (Up to 60% Off)
-**[MORI](/brands/mori/)** is known for ultra-soft bamboo and organic cotton sleepsuits, zip-up sleeping bags (1.5 & 2.5 TOG for UK winter), and hooded towels. Full-price sleepsuits are pricey (£30+), so waiting for their **up to 60% off** seasonal clearances is the best way to stock up on 3–6m and 6–12m bundles or newborn gifts.
+**[MORI](/brands/mori-uk/)** is known for ultra-soft bamboo and organic cotton sleepsuits, zip-up sleeping bags (1.5 & 2.5 TOG for UK winter), and hooded towels. Full-price sleepsuits are pricey (£30+), so waiting for their **up to 60% off** seasonal clearances is the best way to stock up on 3–6m and 6–12m bundles or newborn gifts.
 
 ### 2. Mini Boden — Best for Hand-Me-Down Winter Coats & Knitwear (Up to 40% Off)
 **[Mini Boden](/brands/mini-boden/)** winter coats, borg-lined hoodies, and cotton dresses hold up well across multiple kids and resell strongly on Vinted afterwards. At **40% off**, their price-per-wear often beats cheaper high-street coats that lose padding after two washes.
@@ -44,8 +44,8 @@ For UK nursery runs, **[JoJo Maman Bébé](/brands/jojo-maman-bebe/)** fleece-li
 **[Mothercare UK](/brands/mothercare-uk/)** operates through **[Boots UK](/brands/boots/)**, which unlocks a major stacking trick: when you buy nursery gear or baby clothes during **up to 35% off** promos, you still earn **Boots Advantage Card points** (plus extra parenting-club points events) on the discounted total!
 
 ### 5. Clarks Kids & Next Kids — School Term & Everyday Multipacks
-- **[Clarks Kids](/brands/clarks-kids/)** (**up to 30% off**) covers January school shoes and waterproof boots.
-- **[Next Kids](/brands/next-kids/)** (**up to 30% off**) is unbeatable for 5-pack joggers, thermal tops, and winter pyjamas — keep an eye out for Next's VIP/Boxing Day early-access clearance slots, where the best toddler sizes go in the first few hours.
+- **[Clarks Kids](/brands/clarks-kids-uk/)** (**up to 30% off**) covers January school shoes and waterproof boots.
+- **[Next Kids](/brands/next-kids-uk/)** (**up to 30% off**) is unbeatable for 5-pack joggers, thermal tops, and winter pyjamas — keep an eye out for Next's VIP/Boxing Day early-access clearance slots, where the best toddler sizes go in the first few hours.
 
 ---
 

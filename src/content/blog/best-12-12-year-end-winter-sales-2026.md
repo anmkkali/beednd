@@ -38,7 +38,7 @@ US shoppers see two completely different deal patterns in December: **physical r
 
 ### Top Verified US Retail & Software Offers
 - **[Walmart](/brands/walmart/) & [Target](/brands/target/):** Daily holiday Rollbacks, electronics bundles, and home-appliance markdowns with free shipping thresholds or same-day pickup.
-- **[Nike](/brands/nike/), [Adidas](/brands/adidas/), [Crocs](/brands/crocs/) & [Skechers](/brands/skechers/):** Member-only extra 20%–25% off clearance codes on winter sneakers, hoodies, and athleisure.
+- **[Nike](/brands/nike/), [Adidas](/brands/adidas-kids-us/), [Crocs](/brands/crocs/) & [Skechers](/brands/skechers/):** Member-only extra 20%–25% off clearance codes on winter sneakers, hoodies, and athleisure.
 - **[Bambu Lab](/brands/bambu-lab/):** Year-end 3D printer, filament, and maker bundle savings for creators and hobbyists.
 - **[J. Junaid Jamshed US](/deals/junaid-jamshed-us-sale-and-free-shipping-2026/):** Up to **50% Off** Sale Woman, Sale Man, and Boys & Girls collections plus **free US shipping on orders over $100**.
 - **[Systeme.io](/brands/systeme-io/), [Hostinger](/brands/hostinger/), [NordVPN](/brands/nordvpn/) & [Bolt.new](/brands/bolt/):** Permanent free tiers (`Systeme.io` Free Forever plan with 2,000 contacts and 3 funnels) plus 17%–75% off annual software and hosting billing.
@@ -57,7 +57,7 @@ In the UK, retailers discount winter coats, boots, and gifting aggressively from
 ### Top Verified UK Brands & Live Offers
 - **[Dr. Martens UK](/brands/dr-martens/):** Up to **50% Off** outlet footwear, bags, and accessories, up to 40% off seasonal sale styles, plus 10% welcome/student codes.
 - **[ASOS](/brands/asos/), [Boohoo](/brands/boohoo/), [AllSaints](/brands/allsaints/) & [Boden](/brands/boden/):** Rotating winter outerwear, knitwear, and partywear markdowns between 25% and 60% off.
-- **[MORI](/brands/mori/), [Mini Boden](/brands/mini-boden/), [JoJo Maman Bébé](/brands/jojo-maman-bebe/) & [Mothercare UK](/brands/mothercare-uk/):** Up to **35%–60% Off** winter baby sleepwear, prams, and kids clothing.
+- **[MORI](/brands/mori-uk/), [Mini Boden](/brands/mini-boden/), [JoJo Maman Bébé](/brands/jojo-maman-bebe/) & [Mothercare UK](/brands/mothercare-uk/):** Up to **35%–60% Off** winter baby sleepwear, prams, and kids clothing.
 - **[J. Junaid Jamshed UK](/deals/junaid-jamshed-gb-sale-2026/):** Tiered **15%–30% Off** UK online markdowns plus budget picks under £10.
 - **[Boots UK](/brands/boots/) & [Argos](/brands/argos/):** Strong December 3-for-2 gift sets, Advantage Card points boosts, and home-tech clearances.
 
@@ -73,8 +73,8 @@ December is peak shopping season across Dubai, Abu Dhabi, and Sharjah as **12.12
 
 ### Top Verified UAE Brands & Live Offers
 - **[6thStreet UAE](/brands/6thstreet-ae/):** Up to **60% Off** across footwear, bags, streetwear, and regional fashion brands, with extra promo codes frequently valid on sale items.
-- **[Ounass UAE](/brands/ounass/):** Up to **40%–50% Off** luxury designer fashion and accessories, plus extra savings on eligible UAE bank cards.
-- **[Namshi](/brands/namshi/) & [Centrepoint](/brands/centrepoint/):** Up to **60% Off** across Splash, Babyshop, Shoemart, and Lifestyle for family wardrobe and gifting orders.
+- **[Ounass UAE](/brands/ounass-uae/):** Up to **40%–50% Off** luxury designer fashion and accessories, plus extra savings on eligible UAE bank cards.
+- **[Namshi](/brands/namshi-ae/) & [Centrepoint](/brands/centrepoint/):** Up to **60% Off** across Splash, Babyshop, Shoemart, and Lifestyle for family wardrobe and gifting orders.
 - **[Noon UAE](/brands/noon/) & [Carrefour UAE](/brands/carrefour-uae/):** High-frequency 12.12 tech, home appliance, and grocery flash sales with same-day or next-day delivery.
 - **[J. Junaid Jamshed UAE](/deals/junaid-jamshed-ae-online-and-stores-2026/):** Available online via `jdot.ae` and in-store at Meena Bazaar (Bur Dubai), Oasis Mall (Al Quoz), Sharjah, and Al Wahda Mall (Abu Dhabi).
 
@@ -92,8 +92,8 @@ In Pakistan, December splits into two clear waves: **12.12 online marketplace dr
 - **[J. Junaid Jamshed Pakistan](/brands/junaid-jamshed/):** Running **Flat 20% & 40% Off** across Women's, Men's, Teens, and Fragrances on the official Sale page, alongside seasonal winter arrivals.
 - **[Sapphire](/brands/sapphire/):** Up to **50% Off** seasonal markdowns across unstitched khaddar, ready-to-wear, menswear, and home lines.
 - **[Khaadi](/brands/khaadi/), [Alkaram Studio](/brands/alkaram-studio/), [Outfitters](/brands/outfitters/) & [Breakout](/brands/breakout/):** Watch for mid-December winter clearance drops on coats, hoodies, unstitched 3-piece suits, and knitwear.
-- **[Daraz Pakistan](/brands/daraz-pk/):** The biggest **12.12 Grand Year-End Sale** hub in Pakistan — combining store flash vouchers, free-shipping collectibles, and instant bank-card discounts at checkout.
-- **Footwear & Kids:** **[Ndure](/brands/ndure/)**, **[Bata Pakistan](/brands/bata-pakistan/)**, **[Hush Puppies Pakistan](/brands/hush-puppies-pakistan/)**, and **[Stylo](/brands/stylo/)** run winter boot and school-shoe markdowns throughout December.
+- **[Daraz Pakistan](/brands/daraz/):** The biggest **12.12 Grand Year-End Sale** hub in Pakistan — combining store flash vouchers, free-shipping collectibles, and instant bank-card discounts at checkout.
+- **Footwear & Kids:** **[Ndure](/brands/ndure-pk/)**, **[Bata Pakistan](/brands/bata-pakistan/)**, **[Hush Puppies Pakistan](/brands/hush-puppies-pakistan/)**, and **[Stylo](/brands/stylo/)** run winter boot and school-shoe markdowns throughout December.
 
 ### How Pakistani Shoppers Stack Extra Savings
 1. **Use Bank Card Discount Days:** Check BeeDND's **[Bank Deals](/banks/)** directory before paying — **[HBL](/banks/hbl/)**, **[Meezan Bank](/banks/meezan/)**, **[Bank Alfalah](/banks/alfalah/)**, **[UBL](/banks/ubl/)**, and **[MCB](/banks/mcb/)** regularly offer extra 10%–35% off on dining, labs, fashion, and online marketplaces.

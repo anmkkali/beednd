@@ -23,9 +23,9 @@ Below is BeeDND's verified UK footwear & winter boot savings guide, covering liv
 | Brand | Best For | Live UK Offer | Extra Stacking |
 |---|---|---|---|
 | **[Dr. Martens UK](/brands/dr-martens/)** | Leather Boots, Chelsea Boots & Loafers | **Up to 50% Off** outlet footwear, bags & accessories; **up to 40% off** seasonal sale | **10% off** welcome code (new emails) + **10% off** student discount |
-| **[Clarks Kids](/brands/clarks-kids/)** | Kids School Shoes & Waterproof Winter Boots | **Up to 30% Off** seasonal styles | Check UK multi-buy & outlet markdowns |
+| **[Clarks Kids](/brands/clarks-kids-uk/)** | Kids School Shoes & Waterproof Winter Boots | **Up to 30% Off** seasonal styles | Check UK multi-buy & outlet markdowns |
 | **[Skechers](/brands/skechers/)** | Memory-Foam Walking & Work Trainers | **Up to 30%–40% Off** seasonal & outlet lines | Member email signup perks |
-| **[Nike](/brands/nike/) & [Adidas](/brands/adidas/)** | Winter Trainers, Running & Waterproof Trail | **Up to 40%–50% Off** seasonal clearance | Free member shipping + occasional extra 20% clearance codes |
+| **[Nike](/brands/nike/) & [Adidas](/brands/adidas-kids-us/)** | Winter Trainers, Running & Waterproof Trail | **Up to 40%–50% Off** seasonal clearance | Free member shipping + occasional extra 20% clearance codes |
 
 ---
 
@@ -38,7 +38,7 @@ Below is BeeDND's verified UK footwear & winter boot savings guide, covering liv
 - **10% Welcome & Student Codes:** New email subscribers and verified UK students (via UNiDAYS/Student Beans) get a **10% off code** — which normally applies to full-price icons like classic black 1460s that rarely enter the outlet.
 
 ### 2. Clarks & Clarks Kids — School Shoes & Waterproof Gore-Tex Boots
-For UK families, **[Clarks Kids](/brands/clarks-kids/)** seasonal **up to 30% off** markdowns are ideal for buying the next half-size up in school shoes and winter Gore-Tex boots before the January school term starts. Always use their in-store or printable foot gauge before ordering sale sizes online.
+For UK families, **[Clarks Kids](/brands/clarks-kids-uk/)** seasonal **up to 30% off** markdowns are ideal for buying the next half-size up in school shoes and winter Gore-Tex boots before the January school term starts. Always use their in-store or printable foot gauge before ordering sale sizes online.
 
 ### 3. Skechers, Nike & Adidas — Everyday Walking & Gym Shoes
 When buying everyday trainers in the UK, compare the official brand's own **Member Outlet** against multi-brand UK retailers like **[ASOS](/brands/asos/)**, **[JD Sports](/brands/jd-sports/)**, and **[Argos](/brands/argos/)**. Official brand outlets frequently offer free returns and extra 20% member-only clearance weekends that beat high-street prices.

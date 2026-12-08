@@ -5,7 +5,7 @@ published_date: "2026-11-18T09:00:00Z"
 author: "BeeDND Team"
 hero_image: "/images/blog/seasonal-sale-calendar-figma.webp"
 target_country: "GLOBAL"
-featured_deal_ids: ["khaadi-summer-clearance-50-off", "nike-members-extra-25-off"]
+featured_deal_ids: ["khaadi-summer-clearance-50-off", "nike-dec-2026-offer"]
 tags: ["shopping calendar", "fashion sales", "seasonal discounts"]
 is_published: true
 ---

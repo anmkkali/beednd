@@ -24,8 +24,8 @@ Instead of wasting time on expired coupon blogs, here is BeeDND's complete UAE f
 |---|---|---|---|
 | **[6thStreet UAE](/brands/6thstreet-ae/)** | Sneakers, Bags, Streetwear & High-Street | **Up to 60% Off** | Check app-only extra % codes at checkout |
 | **[Centrepoint](/brands/centrepoint/)** | Family Fashion (Splash, Babyshop, Lifestyle, Shoemart) | **Up to 60% Off** | Combines Shukran loyalty points + seasonal markdowns |
-| **[Namshi](/brands/namshi/)** | Everyday Fashion, Sportswear & Beauty | **Up to 60% Off** | Look for extra 10%–15% bank card promos |
-| **[Ounass UAE](/brands/ounass/)** | Luxury Designer Apparel, Bags & Watches | **Up to 40%–50% Off** | Extra 10% off on eligible UAE bank cards |
+| **[Namshi](/brands/namshi-ae/)** | Everyday Fashion, Sportswear & Beauty | **Up to 60% Off** | Look for extra 10%–15% bank card promos |
+| **[Ounass UAE](/brands/ounass-uae/)** | Luxury Designer Apparel, Bags & Watches | **Up to 40%–50% Off** | Extra 10% off on eligible UAE bank cards |
 | **[J. Junaid Jamshed UAE](/deals/junaid-jamshed-ae-online-and-stores-2026/)** | Eastern Wear, Kurtas & Fragrances | **UAE Store & Mall Collections** | Online (`jdot.ae`) + Dubai/Abu Dhabi/Sharjah branches |
 
 ---
@@ -36,10 +36,10 @@ Instead of wasting time on expired coupon blogs, here is BeeDND's complete UAE f
 **[6thStreet](/brands/6thstreet-ae/)** carries Adidas, Nike, Aldo, Charles & Keith, Tommy Hilfiger, Levi's, and Dune London under one roof. During seasonal sales, discounts reach **up to 60% off**, and app shoppers regularly get extra sitewide promo codes that stack on top of marked-down sneakers and handbags.
 
 ### 2. Ounass UAE — Best for Luxury Designer Savings
-When shopping luxury labels in Dubai or Riyadh, **[Ounass](/brands/ounass/)** offers **40% to 50% off** end-of-season designer pieces plus 2-hour delivery inside Dubai. On top of seasonal markdowns, eligible UAE credit cards frequently unlock an extra 10% off — turning a AED 2,000 bag or jacket into a substantial saving.
+When shopping luxury labels in Dubai or Riyadh, **[Ounass](/brands/ounass-uae/)** offers **40% to 50% off** end-of-season designer pieces plus 2-hour delivery inside Dubai. On top of seasonal markdowns, eligible UAE credit cards frequently unlock an extra 10% off — turning a AED 2,000 bag or jacket into a substantial saving.
 
 ### 3. Namshi — Best for Fast Trend & Sportswear Drops
-**[Namshi](/brands/namshi/)** runs aggressive weekend and mid-month markdowns (**up to 60% off**) across Mango, Vero Moda, Puma, Nike, and local Modest wear brands, with fast next-day shipping across the UAE.
+**[Namshi](/brands/namshi-ae/)** runs aggressive weekend and mid-month markdowns (**up to 60% off**) across Mango, Vero Moda, Puma, Nike, and local Modest wear brands, with fast next-day shipping across the UAE.
 
 ### 4. Centrepoint — Best for Family, Kids & Budget Basics
 Owned by Landmark Group, **[Centrepoint](/brands/centrepoint/)** bundles **Splash, Babyshop, Shoemart, and Lifestyle** in a single checkout. Combining up to 60% seasonal discounts with **Shukran rewards** makes it one of the highest-value options for families in Dubai, Sharjah, and Abu Dhabi.

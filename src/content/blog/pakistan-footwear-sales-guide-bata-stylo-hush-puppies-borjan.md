@@ -22,10 +22,10 @@ Below is BeeDND's verified December 2026 Pakistan footwear sales guide, includin
 
 | Brand | Best For | Live Offer | Delivery & Where Valid |
 |---|---|---|---|
-| **[Bata Pakistan](/brands/bata-pk/)** | Everyday Sneakers, School Shoes & Leather Casuals | **Up to 50% Off** Super Sale on marked pairs | Online & nationwide PK stores (delivery ~Rs. 149) |
+| **[Bata Pakistan](/brands/bata-pakistan/)** | Everyday Sneakers, School Shoes & Leather Casuals | **Up to 50% Off** Super Sale on marked pairs | Online & nationwide PK stores (delivery ~Rs. 149) |
 | **[Stylo](/brands/stylo/)** | Women's Sandals, Winter Khussas, Heels & Handbags | **Up to 51%–71% Off** seasonal & clearance lines | Online (`stylo.pk`) & 200+ Pakistan outlets |
-| **[Hush Puppies Pakistan](/brands/hush-puppies/)** | Cushioned Leather Formals, Loafers & Comfort Boots | **Flat 20%–50% Off** selected seasonal articles | Online & mall outlets across Pakistan |
-| **[Borjan](/brands/borjan/)** | Men's & Women's Winter Boots, Pumps & Everyday Shoes | **Up to 50% Off** end-of-season markdowns | Online & nationwide retail stores |
+| **[Hush Puppies Pakistan](/brands/hush-puppies-pakistan/)** | Cushioned Leather Formals, Loafers & Comfort Boots | **Flat 20%–50% Off** selected seasonal articles | Online & mall outlets across Pakistan |
+| **[Borjan](/brands/borjan-pk/)** | Men's & Women's Winter Boots, Pumps & Everyday Shoes | **Up to 50% Off** end-of-season markdowns | Online & nationwide retail stores |
 | **[Shoe Planet](/brands/shoe-planet/)** | Men's Formals, Loafers & Women's Casuals | **Up to 70% Off** Season End Sale (1,300+ pairs) | Online & participating outlets |
 | **[Metro Shoes](/brands/metro-shoes/)** | Bridal, Party Heels, Men's Comfort & Bags | **Flat 25%–70% Off** selected seasonal collections | Online & Pakistan branches |
 
@@ -34,13 +34,13 @@ Below is BeeDND's verified December 2026 Pakistan footwear sales guide, includin
 ## Brand-by-Brand Breakdown: Where to Buy What
 
 ### 1. Bata Pakistan — Best for School Shoes, Running & Family Basics
-**[Bata Pakistan](/brands/bata-pk/)** runs its Super Sale (**up to 50% off** marked pairs) primarily on selected online and seasonal inventory with no promo code required — prices drop directly on the product page. Standard nationwide shipping is roughly **Rs. 149** unless a free-delivery threshold promo is active.
+**[Bata Pakistan](/brands/bata-pakistan/)** runs its Super Sale (**up to 50% off** marked pairs) primarily on selected online and seasonal inventory with no promo code required — prices drop directly on the product page. Standard nationwide shipping is roughly **Rs. 149** unless a free-delivery threshold promo is active.
 
 ### 2. Stylo & Metro Shoes — Best for Women's Festive, Winter & Everyday Footwear
 **[Stylo](/brands/stylo/)** and **[Metro Shoes](/brands/metro-shoes/)** aggressively clear outgoing collections at **25% to 71% off** in December before new Spring/Eid launches arrive. Common sizes (EU 37–39 / UK 5–7) sell out fastest online, so checking both the website and local mall counters pays off.
 
 ### 3. Hush Puppies & Borjan — Best for Work Formals & Winter Boots
-If you walk or stand all day at an office, **[Hush Puppies](/brands/hush-puppies/)** cushioned insoles and **[Borjan](/brands/borjan/)** leather loafers/boots deliver far better longevity than unbranded market pairs. Waiting for **20%–50% seasonal sales** brings genuine leather formals down into mid-range pricing.
+If you walk or stand all day at an office, **[Hush Puppies](/brands/hush-puppies-pakistan/)** cushioned insoles and **[Borjan](/brands/borjan-pk/)** leather loafers/boots deliver far better longevity than unbranded market pairs. Waiting for **20%–50% seasonal sales** brings genuine leather formals down into mid-range pricing.
 
 ### 4. Shoe Planet — Deepest Multi-Category Clearance Inventory
 With **1,300+ discounted SKUs** during its Season End Sale (**up to 70% off**), **[Shoe Planet](/brands/shoe-planet/)** is one of the best stops for men's loafers, dress shoes, and budget winter sneakers under Rs. 3,500–Rs. 5,000.

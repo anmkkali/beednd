@@ -24,7 +24,7 @@ Below is BeeDND's verified December 2026 Saudi Arabia kids & baby deals guide, i
 |---|---|---|---|
 | **[Mothercare Saudi Arabia](/brands/mothercare-sa/)** | Newborn Essentials, Strollers & Sleepwear | **Up to 75% Off** Dec Sale + extra **10% off** (`VLCKY`) | Free delivery over SAR 99; Alshaya Aura points |
 | **[Babyshop Saudi Arabia](/brands/babyshop-sa/)** | Everyday Baby Clothes, Nursery & Feeding | **Up to 35% Off** seasonal markdowns | Earn & burn **Shukran** points online & in-store |
-| **[Mamas & Papas KSA](/brands/mamas-papas-ksa/)** | Premium Prams, Nursery Sets & Giftwear | **Up to 35% Off** selected lines | Online & participating KSA mall boutiques |
+| **[Mamas & Papas KSA](/brands/mamas-and-papas-sa/)** | Premium Prams, Nursery Sets & Giftwear | **Up to 35% Off** selected lines | Online & participating KSA mall boutiques |
 | **[Hops and Pops](/brands/hops-and-pops/)** | Kids Plush Toys & Gift Bundles (Age 3+) | **Up to 30% Off** bundle tiers (`15%` / `25%` / `30%`) | Free shipping; 15-day returns |
 | **[Myimagix](/brands/myimagix/)** | Kids STEM & Crystal Projection Gifts | **$149 vs $199** (25% off) | Direct store offer |
 
@@ -39,13 +39,13 @@ Operated in KSA by Alshaya Group, **[Mothercare Saudi Arabia](/brands/mothercare
 **[Babyshop KSA](/brands/babyshop-sa/)** (part of Centrepoint / Landmark Group) is the go-to choice for budget-friendly multipacks, toddler winter jackets, bottles, and travel gear. During seasonal **up to 35% off** drops, always sign in to your **Shukran** account so every riyal spent earns points toward your next diaper, wipe, or clothing restock.
 
 ### 3. Mamas & Papas KSA — Best for Big-Ticket Strollers & Nursery Gear
-High-ticket items like travel systems, ISOFIX car seats, and wooden cribs rarely drop 50%, so **up to 35% off** at **[Mamas & Papas KSA](/brands/mamas-papas-ksa/)** saves hundreds of Saudi Riyals on a single purchase. Compare online bundle prices with Riyadh Park, Red Sea Mall, and Mall of Dhahran stock before buying.
+High-ticket items like travel systems, ISOFIX car seats, and wooden cribs rarely drop 50%, so **up to 35% off** at **[Mamas & Papas KSA](/brands/mamas-and-papas-sa/)** saves hundreds of Saudi Riyals on a single purchase. Compare online bundle prices with Riyadh Park, Red Sea Mall, and Mall of Dhahran stock before buying.
 
 ### 4. Hops and Pops — Best for Multi-Kid Gift Bundles
 When buying birthday or winter holiday gifts for multiple kids, **[Hops and Pops](/brands/hops-and-pops/)** uses automatic quantity tiers: **15% off 2 items, 25% off 3 items, and 30% off 4+ items** with no minimum spend.
 
 ### 5. Mumzworld & FirstCry KSA — Best for Diapers, Formula & Multi-Brand Gear
-When comparing strollers, bulk diaper boxes, or feeding bottles in Saudi Arabia, always cross-check **[Mumzworld](/brands/mumzworld/)** and **[FirstCry](/brands/firstcry/)** against Centrepoint/Babyshop. Multi-brand baby marketplaces frequently run extra app-only SAR 50–100 off codes on orders above SAR 400–600, especially during Riyadh Season and end-of-year sales.
+When comparing strollers, bulk diaper boxes, or feeding bottles in Saudi Arabia, always cross-check **[Mumzworld](/brands/mumzworld-sa/)** and **[FirstCry](/brands/firstcry-sa/)** against Centrepoint/Babyshop. Multi-brand baby marketplaces frequently run extra app-only SAR 50–100 off codes on orders above SAR 400–600, especially during Riyadh Season and end-of-year sales.
 
 ---
 
