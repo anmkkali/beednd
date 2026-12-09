@@ -1,0 +1,413 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/common/Icon.astro';
+
+const field =
+  'mt-1.5 w-full border editorial-rule bg-base-950/60 px-3.5 py-2.5 text-[14.5px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
+
+const countries = [
+  'Global / Worldwide',
+  'United States (US)',
+  'United Kingdom (UK)',
+  'United Arab Emirates (UAE)',
+  'Pakistan (PK)',
+  'Saudi Arabia (SA)',
+  'Canada (CA)',
+  'India (IN)',
+  'Australia (AU)',
+  'Germany (DE)',
+  'Netherlands (NL)',
+  'Turkey (TR)',
+  'Other',
+];
+---
+
+<BaseLayout
+  title="Brand Partner Login & Signup — BeeDND Hive"
+  description="Sign up or log in to BeeDND Hive using your official brand work email to submit deals, track outbound clicks, and manage your brand offers."
+  canonical="https://beednd.com/hive/login/"
+  wideMain={true}
+  showTopAd={false}
+  showBottom={false}
+>
+  <section class="mx-auto max-w-3xl py-4 sm:py-8">
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-3 border-b editorial-rule pb-4">
+      <div>
+        <a href="/submit-deal/" class="inline-flex items-center gap-1.5 text-[12.5px] font-medium text-ink-muted hover:text-ink">
+          <span>← Back to BeeDND Hive</span>
+        </a>
+        <h1 class="mt-2 font-serif text-3xl text-ink sm:text-4xl">BeeDND Hive Brand Portal</h1>
+        <p class="mt-1 text-[14px] text-ink-muted">
+          Official work-email access only (Gmail, Yahoo &amp; Outlook are blocked to keep spam out).
+        </p>
+      </div>
+      <span class="rounded border editorial-rule bg-base-900 px-3 py-1 text-[12px] font-semibold text-ink">
+        100% Free till Jan 5, 2027
+      </span>
+    </div>
+
+    <!-- Mode Switcher -->
+    <div class="mb-6 grid grid-cols-2 border editorial-rule bg-base-900/40 p-1">
+      <button
+        type="button"
+        id="tab-signup"
+        class="bg-ink px-4 py-2.5 text-[13.5px] font-semibold text-base-950 transition-colors"
+      >
+        New Brand Signup
+      </button>
+      <button
+        type="button"
+        id="tab-login"
+        class="px-4 py-2.5 text-[13.5px] font-semibold text-ink-muted transition-colors hover:text-ink"
+      >
+        Brand Login
+      </button>
+    </div>
+
+    <!-- Step Indicator (Signup) -->
+    <div id="signup-steps-bar" class="mb-6 grid grid-cols-3 gap-2 text-[12px] font-semibold">
+      <div id="ind-1" class="border border-ink bg-ink/10 px-3 py-2 text-ink">1. Brand &amp; Work Email</div>
+      <div id="ind-2" class="border editorial-rule px-3 py-2 text-ink-muted">2. Verify OTP Code</div>
+      <div id="ind-3" class="border editorial-rule px-3 py-2 text-ink-muted">3. Choose Plan &amp; Billing</div>
+    </div>
+
+    <div class="border editorial-rule bg-base-900/50 p-6 sm:p-8">
+      <!-- STEP 1A: SIGNUP FORM -->
+      <form id="hive-signup-form" class="space-y-4">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Brand Name *
+            <input name="brand_name" type="text" required placeholder="e.g. Red Room Supply Co." class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Brand Website *
+            <input name="website_url" type="url" required placeholder="https://yourbrand.com" class={field} />
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Your Designation / Role *
+            <input name="designation" type="text" required placeholder="e.g. Founder / Marketing Lead" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Primary Target Market *
+            <select name="country" required class={field}>
+              {countries.map((c) => <option value={c}>{c}</option>)}
+            </select>
+          </label>
+        </div>
+
+        <label class="block text-[13px] font-semibold text-ink">
+          Official Work Email * <span class="font-normal text-ink-muted">(No Gmail / Yahoo / Outlook)</span>
+          <input name="email" type="email" required placeholder="marketing@yourbrand.com" class={field} />
+        </label>
+
+        <p id="signup-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
+
+        <button type="submit" id="signup-btn" class="btn-primary inline-flex items-center gap-2 px-5 py-3 text-[14px] font-semibold">
+          <span>Continue &amp; Send Verification Code</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </button>
+      </form>
+
+      <!-- STEP 1B: LOGIN FORM -->
+      <form id="hive-login-form" class="hidden space-y-4">
+        <label class="block text-[13px] font-semibold text-ink">
+          Registered Work Email *
+          <input name="email" type="email" required placeholder="you@yourbrand.com" class={field} />
+        </label>
+        <p class="text-[12.5px] text-ink-muted">
+          We'll send a 6-digit one-time verification code to your work email from <code>nectar@beednd.com</code>.
+        </p>
+        <p id="login-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
+        <button type="submit" id="login-btn" class="btn-primary inline-flex items-center gap-2 px-5 py-3 text-[14px] font-semibold">
+          <span>Send 6-Digit Login Code</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </button>
+      </form>
+
+      <!-- STEP 2: OTP VERIFY -->
+      <form id="hive-otp-form" class="hidden space-y-4">
+        <p class="text-[14px] text-ink">
+          Enter the 6-digit code sent to <strong id="otp-target-email"></strong>:
+        </p>
+        <label class="block text-[13px] font-semibold text-ink">
+          6-Digit Verification Code *
+          <input
+            name="otp"
+            type="text"
+            inputmode="numeric"
+            maxlength="6"
+            required
+            placeholder="123456"
+            class="mt-1.5 w-full border editorial-rule bg-base-950/60 px-4 py-3 text-center font-mono text-2xl tracking-[0.4em] text-ink focus:border-ink focus:outline-none"
+          />
+        </label>
+        <p id="otp-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="submit" id="otp-btn" class="btn-primary inline-flex items-center gap-2 px-5 py-3 text-[14px] font-semibold">
+            <span>Verify &amp; Continue</span>
+            <Icon name="arrow" class="h-4 w-4" />
+          </button>
+          <button type="button" id="otp-back-btn" class="border editorial-rule px-4 py-3 text-[13.5px] font-semibold text-ink-muted hover:text-ink">
+            Change Email
+          </button>
+        </div>
+      </form>
+
+      <!-- STEP 3: CHOOSE PLAN + CARD VERIFICATION -->
+      <form id="hive-plan-form" class="hidden space-y-5">
+        <div>
+          <h2 class="font-serif text-2xl text-ink">Choose Your Launch Plan</h2>
+          <p class="mt-1 text-[13.5px] text-ink-muted">
+            All plans are <strong>$0 until January 5, 2027</strong>. You can pause deals, remove billing details, or cancel anytime from your dashboard.
+          </p>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-3">
+          <label class="cursor-pointer border editorial-rule bg-base-950/40 p-4 has-[:checked]:border-ink has-[:checked]:bg-ink/5">
+            <input type="radio" name="plan_tier" value="starter" class="sr-only" />
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">7 Days</p>
+            <p class="mt-1 font-serif text-xl text-ink">Starter Buzz</p>
+            <p class="mt-1 text-[14px] font-bold text-ink">$0 <span class="text-[12px] font-normal text-ink-muted line-through">$19</span></p>
+            <p class="mt-2 text-[12px] text-ink-muted">1 Deal Banner + FB Post</p>
+          </label>
+
+          <label class="cursor-pointer border border-ink bg-ink/5 p-4 has-[:checked]:border-ink has-[:checked]:bg-ink/10">
+            <input type="radio" name="plan_tier" value="standard" checked class="sr-only" />
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">15 Days • Popular</p>
+            <p class="mt-1 font-serif text-xl text-ink">Standard Hive</p>
+            <p class="mt-1 text-[14px] font-bold text-ink">$0 <span class="text-[12px] font-normal text-ink-muted line-through">$49</span></p>
+            <p class="mt-2 text-[12px] text-ink-muted">Brand Hub + SEO Blog + Banners</p>
+          </label>
+
+          <label class="cursor-pointer border editorial-rule bg-base-950/40 p-4 has-[:checked]:border-ink has-[:checked]:bg-ink/5">
+            <input type="radio" name="plan_tier" value="swarm" class="sr-only" />
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">30 Days • Max</p>
+            <p class="mt-1 font-serif text-xl text-ink">Full Swarm</p>
+            <p class="mt-1 text-[14px] font-bold text-ink">$0 <span class="text-[12px] font-normal text-ink-muted line-through">$99</span></p>
+            <p class="mt-2 text-[12px] text-ink-muted">4 SEO Blogs + 5 Social Channels</p>
+          </label>
+        </div>
+
+        <div class="border editorial-rule bg-base-950/40 p-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p class="text-[13.5px] font-semibold text-ink">Billing &amp; Anti-Spam Status</p>
+            <span class="rounded bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-500">$0 Charged Today</span>
+          </div>
+          <p class="mt-1.5 text-[12.5px] leading-relaxed text-ink-muted">
+            Your work email is verified. Card checkout activates after <strong>January 5, 2027</strong> via our secure payment partner (with optional $1 verification hold auto-refunded). You can cancel or pause deals anytime before Jan 5 with zero charges.
+          </p>
+          <label class="mt-3 flex items-start gap-2.5 text-[13px] text-ink">
+            <input type="checkbox" name="auto_renew" class="mt-1 h-4 w-4 accent-ink" />
+            <span>Notify me before January 5, 2027 so I can review or confirm continuation in my dashboard.</span>
+          </label>
+        </div>
+
+        <p id="plan-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
+
+        <button type="submit" id="plan-btn" class="btn-primary inline-flex items-center gap-2 px-6 py-3 text-[14px] font-semibold">
+          <span>Activate Free Partner Account &amp; Open Dashboard</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </button>
+      </form>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const tabSignup = document.getElementById('tab-signup');
+  const tabLogin = document.getElementById('tab-login');
+  const stepsBar = document.getElementById('signup-steps-bar');
+  const signupForm = document.getElementById('hive-signup-form') as HTMLFormElement | null;
+  const loginForm = document.getElementById('hive-login-form') as HTMLFormElement | null;
+  const otpForm = document.getElementById('hive-otp-form') as HTMLFormElement | null;
+  const planForm = document.getElementById('hive-plan-form') as HTMLFormElement | null;
+
+  const signupErr = document.getElementById('signup-err');
+  const loginErr = document.getElementById('login-err');
+  const otpErr = document.getElementById('otp-err');
+  const planErr = document.getElementById('plan-err');
+  const otpTargetEmail = document.getElementById('otp-target-email');
+  const otpBackBtn = document.getElementById('otp-back-btn');
+
+  let currentMode: 'signup' | 'login' = 'signup';
+  let pendingEmail = '';
+
+  // Redirect if already authenticated
+  fetch('/api/hive-auth')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => {
+      if (data?.authenticated) location.replace('/hive/dashboard/');
+    })
+    .catch(() => {});
+
+  function setStepIndicator(step: 1 | 2 | 3) {
+    [1, 2, 3].forEach((n) => {
+      const el = document.getElementById(`ind-${n}`);
+      if (!el) return;
+      el.classList.toggle('border-ink', n === step);
+      el.classList.toggle('bg-ink/10', n === step);
+      el.classList.toggle('text-ink', n === step);
+      el.classList.toggle('editorial-rule', n !== step);
+      el.classList.toggle('text-ink-muted', n !== step);
+    });
+  }
+
+  function switchTab(mode: 'signup' | 'login') {
+    currentMode = mode;
+    tabSignup?.classList.toggle('bg-ink', mode === 'signup');
+    tabSignup?.classList.toggle('text-base-950', mode === 'signup');
+    tabSignup?.classList.toggle('text-ink-muted', mode !== 'signup');
+    tabLogin?.classList.toggle('bg-ink', mode === 'login');
+    tabLogin?.classList.toggle('text-base-950', mode === 'login');
+    tabLogin?.classList.toggle('text-ink-muted', mode !== 'login');
+
+    stepsBar?.classList.toggle('hidden', mode === 'login');
+    signupForm?.classList.toggle('hidden', mode !== 'signup');
+    loginForm?.classList.toggle('hidden', mode !== 'login');
+    otpForm?.classList.add('hidden');
+    planForm?.classList.add('hidden');
+    setStepIndicator(1);
+  }
+
+  tabSignup?.addEventListener('click', () => switchTab('signup'));
+  tabLogin?.addEventListener('click', () => switchTab('login'));
+  otpBackBtn?.addEventListener('click', () => switchTab(currentMode));
+
+  if (location.search.includes('mode=login')) switchTab('login');
+
+  signupForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    signupErr?.classList.add('hidden');
+    const fd = new FormData(signupForm);
+    const btn = document.getElementById('signup-btn') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('/api/hive-auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'send-otp',
+          mode: 'signup',
+          brand_name: fd.get('brand_name'),
+          website_url: fd.get('website_url'),
+          designation: fd.get('designation'),
+          country: fd.get('country'),
+          email: fd.get('email'),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Could not send code.');
+      pendingEmail = data.email;
+      if (otpTargetEmail) otpTargetEmail.textContent = pendingEmail;
+      signupForm.classList.add('hidden');
+      otpForm?.classList.remove('hidden');
+      setStepIndicator(2);
+    } catch (err: any) {
+      if (signupErr) {
+        signupErr.textContent = err?.message || 'Signup failed.';
+        signupErr.classList.remove('hidden');
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  });
+
+  loginForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    loginErr?.classList.add('hidden');
+    const fd = new FormData(loginForm);
+    const btn = document.getElementById('login-btn') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('/api/hive-auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'send-otp',
+          mode: 'login',
+          email: fd.get('email'),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Could not send login code.');
+      pendingEmail = data.email;
+      if (otpTargetEmail) otpTargetEmail.textContent = pendingEmail;
+      loginForm.classList.add('hidden');
+      otpForm?.classList.remove('hidden');
+    } catch (err: any) {
+      if (loginErr) {
+        loginErr.textContent = err?.message || 'Login failed.';
+        loginErr.classList.remove('hidden');
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  });
+
+  otpForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    otpErr?.classList.add('hidden');
+    const fd = new FormData(otpForm);
+    const btn = document.getElementById('otp-btn') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('/api/hive-auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'verify-otp',
+          email: pendingEmail,
+          otp: fd.get('otp'),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Invalid code.');
+      if (currentMode === 'login' && !data.is_new) {
+        location.replace('/hive/dashboard/');
+        return;
+      }
+      otpForm.classList.add('hidden');
+      planForm?.classList.remove('hidden');
+      setStepIndicator(3);
+    } catch (err: any) {
+      if (otpErr) {
+        otpErr.textContent = err?.message || 'Verification failed.';
+        otpErr.classList.remove('hidden');
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  });
+
+  planForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    planErr?.classList.add('hidden');
+    const fd = new FormData(planForm);
+    const btn = document.getElementById('plan-btn') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('/api/hive-auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'select-plan',
+          plan_tier: fd.get('plan_tier') || 'standard',
+          auto_renew: Boolean(fd.get('auto_renew')),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Could not activate plan.');
+      location.replace('/hive/dashboard/');
+    } catch (err: any) {
+      if (planErr) {
+        planErr.textContent = err?.message || 'Plan activation failed.';
+        planErr.classList.remove('hidden');
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  });
+</script>

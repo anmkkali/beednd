@@ -1,0 +1,522 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/common/Icon.astro';
+
+const field =
+  'mt-1.5 w-full border editorial-rule bg-base-950/60 px-3.5 py-2.5 text-[14px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
+
+const countries = [
+  'Global / Worldwide',
+  'United States (US)',
+  'United Kingdom (UK)',
+  'United Arab Emirates (UAE)',
+  'Pakistan (PK)',
+  'Saudi Arabia (SA)',
+  'Canada (CA)',
+  'India (IN)',
+  'Australia (AU)',
+  'Germany (DE)',
+  'Netherlands (NL)',
+  'Turkey (TR)',
+  'Other',
+];
+---
+
+<BaseLayout
+  title="Brand Partner Dashboard — BeeDND Hive"
+  description="Manage your verified brand deals, track real-time impressions, banner clicks, outbound /go/ store clicks, and billing settings on BeeDND Hive."
+  canonical="https://beednd.com/hive/dashboard/"
+  wideMain={true}
+  showTopAd={false}
+  showBottom={false}
+>
+  <div id="dash-loading" class="py-16 text-center text-[15px] text-ink-muted">
+    Loading your BeeDND Hive Partner Dashboard...
+  </div>
+
+  <div id="dash-root" class="hidden space-y-8 py-4">
+    <!-- Top Partner Header -->
+    <div class="flex flex-wrap items-center justify-between gap-4 border-b editorial-rule pb-5">
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="rounded border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-500">
+            Verified Work Email
+          </span>
+          <span id="dash-plan-badge" class="rounded border editorial-rule bg-base-900 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-ink">
+            Free Launch Plan
+          </span>
+        </div>
+        <h1 id="dash-brand-name" class="mt-2 font-serif text-3xl text-ink sm:text-4xl">Brand Dashboard</h1>
+        <p id="dash-email-line" class="mt-0.5 text-[13.5px] text-ink-muted"></p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button type="button" id="toggle-new-deal-btn" class="btn-primary inline-flex items-center gap-2 px-4 py-2.5 text-[13.5px] font-semibold">
+          <span>+ Submit New Deal</span>
+        </button>
+        <a id="dash-brand-link" href="/brands/" target="_blank" rel="noopener" class="border editorial-rule px-4 py-2.5 text-[13.5px] font-semibold text-ink hover:bg-base-900/60">
+          View Brand Page ↗
+        </a>
+        <button type="button" id="dash-logout-btn" class="border editorial-rule px-4 py-2.5 text-[13.5px] font-semibold text-ink-muted hover:text-ink">
+          Log Out
+        </button>
+      </div>
+    </div>
+
+    <!-- Inline New Deal Submission Panel -->
+    <section id="new-deal-panel" class="hidden border editorial-rule bg-base-900/50 p-6">
+      <div class="mb-4 flex items-center justify-between border-b editorial-rule pb-3">
+        <div>
+          <h2 class="font-serif text-2xl text-ink">Submit a Verified Deal or Promo Code</h2>
+          <p class="text-[13px] text-ink-muted">Auto-verified against your store URL — live within ~5–15 minutes once approved.</p>
+        </div>
+        <button type="button" id="close-new-deal-btn" class="text-[13px] font-semibold text-ink-muted hover:text-ink">Close ×</button>
+      </div>
+
+      <form id="dash-deal-form" class="space-y-4">
+        <div class="grid gap-4 sm:grid-cols-3">
+          <label class="block text-[13px] font-semibold text-ink sm:col-span-2">
+            Deal Headline *
+            <input name="title" type="text" required placeholder="e.g. Flat 30% Off Winter Collection + Free Shipping" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Discount Badge
+            <input name="badge_text" type="text" placeholder="e.g. 30% OFF" class={field} />
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-3">
+          <label class="block text-[13px] font-semibold text-ink">
+            Promo Code (optional)
+            <input name="code" type="text" placeholder="e.g. WINTER30" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Target Country / Market *
+            <select name="country" required class={field}>
+              {countries.map((c) => <option value={c}>{c}</option>)}
+            </select>
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Claim / Checkout Link *
+            <input name="claim_url" type="url" required placeholder="https://yourbrand.com/sale" class={field} />
+          </label>
+        </div>
+
+        <label class="block text-[13px] font-semibold text-ink">
+          Deal Terms &amp; Details *
+          <textarea name="details" rows="3" required placeholder="Minimum spend, eligible categories, expiry date..." class={field}></textarea>
+        </label>
+
+        <p id="dash-deal-status" class="hidden text-[13.5px] font-medium"></p>
+
+        <button type="submit" id="dash-deal-submit" class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold">
+          <span>Submit Deal for Instant Verification</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </button>
+      </form>
+    </section>
+
+    <!-- 4 Real-Time Analytics KPI Cards -->
+    <section aria-label="Live Performance Analytics">
+      <div class="mb-3 flex items-center justify-between">
+        <h2 class="font-serif text-2xl text-ink">Live Traffic &amp; Conversion Analytics</h2>
+        <span class="text-[12px] text-ink-muted">Tracked in real time via BeeDND &amp; /go/</span>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="border editorial-rule bg-base-900/40 p-5">
+          <p class="text-[12px] font-semibold uppercase tracking-wider text-ink-muted">Views / Impressions</p>
+          <p id="kpi-views" class="mt-2 font-serif text-3xl font-semibold text-ink">0</p>
+          <p class="mt-1 text-[12px] text-ink-muted">Brand &amp; deal page views</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-5">
+          <p class="text-[12px] font-semibold uppercase tracking-wider text-ink-muted">Banner &amp; Code Clicks</p>
+          <p id="kpi-banner" class="mt-2 font-serif text-3xl font-semibold text-ink">0</p>
+          <p class="mt-1 text-[12px] text-ink-muted">Deal card clicks + code copies</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-5">
+          <p class="text-[12px] font-semibold uppercase tracking-wider text-ink-muted">Outbound Store Clicks</p>
+          <p id="kpi-outbound" class="mt-2 font-serif text-3xl font-semibold text-ink">0</p>
+          <p class="mt-1 text-[12px] text-ink-muted">Real visitors sent to your store</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-5">
+          <p class="text-[12px] font-semibold uppercase tracking-wider text-ink-muted">Store CTR</p>
+          <p id="kpi-ctr" class="mt-2 font-serif text-3xl font-semibold text-ink">0%</p>
+          <p class="mt-1 text-[12px] text-ink-muted">Outbound clicks / Views</p>
+        </div>
+      </div>
+
+      <div id="kpi-countries-wrap" class="mt-3 flex flex-wrap items-center gap-2 border editorial-rule bg-base-900/30 px-4 py-2.5 text-[12.5px]">
+        <span class="font-semibold text-ink">Top Visitor Countries:</span>
+        <span id="kpi-countries" class="text-ink-muted">Collecting country breakdown...</span>
+      </div>
+    </section>
+
+    <!-- Submitted Deals & Visibility Controls -->
+    <section>
+      <div class="mb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <h2 class="font-serif text-2xl text-ink">Your Deals &amp; Discount Banners</h2>
+          <p class="text-[13px] text-ink-muted">Pause any discount banner to hide it from the main feed (your Brand Profile Page stays active).</p>
+        </div>
+      </div>
+
+      <div id="deals-empty" class="hidden border editorial-rule bg-base-900/30 p-8 text-center">
+        <p class="text-[15px] font-medium text-ink">No deals submitted yet.</p>
+        <p class="mt-1 text-[13.5px] text-ink-muted">Click <strong>+ Submit New Deal</strong> above to publish your first promo code or store sale.</p>
+      </div>
+
+      <div id="deals-list" class="space-y-3"></div>
+    </section>
+
+    <!-- Billing / Plan Control + Brand Profile -->
+    <section class="grid gap-6 border-t editorial-rule pt-8 lg:grid-cols-2">
+      <!-- Plan & Billing Control -->
+      <div class="border editorial-rule bg-base-900/40 p-6">
+        <h2 class="font-serif text-2xl text-ink">Plan, Card &amp; Renewal Controls</h2>
+        <p class="mt-1 text-[13.5px] text-ink-muted">
+          Free launch offer runs through <strong>January 5, 2027</strong>. Manage your tier, remove billing info, or cancel anytime.
+        </p>
+
+        <div class="mt-4 space-y-3 border-y editorial-rule py-4 text-[13.5px]">
+          <div class="flex items-center justify-between">
+            <span class="text-ink-muted">Current Tier</span>
+            <strong id="bill-tier" class="text-ink">Standard Hive</strong>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-ink-muted">Billing Status</span>
+            <strong id="bill-status" class="text-emerald-500">Free Launch ($0 till Jan 5, 2027)</strong>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-ink-muted">Payment Method</span>
+            <span id="bill-card" class="text-ink-muted">No card stored ($0 free launch)</span>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap gap-2.5">
+          <select id="bill-tier-select" class="border editorial-rule bg-base-950/60 px-3 py-2 text-[13px] text-ink">
+            <option value="starter">Starter Buzz ($19 after Jan 5)</option>
+            <option value="standard">Standard Hive ($49 after Jan 5)</option>
+            <option value="swarm">Full Swarm ($99 after Jan 5)</option>
+          </select>
+          <button type="button" id="bill-save-tier" class="btn-primary px-4 py-2 text-[13px] font-semibold">
+            Update Plan
+          </button>
+          <button type="button" id="bill-remove-card" class="border editorial-rule px-3.5 py-2 text-[13px] font-semibold text-ink-muted hover:text-ink">
+            Remove Card
+          </button>
+          <button type="button" id="bill-cancel-plan" class="border border-red-500/40 px-3.5 py-2 text-[13px] font-semibold text-red-500 hover:bg-red-500/10">
+            Cancel Plan
+          </button>
+        </div>
+        <p id="bill-msg" class="mt-3 hidden text-[13px] font-medium text-ink"></p>
+      </div>
+
+      <!-- Brand Profile Settings -->
+      <div class="border editorial-rule bg-base-900/40 p-6">
+        <h2 class="font-serif text-2xl text-ink">Brand Profile Settings</h2>
+        <form id="profile-form" class="mt-4 space-y-3">
+          <div class="grid gap-3 sm:grid-cols-2">
+            <label class="block text-[12.5px] font-semibold text-ink">
+              Brand Name
+              <input name="brand_name" type="text" required class={field} />
+            </label>
+            <label class="block text-[12.5px] font-semibold text-ink">
+              Website URL
+              <input name="website_url" type="url" required class={field} />
+            </label>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2">
+            <label class="block text-[12.5px] font-semibold text-ink">
+              Designation / Role
+              <input name="designation" type="text" class={field} />
+            </label>
+            <label class="block text-[12.5px] font-semibold text-ink">
+              Primary Market
+              <select name="country" class={field}>
+                {countries.map((c) => <option value={c}>{c}</option>)}
+              </select>
+            </label>
+          </div>
+          <p id="profile-msg" class="hidden text-[13px] font-medium text-ink"></p>
+          <button type="submit" class="btn-primary px-4 py-2 text-[13px] font-semibold">Save Brand Profile</button>
+        </form>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  const loading = document.getElementById('dash-loading');
+  const root = document.getElementById('dash-root');
+  const newDealPanel = document.getElementById('new-deal-panel');
+  const dealsList = document.getElementById('deals-list');
+  const dealsEmpty = document.getElementById('deals-empty');
+
+  const TIER_NAMES: Record<string, string> = {
+    starter: 'Starter Buzz (7 Days)',
+    standard: 'Standard Hive (15 Days)',
+    swarm: 'Full Swarm (30 Days)',
+  };
+
+  async function loadDashboard() {
+    try {
+      const res = await fetch('/api/hive-dashboard');
+      if (res.status === 401) {
+        location.replace('/hive/login/?mode=login');
+        return;
+      }
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Failed to load');
+      renderDashboard(data);
+    } catch {
+      if (loading) loading.textContent = 'Could not load dashboard. Please log in again.';
+    }
+  }
+
+  function renderDashboard(data: any) {
+    const { account, brand_slug, deals, analytics } = data;
+    loading?.classList.add('hidden');
+    root?.classList.remove('hidden');
+
+    const brandEl = document.getElementById('dash-brand-name');
+    const emailEl = document.getElementById('dash-email-line');
+    const planBadge = document.getElementById('dash-plan-badge');
+    const brandLink = document.getElementById('dash-brand-link') as HTMLAnchorElement | null;
+
+    if (brandEl) brandEl.textContent = account.brand_name;
+    if (emailEl) emailEl.textContent = `${account.email} · ${account.website_url || account.brand_domain}`;
+    if (planBadge) {
+      planBadge.textContent =
+        account.plan_status === 'cancelled'
+          ? 'Plan Cancelled'
+          : account.plan_status === 'paid'
+            ? `${TIER_NAMES[account.plan_tier] || 'Paid'} • Active`
+            : `${TIER_NAMES[account.plan_tier] || 'Free Launch'} • Free till Jan 5, 2027`;
+    }
+    if (brandLink && brand_slug) brandLink.href = `/brands/${brand_slug}/`;
+
+    // KPIs
+    const setTxt = (id: string, val: string | number) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = String(val);
+    };
+    setTxt('kpi-views', analytics.views.toLocaleString());
+    setTxt('kpi-banner', (analytics.banner_clicks + analytics.code_copies).toLocaleString());
+    setTxt('kpi-outbound', analytics.outbound_clicks.toLocaleString());
+    setTxt('kpi-ctr', `${analytics.ctr}%`);
+
+    const countriesEl = document.getElementById('kpi-countries');
+    if (countriesEl) {
+      countriesEl.textContent = analytics.top_countries.length
+        ? analytics.top_countries.map((c: any) => `${c.country} (${c.total})`).join(' · ')
+        : 'Traffic data will appear as shoppers view and click your offers.';
+    }
+
+    // Billing
+    setTxt('bill-tier', TIER_NAMES[account.plan_tier] || 'Standard Hive');
+    setTxt(
+      'bill-status',
+      account.plan_status === 'cancelled'
+        ? 'Cancelled (no future charges)'
+        : account.plan_status === 'paid'
+          ? 'Active Paid Plan'
+          : 'Free Launch ($0 till Jan 5, 2027)'
+    );
+    setTxt(
+      'bill-card',
+      account.card_last4 ? `${account.card_brand || 'Card'} ending in ${account.card_last4}` : 'No card stored ($0 free launch)'
+    );
+    const tierSelect = document.getElementById('bill-tier-select') as HTMLSelectElement | null;
+    if (tierSelect) tierSelect.value = account.plan_tier || 'standard';
+
+    // Profile form
+    const pf = document.getElementById('profile-form') as HTMLFormElement | null;
+    if (pf) {
+      (pf.elements.namedItem('brand_name') as HTMLInputElement).value = account.brand_name || '';
+      (pf.elements.namedItem('website_url') as HTMLInputElement).value = account.website_url || '';
+      (pf.elements.namedItem('designation') as HTMLInputElement).value = account.designation || '';
+      (pf.elements.namedItem('country') as HTMLSelectElement).value = account.country || 'Global / Worldwide';
+    }
+
+    // Deals list
+    if (!dealsList || !dealsEmpty) return;
+    if (!deals.length) {
+      dealsEmpty.classList.remove('hidden');
+      dealsList.innerHTML = '';
+      return;
+    }
+    dealsEmpty.classList.add('hidden');
+    dealsList.innerHTML = deals
+      .map((d: any) => {
+        const st = d.effective_status;
+        const badgeClass =
+          st === 'live'
+            ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-500'
+            : st === 'paused'
+              ? 'border-amber-500/40 bg-amber-500/10 text-amber-500'
+              : st === 'rejected'
+                ? 'border-red-500/40 bg-red-500/10 text-red-500'
+                : 'border-ink/20 bg-base-950/60 text-ink-muted';
+        const statusLabel =
+          st === 'live'
+            ? 'Live on BeeDND'
+            : st === 'paused'
+              ? 'Paused / Hidden'
+              : st === 'rejected'
+                ? 'Needs Update'
+                : 'In Review (~5–15m)';
+        const nextAction = st === 'paused' ? 'live' : 'paused';
+        const toggleLabel = st === 'paused' ? 'Resume on Site' : 'Pause / Hide';
+
+        return `
+          <div class="flex flex-wrap items-center justify-between gap-4 border editorial-rule bg-base-900/40 p-4">
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded border px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider ${badgeClass}">${statusLabel}</span>
+                ${d.badge_text ? `<span class="text-[12px] font-semibold text-ink">${d.badge_text}</span>` : ''}
+                ${d.code ? `<code class="border editorial-rule px-1.5 py-0.5 text-[11.5px] text-ink">${d.code}</code>` : ''}
+                <span class="text-[12px] text-ink-muted">${d.country}</span>
+              </div>
+              <p class="mt-1.5 truncate text-[15px] font-semibold text-ink">${d.title}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="${d.claim_url}" target="_blank" rel="noopener" class="border editorial-rule px-3 py-1.5 text-[12px] font-semibold text-ink-muted hover:text-ink">
+                Claim URL ↗
+              </a>
+              <button
+                type="button"
+                data-toggle-deal="${d.id}"
+                data-next-status="${nextAction}"
+                class="border editorial-rule px-3 py-1.5 text-[12px] font-semibold text-ink hover:bg-base-950"
+              >
+                ${toggleLabel}
+              </button>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+  }
+
+  document.getElementById('toggle-new-deal-btn')?.addEventListener('click', () => {
+    newDealPanel?.classList.toggle('hidden');
+  });
+  document.getElementById('close-new-deal-btn')?.addEventListener('click', () => {
+    newDealPanel?.classList.add('hidden');
+  });
+
+  document.getElementById('dash-logout-btn')?.addEventListener('click', async () => {
+    await fetch('/api/hive-auth', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'logout' }),
+    });
+    location.replace('/hive/login/?mode=login');
+  });
+
+  document.getElementById('dash-deal-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.target as HTMLFormElement;
+    const fd = new FormData(form);
+    const statusEl = document.getElementById('dash-deal-status');
+    const btn = document.getElementById('dash-deal-submit') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('/api/hive-dashboard', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'submit-deal',
+          title: fd.get('title'),
+          badge_text: fd.get('badge_text'),
+          code: fd.get('code'),
+          country: fd.get('country'),
+          claim_url: fd.get('claim_url'),
+          details: fd.get('details'),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Failed to submit deal.');
+      form.reset();
+      if (statusEl) {
+        statusEl.textContent = 'Submitted! Verification takes ~5–15 minutes and you will receive an email when live.';
+        statusEl.classList.remove('hidden', 'text-red-500');
+        statusEl.classList.add('text-emerald-500');
+      }
+      await loadDashboard();
+    } catch (err: any) {
+      if (statusEl) {
+        statusEl.textContent = err?.message || 'Submission failed.';
+        statusEl.classList.remove('hidden', 'text-emerald-500');
+        statusEl.classList.add('text-red-500');
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  });
+
+  dealsList?.addEventListener('click', async (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-toggle-deal]');
+    if (!btn) return;
+    btn.disabled = true;
+    await fetch('/api/hive-dashboard', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        action: 'toggle-deal-status',
+        deal_id: Number(btn.dataset.toggleDeal),
+        status: btn.dataset.nextStatus,
+      }),
+    });
+    await loadDashboard();
+  });
+
+  async function billingAction(payload: Record<string, any>, msg: string) {
+    const msgEl = document.getElementById('bill-msg');
+    const res = await fetch('/api/hive-dashboard', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok && msgEl) {
+      msgEl.textContent = msg;
+      msgEl.classList.remove('hidden');
+      await loadDashboard();
+    }
+  }
+
+  document.getElementById('bill-save-tier')?.addEventListener('click', () => {
+    const sel = document.getElementById('bill-tier-select') as HTMLSelectElement | null;
+    billingAction({ action: 'update-plan', plan_tier: sel?.value || 'standard' }, 'Plan tier updated.');
+  });
+  document.getElementById('bill-remove-card')?.addEventListener('click', () => {
+    billingAction({ action: 'remove-card' }, 'Saved card/billing method removed.');
+  });
+  document.getElementById('bill-cancel-plan')?.addEventListener('click', () => {
+    billingAction({ action: 'cancel-plan' }, 'Plan cancelled. No future charges will occur.');
+  });
+
+  document.getElementById('profile-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target as HTMLFormElement);
+    const msgEl = document.getElementById('profile-msg');
+    const res = await fetch('/api/hive-dashboard', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        action: 'update-profile',
+        brand_name: fd.get('brand_name'),
+        website_url: fd.get('website_url'),
+        designation: fd.get('designation'),
+        country: fd.get('country'),
+      }),
+    });
+    if (res.ok && msgEl) {
+      msgEl.textContent = 'Brand profile saved.';
+      msgEl.classList.remove('hidden');
+      await loadDashboard();
+    }
+  });
+
+  loadDashboard();
+</script>

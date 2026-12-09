@@ -126,17 +126,22 @@ const hiveSchema = [
           Put your verified discounts, seasonal markdowns, and coupon codes in front of high-intent shoppers across the <strong>USA, UK, UAE, Pakistan,</strong> and 18+ markets — with zero expired clutter and direct store traffic.
         </p>
         <div class="mt-6 flex flex-wrap items-center gap-3">
-          <button
-            type="button"
-            data-submit-open
+          <a
+            href="/hive/login/"
             class="inline-flex items-center gap-2 bg-[#141413] px-5 py-3 text-[14px] font-semibold text-[#fdf9ed] transition-opacity hover:opacity-90"
           >
             <span>Submit a Deal Free</span>
             <Icon name="arrow" class="h-4 w-4" />
-          </button>
+          </a>
+          <a
+            href="/hive/login/?mode=login"
+            class="inline-flex items-center gap-2 border border-[#141413]/40 bg-[#fdf9ed]/85 px-5 py-3 text-[14px] font-semibold text-[#141413] transition-colors hover:bg-[#fdf9ed]"
+          >
+            <span>Brand Partner Login</span>
+          </a>
           <a
             href="#custom-sponsorship"
-            class="inline-flex items-center gap-2 border border-[#141413]/40 bg-[#fdf9ed]/85 px-5 py-3 text-[14px] font-semibold text-[#141413] transition-colors hover:bg-[#fdf9ed]"
+            class="inline-flex items-center gap-2 border border-[#141413]/40 bg-transparent px-4 py-3 text-[13.5px] font-semibold text-[#141413] transition-colors hover:bg-[#141413]/10"
           >
             <span>Custom Sponsorship</span>
           </a>
@@ -228,13 +233,12 @@ const hiveSchema = [
       <span class="mr-2 inline-block rounded bg-[#f8be24] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#141413]">Launch Offer</span>
       Submit &amp; list your brand deals <strong>100% FREE until January 5, 2027</strong> — paid plans apply after Jan 5.
     </p>
-    <button
-      type="button"
-      data-submit-open
+    <a
+      href="/hive/login/"
       class="text-[12.5px] font-semibold text-[#f8be24] underline underline-offset-4 hover:opacity-85"
     >
       Submit your deal now →
-    </button>
+    </a>
   </div>
 
   <!-- About BeeDND + Live Reach & Stats -->
@@ -400,9 +404,8 @@ const hiveSchema = [
             </ul>
           </div>
 
-          <button
-            type="button"
-            data-submit-open
+          <a
+            href="/hive/login/"
             class={`mt-6 inline-flex w-full items-center justify-center gap-2 px-4 py-2.5 text-[13.5px] font-semibold transition-opacity hover:opacity-90 ${
               plan.highlight
                 ? 'bg-ink text-base-950'
@@ -411,7 +414,7 @@ const hiveSchema = [
           >
             <span>{plan.cta}</span>
             <Icon name="arrow" class="h-3.5 w-3.5" />
-          </button>
+          </a>
         </div>
       ))}
     </div>

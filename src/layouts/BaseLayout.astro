@@ -102,7 +102,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           const ls = localStorage;
           d.dataset.theme = ls.getItem('dealssite_theme') === 'dark' ? 'dark' : 'light';
           // Blog and Hive submit-deal pages start with the sidebar minimised. Everywhere else follows the saved choice.
-          if (location.pathname.indexOf('/blog') === 0 || location.pathname.indexOf('/submit-deal') === 0 || ls.getItem('dealssite_sidebar') === 'collapsed') d.dataset.sidebar = 'collapsed';
+          if (location.pathname.indexOf('/blog') === 0 || location.pathname.indexOf('/submit-deal') === 0 || location.pathname.indexOf('/hive') === 0 || ls.getItem('dealssite_sidebar') === 'collapsed') d.dataset.sidebar = 'collapsed';
 
           const TZ = {
             'Asia/Karachi': 'PK', 'Asia/Kolkata': 'IN', 'Asia/Calcutta': 'IN', 'Asia/Dhaka': 'BD', 'Asia/Colombo': 'LK',
@@ -978,6 +978,56 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         };
         document.addEventListener('pointerenter', (e) => prefetch(e.target), { capture: true, passive: true });
         document.addEventListener('touchstart', (e) => prefetch(e.target), { capture: true, passive: true });
+      })();
+    </script>
+    <!-- BeeDND Hive lightweight analytics beacon + paused deal visibility -->
+    <script is:inline>
+      (() => {
+        const send = (payload) => {
+          try {
+            const body = JSON.stringify(payload);
+            if (navigator.sendBeacon) {
+              navigator.sendBeacon('/api/track', new Blob([body], { type: 'application/json' }));
+            } else {
+              fetch('/api/track', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true }).catch(() => {});
+            }
+          } catch {}
+        };
+        const p = location.pathname;
+        const dm = p.match(/^\/deals\/([^/]+)/);
+        const bm = p.match(/^\/brands\/([^/]+)/);
+        if (dm) send({ event: 'view', deal_slug: dm[1] });
+        else if (bm) send({ event: 'view', brand_id: bm[1] });
+
+        document.addEventListener('click', (e) => {
+          const el = e.target && e.target.closest ? e.target.closest('a[href], button[data-copy-code]') : null;
+          if (!el) return;
+          if (el.hasAttribute('data-copy-code')) {
+            send({ event: 'code_copy', deal_slug: dm ? dm[1] : '' });
+            return;
+          }
+          const href = el.getAttribute('href') || '';
+          const goMatch = href.match(/^\/go\/([^/]+)/);
+          if (goMatch) {
+            send({ event: 'outbound_click', deal_slug: goMatch[1] });
+            return;
+          }
+          const dealLink = href.match(/^\/deals\/([^/]+)/);
+          if (dealLink) send({ event: 'banner_click', deal_slug: dealLink[1] });
+        }, { capture: true, passive: true });
+
+        fetch('/api/track?paused=1')
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!data || !Array.isArray(data.paused) || !data.paused.length) return;
+            data.paused.forEach((slug) => {
+              document.querySelectorAll(`a[href*="/deals/${slug}/"]`).forEach((a) => {
+                const card = a.closest('article, [data-deal-card], li');
+                if (card) card.style.display = 'none';
+              });
+            });
+          })
+          .catch(() => {});
       })();
     </script>
   </body>

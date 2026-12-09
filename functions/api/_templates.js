@@ -248,7 +248,7 @@ export function relatedDealsDigestTemplate({ name, subscribedBrand, categoryLabe
 
 export function submissionReceivedTemplate({ title }) {
   return renderEmailShell({
-    preheader: `We received your deal submission: ${title}. Review takes 1–24 hours.`,
+    preheader: `We received your deal submission: ${title}. Publishing takes ~5–15 minutes once verified.`,
     eyebrow: 'BeeDND Nectar · Deal Submission',
     title: 'Your deal is in review',
     introText: `Thanks for submitting <strong>${esc(title)}</strong>. Our verification bot and editorial team are checking the official brand page.`,
@@ -257,15 +257,89 @@ export function submissionReceivedTemplate({ title }) {
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:6px 0 12px;border-left:3px solid #F59E0B;background-color:#FEFCE8;">
         <tr>
           <td style="padding:14px 16px;font-size:14.5px;line-height:1.6;color:#374151;">
-            <strong>Verification timeline: 1 to 24 hours</strong><br/>
-            We verify live pricing, strikethrough discounts, and promo terms directly on the brand's site, then email you from <strong>nectar@beednd.com</strong> as soon as it goes live.
+            <strong>Estimated Publishing Time: ~5 to 15 minutes (max 24 hours)</strong><br/>
+            We verify live pricing, strikethrough discounts, and promo terms directly on your store URL. Once verified, your Brand Profile Page &amp; Discount Banner deploy automatically and you'll receive direct live links from <strong>nectar@beednd.com</strong>.
           </td>
         </tr>
       </table>
     `,
-    ctaLabel: 'Explore Live Deals →',
-    ctaUrl: 'https://beednd.com/',
+    ctaLabel: 'Open Brand Dashboard →',
+    ctaUrl: 'https://beednd.com/hive/dashboard/',
     footerNote: 'Sent by BeeDND Nectar (nectar@beednd.com).',
+  });
+}
+
+export function hiveOtpTemplate({ email, brandName, otpCode }) {
+  return renderEmailShell({
+    preheader: `Your BeeDND Hive verification code is ${otpCode}`,
+    eyebrow: 'BeeDND Hive · Work Email Verification',
+    title: 'Your verification code',
+    introText: `Use the 6-digit code below to verify <strong>${esc(email)}</strong>${brandName ? ` for <strong>${esc(brandName)}</strong>` : ''} and sign in to your BeeDND Hive Partner Dashboard.`,
+    heroVariant: 'submit',
+    bodyHtml: `
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:10px 0 18px;border:1px solid #E5E2DA;background-color:#FFFDF7;">
+        <tr>
+          <td align="center" style="padding:22px 16px;">
+            <span style="display:inline-block;font-family:'Courier New',Courier,monospace;font-size:34px;font-weight:700;letter-spacing:10px;color:#141413;">${esc(otpCode)}</span>
+            <p style="margin:10px 0 0;font-size:12.5px;color:#6B7280;">Expires in 10 minutes. Never share this code with anyone.</p>
+          </td>
+        </tr>
+      </table>
+    `,
+    ctaLabel: 'Return to BeeDND Hive →',
+    ctaUrl: 'https://beednd.com/hive/login/',
+    footerNote: 'Sent by BeeDND Hive Partner Desk (nectar@beednd.com).',
+  });
+}
+
+export function hiveWelcomeTemplate({ brandName, email, planName }) {
+  return renderEmailShell({
+    preheader: `Welcome to BeeDND Hive, ${brandName}! Your partner dashboard is ready.`,
+    eyebrow: 'BeeDND Hive · Brand Partner Welcome',
+    title: `Welcome, ${brandName}!`,
+    introText: `Your work email (<strong>${esc(email)}</strong>) is verified and your <strong>${esc(planName || 'Free Launch')}</strong> partner account is active.`,
+    heroVariant: 'submit',
+    bodyHtml: `
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:6px 0 14px;border-left:3px solid #F59E0B;background-color:#FEFCE8;">
+        <tr>
+          <td style="padding:14px 16px;font-size:14.5px;line-height:1.6;color:#374151;">
+            <strong>What's included in your Partner Dashboard:</strong><br/>
+            &bull; Submit verified promo codes &amp; seasonal store sales (live in ~5–15 mins after verification)<br/>
+            &bull; Track real-time Brand Views, Banner Clicks, Outbound <code>/go/</code> Clicks &amp; Countries<br/>
+            &bull; Pause/hide deals, manage billing, or cancel anytime with zero lock-in
+          </td>
+        </tr>
+      </table>
+    `,
+    ctaLabel: 'Open Brand Dashboard →',
+    ctaUrl: 'https://beednd.com/hive/dashboard/',
+    footerNote: 'Sent by BeeDND Hive (nectar@beednd.com). Need custom placement? Email sponsor@beednd.com.',
+  });
+}
+
+export function hivePaymentReceiptTemplate({ brandName, planName, amountText, orderRef, validUntil }) {
+  return renderEmailShell({
+    preheader: `Receipt for ${brandName} — ${planName} (${amountText}) on BeeDND Hive.`,
+    eyebrow: 'BeeDND Hive · Billing & Plan Receipt',
+    title: 'Plan & verification receipt',
+    introText: `Thank you! Your BeeDND Hive partner plan for <strong>${esc(brandName)}</strong> is confirmed.`,
+    heroVariant: 'submit',
+    bodyHtml: `
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:6px 0 14px;border:1px solid #E5E2DA;background-color:#FAFAF8;">
+        <tr>
+          <td style="padding:16px;font-size:14px;line-height:1.7;color:#141413;">
+            <strong>Brand:</strong> ${esc(brandName)}<br/>
+            <strong>Plan Tier:</strong> ${esc(planName)}<br/>
+            <strong>Amount:</strong> ${esc(amountText)}<br/>
+            <strong>Reference ID:</strong> <code>${esc(orderRef)}</code><br/>
+            ${validUntil ? `<strong>Active Until:</strong> ${esc(validUntil)}` : ''}
+          </td>
+        </tr>
+      </table>
+    `,
+    ctaLabel: 'Go to Brand Dashboard →',
+    ctaUrl: 'https://beednd.com/hive/dashboard/',
+    footerNote: 'You can manage, pause, or cancel your plan anytime from your BeeDND Hive Dashboard.',
   });
 }
 
