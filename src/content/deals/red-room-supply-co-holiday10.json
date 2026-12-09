@@ -1,0 +1,49 @@
+{
+  "id": "red-room-supply-co-holiday10",
+  "slug": "red-room-supply-co-holiday10",
+  "title": "Red Room Supply Co.: 10% Off Holiday Deals Collection (Code: HOLIDAY10)",
+  "short_description": "Save 10% on items in Red Room Supply Co.'s Holiday Deals collection (gadgets, kitchen tools, pet gear, jewelry & beanies) with code HOLIDAY10 on orders $15+.",
+  "brand_id": "red-room-supply-co",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "badge_text": "10% Off Code",
+  "numeric_discount_percent": 10,
+  "promo_code": "HOLIDAY10",
+  "terms_and_conditions": [
+    "Apply code HOLIDAY10 at checkout for 10% off items in the Holiday Deals collection (not sitewide).",
+    "Minimum order of $15 required; valid through Dec 31, 2026 (11:59 PM Eastern).",
+    "Online-only US retailer (Delphi, Indiana); also available on Amazon."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://redroomsupply.com/collections/holiday-deals?utm_source=email&utm_medium=pitch&utm_campaign=holiday-dec9&utm_content=beednd",
+  "affiliate_url": "https://redroomsupply.com/collections/holiday-deals?utm_source=email&utm_medium=pitch&utm_campaign=holiday-dec9&utm_content=beednd",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=redroomsupply.com&sz=128",
+    "alt": "Red Room Supply Co. HOLIDAY10 Promo Code"
+  },
+  "tags": [
+    "red-room-supply-co",
+    "holiday10",
+    "promo-code",
+    "gifts-under-40",
+    "usa"
+  ],
+  "seo_title": "Red Room Supply Co. Promo Code HOLIDAY10 (Dec 2026) — 10% Off Holiday Deals",
+  "seo_description": "Use verified promo code HOLIDAY10 at Red Room Supply Co. for 10% off Holiday Deals ($15+ minimum) through Dec 31, 2026."
+}

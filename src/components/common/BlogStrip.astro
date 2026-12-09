@@ -2,28 +2,110 @@
 import { getCollection } from 'astro:content';
 import Icon from './Icon.astro';
 
-const posts = (await getCollection('blog', ({ data }) => data.is_published))
-  .sort((a, b) => b.data.published_date.localeCompare(a.data.published_date))
-  .slice(0, 3);
+const allPosts = (await getCollection('blog', ({ data }) => data.is_published))
+  .sort((a, b) => b.data.published_date.localeCompare(a.data.published_date));
+
+// Extract context tokens from current URL so relevant blogs surface first on brand/deal/category pages
+const pathname = Astro.url.pathname.toLowerCase();
+const segments = pathname.split('/').filter(Boolean);
+const contextSlug = segments[1] || '';
+const contextWords = contextSlug
+  .split('-')
+  .filter((w) => w.length >= 3 && !['dec', '2026', '2027', 'live', 'offer', 'sale', 'deals', 'promo', 'code'].includes(w));
+
+function relevanceScore(post: (typeof allPosts)[number]) {
+  if (!contextWords.length && segments[0] !== 'country') return 0;
+  let score = 0;
+  const hay = [
+    post.slug,
+    post.data.title,
+    post.data.description,
+    ...(post.data.tags || []),
+    ...(post.data.featured_deal_ids || []),
+  ]
+    .join(' ')
+    .toLowerCase();
+
+  for (const w of contextWords) {
+    if (hay.includes(w)) score += 2;
+  }
+  if (segments[0] === 'country' && contextSlug) {
+    const map: Record<string, string> = { uk: 'GB', gb: 'GB', us: 'US', usa: 'US', ae: 'AE', uae: 'AE', pk: 'PK' };
+    const code = map[contextSlug] || contextSlug.toUpperCase();
+    if (post.data.target_country === code) score += 3;
+  }
+  return score;
+}
+
+const orderedPosts = [...allPosts].sort((a, b) => {
+  const diff = relevanceScore(b) - relevanceScore(a);
+  if (diff !== 0) return diff;
+  return b.data.published_date.localeCompare(a.data.published_date);
+});
+
+const pinnedCount = orderedPosts.filter((p) => relevanceScore(p) > 0).length;
+const pageSize = 3;
+const totalPages = Math.max(1, Math.ceil(orderedPosts.length / pageSize));
 ---
 
-<section class="mt-10" aria-labelledby="blog-strip-heading">
-  <div class="mb-5 flex items-end justify-between border-b editorial-rule pb-3">
+<section class="mt-10" aria-labelledby="blog-strip-heading" data-blog-slider data-pinned-count={pinnedCount}>
+  <div class="mb-5 flex flex-wrap items-end justify-between gap-3 border-b editorial-rule pb-3">
     <div>
       <p class="text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Journal</p>
-      <h2 id="blog-strip-heading" class="mt-1 text-4xl text-ink">Blog &amp; articles</h2>
+      <h2 id="blog-strip-heading" class="mt-1 text-3xl text-ink sm:text-4xl">Blog &amp; articles</h2>
     </div>
-    <a href="/blog/" class="inline-flex items-center gap-1.5 text-[14px] font-semibold text-ink hover:underline">
-      All articles
-      <Icon name="arrow" class="h-4 w-4" />
-    </a>
+    <div class="flex flex-wrap items-center gap-2">
+      {totalPages > 1 && (
+        <div class="flex items-center gap-1" role="navigation" aria-label="Blog slider pages">
+          <button
+            type="button"
+            data-blog-prev
+            aria-label="Previous articles"
+            class="inline-flex h-8 w-8 items-center justify-center border editorial-rule bg-base-900/40 text-ink transition-colors hover:bg-base-900 disabled:opacity-40"
+          >
+            ←
+          </button>
+          <div class="hidden items-center gap-1 sm:flex" data-blog-dots>
+            {Array.from({ length: Math.min(totalPages, 6) }).map((_, idx) => (
+              <button
+                type="button"
+                data-blog-page={idx}
+                class={`inline-flex h-8 min-w-8 items-center justify-center border px-2 text-[12px] font-semibold transition-colors ${
+                  idx === 0
+                    ? 'border-ink bg-ink text-base-950'
+                    : 'editorial-rule bg-base-900/30 text-ink-muted hover:text-ink'
+                }`}
+              >
+                {idx + 1}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            data-blog-next
+            aria-label="Next articles"
+            class="inline-flex h-8 w-8 items-center justify-center border editorial-rule bg-base-900/40 text-ink transition-colors hover:bg-base-900 disabled:opacity-40"
+          >
+            →
+          </button>
+        </div>
+      )}
+      <a href="/blog/" class="inline-flex items-center gap-1.5 pl-2 text-[14px] font-semibold text-ink hover:underline">
+        All articles ({orderedPosts.length})
+        <Icon name="arrow" class="h-4 w-4" />
+      </a>
+    </div>
   </div>
-  <div class="grid gap-4 sm:gap-5 md:grid-cols-3">
-    {posts.map((post) => (
+
+  <div data-blog-grid class="grid gap-4 sm:gap-5 md:grid-cols-3">
+    {orderedPosts.map((post, idx) => (
       <a
         href={`/blog/${post.slug}/`}
-        data-market={post.data.target_country}
-        class="group flex flex-col border editorial-rule bg-base-900/30 transition-colors hover:bg-base-900/70"
+        data-blog-card
+        data-idx={idx}
+        class={`group flex flex-col border editorial-rule bg-base-900/30 transition-colors hover:bg-base-900/70 ${
+          idx >= pageSize ? 'hidden' : ''
+        }`}
       >
         <div class="aspect-[16/9] overflow-hidden border-b editorial-rule bg-base-900">
           <img
@@ -41,7 +123,11 @@ const posts = (await getCollection('blog', ({ data }) => data.is_published))
           </div>
         </div>
         <div class="flex flex-1 flex-col p-4">
-          <h3 class="line-clamp-2 text-[20px] leading-[1.18] text-ink group-hover:underline">{post.data.title}</h3>
+          <div class="mb-1 flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">
+            <span>{post.data.target_country === 'GLOBAL' ? 'Global' : post.data.target_country}</span>
+            <span>{post.data.published_date}</span>
+          </div>
+          <h3 class="line-clamp-2 text-[19px] leading-[1.2] text-ink group-hover:underline">{post.data.title}</h3>
           <p class="mt-1.5 line-clamp-1 text-[13.5px] leading-snug text-ink-muted">{post.data.description}</p>
           <span class="mt-auto inline-flex items-center gap-1.5 pt-3 text-[13px] font-semibold text-ink group-hover:underline">
             Read article
@@ -52,3 +138,75 @@ const posts = (await getCollection('blog', ({ data }) => data.is_published))
     ))}
   </div>
 </section>
+
+<script>
+  document.querySelectorAll('[data-blog-slider]').forEach((root) => {
+    const grid = root.querySelector('[data-blog-grid]');
+    const cards = Array.from(root.querySelectorAll('[data-blog-card]'));
+    const prevBtn = root.querySelector('[data-blog-prev]');
+    const nextBtn = root.querySelector('[data-blog-next]');
+    const dotBtns = Array.from(root.querySelectorAll('[data-blog-page]'));
+    if (!grid || cards.length === 0) return;
+
+    const pageSize = 3;
+    const totalPages = Math.max(1, Math.ceil(cards.length / pageSize));
+    const pinnedCount = Number(root.getAttribute('data-pinned-count') || '0');
+
+    // Rotate non-pinned tail on repeat visits so all blogs get exposure
+    let rot = 0;
+    try {
+      const k = 'beednd_blog_rot';
+      rot = (Number(sessionStorage.getItem(k) || '0') + 1);
+      sessionStorage.setItem(k, String(rot));
+    } catch {}
+
+    let ordered = cards;
+    if (rot > 1 && cards.length > pinnedCount + 1) {
+      const pinned = cards.slice(0, pinnedCount);
+      const rest = cards.slice(pinnedCount);
+      // Keep the newest post at index 0 of rest on page 1, rotate the rest behind it
+      const newest = rest[0];
+      const pool = rest.slice(1);
+      const shift = (rot - 1) % Math.max(1, pool.length);
+      const rotatedPool = [...pool.slice(shift), ...pool.slice(0, shift)];
+      ordered = [...pinned, newest, ...rotatedPool];
+      ordered.forEach((el) => grid.appendChild(el));
+    }
+
+    let currentPage = 0;
+    const render = () => {
+      const start = currentPage * pageSize;
+      const end = start + pageSize;
+      ordered.forEach((card, i) => {
+        card.classList.toggle('hidden', i < start || i >= end);
+      });
+      if (prevBtn) prevBtn.disabled = totalPages <= 1;
+      if (nextBtn) nextBtn.disabled = totalPages <= 1;
+      dotBtns.forEach((btn, idx) => {
+        const active = idx === (currentPage % Math.min(totalPages, 6));
+        btn.className = `inline-flex h-8 min-w-8 items-center justify-center border px-2 text-[12px] font-semibold transition-colors ${
+          active
+            ? 'border-ink bg-ink text-base-950'
+            : 'editorial-rule bg-base-900/30 text-ink-muted hover:text-ink'
+        }`;
+      });
+    };
+
+    prevBtn?.addEventListener('click', () => {
+      currentPage = (currentPage - 1 + totalPages) % totalPages;
+      render();
+    });
+    nextBtn?.addEventListener('click', () => {
+      currentPage = (currentPage + 1) % totalPages;
+      render();
+    });
+    dotBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentPage = Number(btn.getAttribute('data-blog-page') || '0');
+        render();
+      });
+    });
+
+    render();
+  });
+</script>
