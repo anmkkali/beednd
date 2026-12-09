@@ -1,0 +1,52 @@
+{
+  "id": "namshi-ae-dsf-2026-sale",
+  "slug": "namshi-ae-dsf-2026-sale",
+  "title": "Namshi UAE DSF Winter Sale (2026–2027): Up to 60% Off Fashion, Sneakers & Beauty",
+  "short_description": "Save up to 60% on Nike, Adidas, Mango, and luxury beauty during Namshi UAE's Dubai Shopping Festival winter clearance (Dec 4 – Jan 17).",
+  "brand_id": "namshi-ae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "DSF Up to 60% Off",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "Valid on marked Dubai Shopping Festival (DSF) fashion, footwear, and beauty lines on Namshi UAE.",
+    "Additional app promo codes and UAE bank card discounts may apply at checkout.",
+    "Verified Dec 2026 via Namshi UAE."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-17T23:59:00Z",
+  "source_url": "https://www.namshi.com/uae-en/",
+  "affiliate_url": "https://www.namshi.com/uae-en/",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=namshi.com&sz=128",
+    "alt": "Namshi UAE DSF 2026-2027 Sale"
+  },
+  "tags": [
+    "dsf-2026",
+    "dubai-shopping-festival",
+    "fashion",
+    "sneakers",
+    "uae"
+  ],
+  "seo_title": "Namshi UAE DSF Promo Code & Sale 2026–2027 — Up to 60% Off",
+  "seo_description": "Shop Namshi UAE Dubai Shopping Festival 2026–2027 deals with up to 60% off activewear, footwear, and beauty plus express Dubai delivery."
+}

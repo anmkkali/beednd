@@ -1,0 +1,53 @@
+{
+  "id": "currys-uk-boxing-day-tech-deals-2026",
+  "slug": "currys-uk-boxing-day-tech-deals-2026",
+  "title": "Currys UK Christmas & Boxing Day Tech Deals (2026): Up to 40% Off TVs, Laptops & Appliances",
+  "short_description": "Save on 4K TVs, Windows laptops, gaming consoles, and smart home appliances during Currys UK December & Boxing Day 2026 tech clearance.",
+  "brand_id": "currys",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Currys Christmas Tech offers run through December with dedicated Boxing Day clearance launching Dec 26, 2026.",
+    "Free order & collect available at participating UK stores.",
+    "Verified Dec 2026 via Currys UK."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2027-01-10T23:59:00Z",
+  "source_url": "https://www.currys.co.uk/deals",
+  "affiliate_url": "https://www.currys.co.uk/deals",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=currys.co.uk&sz=128",
+    "alt": "Currys UK Boxing Day 2026 Tech Deals"
+  },
+  "tags": [
+    "boxing-day-2026",
+    "currys-uk",
+    "uk-tech-deals",
+    "tvs",
+    "laptops"
+  ],
+  "seo_title": "Currys Boxing Day & Christmas Tech Deals 2026 — Up to 40% Off UK",
+  "seo_description": "Compare Currys UK December 2026 and Boxing Day deals on 4K TVs, laptops, coffee machines, and smart home tech across the UK."
+}
