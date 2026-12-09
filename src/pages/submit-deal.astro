@@ -1,0 +1,521 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/common/Icon.astro';
+
+const field =
+  'mt-1.5 w-full border editorial-rule bg-base-950/60 px-3.5 py-2.5 text-[14.5px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
+
+const plans = [
+  {
+    name: 'Starter Buzz',
+    duration: '7 Days',
+    price: '$19',
+    icon: '/images/hive/tag-30-off.webp',
+    iconAlt: 'Starter Buzz 30% Off Tag',
+    badge: 'Free until Jan 5, 2027',
+    summary: 'Quick visibility boost for a single promo code, flash sale, or seasonal offer.',
+    features: [
+      '1 Brand Discount Banner listing on BeeDND',
+      'Country & category targeting (US, UK, UAE, PK & more)',
+      '1 Social Handle Post (BeeDND Facebook Page)',
+      'Direct /go/ link to your official store',
+    ],
+    cta: 'Submit Free Deal',
+    highlight: false,
+  },
+  {
+    name: 'Standard Hive',
+    duration: '15 Days',
+    price: '$49',
+    icon: '/images/hive/ticket-50-off.webp',
+    iconAlt: 'Standard Hive 50% Off Ticket',
+    badge: 'Most Popular • Free till Jan 5',
+    summary: 'Full brand profile plus an SEO-indexed deal guide to capture Google search intent.',
+    features: [
+      'Dedicated Brand Profile Page on BeeDND',
+      'Multiple Brand Discount & Promo Banners',
+      '1 Dedicated SEO Blog Guide with CTA buttons',
+      '1 Social Handle Post (BeeDND Facebook Page)',
+    ],
+    cta: 'Submit Free Deal',
+    highlight: true,
+  },
+  {
+    name: 'Full Swarm',
+    duration: '30 Days',
+    price: '$99',
+    icon: '/images/hive/badge-70-off.webp',
+    iconAlt: 'Full Swarm 70% Off Badge',
+    badge: 'Max Reach • Free till Jan 5',
+    summary: 'Complete 30-day multi-blog SEO push and full 5-channel social media distribution.',
+    features: [
+      'Dedicated Brand Profile + Multiple Discount Banners',
+      '4 Targeted SEO Blog Guides across key categories',
+      'Full Social Push: Pinterest, Instagram, FB Page, Threads & X',
+      'Priority placement in Trending & Category feeds',
+    ],
+    cta: 'Submit Free Deal',
+    highlight: false,
+  },
+];
+
+const stats = [
+  { value: '4,269+', label: 'Live Pages', sub: 'Deals, brands, banks & guides' },
+  { value: '2,077+', label: 'Google-Indexed', sub: 'Verified in Search Console' },
+  { value: '710+', label: 'Active Brands', sub: 'Across 18+ countries' },
+  { value: '10,700+', label: 'Launch Views', sub: '3,400+ search impressions week 1' },
+];
+
+const faqs = [
+  {
+    q: 'Is submitting a deal on BeeDND Hive really free until January 5, 2027?',
+    a: 'Yes. All verified brands, Shopify/e-commerce stores, AI tools, and agencies can submit deals and get listed 100% free through January 5, 2027. Paid tier rates ($19 / $49 / $99) apply after the free launch window closes.',
+  },
+  {
+    q: 'What happens after I submit a deal or brand offer?',
+    a: 'Our editorial team verifies your official store link, promo code, discount percentage, country/city availability, and expiry date before publishing live on BeeDND with direct outbound tracking.',
+  },
+  {
+    q: 'Can we book the top black ticker bar or homepage main featured slot?',
+    a: 'Yes! Use the Custom Sponsorship form below or email sponsor@beednd.com directly with your brand name, target countries, and campaign dates.',
+  },
+  {
+    q: 'Do you accept affiliate links or direct store URLs?',
+    a: 'Both. You can submit your official store URL directly, or share your affiliate/partner link (Admitad, Travelpayouts, Shopify Collabs, Awin, etc.).',
+  },
+];
+
+const hiveSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'BeeDND Hive — Submit a Deal, Brand Discounts & Sponsorships',
+    url: 'https://beednd.com/submit-deal/',
+    description:
+      'Submit your brand deals, promo codes, and seasonal store sales on BeeDND Hive — free until January 5, 2027. Reach active shoppers across US, UK, UAE, Pakistan & global markets.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title="BeeDND Hive — Submit a Deal, Brand Discounts & Sponsorships"
+  description="Submit your brand deals, promo codes, and seasonal sales on BeeDND Hive — 100% free until January 5, 2027. View Starter Buzz, Standard Hive, Full Swarm, and custom sponsorship options."
+  canonical="https://beednd.com/submit-deal/"
+  wideMain={true}
+  showTopAd={false}
+  showBottom={false}
+  structuredData={hiveSchema}
+>
+  <!-- Hero Section (Golden Amber + 3D Bee & Floating 3D Icons) -->
+  <section class="relative overflow-hidden border editorial-rule bg-gradient-to-br from-[#f8be24] via-[#f2ae15] to-[#e5980b] text-[#141413]">
+    <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-10 sm:px-8 sm:py-12 lg:grid-cols-12 lg:py-14">
+      <div class="lg:col-span-7">
+        <span class="inline-flex items-center gap-2 rounded-full border border-[#141413]/20 bg-[#141413]/10 px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.14em] text-[#141413]">
+          BeeDND Hive • Brand Partner Hub
+        </span>
+        <h1 class="mt-4 font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-[#141413] sm:text-5xl">
+          BeeDND Hive: Submit Your Brand Deals, Promo Codes &amp; Store Sales
+        </h1>
+        <p class="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-[#141413]/85 sm:text-[16.5px]">
+          Put your verified discounts, seasonal markdowns, and coupon codes in front of high-intent shoppers across the <strong>USA, UK, UAE, Pakistan,</strong> and 18+ markets — with zero expired clutter and direct store traffic.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            data-submit-open
+            class="inline-flex items-center gap-2 bg-[#141413] px-5 py-3 text-[14px] font-semibold text-[#fdf9ed] transition-opacity hover:opacity-90"
+          >
+            <span>Submit a Deal Free</span>
+            <Icon name="arrow" class="h-4 w-4" />
+          </button>
+          <a
+            href="#custom-sponsorship"
+            class="inline-flex items-center gap-2 border border-[#141413]/40 bg-[#fdf9ed]/85 px-5 py-3 text-[14px] font-semibold text-[#141413] transition-colors hover:bg-[#fdf9ed]"
+          >
+            <span>Custom Sponsorship</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: 3D Bee with Megaphone + Surrounding Floating 3D Icons -->
+      <div class="relative mx-auto flex h-[300px] w-full max-w-[400px] items-center justify-center sm:h-[340px] lg:col-span-5">
+        <img
+          src="/images/hive/badge-70-off.webp"
+          alt="70% Off Badge"
+          width="88"
+          height="88"
+          class="hive-float-slow absolute left-1 top-3 h-16 w-16 object-contain drop-shadow-md sm:h-20 sm:w-20"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/ticket-50-off.webp"
+          alt="50% Off Ticket"
+          width="92"
+          height="92"
+          class="hive-float-med absolute right-0 top-4 h-16 w-16 rotate-12 object-contain drop-shadow-md sm:h-20 sm:w-20"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/tag-percent.webp"
+          alt="Percent Tag"
+          width="64"
+          height="64"
+          class="hive-float-med absolute left-4 top-1/2 h-11 w-11 -translate-y-1/2 -rotate-12 object-contain drop-shadow"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/badge-percent.webp"
+          alt="Percent Starburst"
+          width="60"
+          height="60"
+          class="hive-float-slow absolute right-3 top-1/2 h-11 w-11 -translate-y-1/2 rotate-12 object-contain drop-shadow"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/gift-freebies.webp"
+          alt="Freebies Box"
+          width="84"
+          height="84"
+          class="hive-float-slow absolute bottom-2 left-2 h-16 w-16 -rotate-6 object-contain drop-shadow-md sm:h-18 sm:w-18"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/tag-30-off.webp"
+          alt="30% Off Tag"
+          width="72"
+          height="72"
+          class="hive-float-med absolute bottom-10 right-2 h-14 w-14 rotate-6 object-contain drop-shadow-md"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/gift-box.webp"
+          alt="Gift Box"
+          width="72"
+          height="72"
+          class="hive-float-slow absolute -bottom-1 right-16 h-13 w-13 object-contain drop-shadow"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/ticket-percent.webp"
+          alt="Percent Voucher"
+          width="64"
+          height="64"
+          class="hive-float-med absolute left-20 top-0 h-11 w-11 -rotate-6 object-contain drop-shadow"
+          loading="eager"
+        />
+        <img
+          src="/images/hive/bee-megaphone.webp"
+          alt="BeeDND Mascot with Megaphone"
+          width="260"
+          height="260"
+          class="relative z-10 h-52 w-52 object-contain drop-shadow-xl sm:h-64 sm:w-64"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Compact Black Strip Below Hero -->
+  <div class="flex flex-wrap items-center justify-between gap-3 border-x border-b editorial-rule bg-[#141413] px-5 py-3 text-[#fdf9ed]">
+    <p class="text-[13px] font-medium sm:text-[14px]">
+      <span class="mr-2 inline-block rounded bg-[#f8be24] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#141413]">Launch Offer</span>
+      Submit &amp; list your brand deals <strong>100% FREE until January 5, 2027</strong> — paid plans apply after Jan 5.
+    </p>
+    <button
+      type="button"
+      data-submit-open
+      class="text-[12.5px] font-semibold text-[#f8be24] underline underline-offset-4 hover:opacity-85"
+    >
+      Submit your deal now →
+    </button>
+  </div>
+
+  <!-- Stats & Traffic Benefits -->
+  <section class="mt-10">
+    <div class="mb-5">
+      <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Reach &amp; Performance</p>
+      <h2 class="mt-1 font-serif text-3xl text-ink">Why Brands &amp; Stores List on BeeDND Hive</h2>
+      <p class="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-muted">
+        Shoppers visit BeeDND right before checkout when they are actively looking for working promo codes, seasonal sales, and bank card stacks — giving your brand direct sales, high-intent clicks, and permanent SEO discovery.
+      </p>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {stats.map((s) => (
+        <div class="border editorial-rule bg-base-900/40 p-5">
+          <p class="font-serif text-3xl font-semibold text-ink">{s.value}</p>
+          <p class="mt-1 text-[13.5px] font-semibold text-ink">{s.label}</p>
+          <p class="mt-0.5 text-[12.5px] text-ink-muted">{s.sub}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- 3 Pricing & Deliverables Cards -->
+  <section class="mt-12" aria-labelledby="hive-plans-heading">
+    <div class="mb-6 flex flex-wrap items-end justify-between gap-3 border-b editorial-rule pb-3">
+      <div>
+        <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Listing Packages</p>
+        <h2 id="hive-plans-heading" class="mt-1 font-serif text-3xl text-ink">Choose Your Brand Promotion Plan</h2>
+      </div>
+      <span class="rounded border editorial-rule bg-base-900 px-3 py-1 text-[12.5px] font-semibold text-ink">
+        All 3 plans FREE through Jan 5, 2027
+      </span>
+    </div>
+
+    <div class="grid gap-5 lg:grid-cols-3">
+      {plans.map((plan) => (
+        <div
+          class={`flex flex-col justify-between border p-6 transition-colors ${
+            plan.highlight
+              ? 'border-ink bg-base-900/80 shadow-sm'
+              : 'editorial-rule bg-base-900/40 hover:bg-base-900/65'
+          }`}
+        >
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="inline-block border editorial-rule px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                  {plan.badge}
+                </span>
+                <h3 class="mt-2 font-serif text-2xl text-ink">{plan.name}</h3>
+                <p class="text-[13px] font-medium text-ink-muted">Duration: {plan.duration}</p>
+              </div>
+              <img
+                src={plan.icon}
+                alt={plan.iconAlt}
+                width="64"
+                height="64"
+                class="h-14 w-14 shrink-0 object-contain"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="mt-4 flex items-baseline gap-2.5 border-y editorial-rule py-3">
+              <span class="font-serif text-3xl font-semibold text-ink">$0</span>
+              <span class="text-[15px] text-ink-muted line-through">{plan.price}</span>
+              <span class="text-[12px] font-medium text-ink-muted">until Jan 5, 2027</span>
+            </div>
+
+            <p class="mt-3 text-[13.5px] leading-relaxed text-ink-muted">{plan.summary}</p>
+
+            <ul class="mt-4 space-y-2 text-[13.5px] text-ink">
+              {plan.features.map((feat) => (
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 font-bold text-[#d97706]">✓</span>
+                  <span>{feat}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <button
+            type="button"
+            data-submit-open
+            class={`mt-6 inline-flex w-full items-center justify-center gap-2 px-4 py-2.5 text-[13.5px] font-semibold transition-opacity hover:opacity-90 ${
+              plan.highlight
+                ? 'bg-ink text-base-950'
+                : 'border editorial-rule bg-base-950/60 text-ink hover:bg-base-900'
+            }`}
+          >
+            <span>{plan.cta}</span>
+            <Icon name="arrow" class="h-3.5 w-3.5" />
+          </button>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Full-Width Custom & Main Sponsorship Section + Fillable Form -->
+  <section id="custom-sponsorship" class="mt-12 border editorial-rule bg-base-900/50 p-6 sm:p-8">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <span class="inline-block border editorial-rule px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
+          Custom &amp; Main Sponsorships
+        </span>
+        <h2 class="mt-3 font-serif text-3xl text-ink">Want Homepage Main Banner or Top Black Ticker Placement?</h2>
+        <p class="mt-3 text-[14.5px] leading-relaxed text-ink-muted">
+          Book exclusive <strong>SPONSORED</strong> slots in our top global ticker bar, homepage hero spotlight, multi-country blog roundups, and <strong>Notify Me</strong> brand alert blasts.
+        </p>
+
+        <div class="mt-5 space-y-2.5 text-[14px] text-ink">
+          <p><strong>Direct Sponsorship Desk:</strong> <a href="mailto:sponsor@beednd.com" class="underline">sponsor@beednd.com</a></p>
+          <p><strong>Deal Submissions:</strong> <a href="mailto:nectar@beednd.com" class="underline">nectar@beednd.com</a></p>
+        </div>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a
+            href="mailto:sponsor@beednd.com?subject=Custom%20Sponsorship%20Inquiry%20-%20BeeDND%20Hive"
+            class="btn-primary inline-flex items-center gap-2 px-4 py-2.5 text-[13.5px] font-semibold"
+          >
+            <span>Email sponsor@beednd.com</span>
+            <Icon name="arrow" class="h-4 w-4" />
+          </a>
+        </div>
+      </div>
+
+      <form id="hive-sponsor-form" class="space-y-4 lg:col-span-7" novalidate>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Your Name *
+            <input name="name" type="text" required placeholder="e.g. Lee Brown" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Your Designation / Role *
+            <input name="designation" type="text" required placeholder="e.g. Founder / Marketing Lead" class={field} />
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Brand Name *
+            <input name="brand" type="text" required placeholder="e.g. Red Room Supply Co." class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Brand Website *
+            <input name="website" type="url" required placeholder="https://yourbrand.com" class={field} />
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Work Email *
+            <input name="email" type="email" required placeholder="you@brand.com" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Target Markets
+            <input name="markets" type="text" placeholder="e.g. USA, UK, UAE, Global" class={field} />
+          </label>
+        </div>
+
+        <label class="block text-[13px] font-semibold text-ink">
+          Campaign Details &amp; Message *
+          <textarea
+            name="message"
+            rows="3"
+            required
+            placeholder="Tell us about your offer, preferred placement (Top Bar, Homepage, Blogs, Social), and dates..."
+            class={field}
+          ></textarea>
+        </label>
+
+        <p id="hive-form-status" class="hidden text-[13.5px] font-medium"></p>
+
+        <button
+          id="hive-form-submit"
+          type="submit"
+          class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold"
+        >
+          <span>Send Custom Sponsorship Request</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SEO Guide & FAQs -->
+  <section class="mt-12 border-t editorial-rule pt-8">
+    <div class="editorial-prose max-w-none">
+      <h2>Submit a Promo Code, Store Sale, or Brand Offer on BeeDND Hive</h2>
+      <p>
+        Whether you run a D2C Shopify store in the United States, an electronics retailer in the UK or UAE, a SaaS / AI tool with free trials, or a local retail chain in Pakistan, listing your live offers on <strong>BeeDND Hive</strong> helps shoppers discover your discounts right when they search for verified promo codes.
+      </p>
+      <p>
+        Every submission is checked against your official website to keep expired clutter off the platform, structured with search-friendly titles and schema markup, and matched to visitors by country, city, and category.
+      </p>
+    </div>
+
+    <div class="mt-8 border-t editorial-rule pt-6">
+      <h2 class="font-serif text-2xl text-ink">Frequently Asked Questions</h2>
+      <div class="mt-4 divide-y editorial-rule border-y editorial-rule">
+        {faqs.map((item) => (
+          <details class="group py-3.5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[14.5px] font-semibold text-ink">
+              <span>{item.q}</span>
+              <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-2 text-[14px] leading-relaxed text-ink-muted">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  @keyframes hiveFloatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-7px); }
+  }
+  @keyframes hiveFloatMed {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  .hive-float-slow { animation: hiveFloatSlow 4.2s ease-in-out infinite; }
+  .hive-float-med { animation: hiveFloatMed 3.4s ease-in-out infinite; }
+</style>
+
+<script>
+  const form = document.getElementById('hive-sponsor-form') as HTMLFormElement | null;
+  const statusEl = document.getElementById('hive-form-status');
+  const submitBtn = document.getElementById('hive-form-submit') as HTMLButtonElement | null;
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!statusEl || !submitBtn) return;
+    const fd = new FormData(form);
+    const name = String(fd.get('name') || '').trim();
+    const designation = String(fd.get('designation') || '').trim();
+    const brand = String(fd.get('brand') || '').trim();
+    const website = String(fd.get('website') || '').trim();
+    const email = String(fd.get('email') || '').trim();
+    const markets = String(fd.get('markets') || '').trim();
+    const message = String(fd.get('message') || '').trim();
+
+    if (!name || !designation || !brand || !website || !email || !message) {
+      statusEl.textContent = 'Please fill in all required fields.';
+      statusEl.className = 'text-[13.5px] font-medium text-red-500';
+      return;
+    }
+
+    submitBtn.disabled = true;
+    statusEl.textContent = 'Sending request...';
+    statusEl.className = 'text-[13.5px] font-medium text-ink-muted';
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: `${name} (${designation})`,
+          email,
+          topic: 'Sponsorship',
+          subject: `Custom Sponsorship: ${brand}`,
+          message: `Brand: ${brand}\nWebsite: ${website}\nDesignation: ${designation}\nTarget Markets: ${markets || 'Not specified'}\n\n${message}`,
+        }),
+      });
+      if (res.ok) {
+        statusEl.textContent = 'Request sent! Our sponsorship team (sponsor@beednd.com) will reply shortly.';
+        statusEl.className = 'text-[13.5px] font-medium text-emerald-500';
+        form.reset();
+      } else {
+        throw new Error('Failed');
+      }
+    } catch {
+      statusEl.textContent = 'Could not send right now — please email sponsor@beednd.com directly.';
+      statusEl.className = 'text-[13.5px] font-medium text-red-500';
+    } finally {
+      submitBtn.disabled = false;
+    }
+  });
+</script>

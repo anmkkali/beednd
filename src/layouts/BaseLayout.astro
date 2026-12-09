@@ -101,8 +101,8 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           const d = document.documentElement;
           const ls = localStorage;
           d.dataset.theme = ls.getItem('dealssite_theme') === 'dark' ? 'dark' : 'light';
-          // Blog pages start with the sidebar minimised. Everywhere else follows the saved choice.
-          if (location.pathname.indexOf('/blog') === 0 || ls.getItem('dealssite_sidebar') === 'collapsed') d.dataset.sidebar = 'collapsed';
+          // Blog and Hive submit-deal pages start with the sidebar minimised. Everywhere else follows the saved choice.
+          if (location.pathname.indexOf('/blog') === 0 || location.pathname.indexOf('/submit-deal') === 0 || ls.getItem('dealssite_sidebar') === 'collapsed') d.dataset.sidebar = 'collapsed';
 
           const TZ = {
             'Asia/Karachi': 'PK', 'Asia/Kolkata': 'IN', 'Asia/Calcutta': 'IN', 'Asia/Dhaka': 'BD', 'Asia/Colombo': 'LK',
