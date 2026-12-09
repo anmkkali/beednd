@@ -6,10 +6,11 @@ author: "BeeDND Team"
 hero_image: "/images/blog/red-room-supply-co-holiday10-2026.webp"
 target_country: "US"
 featured_deal_ids:
+  - "red-room-supply-co-bundle-save-15-off"
   - "red-room-supply-co-holiday10"
+  - "red-room-supply-co-free-us-shipping-25"
   - "best-buy-us-apple-gift-ready-deals-dec-2026"
   - "target-holiday-deals-us"
-  - "ugreen-nexode-gan-charger-holiday-deals-2026"
 tags:
   - "red room supply co"
   - "red room supply co promo code"
@@ -23,16 +24,15 @@ If you are looking for practical stocking stuffers, desk gadgets, kitchen prep t
 
 Below is everything verified about the store, what products qualify, and the exact checkout rules so you don't waste time at checkout.
 
-## Red Room Supply Co. `HOLIDAY10` Offer Summary
+## All Active Red Room Supply Co. Offers (December 2026)
 
-| Detail | Verified Terms |
-| :--- | :--- |
-| **Store** | [Red Room Supply Co.](/brands/red-room-supply-co/) (Online-only, Delphi, Indiana, USA) |
-| **Promo Code** | **`HOLIDAY10`** |
-| **Discount** | **10% Off** items in the [Holiday Deals Collection](/deals/red-room-supply-co-holiday10/) *(not sitewide)* |
-| **Minimum Spend** | **\$15** order minimum |
-| **Valid Through** | **December 31, 2026 (11:59 PM Eastern)** |
-| **Channels** | Online at `redroomsupply.com` (also sells via [official Amazon storefront](https://www.amazon.com/s?me=A2MSBK33WEGTJM)) |
+| Offer | Discount / Perks | Requirement / Dates | Claim |
+| :--- | :--- | :--- | :--- |
+| **[Bundle & Save (Buy 2, Get 15% Off)](/deals/red-room-supply-co-bundle-save-15-off/)** | **15% Off** | Buy **2 items** from Bundle & Save (through **Dec 31, 2026**) | [View 15% Bundle](/deals/red-room-supply-co-bundle-save-15-off/) |
+| **[Holiday Deals (`HOLIDAY10`)](/deals/red-room-supply-co-holiday10/)** | **10% Off** | **\$15+** min order on Holiday Deals collection (through **Dec 31, 2026**) | [Use Code HOLIDAY10](/deals/red-room-supply-co-holiday10/) |
+| **[Free US Shipping](/deals/red-room-supply-co-free-us-shipping-25/)** | **Free Shipping** | **\$25+** order (through **Dec 10, 2026**) | [Claim Free Shipping](/deals/red-room-supply-co-free-us-shipping-25/) |
+
+**Store & Channels:** [Red Room Supply Co.](/brands/red-room-supply-co/) is an online-only US retailer based in Delphi, Indiana (`redroomsupply.com`), and also sells on its [official Amazon storefront](https://www.amazon.com/s?me=A2MSBK33WEGTJM).
 
 ## What Does Red Room Supply Co. Sell?
 

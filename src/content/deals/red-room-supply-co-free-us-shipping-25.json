@@ -1,0 +1,44 @@
+{
+  "id": "red-room-supply-co-free-us-shipping-25",
+  "slug": "red-room-supply-co-free-us-shipping-25",
+  "title": "Red Room Supply Co.: Free US Shipping on Orders $25+ (Through Dec 10)",
+  "short_description": "Get free US shipping on Red Room Supply Co. orders of $25 or more through Dec 10, 2026 — stackable with Holiday Deals and Bundle & Save items.",
+  "brand_id": "red-room-supply-co",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "free_shipping",
+  "discount_value": "FREE SHIPPING $25+",
+  "badge_text": "Free Shipping",
+  "terms_and_conditions": [
+    "Free US shipping automatically applies on orders of $25+ through Dec 10, 2026.",
+    "Valid for US delivery addresses on redroomsupply.com."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-10T23:59:00Z",
+  "source_url": "https://redroomsupply.com/collections/holiday-deals?utm_source=email&utm_medium=pitch&utm_campaign=holiday-dec9&utm_content=beednd",
+  "affiliate_url": "https://redroomsupply.com/collections/holiday-deals?utm_source=email&utm_medium=pitch&utm_campaign=holiday-dec9&utm_content=beednd",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=redroomsupply.com&sz=128",
+    "alt": "Red Room Supply Co. Free US Shipping $25+"
+  },
+  "tags": [
+    "red-room-supply-co",
+    "free-shipping",
+    "usa"
+  ],
+  "seo_title": "Red Room Supply Co. Free US Shipping on $25+ (Dec 2026)",
+  "seo_description": "Get free US shipping on orders $25+ at Red Room Supply Co. through Dec 10, 2026."
+}
