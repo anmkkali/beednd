@@ -1,7 +1,7 @@
 {
   "id": "janie-and-jack-live-offer",
   "slug": "janie-and-jack-live-offer",
-  "title": "Janie and Jack: Up to 60% Off on Newborn Essentials",
+  "title": "Janie and Jack: Up to 50% Off on Newborn Essentials",
   "short_description": "Seasonal markdowns up to 70% off kids clothing & seasonal styles at Janie and Jack. Valid on selected lines online and at participating US stores.",
   "brand_id": "janie-and-jack",
   "country": "US",
@@ -21,9 +21,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 60% OFF",
-  "badge_text": "Up to 60% Off",
-  "numeric_discount_percent": 60,
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Valid on selected kids clothing & seasonal styles at Janie and Jack.",
     "Confirm eligible sizes, styles, and delivery thresholds on the official store."
@@ -32,7 +32,7 @@
   "end_date": "2026-12-12T23:59:00Z",
   "source_url": "https://www.janieandjack.com/",
   "affiliate_url": "https://www.janieandjack.com/",
-  "last_verified_at": "2026-12-09T02:58:25Z",
+  "last_verified_at": "2026-12-09T15:54:07Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
