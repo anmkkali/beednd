@@ -23,7 +23,7 @@ for (const b of brandsWatchlist) {
 const brands = Array.from(brandMap.values()).sort((a, b) => a.name.localeCompare(b.name));
 
 const categoryTags = [
-  { id: 'all', label: 'All' },
+  { id: 'all', label: 'All Categories' },
   { id: 'clothing-fashion', label: 'Fashion' },
   { id: 'footwear', label: 'Footwear' },
   { id: 'kids-baby', label: 'Kids & Baby' },
@@ -57,23 +57,6 @@ const categoryTags = [
           <span id="notify-brand-count" class="text-[11.5px] text-ink-muted"></span>
         </div>
 
-        <div id="notify-category-tags" class="flex flex-wrap gap-1.5" role="group" aria-label="Filter brands by category">
-          {categoryTags.map((tag, idx) => (
-            <button
-              type="button"
-              data-notify-cat={tag.id}
-              aria-pressed={idx === 0 ? 'true' : 'false'}
-              class={`border px-2.5 py-1 text-[11.5px] font-medium transition-colors ${
-                idx === 0
-                  ? 'btn-primary border-ink'
-                  : 'editorial-rule bg-transparent text-ink-muted hover:border-ink hover:text-ink'
-              }`}
-            >
-              {tag.label}
-            </button>
-          ))}
-        </div>
-
         <input type="hidden" name="brand" id="notify-brand" value="any" />
 
         <div id="notify-selected-chips" class="hidden flex-wrap gap-1.5" aria-label="Selected brands"></div>
@@ -83,7 +66,7 @@ const categoryTags = [
           <input
             id="notify-brand-search"
             type="text"
-            placeholder="Search & add up to 6 brands (default: Any brand)..."
+            placeholder="Search & add up to 6 brands (or keep All Big Brands)..."
             autocomplete="off"
             aria-label="Search or pick brands"
             aria-autocomplete="list"
@@ -106,6 +89,24 @@ const categoryTags = [
           aria-label="Brand suggestions"
           class="hidden max-h-44 overflow-y-auto border editorial-rule bg-base-950 divide-y divide-[rgb(var(--ink)/0.08)]"
         ></div>
+
+        <div id="notify-category-section" class="space-y-1.5 pt-1">
+          <p class="text-[12.5px] font-semibold text-ink">
+            Category <span class="font-normal text-ink-muted">(required for All Big Brands)</span>
+          </p>
+          <div id="notify-category-tags" class="flex flex-wrap gap-1.5" role="group" aria-label="Select category for All Big Brands">
+            {categoryTags.map((tag) => (
+              <button
+                type="button"
+                data-notify-cat={tag.id}
+                aria-pressed="false"
+                class="border editorial-rule bg-transparent px-2.5 py-1 text-[11.5px] font-medium text-ink-muted transition-colors hover:border-ink hover:text-ink"
+              >
+                {tag.label}
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
 
       <label class="block text-[13.5px] font-semibold text-ink">
@@ -172,6 +173,7 @@ const categoryTags = [
   const selectedChipsBox = document.getElementById('notify-selected-chips');
   const suggestionsBox = document.getElementById('notify-brand-suggestions');
   const brandCount = document.getElementById('notify-brand-count');
+  const categorySection = document.getElementById('notify-category-section');
   const categoryContainer = document.getElementById('notify-category-tags');
   const message = document.getElementById('notify-message');
   const successBox = document.getElementById('notify-success');
@@ -183,7 +185,7 @@ const categoryTags = [
     allBrands = JSON.parse(document.getElementById('notify-brands-data')?.textContent || '[]');
   } catch {}
 
-  let activeCategory = 'all';
+  let activeCategory = '';
   let selectedBrands: { id: string; name: string }[] = [];
 
   function getInterestScores(): Record<string, number> {
@@ -222,6 +224,7 @@ const categoryTags = [
   }
 
   function renderSelectedChips() {
+    categorySection?.classList.toggle('hidden', selectedBrands.length > 0);
     if (brandInput) {
       brandInput.value = selectedBrands.length ? selectedBrands.map((b) => b.id).join(',') : 'any';
     }
@@ -231,7 +234,7 @@ const categoryTags = [
           ? `Max ${MAX_BRANDS} brands selected (remove one to add more)`
           : selectedBrands.length > 0
             ? `Add another brand (${selectedBrands.length}/${MAX_BRANDS} selected)...`
-            : 'Search & add up to 6 brands (default: Any brand)...';
+            : 'Search & add up to 6 brands (or keep All Big Brands)...';
     }
     if (!selectedChipsBox) return;
     if (selectedBrands.length === 0) {
@@ -267,7 +270,7 @@ const categoryTags = [
 
     const filtered = allBrands.filter((b) => {
       const marketMatch = market === 'ALL' || b.country === market || b.country === 'GLOBAL';
-      const catMatch = activeCategory === 'all' || b.category === activeCategory;
+      const catMatch = !activeCategory || activeCategory === 'all' || b.category === activeCategory;
       const textMatch = !q || b.name.toLowerCase().includes(q);
       return marketMatch && catMatch && textMatch;
     });
@@ -378,7 +381,7 @@ const categoryTags = [
     message?.classList.add('hidden');
     successBox?.classList.add('hidden');
     form?.classList.remove('hidden');
-    activeCategory = 'all';
+    activeCategory = '';
     updateCategoryButtons();
     const matched = brand ? allBrands.find((b) => b.id === brand) : undefined;
     selectedBrands = matched ? [{ id: matched.id, name: matched.name }] : [];
@@ -524,6 +527,10 @@ const categoryTags = [
     }
     if (whatsappRaw && !hasValidWhatsapp) {
       show('Please enter a valid WhatsApp number with country code (e.g. +923001234567).', false);
+      return;
+    }
+    if (selectedBrands.length === 0 && !activeCategory) {
+      show('Please select a category (e.g. Fashion, Tech, or All Categories) for All Big Brands alerts.', false);
       return;
     }
     const endpoint = form.dataset.endpoint;

@@ -5,6 +5,7 @@ from __future__ import annotations
 import os
 import re
 import sys
+from datetime import datetime, timezone
 import httpx
 from bs4 import BeautifulSoup
 
@@ -146,6 +147,19 @@ def process_due_hey_emails(client: httpx.Client) -> None:
         print(f"Hey reply #{item['id']} -> HTTP {s_res.status_code}")
 
 
+def process_daily_subscriber_digest(client: httpx.Client) -> None:
+    utc_hour = datetime.now(timezone.utc).hour
+    force = os.getenv("FORCE_DAILY_DIGEST", "").strip() == "1"
+    if not force and utc_hour != 9:
+        return
+    res = client.post(
+        f"{BASE_URL}/api/admin-tasks",
+        headers=HEADERS,
+        json={"action": "send-related-digest"},
+    )
+    print(f"Daily subscriber digest -> HTTP {res.status_code} {res.text[:120]}")
+
+
 def main() -> int:
     if not ADMIN_SECRET:
         print("BEEDND_ADMIN_SECRET not set; skipping.")
@@ -153,6 +167,7 @@ def main() -> int:
     with httpx.Client(timeout=25.0) as client:
         process_pending_deals(client)
         process_due_hey_emails(client)
+        process_daily_subscriber_digest(client)
     return 0
 
 

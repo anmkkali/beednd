@@ -86,21 +86,55 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (action === 'send-related-digest') {
-    // Sends strictly category-matched brand deals to subscribers (e.g. clothing-fashion only for clothing subscribers)
+    // Sends live category-matched or top verified brand deals to all email subscribers
     const idxRes = await fetch('https://beednd.com/email-deals-index.json');
     if (!idxRes.ok) return jsonResponse({ error: 'Could not load email-deals-index.json' }, 500);
     const idx = await idxRes.json();
     const deals = idx?.deals || [];
     const brands = idx?.brands || {};
 
-    const subs = await env.DB.prepare('SELECT name, email, brand, category FROM subscribers WHERE category IS NOT NULL AND category != "" LIMIT 200').all();
+    const subs = await env.DB.prepare(
+      "SELECT name, email, brand, category FROM subscribers WHERE email NOT LIKE 'wa:%' LIMIT 200"
+    ).all();
     let sent = 0;
+    const sentEmails = new Set();
+
     for (const sub of subs.results || []) {
-      const cat = sub.category;
-      const matching = deals.filter((d) => d.c === cat && d.bi !== sub.brand);
+      const emailKey = String(sub.email || '').trim().toLowerCase();
+      if (!emailKey || sentEmails.has(emailKey)) continue;
+
+      const brandInfo = sub.brand && sub.brand !== 'any' ? brands[sub.brand] : null;
+      const exactDeals = sub.brand && sub.brand !== 'any' ? deals.filter((d) => d.bi === sub.brand) : [];
+
+      if (exactDeals.length > 0) {
+        const d = exactDeals[0];
+        await sendResendEmail(env.RESEND_API_KEY, {
+          from: 'BeeDND Drops <drops@beednd.com>',
+          to: emailKey,
+          replyTo: 'hey@beednd.com',
+          subject: `${d.bn}: ${d.t} (${d.bg || 'LIVE DEAL'})`,
+          html: dealAlertTemplate({
+            name: sub.name,
+            brandName: d.bn,
+            logoUrl: d.lg,
+            title: d.t,
+            badgeText: d.bg,
+            code: d.cd,
+            dealUrl: `https://beednd.com/deals/${d.s}/`,
+            expiresText: d.ex ? `Ends ${d.ex}` : '',
+          }),
+        });
+        sentEmails.add(emailKey);
+        sent++;
+        continue;
+      }
+
+      const cat = (sub.category || brandInfo?.c || '').trim();
+      const pool = cat ? deals.filter((d) => d.c === cat && d.bi !== sub.brand) : deals;
+      const fallbackPool = pool.length ? pool : deals;
       const unique = [];
       const seen = new Set();
-      for (const d of matching) {
+      for (const d of fallbackPool) {
         if (unique.length >= 3) break;
         if (!seen.has(d.bi)) {
           seen.add(d.bi);
@@ -108,15 +142,25 @@ export async function onRequestPost({ request, env }) {
         }
       }
       if (unique.length === 0) continue;
-      const subBrandName = brands[sub.brand]?.n || sub.brand;
-      const catLabel = CAT_LABELS[cat] || cat;
+
+      const subBrandName = sub.brand && sub.brand !== 'any' ? brandInfo?.n || sub.brand : 'All Big Brands';
+      const catLabel = CAT_LABELS[cat] || 'Top Verified';
       await sendResendEmail(env.RESEND_API_KEY, {
         from: 'BeeDND Drops <drops@beednd.com>',
-        to: sub.email,
+        to: emailKey,
         replyTo: 'hey@beednd.com',
-        subject: `Live ${catLabel} deals related to ${subBrandName}`,
-        html: relatedDealsDigestTemplate({ name: sub.name, subscribedBrand: subBrandName, categoryLabel: catLabel, deals: unique }),
+        subject:
+          sub.brand && sub.brand !== 'any'
+            ? `Live ${catLabel} deals related to ${subBrandName}`
+            : `Today's top ${catLabel} deals on BeeDND`,
+        html: relatedDealsDigestTemplate({
+          name: sub.name,
+          subscribedBrand: subBrandName,
+          categoryLabel: catLabel,
+          deals: unique,
+        }),
       });
+      sentEmails.add(emailKey);
       sent++;
     }
     return jsonResponse({ ok: true, sent });
