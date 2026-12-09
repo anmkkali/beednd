@@ -36,6 +36,25 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
         <span class={`block ${hint}`}>Official product, pricing page or announcement.</span>
       </label>
       <label class="block text-[13.5px] font-semibold text-ink">
+        Target country / market <span aria-hidden="true">*</span>
+        <select name="country" required class={field}>
+          <option value="Global / Worldwide">Global / Worldwide</option>
+          <option value="United States (US)">United States (US)</option>
+          <option value="United Kingdom (UK)">United Kingdom (UK)</option>
+          <option value="United Arab Emirates (UAE)">United Arab Emirates (UAE)</option>
+          <option value="Pakistan (PK)">Pakistan (PK)</option>
+          <option value="Saudi Arabia (SA)">Saudi Arabia (SA)</option>
+          <option value="Canada (CA)">Canada (CA)</option>
+          <option value="India (IN)">India (IN)</option>
+          <option value="Australia (AU)">Australia (AU)</option>
+          <option value="Germany (DE)">Germany (DE)</option>
+          <option value="Netherlands (NL)">Netherlands (NL)</option>
+          <option value="Turkey (TR)">Turkey (TR)</option>
+          <option value="Other">Other</option>
+        </select>
+        <span class={`block ${hint}`}>Where should shoppers see and redeem this deal?</span>
+      </label>
+      <label class="block text-[13.5px] font-semibold text-ink">
         Your email <span aria-hidden="true">*</span>
         <input name="email" type="email" required autocomplete="email" placeholder="you@example.com" class={field} />
         <span class={`block ${hint}`}>Only used if we need to clarify details or tell you when it is verified.</span>
@@ -129,6 +148,7 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
     const details = String(data.get('details') || '').trim();
     const claimUrl = String(data.get('claim_url') || '').trim();
     const sourceUrl = String(data.get('source_url') || '').trim();
+    const country = String(data.get('country') || 'Global / Worldwide').trim();
     const email = String(data.get('email') || '').trim();
     const isUrl = (value: string) => /^https?:\/\/\S+\.\S+/.test(value);
 
@@ -157,7 +177,7 @@ const hint = 'mt-1 text-[12.5px] font-normal text-ink-muted';
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ type: 'deal-submission', title, details, claim_url: claimUrl, source_url: sourceUrl, email, page: location.href }),
+        body: JSON.stringify({ type: 'deal-submission', title, details, claim_url: claimUrl, source_url: sourceUrl, country, email, page: location.href }),
       });
       if (!response.ok) throw new Error(String(response.status));
       if (successText) {

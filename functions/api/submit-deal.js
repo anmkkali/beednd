@@ -5,7 +5,9 @@ export async function onRequestPost({ request, env }) {
   try {
     const body = await request.json();
     const title = String(body.title || '').trim().slice(0, 220);
-    const details = String(body.details || '').trim().slice(0, 2000);
+    const country = String(body.country || 'Global / Worldwide').trim().slice(0, 100);
+    const rawDetails = String(body.details || '').trim().slice(0, 1880);
+    const details = country ? `Country / Market: ${country}\n${rawDetails}` : rawDetails;
     const claimUrl = String(body.claim_url || '').trim().slice(0, 500);
     const sourceUrl = String(body.source_url || '').trim().slice(0, 500);
     const email = String(body.email || '').trim().toLowerCase().slice(0, 180);
@@ -46,6 +48,7 @@ export async function onRequestPost({ request, env }) {
         <div style="font-family:system-ui,-apple-system,sans-serif;max-width:600px;margin:0 auto;padding:24px;color:#111;">
           <h2 style="margin:0 0 12px;">New Deal Submitted for Review</h2>
           <p><strong>Title:</strong> ${esc(title)}</p>
+          <p><strong>Country / Market:</strong> ${esc(country)}</p>
           <p><strong>Submitted by:</strong> ${esc(email)}</p>
           <p><strong>Claim Link:</strong> <a href="${esc(claimUrl)}">${esc(claimUrl)}</a></p>
           ${sourceUrl ? `<p><strong>Source Link:</strong> <a href="${esc(sourceUrl)}">${esc(sourceUrl)}</a></p>` : ''}
