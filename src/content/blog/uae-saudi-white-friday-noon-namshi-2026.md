@@ -3,7 +3,7 @@ title: "UAE & Saudi White Friday 2026: Noon, Namshi, Centrepoint & Bank Card Off
 description: "Maximize savings in Dubai, Abu Dhabi, Riyadh, and Jeddah by stacking White Friday markdowns at Noon, Namshi, Babyshop, and Sephora UAE with Emirates NBD or Al Rajhi cards."
 published_date: "2026-11-29"
 author: "BeeDND Team"
-hero_image: "/images/blog/bank-cards.webp"
+hero_image: "/images/blog/dubai-dsf-2026-2027-deals-guide.webp"
 target_country: "AE"
 is_published: true
 tags:

@@ -3,7 +3,7 @@ title: "India Skincare & Beauty Offers: Nykaa, The Ordinary & Cashback"
 description: "Verified India beauty wellness deals and seasonal discounts across WHOOP, OZiva, Kapiva, The Derma Co. Updated 2026-12-06 on BeeDND."
 published_date: "2026-12-06"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/uk-fashion.webp"
+hero_image: "/images/blog/india-skincare-beauty-offers-2026.webp"
 target_country: "IN"
 is_published: true
 tags:
