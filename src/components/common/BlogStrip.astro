@@ -14,7 +14,7 @@ const contextWords = contextSlug
   .filter((w) => w.length >= 3 && !['dec', '2026', '2027', 'live', 'offer', 'sale', 'deals', 'promo', 'code'].includes(w));
 
 function relevanceScore(post: (typeof allPosts)[number]) {
-  if (!contextWords.length && segments[0] !== 'country') return 0;
+  if (!contextWords.length && segments[0] !== 'country' && segments[0] !== 'banks') return 0;
   let score = 0;
   const hay = [
     post.slug,
@@ -28,6 +28,9 @@ function relevanceScore(post: (typeof allPosts)[number]) {
 
   for (const w of contextWords) {
     if (hay.includes(w)) score += 2;
+  }
+  if (segments[0] === 'banks') {
+    if (hay.includes('bank') || hay.includes('card')) score += 3;
   }
   if (segments[0] === 'country' && contextSlug) {
     const map: Record<string, string> = { uk: 'GB', gb: 'GB', us: 'US', usa: 'US', ae: 'AE', uae: 'AE', pk: 'PK' };
@@ -164,12 +167,10 @@ const totalPages = Math.max(1, Math.ceil(orderedPosts.length / pageSize));
     if (rot > 1 && cards.length > pinnedCount + 1) {
       const pinned = cards.slice(0, pinnedCount);
       const rest = cards.slice(pinnedCount);
-      // Keep the newest post at index 0 of rest on page 1, rotate the rest behind it
-      const newest = rest[0];
-      const pool = rest.slice(1);
-      const shift = (rot - 1) % Math.max(1, pool.length);
-      const rotatedPool = [...pool.slice(shift), ...pool.slice(0, shift)];
-      ordered = [...pinned, newest, ...rotatedPool];
+      const twoHourBucket = Math.floor(Date.now() / (2 * 60 * 60 * 1000));
+      const shift = (rot - 1 + twoHourBucket) % Math.max(1, rest.length);
+      const rotatedRest = [...rest.slice(shift), ...rest.slice(0, shift)];
+      ordered = [...pinned, ...rotatedRest];
       ordered.forEach((el) => grid.appendChild(el));
     }
 
