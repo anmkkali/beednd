@@ -1,0 +1,49 @@
+{
+  "id": "ulta-beauty-holiday-sale-50-off-dec-2026",
+  "slug": "ulta-beauty-holiday-sale-50-off-dec-2026",
+  "title": "Ulta Beauty: Big Holiday Beauty Sale Up to 50% Off (Through Dec 24, 2026)",
+  "short_description": "Save up to 40%–50% on makeup, skincare, hair styling tools (Shark Beauty), K-beauty, and fragrance gift sets during Ulta Beauty's Big Holiday Sale.",
+  "brand_id": "ulta-beauty",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Big Holiday Beauty Sale runs through Dec 24, 2026 with rotating weekly markdowns.",
+    "Mid-to-late December (Dec 13–24) highlights holiday palettes, styling tools, and fragrance sets.",
+    "Verified Dec 2026 via Ulta Beauty US."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-24T23:59:00Z",
+  "source_url": "https://www.ulta.com/promotion/sale",
+  "affiliate_url": "https://www.ulta.com/promotion/sale",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ulta.com&sz=128",
+    "alt": "Ulta Beauty Big Holiday Beauty Sale Dec 2026"
+  },
+  "tags": [
+    "ulta-beauty",
+    "holiday-beauty",
+    "skincare",
+    "fragrance",
+    "usa"
+  ],
+  "seo_title": "Ulta Beauty Big Holiday Sale (Dec 2026): Up to 50% Off Makeup & Skincare",
+  "seo_description": "Shop Ulta Beauty US Big Holiday Beauty Sale through Dec 24, 2026 for up to 50% off Clinique, Urban Decay, Shark Beauty, and gift sets."
+}

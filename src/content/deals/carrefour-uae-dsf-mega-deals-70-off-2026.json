@@ -1,0 +1,53 @@
+{
+  "id": "carrefour-uae-dsf-mega-deals-70-off-2026",
+  "slug": "carrefour-uae-dsf-mega-deals-70-off-2026",
+  "title": "Carrefour UAE DSF Mega Deals (2026–2027): Up to 70% Off Electronics, Appliances & Groceries",
+  "short_description": "Shop Carrefour UAE Dubai Shopping Festival (DSF) Mega Deals online and in-store with up to 70% off TVs, kitchen appliances, groceries, and SHARE rewards.",
+  "brand_id": "carrefour-uae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "online",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "DSF Up to 70% Off",
+  "numeric_discount_percent": 70,
+  "terms_and_conditions": [
+    "DSF Mega Deals run Dec 4, 2026 – Jan 17, 2027 across Carrefour UAE online, app, and hypermarkets.",
+    "Earn SHARE rewards points and check UAE bank card promos on appliances.",
+    "Verified Dec 2026 via Carrefour UAE."
+  ],
+  "start_date": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-17T23:59:00Z",
+  "source_url": "https://www.carrefouruae.com/mafuae/en/",
+  "affiliate_url": "https://www.carrefouruae.com/mafuae/en/",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefouruae.com&sz=128",
+    "alt": "Carrefour UAE DSF Mega Deals 2026-2027"
+  },
+  "tags": [
+    "carrefour-uae",
+    "dsf-2026",
+    "dubai-shopping-festival",
+    "groceries",
+    "electronics"
+  ],
+  "seo_title": "Carrefour UAE DSF Mega Deals (2026–2027): Up to 70% Off Dubai & Abu Dhabi",
+  "seo_description": "Save up to 70% at Carrefour UAE during Dubai Shopping Festival (Dec 4 – Jan 17) on electronics, home appliances, and daily groceries."
+}

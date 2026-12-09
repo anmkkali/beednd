@@ -1,0 +1,48 @@
+{
+  "id": "dell-us-holiday-pc-refresh-deals-2026",
+  "slug": "dell-us-holiday-pc-refresh-deals-2026",
+  "title": "Dell US Holiday PC Refresh Sale (Dec 2026): XPS, Inspiron & Alienware + Extended Returns",
+  "short_description": "Save on Dell XPS, Inspiron, Alienware laptops, and monitors with Dell's extended holiday return window through Jan 15, 2027.",
+  "brand_id": "dell",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "HOLIDAY PC DEALS",
+  "badge_text": "Holiday Tech",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Purchases made through Dec 29, 2026 qualify for extended holiday returns through Jan 15, 2027 (or 30 days from delivery).",
+    "Selected PCs include Xbox PC Game Pass promotional trials.",
+    "Verified Dec 2026 via Dell US."
+  ],
+  "start_date": "2026-12-09T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.dell.com/en-us/shop/deals",
+  "affiliate_url": "https://www.dell.com/en-us/shop/deals",
+  "last_verified_at": "2026-12-09T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dell.com&sz=128",
+    "alt": "Dell US Holiday PC Refresh Deals 2026"
+  },
+  "tags": [
+    "dell",
+    "laptops",
+    "alienware",
+    "green-monday",
+    "usa"
+  ],
+  "seo_title": "Dell US December 2026 Holiday Deals — XPS, Inspiron & Alienware Savings",
+  "seo_description": "Compare Dell US Holiday PC Refresh discounts on XPS, Inspiron, Alienware laptops, and monitors with extended returns through Jan 15, 2027."
+}
