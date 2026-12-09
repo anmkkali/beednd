@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AdSlot from '../../components/ads/AdSlot.astro';
 import Icon from '../../components/common/Icon.astro';
+import BrandMark from '../../components/common/BrandMark.astro';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -171,11 +172,18 @@ const structuredData = [
             <div class="flex flex-col justify-between border editorial-rule bg-base-900/40 p-4 transition-colors hover:bg-base-900/70">
               <div>
                 <div class="flex items-center justify-between gap-2">
-                  <span class="text-[11.5px] font-semibold uppercase tracking-[0.12em] text-amber-400">
-                    {brand ? brand.data.name : deal.data.brand_id}
-                  </span>
+                  <div class="flex min-w-0 items-center gap-2.5">
+                    <BrandMark
+                      name={brand ? brand.data.name : deal.data.brand_id}
+                      logoUrl={brand?.data.logo_url || deal.data.image?.src}
+                      size="sm"
+                    />
+                    <span class="truncate text-[11.5px] font-semibold uppercase tracking-[0.12em] text-amber-400">
+                      {brand ? brand.data.name : deal.data.brand_id}
+                    </span>
+                  </div>
                   {deal.data.discount_value && (
-                    <span class="border editorial-rule px-2 py-0.5 text-[11px] font-semibold text-ink">
+                    <span class="shrink-0 border editorial-rule px-2 py-0.5 text-[11px] font-semibold text-ink">
                       {deal.data.discount_value}
                     </span>
                   )}
