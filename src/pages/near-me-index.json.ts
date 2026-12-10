@@ -136,12 +136,14 @@ function resolveCoords(seed: string, country: string, city: string): [number, nu
 
 export const GET: APIRoute = async () => {
   const nowMs = Date.now();
-  const [deals, brands] = await Promise.all([
+  const [deals, brands, banks] = await Promise.all([
     getCollection('deals', ({ data }) => data.status === 'active'),
     getCollection('brands'),
+    getCollection('banks'),
   ]);
 
   const brandMap = new Map(brands.map((b) => [b.data.id, b.data]));
+  const bankNameMap = new Map(banks.map((bk) => [bk.data.id, bk.data.name]));
   const activeDeals = deals
     .filter((d) => !d.data.end_date || Number.isNaN(Date.parse(d.data.end_date)) || Date.parse(d.data.end_date) >= nowMs)
     .sort((a, b) => (b.data.numeric_discount_percent || 0) - (a.data.numeric_discount_percent || 0));
@@ -157,11 +159,13 @@ export const GET: APIRoute = async () => {
     const brandName = brand?.name || d.brand_id;
     const cities = d.cities && d.cities.length ? d.cities : [''];
     const areas = d.areas || [];
-    const bankName = d.bank_details?.bank_name || '';
     const bankId = d.bank_details?.bank_id || '';
+    const bankName = d.bank_details?.bank_name || (bankId ? bankNameMap.get(bankId) || bankId.toUpperCase() : '');
     const eligibleCards = d.bank_details?.eligible_cards || [];
     const isCard = d.deal_type === 'bank-card' || Boolean(d.bank_details);
     const isStore = d.deal_type === 'in-store' || (d.channels || []).includes('in-store');
+    // Only pin physical in-store or bank-card deals on the Near Me map (not online-only websites)
+    if (!isCard && !isStore) continue;
 
     const pinCities = cities.slice(0, 5);
     pinCities.forEach((city, idx) => {

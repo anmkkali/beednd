@@ -467,9 +467,9 @@ const quickCities = [
       if (!bankSelect) return;
       const bankMap = new Map<string, string>();
       for (const it of items) {
-        if (!it.ic || !it.bi || !it.bk) continue;
+        if (!it.ic || !it.bi) continue;
         if (it.c !== activeCountry) continue;
-        bankMap.set(it.bi, it.bk);
+        bankMap.set(it.bi, it.bk || it.bi.toUpperCase());
       }
       const prev = bankFilter;
       bankSelect.innerHTML = '<option value="all">All Banks / Any Card</option>';
@@ -524,9 +524,45 @@ const quickCities = [
       });
 
       if (countEl) {
-        countEl.textContent = `${matched.length} verified ${matched.length === 1 ? 'deal' : 'deals'} within ${radiusKm} km`;
+        countEl.textContent = `${matched.length} verified ${matched.length === 1 ? 'place' : 'places'} within ${radiusKm} km`;
       }
       if (emptyKm) emptyKm.textContent = String(radiusKm);
+
+      // Update category pills: show counts for active country + mode, hide empty categories
+      const catCounts = new Map<string, number>();
+      let totalCatCount = 0;
+      for (const it of items) {
+        if (it.c !== activeCountry) continue;
+        if (mode === 'cards' && !it.ic) continue;
+        if (mode === 'stores' && it.ic) continue;
+        if (bankFilter !== 'all' && it.bi !== bankFilter) continue;
+        if (haversineKm(userLat, userLng, it.lat, it.lng) > radiusKm) continue;
+        totalCatCount++;
+        catCounts.set(it.cat, (catCounts.get(it.cat) || 0) + 1);
+      }
+      let activeCatEmpty = false;
+      catBtns.forEach((btn) => {
+        const cid = btn.dataset.nmCat || 'all';
+        if (cid === 'all') {
+          btn.classList.remove('hidden');
+          return;
+        }
+        const cnt = catCounts.get(cid) || 0;
+        btn.classList.toggle('hidden', cnt === 0);
+        if (cid === catFilter && cnt === 0) activeCatEmpty = true;
+      });
+      if (activeCatEmpty && catFilter !== 'all') {
+        catFilter = 'all';
+        catBtns.forEach((b) => {
+          const on = (b.dataset.nmCat || 'all') === 'all';
+          b.setAttribute('aria-pressed', String(on));
+          b.className = on
+            ? 'inline-flex items-center gap-1 border border-[#141413] bg-[#f8be24] px-2.5 py-1 text-[11.5px] font-bold text-[#141413]'
+            : 'inline-flex items-center gap-1 border editorial-rule px-2.5 py-1 text-[11.5px] font-medium text-ink-muted hover:border-ink hover:text-ink';
+        });
+        render();
+        return;
+      }
 
       const slice = matched.slice(0, limit);
       emptyEl?.classList.toggle('hidden', matched.length > 0);
@@ -694,6 +730,16 @@ const quickCities = [
 
     bankSelect?.addEventListener('change', () => {
       bankFilter = bankSelect.value;
+      if (bankFilter !== 'all' && mode === 'stores') {
+        mode = 'cards';
+        modeBtns.forEach((b) => {
+          const on = b.dataset.nmMode === 'cards';
+          b.setAttribute('aria-pressed', String(on));
+          b.className = on
+            ? 'border border-[#141413] bg-[#f8be24] px-3 py-1.5 text-[12px] font-bold text-[#141413]'
+            : 'border editorial-rule px-3 py-1.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink';
+        });
+      }
       limit = 30;
       render();
     });
