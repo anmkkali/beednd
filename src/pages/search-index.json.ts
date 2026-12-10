@@ -62,7 +62,10 @@ export const GET: APIRoute = async () => {
       post.slug,
       post.data.title,
       post.data.target_country || 'GLOBAL',
-      `${post.data.title} ${post.data.tags.join(' ')} blog`.toLowerCase().replace(/\s+/g, ' ').trim(),
+      `${post.data.title} ${post.data.description || ''} ${(post.data.tags || []).join(' ')} ${post.data.target_country || ''} blog`
+        .toLowerCase()
+        .replace(/\s+/g, ' ')
+        .trim(),
     ]),
   };
 

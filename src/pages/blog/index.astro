@@ -48,35 +48,52 @@ const topTags = Array.from(tagCounts.entries())
       Sale calendars, card discount comparisons and practical notes on shopping smarter.
     </p>
 
-    {topTags.length > 0 && (
-      <div class="mt-5 flex flex-wrap gap-1.5" id="blog-tag-filters" role="group" aria-label="Filter articles by topic">
-        <button
-          type="button"
-          data-blog-tag="all"
-          aria-pressed="true"
-          class="btn-primary border border-ink px-3 py-1 text-[12px] font-semibold transition-colors"
-        >
-          All
-        </button>
-        {topTags.map((tag) => (
+    <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      {topTags.length > 0 && (
+        <div class="flex flex-wrap gap-1.5" id="blog-tag-filters" role="group" aria-label="Filter articles by topic">
           <button
             type="button"
-            data-blog-tag={tag.toLowerCase()}
-            aria-pressed="false"
-            class="border editorial-rule bg-transparent px-3 py-1 text-[12px] font-medium capitalize text-ink-muted transition-colors hover:border-ink hover:text-ink"
+            data-blog-tag="all"
+            aria-pressed="true"
+            class="btn-primary border border-ink px-3 py-1 text-[12px] font-semibold transition-colors"
           >
-            {tag}
+            All
           </button>
-        ))}
+          {topTags.map((tag) => (
+            <button
+              type="button"
+              data-blog-tag={tag.toLowerCase()}
+              aria-pressed="false"
+              class="border editorial-rule bg-transparent px-3 py-1 text-[12px] font-medium capitalize text-ink-muted transition-colors hover:border-ink hover:text-ink"
+            >
+              {tag}
+            </button>
+          ))}
+        </div>
+      )}
+      <div class="relative w-full sm:w-64 shrink-0">
+        <Icon name="search" class="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted" />
+        <input
+          id="blog-search-input"
+          type="search"
+          placeholder="Search blog articles..."
+          aria-label="Search blog articles"
+          class="w-full border editorial-rule bg-base-900/40 py-1.5 pl-8 pr-3 text-[12.5px] text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none"
+        />
       </div>
-    )}
+    </div>
   </div>
+
+  <p id="blog-empty-msg" class="hidden border-y editorial-rule py-10 text-center text-[14.5px] text-ink-muted">
+    No articles matched your search. Try another keyword or click "All".
+  </p>
 
   {featuredPost && (
     <article
       data-blog-card
       data-market={featuredPost.data.target_country}
       data-tags={(featuredPost.data.tags || []).map((t: string) => t.toLowerCase()).join('|')}
+      data-search={`${featuredPost.data.title} ${featuredPost.data.description} ${featuredPost.data.target_country} ${(featuredPost.data.tags || []).join(' ')}`.toLowerCase()}
       class="group mb-10 grid cursor-pointer border editorial-rule bg-base-900/30 transition-colors hover:bg-base-900/70 lg:grid-cols-12"
     >
       <a
@@ -137,6 +154,7 @@ const topTags = Array.from(tagCounts.entries())
             data-blog-card
             data-market={post.data.target_country}
             data-tags={(post.data.tags || []).map((t: string) => t.toLowerCase()).join('|')}
+            data-search={`${post.data.title} ${post.data.description} ${post.data.target_country} ${(post.data.tags || []).join(' ')}`.toLowerCase()}
             class="group flex cursor-pointer flex-col border editorial-rule bg-base-900/30 transition-colors hover:bg-base-900/70"
           >
             <a href={`/blog/${post.slug}/`} class="relative block aspect-[16/9] overflow-hidden border-b editorial-rule bg-base-900">
@@ -185,17 +203,25 @@ const topTags = Array.from(tagCounts.entries())
 <script>
   function initBlogIndex() {
     const filterBox = document.getElementById('blog-tag-filters');
+    const searchInput = document.getElementById('blog-search-input') as HTMLInputElement | null;
+    const emptyMsg = document.getElementById('blog-empty-msg');
     const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-blog-card]'));
     if (!cards.length) return;
 
     let activeTag = 'all';
 
     function applyFilter() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let visibleCount = 0;
       cards.forEach((card) => {
         const tags = (card.dataset.tags || '').split('|').filter(Boolean);
-        const show = activeTag === 'all' || tags.includes(activeTag);
+        const tagOk = activeTag === 'all' || tags.includes(activeTag);
+        const queryOk = !q || (card.dataset.search || '').includes(q);
+        const show = tagOk && queryOk;
         card.classList.toggle('hidden', !show);
+        if (show) visibleCount++;
       });
+      emptyMsg?.classList.toggle('hidden', visibleCount > 0);
       filterBox?.querySelectorAll<HTMLButtonElement>('[data-blog-tag]').forEach((btn) => {
         const on = (btn.dataset.blogTag || 'all') === activeTag;
         btn.setAttribute('aria-pressed', String(on));
@@ -206,6 +232,8 @@ const topTags = Array.from(tagCounts.entries())
         }`;
       });
     }
+
+    searchInput?.addEventListener('input', applyFilter);
 
     filterBox?.addEventListener('click', (e) => {
       const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-blog-tag]');

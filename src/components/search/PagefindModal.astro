@@ -21,14 +21,20 @@ const fashionSynonyms =
       <button id="close-search-modal-btn" type="button" class="btn-outline px-2.5 py-1 text-[11.5px] font-semibold">ESC</button>
     </div>
 
-    <!-- Quick Query Suggestions -->
-    <div class="flex flex-wrap items-center gap-2 border-b editorial-rule bg-base-900/50 px-4 py-2 text-[12.5px] sm:px-6">
-      <span class="font-medium text-ink-muted">Quick:</span>
-      <button type="button" data-quick-query="trouser" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">Trouser</button>
-      <button type="button" data-quick-query="clothing" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">Clothing</button>
-      <button type="button" data-quick-query="trial" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">Free trials</button>
-      <button type="button" data-quick-query="ai" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">AI tools</button>
-      <button type="button" data-quick-query="promo" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">Promo code</button>
+    <!-- Search Scope Tabs + Quick Query Suggestions -->
+    <div class="flex flex-wrap items-center justify-between gap-2 border-b editorial-rule bg-base-900/50 px-4 py-2 text-[12.5px] sm:px-6">
+      <div class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Filter search by type">
+        <button type="button" data-search-tab="all" aria-selected="true" class="border border-ink bg-ink px-2.5 py-0.5 text-[12px] font-semibold text-base-950">All</button>
+        <button type="button" data-search-tab="deals" aria-selected="false" class="border editorial-rule px-2.5 py-0.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink">Deals</button>
+        <button type="button" data-search-tab="brands" aria-selected="false" class="border editorial-rule px-2.5 py-0.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink">Brands</button>
+        <button type="button" data-search-tab="blogs" aria-selected="false" class="border editorial-rule px-2.5 py-0.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink">Blogs</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5">
+        <span class="font-medium text-ink-muted">Quick:</span>
+        <button type="button" data-quick-query="trouser" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">Trouser</button>
+        <button type="button" data-quick-query="ai" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">AI tools</button>
+        <button type="button" data-quick-query="promo" class="editorial-pill px-2.5 py-0.5 text-ink hover:bg-base-800">Promo code</button>
+      </div>
     </div>
 
     <!-- Search Results List -->
@@ -97,9 +103,23 @@ const fashionSynonyms =
   const catItems = Array.from(document.querySelectorAll<HTMLElement>('[data-search-cat]'));
   const postsGroup = document.getElementById('search-posts-group');
   const postsList = document.getElementById('search-posts-list');
+  const tabBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-search-tab]'));
 
+  let activeTab: 'all' | 'deals' | 'brands' | 'blogs' = 'all';
   let indexPromise: Promise<SearchPayload> | null = null;
   let indexData: SearchPayload | null = (window as any).__dsSearchIndex || null;
+
+  function setActiveTab(tab: 'all' | 'deals' | 'brands' | 'blogs') {
+    activeTab = tab;
+    tabBtns.forEach((btn) => {
+      const on = btn.dataset.searchTab === tab;
+      btn.setAttribute('aria-selected', String(on));
+      btn.className = on
+        ? 'border border-ink bg-ink px-2.5 py-0.5 text-[12px] font-semibold text-base-950'
+        : 'border editorial-rule px-2.5 py-0.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink';
+    });
+    renderResults();
+  }
 
   function esc(str: string) {
     return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -142,14 +162,18 @@ const fashionSynonyms =
 
   function renderResults() {
     const query = input?.value.trim().toLowerCase() || '';
+    const showCats = activeTab === 'all';
+    const showDeals = activeTab === 'all' || activeTab === 'deals';
+    const showBrands = activeTab === 'all' || activeTab === 'brands';
+    const showBlogs = activeTab === 'all' || activeTab === 'blogs';
 
     let catVisible = 0;
     catItems.forEach((el) => {
-      const ok = !query || (el.dataset.searchTerm || '').includes(query);
+      const ok = showCats && (!query || (el.dataset.searchTerm || '').includes(query));
       el.classList.toggle('search-miss', !ok);
       if (ok) catVisible++;
     });
-    catsGroup?.classList.toggle('hidden', catVisible === 0);
+    catsGroup?.classList.toggle('hidden', !showCats || catVisible === 0);
 
     if (!indexData) {
       emptyMsg?.classList.add('hidden');
@@ -157,24 +181,32 @@ const fashionSynonyms =
     }
 
     const matchedDeals: SearchPayload['d'] = [];
-    for (let i = 0; i < indexData.d.length && matchedDeals.length < 30; i++) {
-      const row = indexData.d[i];
-      if (!row[0] || !marketAllowed(row[3])) continue;
-      if (!query || row[6].includes(query)) matchedDeals.push(row);
+    if (showDeals) {
+      for (let i = 0; i < indexData.d.length && matchedDeals.length < 30; i++) {
+        const row = indexData.d[i];
+        if (!row[0] || !marketAllowed(row[3])) continue;
+        if (!query || row[6].includes(query)) matchedDeals.push(row);
+      }
     }
 
     const matchedBrands: SearchPayload['b'] = [];
-    for (let i = 0; i < indexData.b.length && matchedBrands.length < 24; i++) {
-      const row = indexData.b[i];
-      if (!row[0] || !marketAllowed(row[2])) continue;
-      if (!query || row[3].includes(query)) matchedBrands.push(row);
+    if (showBrands) {
+      for (let i = 0; i < indexData.b.length && matchedBrands.length < 24; i++) {
+        const row = indexData.b[i];
+        if (!row[0] || !marketAllowed(row[2])) continue;
+        if (!query || row[3].includes(query)) matchedBrands.push(row);
+      }
     }
 
     const matchedPosts: SearchPayload['p'] = [];
-    for (let i = 0; i < indexData.p.length && matchedPosts.length < 12; i++) {
-      const row = indexData.p[i];
-      if (!row[0] || !marketAllowed(row[2])) continue;
-      if (!query || row[3].includes(query)) matchedPosts.push(row);
+    if (showBlogs) {
+      const maxPosts = activeTab === 'blogs' ? 24 : 12;
+      for (let i = 0; i < indexData.p.length && matchedPosts.length < maxPosts; i++) {
+        const row = indexData.p[i];
+        if (!row[0]) continue;
+        if (activeTab !== 'blogs' && !marketAllowed(row[2])) continue;
+        if (!query || row[3].includes(query)) matchedPosts.push(row);
+      }
     }
 
     if (dealsList) {
@@ -221,6 +253,11 @@ const fashionSynonyms =
   }
 
   function openSearch() {
+    if (location.pathname.startsWith('/blog')) {
+      setActiveTab('blogs');
+    } else if (activeTab === 'blogs' && !input?.value.trim()) {
+      setActiveTab('all');
+    }
     modal?.classList.remove('hidden');
     modal?.classList.add('flex');
     document.body.style.overflow = 'hidden';
@@ -261,6 +298,14 @@ const fashionSynonyms =
 
   document.getElementById('close-search-modal-btn')?.addEventListener('click', closeSearch);
   input?.addEventListener('input', renderResults);
+  tabBtns.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const tab = (btn.dataset.searchTab || 'all') as 'all' | 'deals' | 'brands' | 'blogs';
+      setActiveTab(tab);
+      loadIndex().then(() => renderResults());
+      input?.focus();
+    })
+  );
   modal?.addEventListener('click', (event) => {
     if (event.target === modal) closeSearch();
   });
