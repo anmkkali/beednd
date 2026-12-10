@@ -1,0 +1,40 @@
+{
+  "id": "reebok-bmsm-save-30-code",
+  "slug": "reebok-bmsm-save-30-code",
+  "title": "Reebok Promo Code BMSM: Save $15 on $150+, $20 on $175+, or $30 on $200+",
+  "short_description": "Use Reebok Buy More Save More promo code BMSM at checkout for tiered instant savings up to $30 off through Jan 6, 2027.",
+  "brand_id": "reebok",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago"],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": ["online"],
+  "discount_type": "fixed_amount",
+  "discount_value": "UP TO $30 OFF",
+  "badge_text": "Up To $30 Off · BMSM",
+  "code": "BMSM",
+  "terms_and_conditions": [
+    "Valid on reebok.com US orders through January 6, 2027.",
+    "Save $15 on $150+, $20 on $175+, or $30 on $200+ with code BMSM."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2027-01-06T23:59:00Z",
+  "source_url": "https://www.reebok.com/collections/sale",
+  "affiliate_url": "https://www.reebok.com/collections/sale",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=reebok.com&sz=128",
+    "alt": "Reebok"
+  },
+  "tags": ["reebok-discount-code", "reebok-promo-code", "footwear"],
+  "seo_title": "Reebok Promo Code BMSM — Up to $30 Off (Dec 2026)",
+  "seo_description": "Apply Reebok discount code BMSM for $15 off $150+, $20 off $175+, or $30 off $200+ through Jan 6, 2027 on BeeDND.",
+  "numeric_discount_percent": 15
+}

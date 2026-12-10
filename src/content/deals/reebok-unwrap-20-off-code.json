@@ -1,0 +1,40 @@
+{
+  "id": "reebok-unwrap-20-off-code",
+  "slug": "reebok-unwrap-20-off-code",
+  "title": "Reebok Discount Code UNWRAP: Up to 20% Off Select Wishlist Styles",
+  "short_description": "Apply Reebok promo code UNWRAP at checkout for up to 20% off select Weekly Wishlist sneakers, apparel, and classics through Dec 29, 2026.",
+  "brand_id": "reebok",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago"],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "online",
+  "channels": ["online"],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "badge_text": "20% Off · Code UNWRAP",
+  "code": "UNWRAP",
+  "terms_and_conditions": [
+    "Valid on reebok.com US Weekly Wishlist styles through December 29, 2026.",
+    "Enter promo code UNWRAP at checkout. Exclusions may apply on select releases."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2026-12-29T23:59:00Z",
+  "source_url": "https://www.reebok.com/collections/sale",
+  "affiliate_url": "https://www.reebok.com/collections/sale",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=reebok.com&sz=128",
+    "alt": "Reebok"
+  },
+  "tags": ["reebok-discount-code", "reebok-promo-code", "sneakers"],
+  "seo_title": "Reebok Discount Code UNWRAP — 20% Off (Dec 2026)",
+  "seo_description": "Use Reebok discount code UNWRAP for up to 20% off select styles on reebok.com through Dec 29, 2026. Verified live on BeeDND.",
+  "numeric_discount_percent": 20
+}
