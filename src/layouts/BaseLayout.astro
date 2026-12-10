@@ -1028,6 +1028,43 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
             });
           })
           .catch(() => {});
+
+        const HIVE_RATES = {
+          US: { z: '$0', starter: '$19', standard: '$49', swarm: '$99' },
+          GB: { z: '£0', starter: '£15', standard: '£39', swarm: '£79' },
+          AE: { z: 'AED 0', starter: 'AED 70', standard: 'AED 180', swarm: 'AED 365' },
+          SA: { z: 'SAR 0', starter: 'SAR 72', standard: 'SAR 185', swarm: 'SAR 370' },
+          PK: { z: 'Rs 0', starter: 'Rs 5,300', standard: 'Rs 13,600', swarm: 'Rs 27,500' },
+          IN: { z: '₹0', starter: '₹1,600', standard: '₹4,150', swarm: '₹8,400' },
+          CA: { z: 'CA$0', starter: 'CA$26', standard: 'CA$67', swarm: 'CA$135' },
+          AU: { z: 'A$0', starter: 'A$29', standard: 'A$75', swarm: 'A$150' },
+          DE: { z: '€0', starter: '€18', standard: '€45', swarm: '€92' },
+          NL: { z: '€0', starter: '€18', standard: '€45', swarm: '€92' },
+          TR: { z: '₺0', starter: '₺650', standard: '₺1,680', swarm: '₺3,400' },
+          SG: { z: 'S$0', starter: 'S$26', standard: 'S$66', swarm: 'S$133' },
+          MY: { z: 'RM 0', starter: 'RM 85', standard: 'RM 218', swarm: 'RM 440' },
+          QA: { z: 'QAR 0', starter: 'QAR 70', standard: 'QAR 179', swarm: 'QAR 360' },
+          KW: { z: 'KWD 0', starter: 'KWD 6', standard: 'KWD 15', swarm: 'KWD 30' },
+          ALL: { z: '$0', starter: '$19', standard: '$49', swarm: '$99' },
+        };
+        const applyHivePricing = () => {
+          const m = document.documentElement.dataset.activeMarket || 'ALL';
+          const rate = HIVE_RATES[m] || HIVE_RATES.ALL;
+          document.querySelectorAll('[data-hive-zero]').forEach((el) => { el.textContent = rate.z; });
+          document.querySelectorAll('[data-hive-price]').forEach((el) => {
+            const tier = el.getAttribute('data-hive-price');
+            if (tier && rate[tier]) el.textContent = rate[tier];
+          });
+          document.querySelectorAll('[data-hive-option]').forEach((el) => {
+            const tier = el.getAttribute('data-hive-option');
+            if (tier === 'starter') el.textContent = `Starter Buzz (${rate.starter} after Jan 5)`;
+            if (tier === 'standard') el.textContent = `Standard Hive (${rate.standard} after Jan 5)`;
+            if (tier === 'swarm') el.textContent = `Full Swarm (${rate.swarm}/mo after Jan 5)`;
+          });
+        };
+        applyHivePricing();
+        window.addEventListener('dealssite:market-updated', applyHivePricing);
+        document.addEventListener('astro:page-load', applyHivePricing);
       })();
     </script>
   </body>

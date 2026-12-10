@@ -7,6 +7,7 @@ const field =
 
 const plans = [
   {
+    tier: 'starter',
     name: 'Starter Buzz',
     duration: '7 Days',
     price: '$19',
@@ -23,6 +24,7 @@ const plans = [
     highlight: false,
   },
   {
+    tier: 'standard',
     name: 'Standard Hive',
     duration: '15 Days',
     price: '$49',
@@ -39,6 +41,7 @@ const plans = [
     highlight: true,
   },
   {
+    tier: 'swarm',
     name: 'Full Swarm',
     duration: '30 Days',
     price: '$99',
@@ -387,8 +390,8 @@ const hiveSchema = [
             </div>
 
             <div class="mt-4 flex items-baseline gap-2.5 border-y editorial-rule py-3">
-              <span class="font-serif text-3xl font-semibold text-ink">$0</span>
-              <span class="text-[15px] text-ink-muted line-through">{plan.price}</span>
+              <span class="font-serif text-3xl font-semibold text-ink" data-hive-zero>$0</span>
+              <span class="text-[15px] text-ink-muted line-through" data-hive-price={plan.tier}>{plan.price}</span>
               <span class="text-[12px] font-medium text-ink-muted">until Jan 5, 2027</span>
             </div>
 

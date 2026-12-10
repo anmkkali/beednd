@@ -194,12 +194,15 @@ const countries = [
 
         <div class="mt-4 flex flex-wrap gap-2.5">
           <select id="bill-tier-select" class="border editorial-rule bg-base-950/60 px-3 py-2 text-[13px] text-ink">
-            <option value="starter">Starter Buzz ($19 after Jan 5)</option>
-            <option value="standard">Standard Hive ($49 after Jan 5)</option>
-            <option value="swarm">Full Swarm ($99 after Jan 5)</option>
+            <option value="starter" data-hive-option="starter">Starter Buzz ($19 after Jan 5)</option>
+            <option value="standard" data-hive-option="standard">Standard Hive ($49 after Jan 5)</option>
+            <option value="swarm" data-hive-option="swarm">Full Swarm ($99/mo after Jan 5)</option>
           </select>
           <button type="button" id="bill-save-tier" class="btn-primary px-4 py-2 text-[13px] font-semibold">
             Update Plan
+          </button>
+          <button type="button" id="bill-polar-checkout" class="border border-ink px-3.5 py-2 text-[13px] font-semibold text-ink hover:bg-ink/10">
+            Checkout via Polar ↗
           </button>
           <button type="button" id="bill-remove-card" class="border editorial-rule px-3.5 py-2 text-[13px] font-semibold text-ink-muted hover:text-ink">
             Remove Card
@@ -488,6 +491,22 @@ const countries = [
   document.getElementById('bill-save-tier')?.addEventListener('click', () => {
     const sel = document.getElementById('bill-tier-select') as HTMLSelectElement | null;
     billingAction({ action: 'update-plan', plan_tier: sel?.value || 'standard' }, 'Plan tier updated.');
+  });
+  document.getElementById('bill-polar-checkout')?.addEventListener('click', async () => {
+    const sel = document.getElementById('bill-tier-select') as HTMLSelectElement | null;
+    const msgEl = document.getElementById('bill-msg');
+    const res = await fetch('/api/hive-dashboard', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'create-checkout', plan_tier: sel?.value || 'standard' }),
+    });
+    const data = await res.json();
+    if (res.ok && data.checkout_url) {
+      location.href = data.checkout_url;
+    } else if (msgEl) {
+      msgEl.textContent = data.error || 'Checkout will open once Polar keys are active in Cloudflare.';
+      msgEl.classList.remove('hidden');
+    }
   });
   document.getElementById('bill-remove-card')?.addEventListener('click', () => {
     billingAction({ action: 'remove-card' }, 'Saved card/billing method removed.');
