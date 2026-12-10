@@ -60,15 +60,15 @@ const latest = activeSorted
         <kbd class="ml-2 hidden shrink-0 whitespace-nowrap rounded border editorial-rule bg-base-950/70 px-1.5 py-0.5 text-[10px] font-mono leading-none text-ink-muted 2xl:group-hover:inline-flex">Ctrl K</kbd>
       </button>
 
-      <!-- Near Me button (desktop header; mobile has it in quickbar below) -->
+      <!-- Deals Near Me button (desktop header; mobile has it in quickbar below) -->
       <a
         href="/near-me/"
         class="btn-outline hidden sm:inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors lg:h-10 lg:px-3 lg:text-[13px]"
-        aria-label="Discounts Near Me"
-        title="Discounts Near Me (Live Map)"
+        aria-label="Deals Near Me"
+        title="Deals Near Me (Live Map)"
       >
-        <span class="h-2 w-2 rounded-full bg-[#0d7a3f] shrink-0" aria-hidden="true"></span>
-        <span class="hidden lg:inline">Near Me</span>
+        <span class="h-2 w-2 rounded-full bg-[#f8be24] ring-1 ring-[#141413]/40 shrink-0" aria-hidden="true"></span>
+        <span class="hidden lg:inline">Deals Near Me</span>
       </a>
 
       <!-- Blog button (desktop header; mobile has it in quickbar below) -->
@@ -167,9 +167,9 @@ const latest = activeSorted
 
 <!-- Mobile quick row: 4 equal expanded buttons with icons, even space across mobile -->
 <div data-quickbar class="grid grid-cols-4 gap-1.5 border-b editorial-rule bg-base-950 px-2.5 py-2 sm:hidden">
-  <a href="/near-me/" class="btn-outline flex h-8 w-full items-center justify-center gap-1 rounded-full px-1.5 text-[11.5px] font-semibold">
-    <span class="h-2 w-2 rounded-full bg-[#0d7a3f] shrink-0" aria-hidden="true"></span>
-    <span>Near Me</span>
+  <a href="/near-me/" class="btn-outline flex h-8 w-full items-center justify-center gap-1 rounded-full px-1.5 text-[11px] font-semibold">
+    <span class="h-2 w-2 rounded-full bg-[#f8be24] ring-1 ring-[#141413]/40 shrink-0" aria-hidden="true"></span>
+    <span class="truncate">Deals Near Me</span>
   </a>
   <a href="/blog/" class="btn-outline flex h-8 w-full items-center justify-center gap-1.5 rounded-full px-2 text-[12px] font-semibold">
     <Icon name="book" class="h-3.5 w-3.5 shrink-0 text-ink" />

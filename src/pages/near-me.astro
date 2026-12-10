@@ -6,20 +6,20 @@ import { categories } from '../data/taxonomy';
 
 const nearMeFaqs = [
   {
-    q: 'How do Discounts Near Me work on BeeDND?',
-    a: 'BeeDND Near Me matches verified bank card discounts, restaurant deals, diagnostic lab offers, and in-store promotions to your GPS location or selected city across Pakistan, USA, UK, UAE, Canada, and 18+ countries.',
+    q: 'How do Deals Near Me work on BeeDND?',
+    a: 'BeeDND Deals Near Me matches verified bank card discounts, restaurant deals, diagnostic lab offers, and in-store promotions to your GPS location or selected city across the USA, Pakistan, UK, UAE, Canada, India, and 18+ countries.',
   },
   {
     q: 'Which bank card discounts near me are included?',
-    a: 'You can filter Card Discounts by major banks including HBL, Meezan Bank, UBL, MCB, Bank Alfalah, BankIslami, Chase, Amex, Capital One, Barclays, Emirates NBD, and HDFC across dining, labs, fashion, and groceries.',
+    a: 'The bank filter automatically adapts to your country: Chase, American Express, Capital One, Bank of America, Citi, Discover, and Wells Fargo in the US; HBL, Meezan Bank, UBL, MCB, and Bank Alfalah in Pakistan; Barclays, HSBC, and Monzo in the UK; Emirates NBD and ADCB in the UAE.',
   },
   {
     q: 'Can I check restaurant and cafe deals near me without turning on GPS?',
-    a: 'Yes. If you prefer not to share GPS, choose any country and city from the quick location selector (such as Rawalpindi, Islamabad, Lahore, Karachi, New York, London, or Dubai) to view nearby verified deals on the live map.',
+    a: 'Yes. Choose any country in the top bar or pick a city from the quick selector (New York, Los Angeles, Chicago, Islamabad, Rawalpindi, Lahore, Karachi, London, Dubai, Toronto) to view verified nearby deals and card tiers on the live map.',
   },
   {
-    q: 'Are BeeDND Near Me deals free to use?',
-    a: 'Yes. Exploring the live map, adjusting your radius (2 km to 50 km), and claiming verified store or bank card discounts on BeeDND is 100% free.',
+    q: 'Are BeeDND Deals Near Me free to use?',
+    a: 'Yes. Exploring the live map, adjusting your radius (2 km to 50 km), filtering by bank card tier, and claiming verified store or bank discounts on BeeDND is 100% free.',
   },
 ];
 
@@ -27,11 +27,11 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Discounts Near Me — Live Map of Bank Card Deals, Restaurants & Store Sales | BeeDND',
+    name: 'Deals Near Me — Live Map of Bank Card Discounts, Restaurants & Stores | BeeDND',
     description:
-      'Find verified bank card discounts, restaurant deals, lab offers, and store sales near you on BeeDND’s live interactive map across Pakistan, USA, UK, UAE & more.',
+      'Find verified bank card discounts, restaurant deals, lab offers, and store sales near you on BeeDND’s live interactive map across USA, Pakistan, UK, UAE & Canada.',
     url: 'https://beednd.com/near-me/',
-    keywords: 'discounts near me, card discounts near me, restaurant deals near me, bank card offers near me, lab discounts near me',
+    keywords: 'deals near me, discounts near me, card discounts near me, restaurant deals near me, bank card offers near me, lab discounts near me',
   },
   {
     '@context': 'https://schema.org',
@@ -45,13 +45,13 @@ const structuredData = [
 ];
 
 const quickCities = [
+  { label: 'New York, US', lat: 40.7128, lng: -74.0060, country: 'US' },
+  { label: 'Los Angeles, US', lat: 34.0522, lng: -118.2437, country: 'US' },
+  { label: 'Chicago, US', lat: 41.8781, lng: -87.6298, country: 'US' },
   { label: 'Islamabad, PK', lat: 33.6844, lng: 73.0479, country: 'PK' },
   { label: 'Rawalpindi, PK', lat: 33.5651, lng: 73.0169, country: 'PK' },
   { label: 'Lahore, PK', lat: 31.5204, lng: 74.3587, country: 'PK' },
   { label: 'Karachi, PK', lat: 24.8607, lng: 67.0011, country: 'PK' },
-  { label: 'New York, US', lat: 40.7128, lng: -74.0060, country: 'US' },
-  { label: 'Los Angeles, US', lat: 34.0522, lng: -118.2437, country: 'US' },
-  { label: 'Chicago, US', lat: 41.8781, lng: -87.6298, country: 'US' },
   { label: 'London, UK', lat: 51.5072, lng: -0.1276, country: 'GB' },
   { label: 'Manchester, UK', lat: 53.4808, lng: -2.2426, country: 'GB' },
   { label: 'Dubai, UAE', lat: 25.2048, lng: 55.2708, country: 'AE' },
@@ -66,10 +66,9 @@ const quickCities = [
 ---
 
 <BaseLayout
-  title="Discounts Near Me — Live Map of Card Deals, Restaurants & Stores"
-  description="Find verified bank card discounts, restaurant deals, diagnostic lab offers, and store sales near you on BeeDND's live interactive map across Pakistan, USA, UK, UAE & Canada."
+  title="Deals Near Me — Live Map of Card Discounts, Restaurants & Stores"
+  description="Find verified bank card discounts, restaurant deals, diagnostic lab offers, and store sales near you on BeeDND's live interactive map across USA, Pakistan, UK, UAE & Canada."
   wideMain={true}
-  ignoreMarket={true}
   structuredData={structuredData}
 >
   <link
@@ -84,16 +83,16 @@ const quickCities = [
       <nav class="mb-3 flex items-center gap-2 text-[13px] text-ink-muted" aria-label="Breadcrumb">
         <a href="/" class="hover:text-ink hover:underline">Home</a>
         <span>/</span>
-        <span class="text-ink">Discounts Near Me</span>
+        <span class="text-ink">Deals Near Me</span>
       </nav>
       <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <span class="inline-flex items-center gap-1.5 rounded-full bg-[#f8be24] px-3 py-0.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#141413]">
-            Live Map · 18+ Countries
+            Live Map · Country-Matched
           </span>
-          <h1 class="mt-2 text-3xl leading-[1.05] text-ink sm:text-5xl">Discounts near you</h1>
+          <h1 class="mt-2 text-3xl leading-[1.05] text-ink sm:text-5xl">Deals near you</h1>
           <p class="mt-1.5 max-w-2xl text-[14.5px] text-ink-muted">
-            Verified bank card discounts, restaurants, cafes, labs, and store sales within walking or driving distance.
+            Verified bank card discounts (Gold, Platinum, World, Visa), restaurants, labs, and local store sales within your selected radius.
           </p>
         </div>
 
@@ -101,7 +100,7 @@ const quickCities = [
           <button
             type="button"
             id="nm-gps-btn"
-            class="btn-primary inline-flex items-center gap-1.5 px-3.5 py-2 text-[13px] font-semibold"
+            class="inline-flex items-center gap-1.5 border border-[#141413] bg-[#f8be24] px-3.5 py-2 text-[13px] font-bold text-[#141413] transition-opacity hover:opacity-90"
           >
             <Icon name="location" class="h-4 w-4 shrink-0" />
             <span>Use My Location</span>
@@ -123,7 +122,7 @@ const quickCities = [
     <div class="grid gap-6 lg:grid-cols-12 lg:items-start">
       <!-- LEFT COLUMN: Sticky Map + Filters -->
       <aside class="lg:sticky lg:top-[calc(var(--sticky-top-h,96px)+1rem)] lg:col-span-5 space-y-4">
-        <div class="overflow-hidden border editorial-rule bg-base-900/40">
+        <div class="overflow-hidden border-2 border-[#141413] bg-base-900/40 shadow-sm">
           <div id="nm-map" class="h-[300px] w-full sm:h-[340px] bg-base-900"></div>
         </div>
 
@@ -131,8 +130,8 @@ const quickCities = [
         <div class="border editorial-rule bg-base-950 p-4 space-y-4">
           <div>
             <div class="flex items-center justify-between text-[13px]">
-              <span class="font-semibold text-ink">Within <span id="nm-radius-val">15</span> km</span>
-              <span id="nm-loc-label" class="text-[12px] text-ink-muted">Islamabad, PK</span>
+              <span class="font-bold text-ink">Within <span id="nm-radius-val" class="rounded bg-[#f8be24] px-1.5 py-0.5 text-[#141413]">15</span> km</span>
+              <span id="nm-loc-label" class="text-[12px] font-medium text-ink-muted">New York, US</span>
             </div>
             <input
               id="nm-radius-slider"
@@ -142,13 +141,19 @@ const quickCities = [
               step="1"
               value="15"
               aria-label="Distance radius in kilometers"
-              class="mt-2 h-2 w-full cursor-pointer accent-[#0d7a3f]"
+              class="mt-2.5 h-2 w-full cursor-pointer accent-[#f8be24]"
             />
+            <div class="mt-1 flex justify-between text-[10.5px] text-ink-muted">
+              <span>2 km</span>
+              <span>15 km</span>
+              <span>30 km</span>
+              <span>50 km</span>
+            </div>
           </div>
 
           <!-- Offer Type Toggle (All / Card Discounts / Store & Promo) -->
           <div class="flex flex-wrap gap-1.5" role="group" aria-label="Discount type">
-            <button type="button" data-nm-mode="all" aria-pressed="true" class="btn-primary border border-ink px-3 py-1.5 text-[12px] font-semibold">
+            <button type="button" data-nm-mode="all" aria-pressed="true" class="border border-[#141413] bg-[#f8be24] px-3 py-1.5 text-[12px] font-bold text-[#141413]">
               All Deals
             </button>
             <button type="button" data-nm-mode="cards" aria-pressed="false" class="border editorial-rule px-3 py-1.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink">
@@ -162,14 +167,14 @@ const quickCities = [
             </button>
           </div>
 
-          <!-- Search + Bank Filter -->
+          <!-- Search + Country-Aware Bank Filter -->
           <div class="grid gap-2 sm:grid-cols-2">
             <div class="relative">
               <Icon name="search" class="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted" />
               <input
                 id="nm-search"
                 type="search"
-                placeholder="Search brand, pizza, lab..."
+                placeholder="Search brand, food, lab..."
                 class="w-full border editorial-rule bg-base-900/30 py-1.5 pl-8 pr-2.5 text-[12.5px] text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none"
               />
             </div>
@@ -179,23 +184,12 @@ const quickCities = [
               class="border editorial-rule bg-base-950 px-2.5 py-1.5 text-[12.5px] text-ink focus:border-ink focus:outline-none"
             >
               <option value="all">All Banks / Any Card</option>
-              <option value="hbl">HBL</option>
-              <option value="meezan">Meezan Bank</option>
-              <option value="ubl">UBL</option>
-              <option value="mcb">MCB</option>
-              <option value="alfalah">Bank Alfalah</option>
-              <option value="bahl">Bank AL Habib</option>
-              <option value="abl">Allied Bank (ABL)</option>
-              <option value="chase">Chase</option>
-              <option value="amex">American Express</option>
-              <option value="emirates">Emirates NBD</option>
-              <option value="hdfc">HDFC</option>
             </select>
           </div>
 
           <!-- Category Filter Pills -->
           <div class="flex flex-wrap gap-1.5 pt-1" id="nm-cat-pills" role="group" aria-label="Filter by category">
-            <button type="button" data-nm-cat="all" aria-pressed="true" class="border border-ink bg-ink px-2.5 py-1 text-[11.5px] font-semibold text-base-950">
+            <button type="button" data-nm-cat="all" aria-pressed="true" class="border border-[#141413] bg-[#f8be24] px-2.5 py-1 text-[11.5px] font-bold text-[#141413]">
               All
             </button>
             {categories.map((cat) => (
@@ -217,7 +211,7 @@ const quickCities = [
       <section class="lg:col-span-7" aria-label="Nearby verified deals">
         <div class="mb-3 flex flex-wrap items-center justify-between gap-2 border-b editorial-rule pb-2.5">
           <p class="text-[13.5px] font-semibold text-ink">
-            <span id="nm-count">Loading...</span>
+            <span id="nm-count">Loading nearby deals...</span>
           </p>
           <button type="button" id="nm-refresh-loc" class="text-[12.5px] font-medium text-ink-muted hover:text-ink hover:underline">
             Refresh location
@@ -231,7 +225,7 @@ const quickCities = [
         </div>
 
         <div id="nm-empty" class="hidden border editorial-rule p-10 text-center text-[14.5px] text-ink-muted">
-          No verified deals found within this radius or filter. Try increasing the km slider, switching to "All Deals", or picking another city.
+          No verified deals found within <span class="font-semibold text-ink" id="nm-empty-km">15</span> km for this filter. Try sliding the distance higher, switching to "All Deals", or clearing the bank filter.
         </div>
 
         <div id="nm-load-more-wrap" class="mt-4 hidden text-center">
@@ -248,7 +242,7 @@ const quickCities = [
 
     <!-- SEO & People Also Ask FAQs -->
     <section class="mt-10 border-t editorial-rule pt-8" aria-labelledby="nearme-faq-heading">
-      <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">BeeDND Near Me Guide</p>
+      <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">BeeDND Deals Near Me Guide</p>
       <h2 id="nearme-faq-heading" class="mt-1 text-2xl sm:text-3xl text-ink">Card Discounts, Restaurants &amp; Store Deals Near You</h2>
       <div class="mt-5 divide-y editorial-rule border-y editorial-rule">
         {nearMeFaqs.map((item) => (
@@ -284,6 +278,7 @@ const quickCities = [
     np: number;
     bk: string;
     bi: string;
+    ec: string[];
     lat: number;
     lng: number;
   };
@@ -317,6 +312,7 @@ const quickCities = [
 
     const listEl = document.getElementById('nm-list');
     const emptyEl = document.getElementById('nm-empty');
+    const emptyKm = document.getElementById('nm-empty-km');
     const countEl = document.getElementById('nm-count');
     const radiusSlider = document.getElementById('nm-radius-slider') as HTMLInputElement | null;
     const radiusVal = document.getElementById('nm-radius-val');
@@ -332,9 +328,9 @@ const quickCities = [
     const modeBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-nm-mode]'));
     const catBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-nm-cat]'));
 
-    let userLat = 33.6844;
-    let userLng = 73.0479;
-    let activeCountry = 'PK';
+    let userLat = 40.7128;
+    let userLng = -74.0060;
+    let activeCountry = 'US';
     let radiusKm = 15;
     let mode: 'all' | 'cards' | 'stores' = 'all';
     let catFilter = 'all';
@@ -344,10 +340,9 @@ const quickCities = [
     let items: NearMeItem[] = [];
     let centers: Record<string, [number, number]> = {};
 
-    // Sync initial center with active BeeDND market if set
-    const savedMarket = document.documentElement.dataset.activeMarket || 'ALL';
-    if (savedMarket !== 'ALL' && citySelect) {
-      const opt = Array.from(citySelect.options).find((o) => o.value.endsWith(`,${savedMarket}`));
+    function syncCityForCountry(code: string) {
+      if (!code || code === 'ALL' || !citySelect) return;
+      const opt = Array.from(citySelect.options).find((o) => o.value.endsWith(`,${code}`));
       if (opt) {
         citySelect.value = opt.value;
         const [la, ln, c] = opt.value.split(',');
@@ -355,8 +350,15 @@ const quickCities = [
         userLng = parseFloat(ln);
         activeCountry = c;
         if (locLabel) locLabel.textContent = opt.textContent || c;
+      } else if (centers[code]) {
+        userLat = centers[code][0];
+        userLng = centers[code][1];
+        activeCountry = code;
+        if (locLabel) locLabel.textContent = code;
       }
     }
+
+    syncCityForCountry(document.documentElement.dataset.activeMarket || 'US');
 
     const L = (window as any).L;
     let map: any = null;
@@ -374,40 +376,73 @@ const quickCities = [
       markersLayer = L.layerGroup().addTo(map);
       circle = L.circle([userLat, userLng], {
         radius: radiusKm * 1000,
-        color: '#0d7a3f',
-        fillColor: '#0d7a3f',
-        fillOpacity: 0.08,
+        color: '#141413',
+        fillColor: '#f8be24',
+        fillOpacity: 0.16,
         weight: 2,
+        dashArray: '6 4',
       }).addTo(map);
       userMarker = L.circleMarker([userLat, userLng], {
         radius: 7,
         color: '#ffffff',
-        weight: 2,
-        fillColor: '#1d4fd7',
+        weight: 2.5,
+        fillColor: '#141413',
         fillOpacity: 1,
       })
         .addTo(map)
-        .bindPopup('<strong>Your selected area</strong>');
+        .bindPopup('<strong>Your selected location</strong>');
+      try {
+        map.fitBounds(circle.getBounds(), { padding: [18, 18] });
+      } catch {}
     }
 
-    function updateMapCenter(zoom?: number) {
-      if (!map) return;
-      map.setView([userLat, userLng], zoom || (radiusKm <= 8 ? 13 : radiusKm <= 20 ? 11 : 10));
-      circle?.setLatLng([userLat, userLng]).setRadius(radiusKm * 1000);
+    function updateMapRadiusBounds() {
+      if (!map || !circle) return;
+      circle.setLatLng([userLat, userLng]).setRadius(radiusKm * 1000);
       userMarker?.setLatLng([userLat, userLng]);
+      try {
+        map.fitBounds(circle.getBounds(), { padding: [18, 18], animate: false });
+      } catch {}
+    }
+
+    function populateBanksForCountry() {
+      if (!bankSelect) return;
+      const bankMap = new Map<string, string>();
+      for (const it of items) {
+        if (!it.ic || !it.bi || !it.bk) continue;
+        if (it.c !== activeCountry) continue;
+        bankMap.set(it.bi, it.bk);
+      }
+      const prev = bankFilter;
+      bankSelect.innerHTML = '<option value="all">All Banks / Any Card</option>';
+      Array.from(bankMap.entries())
+        .sort((a, b) => a[1].localeCompare(b[1]))
+        .forEach(([id, name]) => {
+          const opt = document.createElement('option');
+          opt.value = id;
+          opt.textContent = name;
+          bankSelect.appendChild(opt);
+        });
+      if (prev !== 'all' && bankMap.has(prev)) {
+        bankSelect.value = prev;
+      } else {
+        bankFilter = 'all';
+        bankSelect.value = 'all';
+      }
     }
 
     function render() {
       const q = (searchInput?.value || '').trim().toLowerCase();
       const matched = items
+        .filter((it) => it.c === activeCountry)
         .map((it) => ({ it, dist: haversineKm(userLat, userLng, it.lat, it.lng) }))
         .filter(({ it, dist }) => {
           if (dist > radiusKm) return false;
           if (mode === 'cards' && !it.ic) return false;
           if (mode === 'stores' && it.ic) return false;
           if (catFilter !== 'all' && it.cat !== catFilter) return false;
-          if (bankFilter !== 'all' && !it.bi.toLowerCase().includes(bankFilter) && !it.bk.toLowerCase().includes(bankFilter)) return false;
-          if (q && !`${it.bn} ${it.t} ${it.ct} ${it.ar} ${it.bk} ${it.cat}`.toLowerCase().includes(q)) return false;
+          if (bankFilter !== 'all' && it.bi !== bankFilter) return false;
+          if (q && !`${it.bn} ${it.t} ${it.ct} ${it.ar} ${it.bk} ${it.ec.join(' ')} ${it.cat}`.toLowerCase().includes(q)) return false;
           return true;
         });
 
@@ -420,8 +455,9 @@ const quickCities = [
       });
 
       if (countEl) {
-        countEl.textContent = `${matched.length} verified ${matched.length === 1 ? 'place' : 'places'} within ${radiusKm} km`;
+        countEl.textContent = `${matched.length} verified ${matched.length === 1 ? 'deal' : 'deals'} within ${radiusKm} km`;
       }
+      if (emptyKm) emptyKm.textContent = String(radiusKm);
 
       const slice = matched.slice(0, limit);
       emptyEl?.classList.toggle('hidden', matched.length > 0);
@@ -432,26 +468,33 @@ const quickCities = [
           .map(({ it, dist }) => {
             const catLabel = it.cat.replace(/-/g, ' ');
             const locText = [it.ar, it.ct].filter(Boolean).join(' · ');
-            const bankBadge = it.bk
-              ? `<span class="inline-flex items-center rounded border editorial-rule bg-[#f8be24]/20 px-2 py-0.5 text-[11px] font-semibold text-ink">${esc(it.bk)}</span>`
-              : `<span class="inline-flex items-center rounded border editorial-rule px-2 py-0.5 text-[11px] font-medium text-ink-muted">${it.is ? 'In-Store & Online' : 'Online Offer'}</span>`;
+            const cardTiers = (it.ec || [])
+              .map((tier) => `<span class="inline-flex items-center border editorial-rule bg-base-900/50 px-1.5 py-0.5 text-[10.5px] font-medium text-ink-muted">${esc(tier)}</span>`)
+              .join('');
+
+            const badgeHtml = it.bk
+              ? `<span class="inline-flex items-center border border-[#141413]/30 bg-[#f8be24] px-2 py-0.5 text-[11px] font-bold text-[#141413]">${esc(it.bk)}</span>${cardTiers}`
+              : `<span class="inline-flex items-center border editorial-rule px-2 py-0.5 text-[11px] font-medium text-ink-muted">${it.is ? 'In-Store & Online' : 'Online & Local'}</span>`;
 
             return `
-              <article data-nm-card="${esc(it.s)}" class="group flex items-center gap-3.5 border editorial-rule bg-base-950 p-3.5 transition-colors hover:bg-base-900/50 cursor-pointer">
-                <div class="relative h-[72px] w-[72px] shrink-0 overflow-hidden border editorial-rule bg-base-900">
+              <article data-nm-card="${esc(it.s)}" class="group flex items-start gap-3.5 border editorial-rule bg-base-950 p-3.5 transition-colors hover:bg-base-900/50 cursor-pointer">
+                <div class="relative h-[74px] w-[74px] shrink-0 overflow-hidden border editorial-rule bg-base-900">
                   <img src="${esc(it.l)}" alt="${esc(it.bn)}" class="h-full w-full object-contain p-2" loading="lazy" onerror="this.style.opacity='0.2'" />
                   <span class="absolute bottom-0 left-0 right-0 bg-[#141413] px-1.5 py-0.5 text-center text-[10px] font-bold text-[#f8be24] truncate">${esc(it.d)}</span>
                 </div>
                 <div class="min-w-0 flex-1">
                   <div class="flex items-start justify-between gap-2">
-                    <h2 class="truncate text-[15.5px] font-bold text-ink">${esc(it.bn)}</h2>
-                    <span class="shrink-0 rounded bg-[#0d7a3f]/15 px-2 py-0.5 text-[11px] font-bold text-[#0d7a3f]">${formatDist(dist)}</span>
+                    <h2 class="truncate text-[16px] font-bold text-ink">${esc(it.bn)}</h2>
+                    <span class="shrink-0 rounded bg-[#f8be24]/25 px-2 py-0.5 text-[11px] font-bold text-ink">${formatDist(dist)}</span>
                   </div>
                   <p class="mt-0.5 truncate text-[12.5px] capitalize text-ink-muted">${esc(catLabel)}${locText ? ` · ${esc(locText)}` : ''}</p>
                   <p class="mt-1 line-clamp-1 text-[13px] text-ink">${esc(it.t)}</p>
                   <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
-                    ${bankBadge}
-                    <a href="/deals/${esc(it.s)}/" class="text-[12.5px] font-semibold text-ink hover:underline">View Deal &rarr;</a>
+                    <div class="flex flex-wrap items-center gap-1">${badgeHtml}</div>
+                    <div class="flex items-center gap-3 shrink-0">
+                      <a href="/brands/${esc(it.bs)}/" class="text-[12px] font-medium text-ink-muted hover:text-ink hover:underline">All Brand Deals</a>
+                      <a href="/deals/${esc(it.s)}/" class="text-[12.5px] font-bold text-ink hover:underline">View Deal &rarr;</a>
+                    </div>
                   </div>
                 </div>
               </article>
@@ -460,23 +503,24 @@ const quickCities = [
           .join('');
       }
 
-      // Update Map Pins (up to 120 pins for smooth 60fps map panning)
+      // Update Map Pins synchronously with filters
       if (L && markersLayer) {
         markersLayer.clearLayers();
         markerBySlug.clear();
-        matched.slice(0, 120).forEach(({ it, dist }) => {
+        const pinList = matched.slice(0, 120);
+        pinList.forEach(({ it, dist }) => {
           const pin = L.circleMarker([it.lat, it.lng], {
-            radius: 7,
-            color: '#141413',
-            weight: 1.5,
-            fillColor: it.ic ? '#f8be24' : '#0d7a3f',
-            fillOpacity: 0.92,
+            radius: it.ic ? 8 : 6.5,
+            color: it.ic ? '#141413' : '#f8be24',
+            weight: 2,
+            fillColor: it.ic ? '#f8be24' : '#141413',
+            fillOpacity: 0.95,
           });
           pin.bindPopup(
-            `<div style="min-width:170px;font-family:system-ui,sans-serif;">
+            `<div style="min-width:185px;font-family:system-ui,sans-serif;">
               <div style="font-weight:700;font-size:13px;margin-bottom:2px;">${esc(it.bn)}</div>
-              <div style="font-size:11.5px;color:#555;margin-bottom:4px;">${esc(it.d)} · ${formatDist(dist)}</div>
-              <a href="/deals/${esc(it.s)}/" style="font-size:12px;font-weight:600;color:#1d4fd7;text-decoration:none;">View Deal &rarr;</a>
+              <div style="font-size:11.5px;color:#555;margin-bottom:4px;">${esc(it.d)}${it.bk ? ` · ${esc(it.bk)}` : ''} · ${formatDist(dist)}</div>
+              <a href="/deals/${esc(it.s)}/" style="font-size:12px;font-weight:700;color:#141413;text-decoration:underline;">View Deal &rarr;</a>
             </div>`
           );
           pin.addTo(markersLayer);
@@ -485,11 +529,11 @@ const quickCities = [
       }
     }
 
-    // Event bindings
+    // Slider: live-updates radius circle zoom & right-side count
     radiusSlider?.addEventListener('input', () => {
       radiusKm = Number(radiusSlider.value || 15);
       if (radiusVal) radiusVal.textContent = String(radiusKm);
-      updateMapCenter();
+      updateMapRadiusBounds();
       render();
     });
 
@@ -500,9 +544,22 @@ const quickCities = [
       activeCountry = c;
       if (locLabel) locLabel.textContent = citySelect.options[citySelect.selectedIndex]?.textContent || c;
       limit = 30;
-      updateMapCenter(11);
+      populateBanksForCountry();
+      updateMapRadiusBounds();
       render();
     });
+
+    // Listen for global top-header country dropdown changes
+    const obs = new MutationObserver(() => {
+      const m = document.documentElement.dataset.activeMarket;
+      if (m && m !== 'ALL' && m !== activeCountry) {
+        syncCityForCountry(m);
+        populateBanksForCountry();
+        updateMapRadiusBounds();
+        render();
+      }
+    });
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-active-market'] });
 
     const requestGps = () => {
       if (!navigator.geolocation) return;
@@ -513,7 +570,7 @@ const quickCities = [
           userLng = pos.coords.longitude;
           if (locLabel) locLabel.textContent = `GPS (${userLat.toFixed(2)}, ${userLng.toFixed(2)})`;
           limit = 30;
-          updateMapCenter(12);
+          updateMapRadiusBounds();
           render();
         },
         () => {
@@ -533,7 +590,7 @@ const quickCities = [
           const on = b === btn;
           b.setAttribute('aria-pressed', String(on));
           b.className = on
-            ? 'btn-primary border border-ink px-3 py-1.5 text-[12px] font-semibold'
+            ? 'border border-[#141413] bg-[#f8be24] px-3 py-1.5 text-[12px] font-bold text-[#141413]'
             : 'border editorial-rule px-3 py-1.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink';
         });
         limit = 30;
@@ -548,7 +605,7 @@ const quickCities = [
           const on = b === btn;
           b.setAttribute('aria-pressed', String(on));
           b.className = on
-            ? 'inline-flex items-center gap-1 border border-ink bg-ink px-2.5 py-1 text-[11.5px] font-semibold text-base-950'
+            ? 'inline-flex items-center gap-1 border border-[#141413] bg-[#f8be24] px-2.5 py-1 text-[11.5px] font-bold text-[#141413]'
             : 'inline-flex items-center gap-1 border editorial-rule px-2.5 py-1 text-[11.5px] font-medium text-ink-muted hover:border-ink hover:text-ink';
         });
         limit = 30;
@@ -560,7 +617,7 @@ const quickCities = [
       sortByPct = !sortByPct;
       sortPctBtn.setAttribute('aria-pressed', String(sortByPct));
       sortPctBtn.className = sortByPct
-        ? 'btn-primary border border-ink px-3 py-1.5 text-[12px] font-semibold'
+        ? 'border border-[#141413] bg-[#f8be24] px-3 py-1.5 text-[12px] font-bold text-[#141413]'
         : 'border editorial-rule px-3 py-1.5 text-[12px] font-medium text-ink-muted hover:border-ink hover:text-ink';
       render();
     });
@@ -599,6 +656,7 @@ const quickCities = [
       .then((data) => {
         items = data.items || [];
         centers = data.centers || {};
+        populateBanksForCountry();
         render();
       })
       .catch(() => {

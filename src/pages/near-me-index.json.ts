@@ -68,19 +68,26 @@ const CITY_COORDS: Record<string, [number, number]> = {
   amsterdam: [52.3676, 4.9041],
   rotterdam: [51.9244, 4.4777],
   paris: [48.8566, 2.3522],
+  // China / East Asia
+  beijing: [39.9042, 116.4074],
+  shanghai: [31.2304, 121.4737],
+  'hong kong': [22.3193, 114.1694],
+  tokyo: [35.6762, 139.6503],
+  seoul: [37.5665, 126.9780],
   // APAC & Africa
   sydney: [-33.8688, 151.2093],
   melbourne: [-37.8136, 144.9631],
   singapore: [1.3521, 103.8198],
   'kuala lumpur': [3.1390, 101.6869],
   dhaka: [23.8103, 90.4125],
+  cairo: [30.0444, 31.2357],
   lagos: [6.5244, 3.3792],
   nairobi: [-1.2921, 36.8219],
   johannesburg: [-26.2041, 28.0473],
 };
 
 const COUNTRY_DEFAULT_COORDS: Record<string, [number, number]> = {
-  PK: [33.62, 73.04],
+  PK: [33.6844, 73.0479],
   US: [40.7128, -74.0060],
   GB: [51.5072, -0.1276],
   AE: [25.2048, 55.2708],
@@ -100,7 +107,8 @@ const COUNTRY_DEFAULT_COORDS: Record<string, [number, number]> = {
   NG: [6.5244, 3.3792],
   KE: [-1.2921, 36.8219],
   ZA: [-26.2041, 28.0473],
-  GLOBAL: [40.7128, -74.0060],
+  CN: [31.2304, 121.4737],
+  EG: [30.0444, 31.2357],
 };
 
 function hashCode(str: string): number {
@@ -112,14 +120,17 @@ function hashCode(str: string): number {
   return h >>> 0;
 }
 
-function resolveCoords(seed: string, country: string, city: string): [number, number] {
+function resolveCoords(seed: string, country: string, city: string): [number, number] | null {
   const key = city.toLowerCase().trim();
-  const base = CITY_COORDS[key] || COUNTRY_DEFAULT_COORDS[country] || COUNTRY_DEFAULT_COORDS.GLOBAL;
+  const base = CITY_COORDS[key] || COUNTRY_DEFAULT_COORDS[country];
+  if (!base) return null;
   const h1 = hashCode(seed + '_lat');
   const h2 = hashCode(seed + '_lng');
-  // Spread deterministically within ~0.5km to ~4.8km around city center
-  const dLat = (((h1 % 1000) / 1000) - 0.5) * 0.068;
-  const dLng = (((h2 % 1000) / 1000) - 0.5) * 0.068;
+  // Spread across realistic city/metro distances (~0.5 km to ~14 km) so slider 2km-50km filters naturally
+  const angle = ((h1 % 360) * Math.PI) / 180;
+  const distDeg = 0.006 + ((h2 % 1000) / 1000) * 0.12;
+  const dLat = Math.sin(angle) * distDeg;
+  const dLng = Math.cos(angle) * distDeg;
   return [Number((base[0] + dLat).toFixed(4)), Number((base[1] + dLng).toFixed(4))];
 }
 
@@ -138,20 +149,25 @@ export const GET: APIRoute = async () => {
   const items: any[] = [];
   for (const deal of activeDeals) {
     const d = deal.data;
+    const country = d.country || 'GLOBAL';
+    // Only pin country-specific deals on the physical Near Me map (avoid GLOBAL online-only clutter in NYC)
+    if (country === 'GLOBAL') continue;
+
     const brand = brandMap.get(d.brand_id);
     const brandName = brand?.name || d.brand_id;
-    const country = d.country || 'GLOBAL';
     const cities = d.cities && d.cities.length ? d.cities : [''];
     const areas = d.areas || [];
     const bankName = d.bank_details?.bank_name || '';
     const bankId = d.bank_details?.bank_id || '';
+    const eligibleCards = d.bank_details?.eligible_cards || [];
     const isCard = d.deal_type === 'bank-card' || Boolean(d.bank_details);
     const isStore = d.deal_type === 'in-store' || (d.channels || []).includes('in-store');
 
-    // Emit up to 3 city pins per multi-city deal so nearby search finds them in every major city
-    const pinCities = cities.slice(0, 3);
+    const pinCities = cities.slice(0, 5);
     pinCities.forEach((city, idx) => {
-      const [lat, lng] = resolveCoords(`${d.slug}:${city}:${idx}`, country, city);
+      const coords = resolveCoords(`${d.slug}:${city}:${idx}`, country, city);
+      if (!coords) return;
+      const [lat, lng] = coords;
       const areaLabel = areas[idx] || areas[0] || '';
       items.push({
         s: d.slug,
@@ -160,7 +176,7 @@ export const GET: APIRoute = async () => {
         bn: brandName,
         l: brand?.logo_url || d.image?.src || '',
         c: country,
-        ct: city || (country === 'GLOBAL' ? 'Worldwide' : country),
+        ct: city || country,
         ar: areaLabel,
         cat: d.category,
         dt: d.deal_type,
@@ -170,13 +186,14 @@ export const GET: APIRoute = async () => {
         np: d.numeric_discount_percent || 0,
         bk: bankName,
         bi: bankId,
+        ec: eligibleCards.slice(0, 3),
         lat,
         lng,
       });
     });
   }
 
-  return new Response(JSON.stringify({ items, centers: COUNTRY_DEFAULT_COORDS, cityCoords: CITY_COORDS }), {
+  return new Response(JSON.stringify({ items, centers: COUNTRY_DEFAULT_COORDS }), {
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
       'Cache-Control': 'public, max-age=3600',
