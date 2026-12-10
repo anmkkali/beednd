@@ -37,8 +37,8 @@ const pageUrl = `https://beednd.com/country/${codeLower}/`;
 const topBrandNames = localBrands.slice(0, 4).map((b) => b.data.name).join(', ');
 const topCities = country.cities.slice(0, 4).join(', ');
 
-const seoTitle = `${country.name} Discounts, Promo Codes & Brand Deals (Dec 2026)`;
-const seoDescription = `Explore ${deals.length}+ verified ${country.name} discounts, promo codes, and seasonal sales${topBrandNames ? ` from ${topBrandNames}` : ''}${countryBanks.length > 0 ? ' plus local bank card offers' : ''} on BeeDND (Bee Deals and Discounts).`;
+const seoTitle = `${country.name} — Best Deals, Offers & Discounts Up to 70% Off (Dec 2026)`;
+const seoDescription = `Best deals in ${country.name} this week (${deals.length}+ verified offers): ${topBrandNames ? `${topBrandNames}, ` : ''}promo codes, seasonal markdowns${countryBanks.length > 0 ? ', and bank card discounts' : ''} on BeeDND.`;
 
 const countryFaqs = [
   {
