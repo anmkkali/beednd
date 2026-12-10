@@ -1,0 +1,52 @@
+{
+  "id": "target-us-deal-of-the-day-40-off",
+  "slug": "target-us-deal-of-the-day-40-off",
+  "title": "Target USA Deal of the Day: Up to 40% Off Daily Picks Through Dec 24",
+  "short_description": "Shop Target's daily rotating holiday markdowns up to 40% off across tech, toys, home, and gifts every day through Dec 24, 2026.",
+  "brand_id": "target",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "numeric_discount_percent": 40,
+  "badge_text": "Up to 40% Daily",
+  "terms_and_conditions": [
+    "Target Deal of the Day drops new rotating markdowns daily through December 24, 2026.",
+    "Valid online at target.com and via Target Circle / in-store pickup where eligible.",
+    "Verified Dec 10, 2026."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2026-12-24T23:59:59Z",
+  "source_url": "https://www.target.com/c/deal-of-the-day/-/N-8v9j6",
+  "affiliate_url": "https://www.target.com/c/deal-of-the-day/-/N-8v9j6",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=target.com&sz=128",
+    "alt": "Target USA"
+  },
+  "tags": [
+    "christmas-deals",
+    "last-minute-deals",
+    "target",
+    "usa"
+  ],
+  "seo_title": "Target Deal of the Day (Dec 2026) — Up to 40% Off Daily Picks",
+  "seo_description": "Save up to 40% daily with Target's Deal of the Day across tech, toys, and gifts through Dec 24, 2026 on BeeDND."
+}

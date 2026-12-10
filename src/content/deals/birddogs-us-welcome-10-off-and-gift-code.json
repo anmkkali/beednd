@@ -1,0 +1,52 @@
+{
+  "id": "birddogs-us-welcome-10-off-and-gift-code",
+  "slug": "birddogs-us-welcome-10-off-and-gift-code",
+  "title": "Birddogs: 10%–15% Off First Order Welcome Code + Free Gift Perks",
+  "short_description": "Sign up on birddogs.com to unlock a unique 10%-15% off welcome promo code, or apply active creator free-gift checkout codes on shorts and pants.",
+  "brand_id": "birddogs",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Chicago",
+    "Dallas"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10%–15% OFF",
+  "numeric_discount_percent": 15,
+  "badge_text": "10%-15% Welcome",
+  "terms_and_conditions": [
+    "Birddogs rarely runs public sitewide cash codes; new email signups via the birddogs.com popup trigger a unique 10%-15% off first-order code.",
+    "One promo or free-gift code per order; cannot be stacked.",
+    "Verified Dec 10, 2026."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.birddogs.com/",
+  "affiliate_url": "https://www.birddogs.com/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=birddogs.com&sz=128",
+    "alt": "Birddogs"
+  },
+  "tags": [
+    "menswear",
+    "shorts",
+    "welcome-code",
+    "coupon-code",
+    "usa"
+  ],
+  "seo_title": "Birddogs Coupon Code: 10%-15% Off Welcome & Free Gift (Dec 2026)",
+  "seo_description": "Unlock 10%-15% off your first Birddogs order via welcome signup plus free gift code tips on BeeDND."
+}

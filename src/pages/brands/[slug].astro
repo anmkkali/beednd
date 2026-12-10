@@ -40,18 +40,18 @@ const countryLabel = brand.country === 'GLOBAL' ? 'Worldwide' : countryByCode.ge
 const topOffer = deals[0]?.data.badge_text || deals[0]?.data.discount_value || 'Latest Sales & Promo Codes';
 const faqItems = [
   {
-    q: `Does ${brand.name} have an active sale or discount right now?`,
+    q: `What is the best ${brand.name} discount or promo code right now?`,
     a: deals.length > 0
-      ? `Yes — ${brand.name} currently has ${deals.length} verified ${deals.length === 1 ? 'offer' : 'offers'} live in ${countryLabel}, including ${topOffer}.`
+      ? `${brand.name} currently has ${deals.length} verified ${deals.length === 1 ? 'offer' : 'offers'} live in ${countryLabel}, led by ${topOffer}. Check the active deal cards above for full terms and expiry dates.`
       : `There are no live ${brand.name} sales verified right now, though past offers are archived below. Use "Notify me" to get an alert as soon as the next sale goes live.`,
   },
   {
-    q: `How do I claim ${brand.name} discounts and promo codes in ${countryLabel}?`,
-    a: `Select any verified ${brand.name} deal on this page to view its terms, eligible cities or channels, and official store link where the discount applies automatically or via promo code.`,
+    q: `How to use a ${brand.name} promo code or discount in ${countryLabel}?`,
+    a: `Open any verified ${brand.name} deal on this page, copy the promo code if one is listed, and click through to the official ${brand.name} store. Paste the code in the promo or discount box at checkout—storewide sales apply automatically.`,
   },
   {
-    q: `Where are ${brand.name} offers valid?`,
-    a: `${brand.name} deals on BeeDND apply in ${countryLabel}${brand.known_for?.length ? ` across ${brand.known_for.join(', ').toLowerCase()}` : ''}. Always confirm store exclusions on the official ${brand.name} website before checkout.`,
+    q: `Where are ${brand.name} offers valid and how to verify them?`,
+    a: `${brand.name} deals on BeeDND apply in ${countryLabel}${brand.known_for?.length ? ` across ${brand.known_for.join(', ').toLowerCase()}` : ''}. BeeDND re-checks store pages regularly; always confirm cart eligibility and exclusions on the official ${brand.name} website before checkout.`,
   },
 ];
 const structuredData = [

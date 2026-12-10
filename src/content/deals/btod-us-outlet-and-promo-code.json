@@ -1,0 +1,51 @@
+{
+  "id": "btod-us-outlet-and-promo-code",
+  "slug": "btod-us-outlet-and-promo-code",
+  "title": "BTOD: 10%–15% Off Ergonomic Chairs & Up to 30% Off Open-Box Outlet",
+  "short_description": "Save 10% to 15% with rotating BTOD sitewide promo offers or take up to 30% off like-new Steelcase and Herman Miller chairs in the BTOD Outlet.",
+  "brand_id": "btod",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "numeric_discount_percent": 30,
+  "badge_text": "Up to 30% Off",
+  "terms_and_conditions": [
+    "BTOD Outlet open-box and like-new ergonomic chairs include full BTOD warranty coverage.",
+    "Rotating 10%-15% promo codes apply on eligible desks and accessories at checkout.",
+    "Verified Dec 10, 2026 via btod.com."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.btod.com/",
+  "affiliate_url": "https://www.btod.com/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=btod.com&sz=128",
+    "alt": "BTOD (Beyond The Office Door)"
+  },
+  "tags": [
+    "ergonomic-chairs",
+    "standing-desks",
+    "home-office",
+    "usa"
+  ],
+  "seo_title": "BTOD Promo Code & Up to 30% Off Outlet Deals (Dec 2026)",
+  "seo_description": "Get verified BTOD promo codes (10%-15% off) and up to 30% off open-box ergonomic chairs on BeeDND."
+}

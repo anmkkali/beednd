@@ -1,0 +1,51 @@
+{
+  "id": "barney-bed-intro-promo-codes",
+  "slug": "barney-bed-intro-promo-codes",
+  "title": "Barney Bed: $25 Off (Code BARNEYINTRO25) or $15 Off First Order (BARNEYINTRO15)",
+  "short_description": "Apply BARNEYINTRO25 ($25 off) or BARNEYINTRO15 ($15 off) on eligible first-time Barney Bed orthopaedic dog bed orders, plus bundle markdowns.",
+  "brand_id": "barney-bed",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Austin"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "UP TO $25 OFF",
+  "badge_text": "Code: BARNEYINTRO25",
+  "code": "BARNEYINTRO25",
+  "terms_and_conditions": [
+    "BARNEYINTRO25 ($25 off) and BARNEYINTRO15 ($15 off) apply to eligible first-time orders at checkout.",
+    "Cannot be combined with clearance cover bundles where exclusions apply.",
+    "Verified Dec 10, 2026."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://barneybed.com/",
+  "affiliate_url": "https://barneybed.com/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=barneybed.com&sz=128",
+    "alt": "Barney Bed"
+  },
+  "tags": [
+    "dog-beds",
+    "pets",
+    "promo-code",
+    "usa"
+  ],
+  "seo_title": "Barney Bed Discount Code BARNEYINTRO25 & BARNEYINTRO15 (Dec 2026)",
+  "seo_description": "Use Barney Bed promo code BARNEYINTRO25 for $25 off or BARNEYINTRO15 for $15 off your first dog bed order on BeeDND."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "babeland-us-welcome-and-naughtylist-code",
+  "slug": "babeland-us-welcome-and-naughtylist-code",
+  "title": "Babeland: 15% Off Orders $100+ (Code NAUGHTYLIST) + $5 Welcome Offer",
+  "short_description": "Use promo code NAUGHTYLIST for 15% off orders over $100 on eligible items, or sign up for the Babeland newsletter to unlock a $5 welcome discount.",
+  "brand_id": "babeland",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Seattle"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "15% OFF",
+  "numeric_discount_percent": 15,
+  "badge_text": "Code: NAUGHTYLIST",
+  "code": "NAUGHTYLIST",
+  "terms_and_conditions": [
+    "Code NAUGHTYLIST applies to tiered $100+ orders on eligible catalog items; MAP-restricted brands may be excluded.",
+    "First-time email subscribers receive a $5 welcome discount directly from babeland.com.",
+    "Verified Dec 10, 2026."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.babeland.com/",
+  "affiliate_url": "https://www.babeland.com/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=babeland.com&sz=128",
+    "alt": "Babeland"
+  },
+  "tags": [
+    "promo-code",
+    "welcome-discount",
+    "wellness",
+    "usa"
+  ],
+  "seo_title": "Babeland Promo Code NAUGHTYLIST & $5 Welcome Off (Dec 2026)",
+  "seo_description": "Use Babeland promo code NAUGHTYLIST for 15% off $100+ orders or grab a $5 welcome discount via BeeDND."
+}

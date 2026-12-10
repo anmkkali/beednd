@@ -1,0 +1,52 @@
+{
+  "id": "aivi-6thstreet-ae-dsf-70-off-app20",
+  "slug": "aivi-6thstreet-ae-dsf-70-off-app20",
+  "title": "AIVI (formerly 6thStreet) UAE DSF Sale: Up to 70% Off + Extra Code APP20",
+  "short_description": "Shop Dubai Shopping Festival 2026–2027 deals up to 70% off on AIVI (6thStreet rebrand) and apply code APP20 on app orders through Jan 17, 2027.",
+  "brand_id": "6thstreet-ae",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 70% OFF",
+  "numeric_discount_percent": 70,
+  "badge_text": "Code: APP20",
+  "code": "APP20",
+  "terms_and_conditions": [
+    "6thStreet rebranded to AIVI in August 2026; 6thstreet.com redirects to aivi.com.",
+    "Code APP20 applies on eligible AIVI app orders during Dubai Shopping Festival (ends Jan 17, 2027).",
+    "Verified Dec 10, 2026."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2027-01-17T23:59:59Z",
+  "source_url": "https://www.aivi.com/",
+  "affiliate_url": "https://www.aivi.com/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aivi.com&sz=128",
+    "alt": "AIVI (formerly 6thStreet)"
+  },
+  "tags": [
+    "dsf",
+    "dubai-shopping-festival",
+    "aivi",
+    "6thstreet",
+    "uae"
+  ],
+  "seo_title": "AIVI (6thStreet) DSF Sale 2026-2027 — Up to 70% Off + Code APP20",
+  "seo_description": "Save up to 70% at AIVI (formerly 6thStreet) during DSF 2026-2027 plus extra app savings with code APP20 on BeeDND."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hailuo-ai-10-off-adtestbench",
+  "slug": "hailuo-ai-10-off-adtestbench",
+  "title": "Hailuo AI (MiniMax): Extra 10% Off First Plan (Code ADTESTBENCH)",
+  "short_description": "Apply promo code ADTESTBENCH at Hailuo AI checkout for an extra 10% off your first AI video generation subscription through Dec 31, 2026.",
+  "brand_id": "hailuo-minimax",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "ai-tools",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "numeric_discount_percent": 10,
+  "badge_text": "Code: ADTESTBENCH",
+  "code": "ADTESTBENCH",
+  "terms_and_conditions": [
+    "Valid on your first Hailuo AI subscription plan with code ADTESTBENCH.",
+    "Offer ends December 31, 2026.",
+    "Verified Dec 10, 2026."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "source_url": "https://hailuoai.video/",
+  "affiliate_url": "https://hailuoai.video/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hailuoai.video&sz=128",
+    "alt": "Hailuo AI"
+  },
+  "tags": [
+    "ai-video",
+    "hailuo-ai",
+    "promo-code",
+    "year-end-saas"
+  ],
+  "seo_title": "Hailuo AI Promo Code ADTESTBENCH — 10% Off First Plan (Dec 2026)",
+  "seo_description": "Use Hailuo AI promo code ADTESTBENCH for an extra 10% off your first plan until Dec 31, 2026 on BeeDND."
+}

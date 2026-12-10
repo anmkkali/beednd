@@ -46,12 +46,12 @@ const absHero = post.data.hero_image.startsWith('http')
 
 const blogFaqs = [
   {
-    q: `How can I use the deals mentioned in "${post.data.title}"?`,
-    a: `${post.data.description} Visit BeeDND (beednd.com) to view live verified brand markdowns, copy active promo codes, and click straight through to the official store.`,
+    q: `How to claim the deals in "${post.data.title}"?`,
+    a: `${post.data.description} Open the linked brand or deal pages on BeeDND (beednd.com), copy any verified promo code shown on the card, and click straight through to the official store checkout.`,
   },
   {
-    q: 'Are BeeDND (Bee Deals and Discounts) guides updated for 2026?',
-    a: 'Yes. BeeDND updates brand offers, seasonal sales, and buying guides daily across 18+ countries so shoppers see active discounts and valid terms.',
+    q: `What is the best way to check if ${post.data.target_country === 'GLOBAL' ? 'these' : post.data.target_country} promo codes are still active?`,
+    a: 'BeeDND updates brand offers, end dates, and seasonal sales daily across 18+ countries so shoppers see active markdowns, verified codes, and official store terms before buying.',
   },
 ];
 
