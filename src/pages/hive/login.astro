@@ -98,31 +98,49 @@ const countries = [
           </label>
         </div>
 
-        <label class="block text-[13px] font-semibold text-ink">
-          Official Work Email * <span class="font-normal text-ink-muted">(No Gmail / Yahoo / Outlook)</span>
-          <input name="email" type="email" required placeholder="marketing@yourbrand.com" class={field} />
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Official Work Email * <span class="font-normal text-ink-muted">(No Gmail / Yahoo)</span>
+            <input name="email" type="email" required placeholder="marketing@yourbrand.com" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Create Password * <span class="font-normal text-ink-muted">(Min 8 characters)</span>
+            <input name="password" type="password" minlength="8" required placeholder="••••••••" class={field} />
+          </label>
+        </div>
+
+        <label class="flex items-center gap-2.5 text-[13px] text-ink-muted">
+          <input type="checkbox" name="remember_me" checked class="h-4 w-4 accent-ink" />
+          <span>Keep me signed in for 30 days (if unchecked, session expires after 1 day)</span>
         </label>
 
         <p id="signup-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
 
         <button type="submit" id="signup-btn" class="btn-primary inline-flex items-center gap-2 px-5 py-3 text-[14px] font-semibold">
-          <span>Continue &amp; Send Verification Code</span>
+          <span>Continue &amp; Verify Work Email (OTP)</span>
           <Icon name="arrow" class="h-4 w-4" />
         </button>
       </form>
 
-      <!-- STEP 1B: LOGIN FORM -->
+      <!-- STEP 1B: LOGIN FORM (Email + Password ONLY, No OTP) -->
       <form id="hive-login-form" class="hidden space-y-4">
-        <label class="block text-[13px] font-semibold text-ink">
-          Registered Work Email *
-          <input name="email" type="email" required placeholder="you@yourbrand.com" class={field} />
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Registered Work Email *
+            <input name="email" type="email" required placeholder="you@yourbrand.com" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Password *
+            <input name="password" type="password" required placeholder="••••••••" class={field} />
+          </label>
+        </div>
+        <label class="flex items-center gap-2.5 text-[13px] text-ink-muted">
+          <input type="checkbox" name="remember_me" checked class="h-4 w-4 accent-ink" />
+          <span>Keep me signed in for 30 days (if unchecked, session expires after 1 day)</span>
         </label>
-        <p class="text-[12.5px] text-ink-muted">
-          We'll send a 6-digit one-time verification code to your work email from <code>nectar@beednd.com</code>.
-        </p>
         <p id="login-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
         <button type="submit" id="login-btn" class="btn-primary inline-flex items-center gap-2 px-5 py-3 text-[14px] font-semibold">
-          <span>Send 6-Digit Login Code</span>
+          <span>Log In to Brand Dashboard</span>
           <Icon name="arrow" class="h-4 w-4" />
         </button>
       </form>
@@ -193,11 +211,11 @@ const countries = [
 
         <div class="border editorial-rule bg-base-950/40 p-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <p class="text-[13.5px] font-semibold text-ink">Billing &amp; Anti-Spam Status</p>
+            <p class="text-[13.5px] font-semibold text-ink">Verification-Only Billing Notice</p>
             <span class="rounded bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-500">$0 Charged Today</span>
           </div>
           <p class="mt-1.5 text-[12.5px] leading-relaxed text-ink-muted">
-            Your work email is verified. Card checkout activates after <strong>January 5, 2027</strong> via our secure payment partner (with optional $1 verification hold auto-refunded). You can cancel or pause deals anytime before Jan 5 with zero charges.
+            Any card verification check after launch is <strong>for verification purposes only</strong> — we do not charge anything during the free launch period through <strong>January 5, 2027</strong>. You can remove your card, pause/expire your offers, or cancel anytime from your dashboard.
           </p>
           <label class="mt-3 flex items-start gap-2.5 text-[13px] text-ink">
             <input type="checkbox" name="auto_renew" class="mt-1 h-4 w-4 accent-ink" />
@@ -290,12 +308,13 @@ const countries = [
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'send-otp',
-          mode: 'signup',
           brand_name: fd.get('brand_name'),
           website_url: fd.get('website_url'),
           designation: fd.get('designation'),
           country: fd.get('country'),
           email: fd.get('email'),
+          password: fd.get('password'),
+          remember_me: Boolean(fd.get('remember_me')),
         }),
       });
       const data = await res.json();
@@ -326,17 +345,15 @@ const countries = [
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          action: 'send-otp',
-          mode: 'login',
+          action: 'login',
           email: fd.get('email'),
+          password: fd.get('password'),
+          remember_me: Boolean(fd.get('remember_me')),
         }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Could not send login code.');
-      pendingEmail = data.email;
-      if (otpTargetEmail) otpTargetEmail.textContent = pendingEmail;
-      loginForm.classList.add('hidden');
-      otpForm?.classList.remove('hidden');
+      if (!res.ok) throw new Error(data.error || 'Could not log in.');
+      location.replace('/hive/dashboard/');
     } catch (err: any) {
       if (loginErr) {
         loginErr.textContent = err?.message || 'Login failed.';

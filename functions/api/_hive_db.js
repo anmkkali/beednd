@@ -93,7 +93,42 @@ export async function ensureHiveTables(db) {
   for (const sql of statements) {
     await db.prepare(sql).run();
   }
+  try {
+    await db.prepare("ALTER TABLE brand_accounts ADD COLUMN password_hash TEXT NOT NULL DEFAULT ''").run();
+  } catch {}
   schemaInitialized = true;
+}
+
+export async function hashPassword(password, existingSaltHex = '') {
+  const saltBytes = existingSaltHex
+    ? new Uint8Array(existingSaltHex.match(/.{2}/g).map((b) => parseInt(b, 16)))
+    : crypto.getRandomValues(new Uint8Array(16));
+  const saltHex = Array.from(saltBytes)
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
+  const keyMaterial = await crypto.subtle.importKey(
+    'raw',
+    new TextEncoder().encode(String(password)),
+    'PBKDF2',
+    false,
+    ['deriveBits']
+  );
+  const bits = await crypto.subtle.deriveBits(
+    { name: 'PBKDF2', salt: saltBytes, iterations: 100000, hash: 'SHA-256' },
+    keyMaterial,
+    256
+  );
+  const hashHex = Array.from(new Uint8Array(bits))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
+  return `${saltHex}:${hashHex}`;
+}
+
+export async function verifyPassword(password, storedHash) {
+  if (!storedHash || !storedHash.includes(':')) return false;
+  const [saltHex] = storedHash.split(':');
+  const check = await hashPassword(password, saltHex);
+  return check === storedHash;
 }
 
 export function isBlockedPublicEmail(email) {

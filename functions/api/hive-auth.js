@@ -5,8 +5,10 @@ import {
   ensureHiveTables,
   extractDomain,
   getSessionAccount,
+  hashPassword,
   isBlockedPublicEmail,
   sha256Hex,
+  verifyPassword,
 } from './_hive_db.js';
 import { hiveOtpTemplate, hivePaymentReceiptTemplate, hiveWelcomeTemplate } from './_templates.js';
 
@@ -51,13 +53,57 @@ export async function onRequestPost({ request, env }) {
       });
     }
 
-    if (action === 'send-otp') {
-      const mode = String(body.mode || 'login').trim();
+    if (action === 'login') {
       const email = String(body.email || '').trim().toLowerCase().slice(0, 180);
+      const password = String(body.password || '');
+      const rememberMe = Boolean(body.remember_me);
+
+      if (!/^\S+@\S+\.\S+$/.test(email) || !password) {
+        return jsonResponse({ error: 'Please enter your work email and password.' }, 400);
+      }
+
+      const account = await env.DB.prepare('SELECT * FROM brand_accounts WHERE email = ?1 LIMIT 1').bind(email).first();
+      if (!account) {
+        return jsonResponse({ error: 'No brand account found for this work email. Please sign up first.' }, 404);
+      }
+      if (!account.password_hash) {
+        return jsonResponse({ error: 'Password not set for this account yet. Please sign up again to set a password.' }, 400);
+      }
+
+      const valid = await verifyPassword(password, account.password_hash);
+      if (!valid) {
+        return jsonResponse({ error: 'Incorrect email or password.' }, 401);
+      }
+
+      const now = new Date().toISOString();
+      await env.DB.prepare('UPDATE brand_accounts SET last_login_at = ?1 WHERE id = ?2').bind(now, account.id).run();
+
+      const maxAgeSeconds = rememberMe ? 60 * 60 * 24 * 30 : 60 * 60 * 24;
+      const sessionToken = crypto.randomUUID() + '-' + crypto.randomUUID();
+      const sessionExp = new Date(Date.now() + maxAgeSeconds * 1000).toISOString();
+      await env.DB.prepare(
+        'INSERT INTO brand_sessions (session_token, account_id, expires_at, created_at) VALUES (?1, ?2, ?3, ?4)'
+      )
+        .bind(sessionToken, account.id, sessionExp, now)
+        .run();
+
+      return new Response(JSON.stringify({ ok: true, account, remember_me: rememberMe }), {
+        status: 200,
+        headers: {
+          'Content-Type': 'application/json',
+          'Set-Cookie': buildSessionCookie(sessionToken, maxAgeSeconds),
+        },
+      });
+    }
+
+    if (action === 'send-otp') {
+      const email = String(body.email || '').trim().toLowerCase().slice(0, 180);
+      const password = String(body.password || '');
       const brandName = String(body.brand_name || '').trim().slice(0, 160);
       const websiteUrl = String(body.website_url || '').trim().slice(0, 300);
       const designation = String(body.designation || '').trim().slice(0, 120);
       const country = String(body.country || 'Global / Worldwide').trim().slice(0, 100);
+      const rememberMe = Boolean(body.remember_me);
 
       if (!/^\S+@\S+\.\S+$/.test(email)) {
         return jsonResponse({ error: 'Please enter a valid work email address.' }, 400);
@@ -68,28 +114,32 @@ export async function onRequestPost({ request, env }) {
           400
         );
       }
-
-      const existing = await env.DB.prepare('SELECT id, brand_name FROM brand_accounts WHERE email = ?1 LIMIT 1')
-        .bind(email)
-        .first();
-
-      if (mode === 'login' && !existing) {
-        return jsonResponse({ error: 'No brand account found for this work email. Please sign up first.' }, 404);
-      }
-      if (mode === 'signup' && (!brandName || !/^https?:\/\/\S+\.\S+/.test(websiteUrl))) {
+      if (!brandName || !/^https?:\/\/\S+\.\S+/.test(websiteUrl)) {
         return jsonResponse({ error: 'Please enter your Brand Name and a valid Website URL (https://...).' }, 400);
       }
+      if (password.length < 8) {
+        return jsonResponse({ error: 'Please choose a password of at least 8 characters.' }, 400);
+      }
 
-      const digits = crypto.getRandomValues(new Uint32Array(1))[0] % 900000 + 100000;
+      const existing = await env.DB.prepare('SELECT id, password_hash FROM brand_accounts WHERE email = ?1 LIMIT 1')
+        .bind(email)
+        .first();
+      if (existing && existing.password_hash) {
+        return jsonResponse({ error: 'This work email is already registered. Please log in with your password.' }, 409);
+      }
+
+      const passwordHash = await hashPassword(password);
+      const digits = (crypto.getRandomValues(new Uint32Array(1))[0] % 900000) + 100000;
       const otpCode = String(digits);
       const otpHash = await sha256Hex(`${email}:${otpCode}`);
       const expiresAt = new Date(Date.now() + 10 * 60 * 1000).toISOString();
       const payloadJson = JSON.stringify({
-        mode,
-        brand_name: brandName || existing?.brand_name || '',
+        brand_name: brandName,
         website_url: websiteUrl,
         designation,
         country,
+        password_hash: passwordHash,
+        remember_me: rememberMe,
       });
 
       await env.DB.prepare(
@@ -102,11 +152,11 @@ export async function onRequestPost({ request, env }) {
         from: 'BeeDND Hive <nectar@beednd.com>',
         to: email,
         replyTo: 'nectar@beednd.com',
-        subject: `${otpCode} is your BeeDND Hive verification code`,
-        html: hiveOtpTemplate({ email, brandName: brandName || existing?.brand_name || '', otpCode }),
+        subject: `${otpCode} is your BeeDND Hive signup verification code`,
+        html: hiveOtpTemplate({ email, brandName, otpCode }),
       });
 
-      return jsonResponse({ ok: true, email, mode: existing ? 'login' : 'signup' });
+      return jsonResponse({ ok: true, email });
     }
 
     if (action === 'verify-otp') {
@@ -145,8 +195,8 @@ export async function onRequestPost({ request, env }) {
         const brandDomain = extractDomain(payload.website_url) || email.split('@')[1] || '';
         const ins = await env.DB.prepare(
           `INSERT INTO brand_accounts
-           (email, brand_name, brand_domain, website_url, designation, country, plan_tier, plan_status, is_verified, created_at, last_login_at)
-           VALUES (?1, ?2, ?3, ?4, ?5, ?6, 'starter', 'free_launch', 1, ?7, ?7)`
+           (email, brand_name, brand_domain, website_url, designation, country, password_hash, plan_tier, plan_status, is_verified, created_at, last_login_at)
+           VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 'starter', 'free_launch', 1, ?8, ?8)`
         )
           .bind(
             email,
@@ -155,16 +205,22 @@ export async function onRequestPost({ request, env }) {
             payload.website_url || '',
             payload.designation || '',
             payload.country || 'Global / Worldwide',
+            payload.password_hash || '',
             now
           )
           .run();
         account = await env.DB.prepare('SELECT * FROM brand_accounts WHERE id = ?1').bind(ins.meta?.last_row_id).first();
       } else {
-        await env.DB.prepare('UPDATE brand_accounts SET last_login_at = ?1 WHERE id = ?2').bind(now, account.id).run();
+        await env.DB.prepare(
+          'UPDATE brand_accounts SET password_hash = COALESCE(NULLIF(?1, ""), password_hash), last_login_at = ?2 WHERE id = ?3'
+        )
+          .bind(payload.password_hash || '', now, account.id)
+          .run();
       }
 
+      const maxAgeSeconds = payload.remember_me ? 60 * 60 * 24 * 30 : 60 * 60 * 24;
       const sessionToken = crypto.randomUUID() + '-' + crypto.randomUUID();
-      const sessionExp = new Date(Date.now() + 30 * 24 * 3600 * 1000).toISOString();
+      const sessionExp = new Date(Date.now() + maxAgeSeconds * 1000).toISOString();
       await env.DB.prepare(
         'INSERT INTO brand_sessions (session_token, account_id, expires_at, created_at) VALUES (?1, ?2, ?3, ?4)'
       )
@@ -189,7 +245,7 @@ export async function onRequestPost({ request, env }) {
         status: 200,
         headers: {
           'Content-Type': 'application/json',
-          'Set-Cookie': buildSessionCookie(sessionToken),
+          'Set-Cookie': buildSessionCookie(sessionToken, maxAgeSeconds),
         },
       });
     }
