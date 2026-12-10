@@ -108,10 +108,10 @@ const steps = [
 ];
 
 const visualCards = [
-  { img: '/images/hive/tag-30-off.webp', alt: '30% Off Promo Codes', label: 'PROMO CODES' },
-  { img: '/images/hive/ticket-50-off.webp', alt: '50% Off Seasonal Sales', label: 'SEASONAL SALES' },
-  { img: '/images/hive/gift-box.webp', alt: 'Freebies and Gift Offers', label: 'FREEBIES' },
-  { img: '/images/hive/tag-percent.webp', alt: 'Exclusive Deals', label: 'EXCLUSIVE DEALS' },
+  { img: '/images/hive/tag-30-off.webp?v=3', alt: '30% Off Promo Codes', label: 'PROMO CODES' },
+  { img: '/images/hive/ticket-50-off.webp?v=3', alt: '50% Off Seasonal Sales', label: 'SEASONAL SALES' },
+  { img: '/images/hive/gift-box.webp?v=3', alt: 'Freebies and Gift Offers', label: 'FREEBIES' },
+  { img: '/images/hive/tag-percent.webp?v=3', alt: 'Exclusive Deals', label: 'EXCLUSIVE DEALS' },
 ];
 
 const faqs = [
@@ -163,9 +163,9 @@ const hiveSchema = [
   showBottom={false}
   structuredData={hiveSchema}
 >
-  <!-- Hero Section (Full-Width Figma #f8be24 + Honeycomb SVG + Italic Editorial H1 + Bottom-Right Bee) -->
-  <section class="relative overflow-hidden border editorial-rule bg-[#f8be24] text-[#141413]">
-    <div class="relative z-10 grid items-center lg:min-h-[490px] lg:grid-cols-12">
+  <!-- Hero Section (Edge-to-Edge Full-Width Figma #f8be24 + Honeycomb SVG + Transparent 3D Assets) -->
+  <section class="relative -mx-4 -mt-6 overflow-hidden border-b border-[#141413]/20 bg-[#f8be24] text-[#141413] sm:-mx-6 lg:-mx-6">
+    <div class="relative z-10 mx-auto grid max-w-7xl items-center lg:min-h-[490px] lg:grid-cols-12">
       <div class="relative z-20 px-6 py-10 sm:px-12 sm:py-12 lg:col-span-7 lg:py-12 lg:pl-14 lg:pr-6">
         <span class="inline-flex items-center gap-2 rounded-full border border-[#141413]/35 px-3 py-1.5 text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#141413]">
           <span class="h-2 w-2 rounded-full bg-[#141413]" aria-hidden="true"></span>
@@ -176,7 +176,7 @@ const hiveSchema = [
           <span class="block font-normal italic">in front of buyers.</span>
         </h1>
         <p class="mt-5 max-w-xl text-[15px] leading-relaxed text-[#141413]/90 sm:text-[16px]">
-          Submit verified discounts, seasonal sales and promo codes to high-intent shoppers across <strong>18+ global markets</strong> (USA, UK, UAE, Pakistan &amp; more) — with zero expired clutter.
+          Submit verified discounts, seasonal sales and promo codes to high-intent shoppers across <strong>18+ global markets</strong> — with zero expired clutter.
         </p>
         <div class="mt-6 flex flex-wrap items-center gap-3">
           <a
@@ -192,12 +192,6 @@ const hiveSchema = [
           >
             <span>Custom sponsorship</span>
           </a>
-          <a
-            href="/hive/login/?mode=login"
-            class="inline-flex min-h-[50px] items-center gap-2 px-3 py-3 text-[12.5px] font-bold text-[#141413] underline underline-offset-4 hover:opacity-75"
-          >
-            <span>Brand Login</span>
-          </a>
         </div>
         <div class="mt-6 flex flex-wrap items-center gap-6 text-[11.5px] font-semibold text-[#141413]">
           <span class="inline-flex items-center gap-1.5">
@@ -208,29 +202,31 @@ const hiveSchema = [
             <Icon name="globe" class="h-4 w-4" />
             <span>Global reach</span>
           </span>
-          <span>✓ Free through Jan 5, 2027</span>
+          <a href="/hive/login/?mode=login" class="underline underline-offset-4 hover:opacity-75">
+            Brand Partner Login →
+          </a>
         </div>
       </div>
 
-      <!-- Right: Exact Figma Honeycomb SVG + Large Bottom-Right Cropped Bee + Rotated 3D Icons -->
+      <!-- Right: Exact Figma Honeycomb SVG + Large Bottom-Right Cropped Bee + Transparent Rotated 3D Icons -->
       <div class="relative mx-auto h-[300px] w-full overflow-hidden sm:h-[360px] lg:col-span-5 lg:h-full lg:min-h-[490px]">
         <img
-          src="/images/hive/hive-pattern.svg"
+          src="/images/hive/hive-pattern.svg?v=3"
           alt=""
           aria-hidden="true"
           class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-90"
           loading="eager"
         />
         <img
-          src="/images/hive/badge-70-off.webp"
+          src="/images/hive/badge-70-off.webp?v=3"
           alt="70% Off Badge"
           width="112"
           height="112"
-          class="hive-float-slow pointer-events-none absolute left-[12%] top-3 z-20 h-22 w-22 -rotate-[17deg] object-contain drop-shadow-lg sm:h-28 sm:w-28"
+          class="hive-float-slow pointer-events-none absolute left-[10%] top-3 z-20 h-22 w-22 -rotate-[17deg] object-contain drop-shadow-lg sm:h-28 sm:w-28"
           loading="eager"
         />
         <img
-          src="/images/hive/ticket-50-off.webp"
+          src="/images/hive/ticket-50-off.webp?v=3"
           alt="50% Off Ticket"
           width="112"
           height="112"
@@ -238,23 +234,23 @@ const hiveSchema = [
           loading="eager"
         />
         <img
-          src="/images/hive/tag-percent.webp"
+          src="/images/hive/tag-percent.webp?v=3"
           alt="Percent Tag"
           width="120"
           height="120"
-          class="hive-float-med pointer-events-none absolute bottom-5 left-[12%] z-20 h-24 w-24 rotate-[17deg] object-contain drop-shadow-lg sm:h-28 sm:w-28"
+          class="hive-float-med pointer-events-none absolute bottom-5 left-[10%] z-20 h-24 w-24 rotate-[17deg] object-contain drop-shadow-lg sm:h-28 sm:w-28"
           loading="eager"
         />
         <img
-          src="/images/hive/gift-freebies.webp"
+          src="/images/hive/gift-freebies.webp?v=3"
           alt="Freebies Gift Box"
           width="84"
           height="84"
-          class="hive-float-slow pointer-events-none absolute right-[5%] top-[35%] z-20 h-18 w-18 rotate-[30deg] object-contain drop-shadow-lg sm:h-20 sm:w-20"
+          class="hive-float-slow pointer-events-none absolute right-[4%] top-[36%] z-20 h-18 w-18 rotate-[30deg] object-contain drop-shadow-lg sm:h-20 sm:w-20"
           loading="eager"
         />
         <img
-          src="/images/hive/bee-megaphone.webp"
+          src="/images/hive/bee-megaphone.webp?v=3"
           alt="BeeDND Mascot with Megaphone"
           width="460"
           height="412"
@@ -266,8 +262,8 @@ const hiveSchema = [
     </div>
   </section>
 
-  <!-- Compact Black Strip Below Hero (Full-Width matching Hero) -->
-  <div class="flex flex-wrap items-center justify-between gap-3 border-x border-b editorial-rule bg-[#141413] px-6 py-3.5 text-[#fdf9ed]">
+  <!-- Compact Black Strip Below Hero (Edge-to-Edge Full-Width matching Hero) -->
+  <div class="-mx-4 flex flex-wrap items-center justify-between gap-3 border-b editorial-rule bg-[#141413] px-6 py-3.5 text-[#fdf9ed] sm:-mx-6 lg:-mx-6">
     <p class="text-[12px] font-normal sm:text-[13px]">
       <span class="mr-2.5 inline-block bg-[#f8be24] px-2 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#141413]">Launch Offer</span>
       List your brand deals <strong>100% FREE until January 5, 2027</strong> — paid plans apply after Jan 5.
@@ -436,77 +432,89 @@ const hiveSchema = [
       </div>
     </section>
 
-    <!-- Section 4: Custom & Main Sponsorship Form -->
-    <section id="custom-sponsorship" class="mt-14 border editorial-rule bg-base-900/50 p-6 sm:p-8">
-      <div class="grid gap-8 lg:grid-cols-12">
-        <div class="lg:col-span-5">
-          <span class="inline-block border editorial-rule px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-            Custom &amp; Main Sponsorships
-          </span>
-          <h2 class="mt-3 font-serif text-3xl text-ink">Want Homepage Main Banner or Top Black Ticker Placement?</h2>
-          <p class="mt-3 text-[14.5px] leading-relaxed text-ink-muted">
-            Book exclusive <strong>SPONSORED</strong> slots in our top global ticker bar, homepage hero spotlight, multi-country blog roundups, and <strong>Notify Me</strong> brand alert blasts.
-          </p>
-          <div class="mt-5 border-l-2 border-[#f8be24] pl-4 text-[13.5px] text-ink-muted">
-            <p class="font-semibold text-ink">Direct Sponsorship Desk: <a href="mailto:sponsor@beednd.com" class="underline">sponsor@beednd.com</a></p>
-            <p class="mt-1">Reply within 12 hours with custom slots, dates &amp; traffic projections.</p>
+    <!-- Section 4: Custom & Main Sponsorship Form (Exact Figma Golden Split Box) -->
+    <section id="custom-sponsorship" class="mt-14 border border-[#141413] bg-[#f8be24] text-[#141413]">
+      <div class="grid lg:grid-cols-12">
+        <div class="flex flex-col justify-between p-6 sm:p-10 lg:col-span-5 lg:border-r lg:border-[#141413]/25">
+          <div>
+            <p class="text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#141413]/80">
+              Custom &amp; Main Sponsorships
+            </p>
+            <h2 class="mt-3 font-serif text-3xl leading-[1.06] text-[#141413] sm:text-4xl">
+              Want Homepage Main Banner or Top Black Ticker Placement?
+            </h2>
+            <p class="mt-4 text-[14px] leading-relaxed text-[#141413]/85">
+              Book exclusive <strong>SPONSORED</strong> slots in our top global ticker bar, homepage hero spotlight, multi-country blog roundups, and <strong>Notify Me</strong> brand alert blasts.
+            </p>
+            <div class="mt-6 space-y-2 text-[13px] text-[#141413]">
+              <p>Direct Sponsorship Desk: <a href="mailto:sponsor@beednd.com" class="font-bold underline">sponsor@beednd.com</a></p>
+              <p>Deal Submissions: <a href="mailto:nectar@beednd.com" class="font-bold underline">nectar@beednd.com</a></p>
+            </div>
+          </div>
+          <div class="mt-6">
+            <a
+              href="mailto:sponsor@beednd.com"
+              class="inline-flex items-center gap-2 bg-[#141413] px-5 py-3 text-[12.5px] font-bold text-white transition-opacity hover:opacity-90"
+            >
+              <Icon name="mail" class="h-4 w-4" />
+              <span>Email sponsor@beednd.com</span>
+            </a>
           </div>
         </div>
 
-        <form id="hive-custom-form" class="space-y-4 lg:col-span-7" novalidate>
+        <form id="hive-custom-form" class="space-y-4 p-6 sm:p-10 lg:col-span-7" novalidate>
           <div class="grid gap-4 sm:grid-cols-2">
-            <label class="block text-[13px] font-semibold text-ink">
+            <label class="block text-[12.5px] font-bold text-[#141413]">
               Your Name *
-              <input name="name" type="text" required placeholder="e.g. Lee / Sarah" class={field} />
+              <input name="name" type="text" required placeholder="e.g. Lee Brown" class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none" />
             </label>
-            <label class="block text-[13px] font-semibold text-ink">
+            <label class="block text-[12.5px] font-bold text-[#141413]">
               Your Designation / Role *
-              <input name="designation" type="text" required placeholder="e.g. Founder / Marketing Lead" class={field} />
+              <input name="designation" type="text" required placeholder="e.g. Founder / Marketing Lead" class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none" />
             </label>
           </div>
 
           <div class="grid gap-4 sm:grid-cols-2">
-            <label class="block text-[13px] font-semibold text-ink">
+            <label class="block text-[12.5px] font-bold text-[#141413]">
               Brand Name *
-              <input name="brand" type="text" required placeholder="e.g. Red Room Supply Co." class={field} />
+              <input name="brand" type="text" required placeholder="e.g. Red Room Supply Co." class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none" />
             </label>
-            <label class="block text-[13px] font-semibold text-ink">
+            <label class="block text-[12.5px] font-bold text-[#141413]">
               Brand Website *
-              <input name="website" type="url" required placeholder="https://yourbrand.com" class={field} />
+              <input name="website" type="url" required placeholder="https://yourbrand.com" class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none" />
             </label>
           </div>
 
           <div class="grid gap-4 sm:grid-cols-2">
-            <label class="block text-[13px] font-semibold text-ink">
+            <label class="block text-[12.5px] font-bold text-[#141413]">
               Work Email *
-              <input name="email" type="email" required placeholder="you@brand.com" class={field} />
+              <input name="email" type="email" required placeholder="you@brand.com" class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none" />
             </label>
-            <label class="block text-[13px] font-semibold text-ink">
+            <label class="block text-[12.5px] font-bold text-[#141413]">
               Target Markets
-              <input name="markets" type="text" placeholder="e.g. USA, UK, UAE, Global" class={field} />
+              <input name="markets" type="text" placeholder="e.g. USA, UK, UAE, Global" class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none" />
             </label>
           </div>
 
-          <label class="block text-[13px] font-semibold text-ink">
+          <label class="block text-[12.5px] font-bold text-[#141413]">
             Campaign Details &amp; Message *
             <textarea
               name="message"
               rows="3"
               required
               placeholder="Tell us about your offer, preferred placement (Top Bar, Homepage, Blogs, Social), and dates..."
-              class={field}
+              class="mt-1.5 w-full border border-[#141413]/25 bg-[#f5f4ef] px-3.5 py-2.5 text-[14px] font-normal text-[#141413] placeholder:text-[#141413]/45 focus:border-[#141413] focus:outline-none"
             ></textarea>
           </label>
 
-          <p id="hive-form-status" class="hidden text-[13.5px] font-medium"></p>
+          <p id="hive-form-status" class="hidden text-[13.5px] font-bold text-[#141413]"></p>
 
           <button
             id="hive-form-submit"
             type="submit"
-            class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold"
+            class="w-full bg-[#141413] px-5 py-3.5 text-[13px] font-bold text-white transition-opacity hover:opacity-90"
           >
-            <span>Send Custom Sponsorship Request</span>
-            <Icon name="arrow" class="h-4 w-4" />
+            Send Custom Sponsorship Request
           </button>
         </form>
       </div>
