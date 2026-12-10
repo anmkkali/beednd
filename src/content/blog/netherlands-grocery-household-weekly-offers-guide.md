@@ -3,7 +3,7 @@ title: "Netherlands Grocery & Household Weekly Offers Guide"
 description: "Verified Netherlands groceries essentials deals and seasonal discounts across Electric Spin Scrubbers & Home Gadgets, Albert Heijn, Portable Espresso Makers. Updated 2026-12-09 on BeeDND."
 published_date: "2026-12-09"
 author: "BeeDND Editorial"
-hero_image: "/images/blog/groceries.jpg"
+hero_image: "/images/blog/groceries.webp"
 target_country: "NL"
 is_published: true
 tags:
