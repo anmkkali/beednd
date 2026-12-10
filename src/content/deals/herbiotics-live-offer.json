@@ -1,0 +1,41 @@
+{
+  "id": "herbiotics-live-offer",
+  "slug": "herbiotics-live-offer",
+  "title": "Herbiotics: Flat 20% Off Sale",
+  "short_description": "Verified active promotion detected on Herbiotics's official store (Flat 20% OFF). Confirm exclusions at checkout.",
+  "brand_id": "herbiotics",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FLAT 20% OFF",
+  "badge_text": "Flat 20% Off",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Auto-verified from Herbiotics official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-10T07:12:21Z",
+  "end_date": "2026-12-13T23:59:00Z",
+  "source_url": "https://herbiotics.com.pk/",
+  "affiliate_url": "https://herbiotics.com.pk/",
+  "last_verified_at": "2026-12-10T07:12:21Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=herbiotics.com.pk&sz=128",
+    "alt": "Herbiotics"
+  },
+  "tags": [
+    "all-items"
+  ]
+}
