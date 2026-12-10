@@ -1,0 +1,64 @@
+{
+  "id": "howdy-pk-bank-card-35-off",
+  "slug": "howdy-pk-bank-card-35-off",
+  "title": "Howdy: Up to 35% Off Gourmet Burgers & Steaks with Bank Alfalah & Partner Cards",
+  "short_description": "Enjoy up to 35% off dine-in bills at Howdy branches in Islamabad, Rawalpindi, Lahore, and Karachi when paying with eligible Bank Alfalah and partner cards.",
+  "brand_id": "howdy",
+  "country": "PK",
+  "cities": [
+    "Islamabad",
+    "Rawalpindi",
+    "Lahore",
+    "Karachi"
+  ],
+  "areas": [
+    "F-7 Gol Market",
+    "Bahria Town Rawalpindi",
+    "DHA Lahore"
+  ],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "numeric_discount_percent": 35,
+  "badge_text": "Up to 35% Card Off",
+  "terms_and_conditions": [
+    "Valid on dine-in orders at participating Howdy Pakistan outlets.",
+    "Max discount cap applies per bank card tier."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "source_url": "https://howdy.pk/",
+  "affiliate_url": "https://howdy.pk/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=howdy.pk&sz=128",
+    "alt": "Howdy"
+  },
+  "tags": [
+    "burgers",
+    "steaks",
+    "restaurants",
+    "bank-alfalah",
+    "pakistan"
+  ],
+  "bank_details": {
+    "bank_id": "alfalah",
+    "bank_name": "Bank Alfalah",
+    "eligible_cards": [
+      "Bank Alfalah Premier & Platinum Cards",
+      "Bank Alfalah Credit Cards"
+    ]
+  },
+  "seo_title": "Howdy Bank Card Discounts Pakistan (Dec 2026) — Up to 35% Off",
+  "seo_description": "Save up to 35% at Howdy in Islamabad, Rawalpindi, Lahore & Karachi with Bank Alfalah cards on BeeDND."
+}

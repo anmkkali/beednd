@@ -1,0 +1,57 @@
+{
+  "id": "cheezious-pk-combos-and-app-deals",
+  "slug": "cheezious-pk-combos-and-app-deals",
+  "title": "Cheezious Pakistan: Value Meal Combos & App Deals (Up to 25% Savings)",
+  "short_description": "Save up to 25% on Cheezious Crown Crust pizzas, Bazooka burgers, and family meal boxes across Islamabad, Rawalpindi, Lahore, Multan, and Faisalabad.",
+  "brand_id": "cheezious",
+  "country": "PK",
+  "cities": [
+    "Islamabad",
+    "Rawalpindi",
+    "Lahore",
+    "Multan",
+    "Faisalabad"
+  ],
+  "areas": [
+    "F-10 Markaz",
+    "Saddar Rawalpindi",
+    "Johar Town Lahore"
+  ],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "in-store",
+  "channels": [
+    "in-store",
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "numeric_discount_percent": 25,
+  "badge_text": "Value Combos",
+  "terms_and_conditions": [
+    "Available on Cheezious dine-in, takeaway, and official app combo deals.",
+    "Combo pricing varies by city and branch."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://cheezious.com/",
+  "affiliate_url": "https://cheezious.com/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=cheezious.com&sz=128",
+    "alt": "Cheezious"
+  },
+  "tags": [
+    "pizza",
+    "fast-food",
+    "restaurants",
+    "pakistan"
+  ],
+  "seo_title": "Cheezious Deals & Value Combos Pakistan (Dec 2026)",
+  "seo_description": "Explore verified Cheezious combo deals across Islamabad, Rawalpindi, Lahore & Multan on BeeDND."
+}

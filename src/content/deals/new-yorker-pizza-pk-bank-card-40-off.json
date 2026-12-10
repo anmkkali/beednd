@@ -1,0 +1,66 @@
+{
+  "id": "new-yorker-pizza-pk-bank-card-40-off",
+  "slug": "new-yorker-pizza-pk-bank-card-40-off",
+  "title": "New Yorker Pizza: Up to 40% Off Dine-In & Delivery with HBL & Partner Cards",
+  "short_description": "Save 20% to 40% on 21-inch pizzas and combos at New Yorker Pizza branches in Rawalpindi, Islamabad, Lahore, and Karachi using eligible HBL bank cards.",
+  "brand_id": "new-yorker-pizza",
+  "country": "PK",
+  "cities": [
+    "Rawalpindi",
+    "Islamabad",
+    "Lahore",
+    "Karachi"
+  ],
+  "areas": [
+    "Range Rd Rawalpindi",
+    "F-7 Islamabad",
+    "Gulberg Lahore",
+    "Clifton Karachi"
+  ],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "in-store",
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "numeric_discount_percent": 40,
+  "badge_text": "Up to 40% Card Off",
+  "terms_and_conditions": [
+    "Valid on regular menu orders at participating New Yorker Pizza branches in Rawalpindi, Islamabad, Lahore, and Karachi.",
+    "Present eligible HBL Platinum/Gold/Credit card before billing."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "source_url": "https://newyorkerpizza.com.pk/",
+  "affiliate_url": "https://newyorkerpizza.com.pk/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=newyorkerpizza.com.pk&sz=128",
+    "alt": "New Yorker Pizza"
+  },
+  "tags": [
+    "pizza",
+    "restaurants",
+    "hbl",
+    "bank-card",
+    "pakistan"
+  ],
+  "bank_details": {
+    "bank_id": "hbl",
+    "bank_name": "Habib Bank Limited (HBL)",
+    "eligible_cards": [
+      "HBL Credit Cards",
+      "HBL Gold & Platinum Debit Cards"
+    ]
+  },
+  "seo_title": "New Yorker Pizza Bank Discount (Dec 2026) — Up to 40% Off HBL Cards",
+  "seo_description": "Get up to 40% off at New Yorker Pizza across Rawalpindi, Islamabad, Lahore & Karachi with HBL cards on BeeDND."
+}

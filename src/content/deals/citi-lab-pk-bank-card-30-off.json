@@ -1,0 +1,63 @@
+{
+  "id": "citi-lab-pk-bank-card-30-off",
+  "slug": "citi-lab-pk-bank-card-30-off",
+  "title": "CITI Lab & Research Centre: Up to 30% Off Diagnostic Tests with Meezan & Bank Cards",
+  "short_description": "Get up to 30% off pathology, blood work, and diagnostic screening at CITI Lab branches across Rawalpindi, Islamabad, and Lahore with eligible bank cards.",
+  "brand_id": "citi-lab",
+  "country": "PK",
+  "cities": [
+    "Rawalpindi",
+    "Islamabad",
+    "Lahore"
+  ],
+  "areas": [
+    "Range Rd Rawalpindi",
+    "Blue Area Islamabad",
+    "Jail Rd Lahore"
+  ],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "numeric_discount_percent": 30,
+  "badge_text": "Up to 30% Lab Off",
+  "terms_and_conditions": [
+    "Valid on standard pathology and diagnostic tests at CITI Lab collection centers.",
+    "Show eligible Meezan Bank or partner card at reception."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "source_url": "https://citilab.org.pk/",
+  "affiliate_url": "https://citilab.org.pk/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=citilab.org.pk&sz=128",
+    "alt": "CITI Lab"
+  },
+  "tags": [
+    "labs",
+    "diagnostics",
+    "meezan",
+    "health",
+    "pakistan"
+  ],
+  "bank_details": {
+    "bank_id": "meezan",
+    "bank_name": "Meezan Bank",
+    "eligible_cards": [
+      "Meezan Bank Debit Cards",
+      "Meezan Premium & Platinum Cards"
+    ]
+  },
+  "seo_title": "CITI Lab Bank Card Discount (Dec 2026) — Up to 30% Off Tests",
+  "seo_description": "Save up to 30% on lab tests at CITI Lab across Rawalpindi, Islamabad & Lahore with Meezan Bank cards on BeeDND."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "nandos-uk-nhs-20-off-and-rewards",
+  "slug": "nandos-uk-nhs-20-off-and-rewards",
+  "title": "Nando's UK: 20% NHS Discount + Free PERi-PERi Rewards Chillies",
+  "short_description": "NHS staff save 20% on dine-in and takeaway orders at Nando's UK restaurants across London, Manchester, and Birmingham, plus earn free meals via Nando's Rewards.",
+  "brand_id": "nandos-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Leeds"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "in-store",
+  "channels": [
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "numeric_discount_percent": 20,
+  "badge_text": "20% NHS + Rewards",
+  "terms_and_conditions": [
+    "20% NHS discount valid on orders up to £20 with a valid NHS photo ID in-restaurant.",
+    "Nando's Rewards chillies apply on £7+ orders."
+  ],
+  "start_date": "2026-12-10T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.nandos.co.uk/",
+  "affiliate_url": "https://www.nandos.co.uk/",
+  "last_verified_at": "2026-12-10T00:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nandos.co.uk&sz=128",
+    "alt": "Nando's UK"
+  },
+  "tags": [
+    "restaurants",
+    "nhs-discount",
+    "food-dining",
+    "uk"
+  ],
+  "seo_title": "Nando's UK 20% NHS Discount & Rewards Offers (Dec 2026)",
+  "seo_description": "Get 20% off with NHS ID and earn free meals with Nando's UK Rewards on BeeDND."
+}
