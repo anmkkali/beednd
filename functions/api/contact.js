@@ -45,8 +45,8 @@ export async function onRequestPost({ request, env }) {
         senderName: name,
         originalSubject: topic,
         replyMessage: isSponsor
-          ? `Thanks for reaching out about "${topic}". Our partnerships team has received your message and will review it personally shortly.`
-          : `Thanks for contacting BeeDND regarding "${topic}". We have received your message and our team will get back to you soon.`,
+          ? `Your "${topic}" inquiry is with our partnerships team. We review brand and sponsorship requests personally and will reply shortly.`
+          : `We have logged your "${topic}" message with the BeeDND team and will follow up by email soon.`,
       }),
     });
 

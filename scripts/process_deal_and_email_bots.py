@@ -107,6 +107,7 @@ def draft_hey_reply(from_name: str, subject: str, body_text: str) -> str:
             prompt = (
                 "You are BeeDND's helpful editorial support assistant (hey@beednd.com). "
                 "Read this incoming user email and write a concise, polite, friendly 2-4 sentence reply. "
+                "Do NOT start with 'Hi', 'Thanks for reaching out', or 'Thank you for contacting' because the email heading already greets the sender. "
                 "Ask clarifying questions if needed (like brand link, country, or deal URL). Do not invent facts.\n\n"
                 f"From: {from_name}\nSubject: {subject}\nMessage:\n{body_text[:1500]}"
             )
@@ -123,9 +124,8 @@ def draft_hey_reply(from_name: str, subject: str, body_text: str) -> str:
             pass
 
     return (
-        "Thank you for contacting BeeDND! We've reviewed your message and would be happy to help. "
-        "Could you share a few more details (such as the brand name, country, or official offer link if applicable) "
-        "so our team can assist you right away?"
+        "We've reviewed your message and would be happy to help. "
+        "Could you share a few more details—such as the brand name, target country, or official offer link—so our team can assist you right away?"
     )
 
 

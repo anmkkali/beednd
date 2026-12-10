@@ -390,15 +390,23 @@ export function dealRejectedTemplate({ title, reason }) {
 }
 
 export function heyAutoReplyTemplate({ senderName, originalSubject, replyMessage }) {
+  const rawName = String(senderName || '')
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/\s*@.*$/, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const cleanName = rawName.length > 32 ? rawName.slice(0, 32).replace(/\s+\S*$/, '').trim() : rawName;
+  const displayName = cleanName || 'there';
+
   return renderEmailShell({
     preheader: `Re: ${originalSubject || 'Your message to BeeDND'}`,
     eyebrow: 'BeeDND Support',
-    title: `Hi ${senderName || 'there'}, thanks for reaching out`,
+    title: `Thanks for reaching out, ${displayName}`,
     introText: esc(replyMessage).replace(/\n/g, '<br/>'),
     heroVariant: 'submit',
     bodyHtml: `
       <p style="margin:0;font-size:14.5px;line-height:1.6;color:#55524B;">
-        If you'd like to share a brand link, country, or extra details, simply reply directly to this email and we'll follow up.
+        Have a brand link, country, or extra details to add? Just reply directly to this email and we'll pick it up.
       </p>
     `,
     ctaLabel: 'Explore Live Deals →',
