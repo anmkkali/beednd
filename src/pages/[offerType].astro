@@ -4,6 +4,7 @@ import DealBannerCard from '../components/deals/DealBannerCard.astro';
 import Pagination from '../components/common/Pagination.astro';
 import { getCollection } from 'astro:content';
 import { dealKind } from '../lib/deals';
+import { normalizeBrandKey } from '../utils/brandFeedRotation';
 
 export async function getStaticPaths() {
   const nowMs = Date.now();
@@ -73,7 +74,7 @@ const { def, deals, brandMap } = Astro.props;
 
   <div id="offer-type-feed" class="scroll-mt-24 border-t editorial-rule">
     {deals.map((deal) => (
-      <div data-market={deal.data.country}>
+      <div data-offer-deal data-brand-key={normalizeBrandKey(brandMap.get(deal.data.brand_id)?.name || deal.data.brand_id)} data-market={deal.data.country}>
         <DealBannerCard
           deal={deal.data}
           brandName={brandMap.get(deal.data.brand_id)?.name}
@@ -87,3 +88,27 @@ const { def, deals, brandMap } = Astro.props;
   )}
   <Pagination target="offer-type-feed" />
 </BaseLayout>
+
+<script>
+  import { dedupeFeedByBrand, getVisitRotationSeed } from '../utils/brandFeedRotation';
+
+  function initOfferTypeFeed() {
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-offer-deal]'));
+    if (!rows.length) return;
+    const rotSeed = getVisitRotationSeed();
+    const isMarketVisible = (el: HTMLElement) => {
+      const market = document.documentElement.dataset.activeMarket || 'ALL';
+      const m = el.dataset.market || 'GLOBAL';
+      return market === 'ALL' || m === market || m === 'GLOBAL';
+    };
+    function apply() {
+      rows.forEach((r) => r.classList.remove('hidden'));
+      dedupeFeedByBrand(rows, rotSeed, isMarketVisible);
+      window.dispatchEvent(new CustomEvent('dealssite:list-changed'));
+    }
+    window.addEventListener('dealssite:market-updated', apply);
+    apply();
+  }
+
+  document.addEventListener('astro:page-load', initOfferTypeFeed);
+</script>

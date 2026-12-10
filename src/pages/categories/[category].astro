@@ -6,6 +6,7 @@ import Pagination from '../../components/common/Pagination.astro';
 import { getCollection } from 'astro:content';
 import { categories, ALL_KIND_LABELS } from '../../data/taxonomy';
 import { dealKind, dealTokens } from '../../lib/deals';
+import { normalizeBrandKey } from '../../utils/brandFeedRotation';
 
 export async function getStaticPaths() {
   const nowMs = Date.now();
@@ -126,7 +127,13 @@ const topCatBrands = categoryBrands.slice(0, 5).map((b) => b.data.name).join(', 
     <h2 class="mb-2 text-3xl text-ink">Offers</h2>
     <div id="category-deals" class="scroll-mt-24 border-t editorial-rule">
       {deals.map((deal) => (
-        <div data-cat-deal data-market={deal.data.country} data-tokens={dealTokens(deal.data)} data-kind={dealKind(deal.data)}>
+        <div
+          data-cat-deal
+          data-brand-key={normalizeBrandKey(brandMap.get(deal.data.brand_id)?.name || deal.data.brand_id)}
+          data-market={deal.data.country}
+          data-tokens={dealTokens(deal.data)}
+          data-kind={dealKind(deal.data)}
+        >
           <DealBannerCard
             deal={deal.data}
             brandName={brandMap.get(deal.data.brand_id)?.name}
@@ -142,9 +149,12 @@ const topCatBrands = categoryBrands.slice(0, 5).map((b) => b.data.name).join(', 
   </section>
 
   <script>
+    import { dedupeFeedByBrand, getVisitRotationSeed } from '../../utils/brandFeedRotation';
+
     function initCategoryPage() {
       const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-cat-deal]'));
       if (!rows.length && !document.getElementById('category-deals')) return;
+      const rotSeed = getVisitRotationSeed();
       const emptyMsg = document.getElementById('category-empty');
       const summary = document.getElementById('filter-summary');
       const summaryText = document.getElementById('filter-text');
@@ -228,6 +238,7 @@ const topCatBrands = categoryBrands.slice(0, 5).map((b) => b.data.name).join(', 
             (!kind || row.dataset.kind === kind);
           row.classList.toggle('hidden', !ok);
         });
+        dedupeFeedByBrand(rows, rotSeed, isMarketVisible);
         brandItems.forEach((b) => {
           const bTokens = b.dataset.brandTokens || '';
           const ok =
