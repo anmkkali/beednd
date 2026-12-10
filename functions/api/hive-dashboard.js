@@ -199,6 +199,37 @@ export async function onRequestPost({ request, env }) {
       return jsonResponse({ ok: true, plan_tier: planTier });
     }
 
+    if (action === 'create-checkout') {
+      if (!env.POLAR_ACCESS_TOKEN) {
+        return jsonResponse({ error: 'Polar checkout token not configured yet.' }, 503);
+      }
+      const PRODUCT_IDS = {
+        starter: 'c301b3a7-9b2b-409f-a102-edb9ea50fe0e',
+        standard: '7cda1629-304e-407c-ba4c-bc89e9ebcfea',
+        swarm: '0f6382a8-ae2c-42eb-aa84-df124c478afd',
+      };
+      const planTier = ['starter', 'standard', 'swarm'].includes(body.plan_tier) ? body.plan_tier : 'standard';
+      const polarRes = await fetch('https://api.polar.sh/v1/checkouts/', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${env.POLAR_ACCESS_TOKEN}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          products: [PRODUCT_IDS[planTier]],
+          customer_email: account.email,
+          customer_name: account.brand_name,
+          metadata: { email: account.email, plan_tier: planTier, account_id: String(account.id) },
+          success_url: 'https://beednd.com/hive/dashboard/?checkout=success',
+        }),
+      });
+      const polarData = await polarRes.json();
+      if (!polarRes.ok || !polarData.url) {
+        return jsonResponse({ error: polarData?.detail || 'Could not create checkout link.' }, 500);
+      }
+      return jsonResponse({ ok: true, checkout_url: polarData.url });
+    }
+
     if (action === 'cancel-plan') {
       await env.DB.prepare("UPDATE brand_accounts SET plan_status = 'cancelled', auto_renew = 0 WHERE id = ?1")
         .bind(account.id)

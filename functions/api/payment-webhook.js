@@ -2,61 +2,80 @@ import { jsonResponse, sendResendEmail } from './_resend.js';
 import { ensureHiveTables } from './_hive_db.js';
 import { hivePaymentReceiptTemplate } from './_templates.js';
 
-async function verifyHmacSha256(secret, rawBody, signatureHex) {
-  const key = await crypto.subtle.importKey(
-    'raw',
-    new TextEncoder().encode(secret),
-    { name: 'HMAC', hash: 'SHA-256' },
-    false,
-    ['sign']
-  );
-  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(rawBody));
-  const expected = Array.from(new Uint8Array(sig))
-    .map((b) => b.toString(16).padStart(2, '0'))
-    .join('');
-  return expected === String(signatureHex || '').toLowerCase();
+const PRODUCT_TO_TIER = {
+  'c301b3a7-9b2b-409f-a102-edb9ea50fe0e': 'starter',
+  '7cda1629-304e-407c-ba4c-bc89e9ebcfea': 'standard',
+  '0f6382a8-ae2c-42eb-aa84-df124c478afd': 'swarm',
+};
+
+async function verifyPolarSignature(secret, webhookId, webhookTimestamp, rawBody, signatureHeader) {
+  if (!secret || !webhookId || !webhookTimestamp || !signatureHeader) return false;
+  const signedPayload = `${webhookId}.${webhookTimestamp}.${rawBody}`;
+  const rawSecret = secret.startsWith('whsec_')
+    ? Uint8Array.from(atob(secret.slice(6)), (c) => c.charCodeAt(0))
+    : new TextEncoder().encode(secret);
+
+  const key = await crypto.subtle.importKey('raw', rawSecret, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sigBuf = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(signedPayload));
+  const expectedB64 = btoa(String.fromCharCode(...new Uint8Array(sigBuf)));
+
+  const parts = String(signatureHeader).split(/\s+/);
+  return parts.some((p) => p === `v1,${expectedB64}` || p.replace(/^v1,/, '') === expectedB64);
 }
 
 export async function onRequestPost({ request, env }) {
   try {
-    if (!env.LEMONSQUEEZY_WEBHOOK_SECRET) {
-      return jsonResponse({ error: 'Webhook secret not configured yet.' }, 503);
-    }
+    const secret = env.POLAR_WEBHOOK_SECRET;
+    if (!secret) return jsonResponse({ error: 'POLAR_WEBHOOK_SECRET not configured.' }, 503);
+
     const rawBody = await request.text();
-    const signature = request.headers.get('X-Signature') || '';
-    const valid = await verifyHmacSha256(env.LEMONSQUEEZY_WEBHOOK_SECRET, rawBody, signature);
-    if (!valid) return jsonResponse({ error: 'Invalid webhook signature.' }, 401);
+    const webhookId = request.headers.get('webhook-id') || '';
+    const webhookTimestamp = request.headers.get('webhook-timestamp') || '';
+    const webhookSig = request.headers.get('webhook-signature') || '';
 
-    const payload = JSON.parse(rawBody);
-    const eventName = payload?.meta?.event_name || '';
-    const custom = payload?.meta?.custom_data || {};
-    const email = String(custom.email || payload?.data?.attributes?.user_email || '').trim().toLowerCase();
-    const planTier = ['starter', 'standard', 'swarm'].includes(custom.plan_tier) ? custom.plan_tier : 'standard';
-    const orderRef = String(payload?.data?.id || Date.now());
-    const amount = payload?.data?.attributes?.total_formatted || '$0.00';
+    const valid = await verifyPolarSignature(secret, webhookId, webhookTimestamp, rawBody, webhookSig);
+    if (!valid) return jsonResponse({ error: 'Invalid Polar webhook signature.' }, 401);
 
-    if (env.DB && email && (eventName === 'order_created' || eventName === 'subscription_payment_success')) {
+    const event = JSON.parse(rawBody);
+    const type = event?.type || '';
+    const data = event?.data || {};
+    const productId = data?.product_id || data?.product?.id || '';
+    const metadata = data?.metadata || {};
+    const email = String(metadata.email || data?.customer?.email || data?.user?.email || '').trim().toLowerCase();
+    const planTier = PRODUCT_TO_TIER[productId] || metadata.plan_tier || 'standard';
+
+    if (env.DB && email) {
       await ensureHiveTables(env.DB);
-      await env.DB.prepare(
-        "UPDATE brand_accounts SET plan_tier = ?1, plan_status = 'paid', auto_renew = 1 WHERE email = ?2"
-      )
-        .bind(planTier, email)
-        .run();
+      if (type === 'order.paid' || type === 'subscription.active') {
+        await env.DB.prepare(
+          "UPDATE brand_accounts SET plan_tier = ?1, plan_status = 'paid', auto_renew = ?2 WHERE email = ?3"
+        )
+          .bind(planTier, type === 'subscription.active' ? 1 : 0, email)
+          .run();
 
-      const acc = await env.DB.prepare('SELECT brand_name FROM brand_accounts WHERE email = ?1 LIMIT 1').bind(email).first();
-      await sendResendEmail(env.RESEND_API_KEY, {
-        from: 'BeeDND Hive <nectar@beednd.com>',
-        to: email,
-        replyTo: 'nectar@beednd.com',
-        subject: `Payment Receipt — BeeDND Hive (${planTier})`,
-        html: hivePaymentReceiptTemplate({
-          brandName: acc?.brand_name || email,
-          planName: planTier.toUpperCase(),
-          amountText: amount,
-          orderRef,
-          validUntil: 'Active Subscription',
-        }),
-      });
+        const acc = await env.DB.prepare('SELECT brand_name FROM brand_accounts WHERE email = ?1 LIMIT 1').bind(email).first();
+        const cents = Number(data?.total_amount ?? data?.amount ?? 0);
+        const currency = String(data?.currency || 'usd').toUpperCase();
+        const amountText = cents ? `${currency} ${(cents / 100).toFixed(2)}` : 'Paid';
+
+        await sendResendEmail(env.RESEND_API_KEY, {
+          from: 'BeeDND Hive <nectar@beednd.com>',
+          to: email,
+          replyTo: 'nectar@beednd.com',
+          subject: `Payment Receipt — BeeDND Hive (${planTier.toUpperCase()})`,
+          html: hivePaymentReceiptTemplate({
+            brandName: acc?.brand_name || email,
+            planName: planTier.toUpperCase(),
+            amountText,
+            orderRef: String(data?.id || webhookId),
+            validUntil: type === 'subscription.active' ? 'Active Monthly Subscription' : 'Active Campaign Pass',
+          }),
+        });
+      } else if (type === 'subscription.canceled' || type === 'subscription.revoked') {
+        await env.DB.prepare("UPDATE brand_accounts SET plan_status = 'cancelled', auto_renew = 0 WHERE email = ?1")
+          .bind(email)
+          .run();
+      }
     }
 
     return jsonResponse({ ok: true });
