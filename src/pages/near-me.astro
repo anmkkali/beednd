@@ -48,15 +48,22 @@ const quickCities = [
   { label: 'New York, US', lat: 40.7128, lng: -74.0060, country: 'US' },
   { label: 'Los Angeles, US', lat: 34.0522, lng: -118.2437, country: 'US' },
   { label: 'Chicago, US', lat: 41.8781, lng: -87.6298, country: 'US' },
+  { label: 'Dallas, US', lat: 32.7767, lng: -96.7970, country: 'US' },
+  { label: 'Houston, US', lat: 29.7604, lng: -95.3698, country: 'US' },
+  { label: 'Miami, US', lat: 25.7617, lng: -80.1918, country: 'US' },
   { label: 'Islamabad, PK', lat: 33.6844, lng: 73.0479, country: 'PK' },
   { label: 'Rawalpindi, PK', lat: 33.5651, lng: 73.0169, country: 'PK' },
   { label: 'Lahore, PK', lat: 31.5204, lng: 74.3587, country: 'PK' },
   { label: 'Karachi, PK', lat: 24.8607, lng: 67.0011, country: 'PK' },
+  { label: 'Multan, PK', lat: 30.1575, lng: 71.5249, country: 'PK' },
+  { label: 'Faisalabad, PK', lat: 31.4504, lng: 73.1350, country: 'PK' },
   { label: 'London, UK', lat: 51.5072, lng: -0.1276, country: 'GB' },
   { label: 'Manchester, UK', lat: 53.4808, lng: -2.2426, country: 'GB' },
+  { label: 'Birmingham, UK', lat: 52.4862, lng: -1.8904, country: 'GB' },
   { label: 'Dubai, UAE', lat: 25.2048, lng: 55.2708, country: 'AE' },
   { label: 'Abu Dhabi, UAE', lat: 24.4539, lng: 54.3773, country: 'AE' },
   { label: 'Toronto, CA', lat: 43.6532, lng: -79.3832, country: 'CA' },
+  { label: 'Vancouver, CA', lat: 49.2827, lng: -123.1207, country: 'CA' },
   { label: 'Mumbai, IN', lat: 19.0760, lng: 72.8777, country: 'IN' },
   { label: 'Delhi, IN', lat: 28.6139, lng: 77.2090, country: 'IN' },
   { label: 'Istanbul, TR', lat: 41.0082, lng: 28.9784, country: 'TR' },
@@ -111,7 +118,7 @@ const quickCities = [
             class="border editorial-rule bg-base-950 px-3 py-2 text-[13px] font-medium text-ink focus:border-ink focus:outline-none"
           >
             {quickCities.map((c) => (
-              <option value={`${c.lat},${c.lng},${c.country}`}>{c.label}</option>
+              <option value={`${c.lat},${c.lng},${c.country}`} data-country={c.country}>{c.label}</option>
             ))}
           </select>
         </div>
@@ -123,7 +130,7 @@ const quickCities = [
       <!-- LEFT COLUMN: Sticky Map + Filters -->
       <aside class="lg:sticky lg:top-[calc(var(--sticky-top-h,96px)+1rem)] lg:col-span-5 space-y-4">
         <div class="overflow-hidden border-2 border-[#141413] bg-base-900/40 shadow-sm">
-          <div id="nm-map" class="h-[300px] w-full sm:h-[340px] bg-base-900"></div>
+          <div id="nm-map" class="h-[310px] w-full sm:h-[350px] bg-base-900"></div>
         </div>
 
         <!-- Radius & Controls Card -->
@@ -220,7 +227,7 @@ const quickCities = [
 
         <div id="nm-list" class="space-y-3">
           <div class="border editorial-rule p-8 text-center text-[14px] text-ink-muted">
-            Loading live nearby deals &amp; map pins...
+            Loading live nearby deals &amp; bee map pins...
           </div>
         </div>
 
@@ -258,6 +265,32 @@ const quickCities = [
     </section>
   </div>
 </BaseLayout>
+
+<style is:global>
+  .nm-bee-pin {
+    background: transparent !important;
+    border: none !important;
+  }
+  .nm-bee-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 9999px;
+    background: #141413;
+    border: 2px solid #f8be24;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.12s ease;
+  }
+  .nm-bee-badge.is-card {
+    background: #f8be24;
+    border-color: #141413;
+  }
+  .nm-bee-badge:hover {
+    transform: scale(1.22);
+  }
+</style>
 
 <script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
@@ -328,6 +361,8 @@ const quickCities = [
     const modeBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-nm-mode]'));
     const catBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-nm-cat]'));
 
+    const allCityOpts = citySelect ? Array.from(citySelect.options).map((o) => ({ value: o.value, text: o.textContent || '', country: o.dataset.country || '' })) : [];
+
     let userLat = 40.7128;
     let userLng = -74.0060;
     let activeCountry = 'US';
@@ -340,17 +375,38 @@ const quickCities = [
     let items: NearMeItem[] = [];
     let centers: Record<string, [number, number]> = {};
 
+    function populateCityDropdown(marketCode: string) {
+      if (!citySelect) return;
+      const filtered = marketCode && marketCode !== 'ALL'
+        ? allCityOpts.filter((o) => o.country === marketCode)
+        : allCityOpts;
+      const list = filtered.length ? filtered : allCityOpts;
+      const prevVal = citySelect.value;
+      citySelect.innerHTML = '';
+      list.forEach((o) => {
+        const opt = document.createElement('option');
+        opt.value = o.value;
+        opt.textContent = o.text;
+        opt.dataset.country = o.country;
+        citySelect.appendChild(opt);
+      });
+      if (list.some((o) => o.value === prevVal)) {
+        citySelect.value = prevVal;
+      } else if (list[0]) {
+        citySelect.value = list[0].value;
+      }
+    }
+
     function syncCityForCountry(code: string) {
-      if (!code || code === 'ALL' || !citySelect) return;
-      const opt = Array.from(citySelect.options).find((o) => o.value.endsWith(`,${code}`));
-      if (opt) {
-        citySelect.value = opt.value;
+      populateCityDropdown(code);
+      if (code && code !== 'ALL' && citySelect && citySelect.options.length > 0) {
+        const opt = citySelect.options[citySelect.selectedIndex] || citySelect.options[0];
         const [la, ln, c] = opt.value.split(',');
         userLat = parseFloat(la);
         userLng = parseFloat(ln);
         activeCountry = c;
         if (locLabel) locLabel.textContent = opt.textContent || c;
-      } else if (centers[code]) {
+      } else if (code && code !== 'ALL' && centers[code]) {
         userLat = centers[code][0];
         userLng = centers[code][1];
         activeCountry = code;
@@ -358,7 +414,9 @@ const quickCities = [
       }
     }
 
-    syncCityForCountry(document.documentElement.dataset.activeMarket || 'US');
+    const initialMarket = document.documentElement.dataset.activeMarket || 'US';
+    syncCityForCountry(initialMarket === 'ALL' ? 'US' : initialMarket);
+    if (initialMarket === 'ALL') populateCityDropdown('ALL');
 
     const L = (window as any).L;
     let map: any = null;
@@ -431,6 +489,17 @@ const quickCities = [
       }
     }
 
+    function makeBeeIcon(isCard: boolean) {
+      const beeSvg = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="9" cy="7" rx="3.2" ry="2.1" transform="rotate(-24 9 7)" fill="#FFFFFF" fill-opacity="0.9"/><ellipse cx="15" cy="7" rx="3.2" ry="2.1" transform="rotate(24 15 7)" fill="#FFFFFF" fill-opacity="0.9"/><ellipse cx="12" cy="14" rx="4.5" ry="5" fill="${isCard ? '#141413' : '#f8be24'}"/><path d="M8.5 13h7M8.5 15.5h7" stroke="${isCard ? '#f8be24' : '#141413'}" stroke-width="1.4" stroke-linecap="round"/><circle cx="12" cy="9" r="2.2" fill="#141413"/></svg>`;
+      return L.divIcon({
+        className: 'nm-bee-pin',
+        html: `<div class="nm-bee-badge${isCard ? ' is-card' : ''}">${beeSvg}</div>`,
+        iconSize: [26, 26],
+        iconAnchor: [13, 13],
+        popupAnchor: [0, -14],
+      });
+    }
+
     function render() {
       const q = (searchInput?.value || '').trim().toLowerCase();
       const matched = items
@@ -485,15 +554,15 @@ const quickCities = [
                 <div class="min-w-0 flex-1">
                   <div class="flex items-start justify-between gap-2">
                     <h2 class="truncate text-[16px] font-bold text-ink">${esc(it.bn)}</h2>
-                    <span class="shrink-0 rounded bg-[#f8be24]/25 px-2 py-0.5 text-[11px] font-bold text-ink">${formatDist(dist)}</span>
+                    <span class="shrink-0 rounded bg-[#f8be24]/30 px-2 py-0.5 text-[11px] font-bold text-ink">${formatDist(dist)}</span>
                   </div>
                   <p class="mt-0.5 truncate text-[12.5px] capitalize text-ink-muted">${esc(catLabel)}${locText ? ` · ${esc(locText)}` : ''}</p>
                   <p class="mt-1 line-clamp-1 text-[13px] text-ink">${esc(it.t)}</p>
-                  <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                  <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-1">${badgeHtml}</div>
-                    <div class="flex items-center gap-3 shrink-0">
-                      <a href="/brands/${esc(it.bs)}/" class="text-[12px] font-medium text-ink-muted hover:text-ink hover:underline">All Brand Deals</a>
-                      <a href="/deals/${esc(it.s)}/" class="text-[12.5px] font-bold text-ink hover:underline">View Deal &rarr;</a>
+                    <div class="flex items-center gap-2 shrink-0">
+                      <a href="/brands/${esc(it.bs)}/" class="border editorial-rule px-2.5 py-1 text-[11.5px] font-medium text-ink-muted hover:border-ink hover:text-ink">All Offers</a>
+                      <a href="/deals/${esc(it.s)}/" class="border border-[#141413] bg-[#141413] px-3 py-1 text-[12px] font-semibold text-[#f8be24] transition-opacity hover:opacity-90">View Deal &rarr;</a>
                     </div>
                   </div>
                 </div>
@@ -503,33 +572,33 @@ const quickCities = [
           .join('');
       }
 
-      // Update Map Pins synchronously with filters
+      // Update Bee Map Pins synchronously with filters
       if (L && markersLayer) {
         markersLayer.clearLayers();
         markerBySlug.clear();
-        const pinList = matched.slice(0, 120);
+        const cardIcon = makeBeeIcon(true);
+        const storeIcon = makeBeeIcon(false);
+        const pinList = matched.slice(0, 100);
         pinList.forEach(({ it, dist }) => {
-          const pin = L.circleMarker([it.lat, it.lng], {
-            radius: it.ic ? 8 : 6.5,
-            color: it.ic ? '#141413' : '#f8be24',
-            weight: 2,
-            fillColor: it.ic ? '#f8be24' : '#141413',
-            fillOpacity: 0.95,
-          });
-          pin.bindPopup(
-            `<div style="min-width:185px;font-family:system-ui,sans-serif;">
-              <div style="font-weight:700;font-size:13px;margin-bottom:2px;">${esc(it.bn)}</div>
-              <div style="font-size:11.5px;color:#555;margin-bottom:4px;">${esc(it.d)}${it.bk ? ` · ${esc(it.bk)}` : ''} · ${formatDist(dist)}</div>
-              <a href="/deals/${esc(it.s)}/" style="font-size:12px;font-weight:700;color:#141413;text-decoration:underline;">View Deal &rarr;</a>
-            </div>`
-          );
-          pin.addTo(markersLayer);
-          markerBySlug.set(it.s, pin);
+          const marker = L.marker([it.lat, it.lng], { icon: it.ic ? cardIcon : storeIcon });
+          const popupHtml = `
+            <a href="/deals/${esc(it.s)}/" style="display:flex;align-items:center;gap:10px;min-width:210px;text-decoration:none;color:#141413;font-family:system-ui,sans-serif;">
+              <img src="${esc(it.l)}" alt="${esc(it.bn)}" style="width:36px;height:36px;object-fit:contain;border:1px solid #e5e2da;background:#fbfaf6;padding:3px;flex-shrink:0;" onerror="this.style.display='none'" />
+              <div style="min-width:0;flex:1;">
+                <div style="font-weight:700;font-size:13px;line-height:1.2;">${esc(it.bn)}</div>
+                <div style="font-size:11.5px;color:#555;margin-top:2px;">${esc(it.d)}${it.bk ? ` · ${esc(it.bk)}` : ''} · ${formatDist(dist)}</div>
+                <div style="font-size:11.5px;font-weight:700;color:#141413;margin-top:4px;text-decoration:underline;">Open Deal &rarr;</div>
+              </div>
+            </a>
+          `;
+          marker.bindPopup(popupHtml, { closeButton: true });
+          marker.on('mouseover', () => marker.openPopup());
+          marker.addTo(markersLayer);
+          markerBySlug.set(it.s, marker);
         });
       }
     }
 
-    // Slider: live-updates radius circle zoom & right-side count
     radiusSlider?.addEventListener('input', () => {
       radiusKm = Number(radiusSlider.value || 15);
       if (radiusVal) radiusVal.textContent = String(radiusKm);
@@ -549,10 +618,11 @@ const quickCities = [
       render();
     });
 
-    // Listen for global top-header country dropdown changes
     const obs = new MutationObserver(() => {
       const m = document.documentElement.dataset.activeMarket;
-      if (m && m !== 'ALL' && m !== activeCountry) {
+      if (m === 'ALL') {
+        populateCityDropdown('ALL');
+      } else if (m && m !== activeCountry) {
         syncCityForCountry(m);
         populateBanksForCountry();
         updateMapRadiusBounds();

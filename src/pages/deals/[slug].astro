@@ -16,22 +16,35 @@ export async function getStaticPaths() {
   const brands = await getCollection('brands');
   const allBlogs = await getCollection('blog', ({ data }) => data.is_published);
   const brandMap = new Map(brands.map((b) => [b.data.id, b.data]));
+  const nowMs = Date.now();
+  const activeCountByBrand = new Map<string, number>();
+  for (const d of deals) {
+    if (d.data.status !== 'active') continue;
+    if (d.data.end_date && !Number.isNaN(Date.parse(d.data.end_date)) && Date.parse(d.data.end_date) < nowMs) continue;
+    activeCountByBrand.set(d.data.brand_id, (activeCountByBrand.get(d.data.brand_id) || 0) + 1);
+  }
 
   return deals.map((deal) => {
     const b = brandMap.get(deal.data.brand_id);
     const relatedBlogs = getBrandBlogs(allBlogs, deal.data.brand_id, b?.name || deal.data.brand_id);
+    const totalBrandActive = activeCountByBrand.get(deal.data.brand_id) || 0;
+    const isSelfActive =
+      deal.data.status === 'active' &&
+      (!deal.data.end_date || Number.isNaN(Date.parse(deal.data.end_date)) || Date.parse(deal.data.end_date) >= nowMs);
+    const otherBrandDealsCount = Math.max(0, totalBrandActive - (isSelfActive ? 1 : 0));
     return {
       params: { slug: deal.data.slug },
       props: {
         deal: deal.data,
         brand: b,
         relatedBlogs,
+        otherBrandDealsCount,
       },
     };
   });
 }
 
-const { deal, brand, relatedBlogs } = Astro.props;
+const { deal, brand, relatedBlogs, otherBrandDealsCount = 0 } = Astro.props;
 const countryLabel = deal.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(deal.country)?.name || deal.country;
 const brandLabel = brand?.name || deal.brand_id;
 const cleanTitle = deal.title.toLowerCase().startsWith(brandLabel.toLowerCase()) ? deal.title : `${brandLabel} — ${deal.title}`;
@@ -194,6 +207,14 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
         <span class="editorial-pill px-4 py-1.5 text-[14px] font-semibold text-ink">
           {displayBadge}
         </span>
+        {otherBrandDealsCount > 0 && (
+          <a
+            href={`/brands/${deal.brand_id}/`}
+            class="inline-flex items-center gap-1 rounded-full border border-[#141413]/30 bg-[#f8be24] px-3.5 py-1.5 text-[12.5px] font-bold text-[#141413] transition-opacity hover:opacity-90"
+          >
+            +{otherBrandDealsCount} more {otherBrandDealsCount === 1 ? 'offer' : 'offers'} &rarr;
+          </a>
+        )}
       </div>
     </div>
 
