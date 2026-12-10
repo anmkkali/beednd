@@ -694,7 +694,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
 
         let tx = -100, ty = -100;
         let cx = -100, cy = -100;
-        let angle = -14;
+        let angle = -10;
         let visibleBee = false;
         let hovering = false;
         let stinging = false;
@@ -703,28 +703,29 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         const tick = () => {
           const dx = tx - cx;
           const dy = ty - cy;
-          cx += dx * 0.24;
-          cy += dy * 0.24;
+          cx += dx * 0.55;
+          cy += dy * 0.55;
 
-          const speed = Math.hypot(dx, dy);
-          if (speed > 0.35) {
-            const targetAngle = Math.max(-35, Math.min(35, dx * 0.85)) - 10;
-            angle += (targetAngle - angle) * 0.22;
+          const speed = Math.abs(dx) + Math.abs(dy);
+          if (speed > 0.6) {
+            const targetAngle = Math.max(-28, Math.min(28, dx * 0.65)) - 10;
+            angle += (targetAngle - angle) * 0.35;
           } else {
-            angle += (-10 - angle) * 0.1;
+            angle += (-10 - angle) * 0.18;
           }
 
-          const bankX = stinging ? 32 : Math.max(-18, Math.min(18, dy * 0.45));
-          const bankY = Math.max(-22, Math.min(22, dx * 0.55));
-          const rotZ = stinging ? angle - 22 : angle;
-          const sc = stinging ? 0.78 : hovering ? 1.28 : 1;
+          const rotZ = stinging ? angle - 20 : angle;
+          const sc = stinging ? 0.8 : hovering ? 1.2 : 1;
 
           bee.style.transform = `translate3d(${(cx - 14).toFixed(1)}px, ${(cy - 14).toFixed(1)}px, 0)`;
-          beeInner.style.transform = `perspective(180px) rotateX(${bankX.toFixed(1)}deg) rotateY(${bankY.toFixed(1)}deg) rotateZ(${rotZ.toFixed(1)}deg) scale(${sc})`;
+          beeInner.style.transform = `rotate(${rotZ.toFixed(1)}deg) scale(${sc})`;
 
-          if (speed > 0.15 || stinging) {
+          if (speed > 0.25 || stinging) {
             rafId = requestAnimationFrame(tick);
           } else {
+            cx = tx;
+            cy = ty;
+            bee.style.transform = `translate3d(${(cx - 14).toFixed(1)}px, ${(cy - 14).toFixed(1)}px, 0)`;
             rafId = 0;
           }
         };
@@ -804,29 +805,6 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           }
         });
       })();
-
-      // Speculative prefetch on pointerdown/touchstart (gives ~100ms head-start before click)
-      if (!(window as any).__dsDownPrefetch) {
-        (window as any).__dsDownPrefetch = true;
-        const prefetched = new Set<string>();
-        document.addEventListener(
-          'pointerdown',
-          (e) => {
-            const target = e.target as HTMLElement | null;
-            const link = target?.closest<HTMLAnchorElement>('a[href^="/"]');
-            const href = link?.getAttribute('href') || target?.closest<HTMLElement>('[data-deal-href]')?.dataset.dealHref;
-            if (!href || href.startsWith('/go/') || prefetched.has(href)) return;
-            prefetched.add(href);
-            window.setTimeout(() => {
-              const l = document.createElement('link');
-              l.rel = 'prefetch';
-              l.href = href;
-              document.head.appendChild(l);
-            }, 0);
-          },
-          { passive: true }
-        );
-      }
     </script>
 
     <!-- 3D Bee Mouse Follower (Desktop/Mouse only) -->
@@ -837,8 +815,8 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       class="pointer-events-none fixed left-0 top-0 z-[999] opacity-0 transition-opacity duration-200"
       style="will-change: transform;"
     >
-      <div class="bee-3d-wrap" style="transform-style: preserve-3d; will-change: transform;">
-        <svg class="bee-svg h-7 w-7 drop-shadow-[0_6px_8px_rgba(0,0,0,0.32)]" viewBox="0 0 64 64" fill="none">
+      <div class="bee-3d-wrap" style="will-change: transform;">
+        <svg class="bee-svg h-7 w-7" viewBox="0 0 64 64" fill="none">
           <defs>
             <radialGradient id="beeBody3d" cx="38%" cy="32%" r="68%">
               <stop offset="0%" stop-color="#FFE066" />
@@ -887,20 +865,17 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
         0%, 100% { transform: rotate(28deg) scaleY(1); }
         50% { transform: rotate(42deg) scaleY(0.55); }
       }
-      #bee-cursor .bee-svg {
-        animation: beeHover 1.6s ease-in-out infinite;
-      }
       #bee-cursor .bee-wing-l {
         transform-origin: 30px 23px;
-        animation: beeWingL 0.14s ease-in-out infinite;
+        animation: beeWingL 0.24s ease-in-out infinite;
       }
       #bee-cursor .bee-wing-r {
         transform-origin: 34px 23px;
-        animation: beeWingR 0.14s ease-in-out infinite;
+        animation: beeWingR 0.24s ease-in-out infinite;
       }
       #bee-cursor.is-hover .bee-wing-l,
       #bee-cursor.is-hover .bee-wing-r {
-        animation-duration: 0.07s;
+        animation-duration: 0.12s;
       }
       html.has-bee-cursor,
       html.has-bee-cursor a,
@@ -943,10 +918,10 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8854524426032804"
       crossorigin="anonymous"
     ></script>
-    <!-- Instant navigation: Speculation Rules prerender + pointer prefetch fallback -->
+    <!-- Instant navigation: lightweight Speculation Rules prefetch (no heavy background tab prerender) -->
     <script type="speculationrules" is:inline>
       {
-        "prerender": [
+        "prefetch": [
           {
             "where": {
               "and": [
@@ -955,7 +930,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
                 { "not": { "href_matches": "/api/*" } }
               ]
             },
-            "eagerness": "moderate"
+            "eagerness": "conservative"
           }
         ]
       }
