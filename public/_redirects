@@ -30,10 +30,10 @@
 /brands/ounass/ /brands/ounass-uae/ 301
 /deals/nike-members-extra-25-off /deals/nike-dec-2026-offer/ 301
 /deals/nike-members-extra-25-off/ /deals/nike-dec-2026-offer/ 301
-/categories/clothing-fashion/kids/winter /category/kids-baby/ 301
-/categories/clothing-fashion/kids/winter/ /category/kids-baby/ 301
-/categories/* /category/clothing-fashion/ 301
-/go/babymarkt-de-live-offer /category/kids-baby/ 301
-/go/babymarkt-de-live-offer/ /category/kids-baby/ 301
-/go/mothercare-sg-live-offer /category/kids-baby/ 301
-/go/mothercare-sg-live-offer/ /category/kids-baby/ 301
+/categories/clothing-fashion/kids/winter /categories/kids-baby/ 301
+/categories/clothing-fashion/kids/winter/ /categories/kids-baby/ 301
+/category/* /categories/:splat 301
+/go/babymarkt-de-live-offer /categories/kids-baby/ 301
+/go/babymarkt-de-live-offer/ /categories/kids-baby/ 301
+/go/mothercare-sg-live-offer /categories/kids-baby/ 301
+/go/mothercare-sg-live-offer/ /categories/kids-baby/ 301
