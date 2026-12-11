@@ -127,10 +127,13 @@ const structuredData = [
     })),
   },
 ];
-const fallbackTitle = cleanTitle.length > 46
-  ? `${brandLabel} ${deal.badge_text || displayBadge} (Dec 2026) — ${countryLabel}`
-  : `${cleanTitle} (Dec 2026) — ${displayBadge}`;
-const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : ''}${deal.short_description} Verified ${brandLabel} (${displayBadge}) offer in ${countryLabel} on BeeDND.`;
+const hasDiscountKw = /discount|promo|coupon/i.test(cleanTitle);
+const fallbackTitle = !hasDiscountKw
+  ? `${brandLabel} ${deal.promo_code ? 'Promo Code & ' : ''}Discount: ${deal.badge_text || displayBadge} (${countryLabel})`
+  : cleanTitle.length > 48
+    ? `${brandLabel} ${deal.badge_text || displayBadge} Discount — ${countryLabel}`
+    : `${cleanTitle} (${countryLabel}) — ${displayBadge}`;
+const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : ''}${deal.short_description} Verified ${brandLabel} discounts, promo codes & deals (${displayBadge}) in ${countryLabel} on BeeDND.`;
 ---
 
 <BaseLayout
