@@ -1,0 +1,52 @@
+{
+  "id": "foodpanda-pk-12-12-vouchers",
+  "slug": "foodpanda-pk-12-12-vouchers",
+  "title": "Foodpanda Pakistan 12.12 Deals: Restaurant Discounts & Pandamart Vouchers",
+  "short_description": "Unlock Foodpanda Pakistan 12.12 weekend promos: restaurant markdowns, Pandamart grocery vouchers, and free delivery offers across Karachi, Lahore & Islamabad.",
+  "brand_id": "foodpanda-pakistan",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "12.12 Vouchers",
+  "numeric_discount_percent": 40,
+  "seo_title": "Foodpanda 12.12 Promo Codes Pakistan (Dec 2026) — Pandamart & Food Deals",
+  "seo_description": "Verified Foodpanda Pakistan 12.12 discount vouchers: save on restaurant orders, Pandamart groceries, and bank card deals in Karachi, Lahore & Islamabad.",
+  "terms_and_conditions": [
+    "Check the Vouchers & Deals tab inside the Foodpanda app for city-specific 12.12 promos.",
+    "Minimum order thresholds and participating restaurants/Pandamart hubs vary by city.",
+    "Can often be paired with eligible Pakistani bank card or wallet discounts."
+  ],
+  "start_date": "2026-12-11T00:00:00Z",
+  "end_date": "2026-12-14T23:59:00Z",
+  "source_url": "https://www.foodpanda.pk/",
+  "affiliate_url": "https://www.foodpanda.pk/",
+  "last_verified_at": "2026-12-11T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=foodpanda.pk&sz=128",
+    "alt": "Foodpanda Pakistan 12.12 Vouchers"
+  },
+  "tags": [
+    "foodpanda 12.12 voucher pakistan",
+    "foodpanda promo code december 2026",
+    "pandamart discount code pk",
+    "12-12",
+    "food-dining"
+  ]
+}
