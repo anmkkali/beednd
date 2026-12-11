@@ -4,19 +4,42 @@ import Icon from './Icon.astro';
 import { subscribeEndpoint } from '../../data/site';
 import brandsWatchlist from '../../data/brandsWatchlist.json';
 
-const contentBrands = await getCollection('brands');
-const brandMap = new Map<string, { id: string; name: string; country: string; category: string }>();
+const [contentBrands, activeDeals] = await Promise.all([
+  getCollection('brands'),
+  getCollection('deals', ({ data }) => data.status === 'active'),
+]);
+const liveDealByBrand = new Map<string, { slug: string; badge: string }>();
+const sortedActiveDeals = [...activeDeals].sort((a, b) =>
+  (b.data.last_verified_at || '').localeCompare(a.data.last_verified_at || '')
+);
+for (const d of sortedActiveDeals) {
+  if (!liveDealByBrand.has(d.data.brand_id)) {
+    liveDealByBrand.set(d.data.brand_id, {
+      slug: d.data.slug,
+      badge: d.data.badge_text || d.data.discount_value || 'Live Sale',
+    });
+  }
+}
+
+const brandMap = new Map<string, { id: string; name: string; country: string; category: string; liveDeal?: { slug: string; badge: string } }>();
 for (const b of contentBrands) {
   brandMap.set(b.id, {
     id: b.id,
     name: b.data.name,
     country: b.data.country,
-    category: b.data.category,
+    category: b.data.category || b.data.categories?.[0] || '',
+    liveDeal: liveDealByBrand.get(b.id),
   });
 }
 for (const b of brandsWatchlist) {
   if (!brandMap.has(b.id)) {
-    brandMap.set(b.id, { id: b.id, name: b.name, country: b.country, category: b.category });
+    brandMap.set(b.id, {
+      id: b.id,
+      name: b.name,
+      country: b.country,
+      category: b.category,
+      liveDeal: liveDealByBrand.get(b.id),
+    });
   }
 }
 
@@ -148,6 +171,7 @@ const categoryTags = [
     name: string;
     country: string;
     category: string;
+    liveDeal?: { slug: string; badge: string };
   }
 
   const CAT_LABELS: Record<string, string> = {
@@ -340,7 +364,10 @@ const categoryTags = [
           isSelected ? 'font-semibold text-ink bg-[rgb(var(--ink)/0.08)]' : 'text-ink'
         }`;
         const label = CAT_LABELS[b.category] || b.category;
-        btn.innerHTML = `<span class="truncate pr-2">${isSelected ? '&#10003; ' : ''}${b.name}</span><span class="shrink-0 text-[11px] text-ink-muted">${label}</span>`;
+        const liveHtml = b.liveDeal
+          ? `<a href="/deals/${b.liveDeal.slug}/" target="_blank" rel="noopener noreferrer" data-live-deal-link class="inline-flex items-center gap-1 rounded bg-[#f8be24] px-1.5 py-0.5 text-[10.5px] font-bold text-[#141413] hover:opacity-90" title="Live discount available — opens in new tab">Live: ${b.liveDeal.badge} &nearr;</a>`
+          : '';
+        btn.innerHTML = `<span class="truncate pr-2">${isSelected ? '&#10003; ' : ''}${b.name}</span><span class="flex shrink-0 items-center gap-1.5">${liveHtml}<span class="text-[11px] text-ink-muted">${label}</span></span>`;
         fragment.appendChild(btn);
       });
     }
@@ -414,7 +441,12 @@ const categoryTags = [
   });
 
   suggestionsBox?.addEventListener('click', (event) => {
-    const btn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-suggest-id]');
+    const target = event.target as HTMLElement;
+    if (target.closest('[data-live-deal-link]')) {
+      event.stopPropagation();
+      return;
+    }
+    const btn = target.closest<HTMLButtonElement>('[data-suggest-id]');
     if (!btn) return;
     addBrand(btn.dataset.suggestId || 'any', btn.dataset.suggestName || '');
   });
@@ -544,6 +576,17 @@ const categoryTags = [
     }
     try {
       const brandIds = selectedBrands.length ? selectedBrands.map((b) => b.id) : ['any'];
+      const brandById = new Map(allBrands.map((b) => [b.id, b]));
+      const brandDetails = brandIds.map((id) => {
+        const found = brandById.get(id);
+        return {
+          id,
+          name: found?.name || (id === 'any' ? 'all top brands' : id),
+          category: found?.category || activeCategory || '',
+          country: found?.country || '',
+        };
+      });
+      const activeMarket = document.documentElement.dataset.activeMarket || 'ALL';
       const interests = getBrowsedInterests();
       const response = await fetch(endpoint, {
         method: 'POST',
@@ -554,6 +597,8 @@ const categoryTags = [
           whatsapp,
           brands: brandIds,
           brand: brandIds[0],
+          brandDetails,
+          country: activeMarket,
           category: activeCategory,
           interests,
           page: location.href,
@@ -564,7 +609,7 @@ const categoryTags = [
       if (successText) {
         const channels = [hasValidEmail ? email : '', hasValidWhatsapp ? `WhatsApp (${whatsapp})` : ''].filter(Boolean).join(' and ');
         successText.textContent = hasValidEmail
-          ? `We'll notify ${channels} as soon as ${label} drops a new discount — and we've just sent a welcome email with live deals to your inbox.`
+          ? `We've sent a confirmation email to ${channels} and will notify you whenever ${label} drops a new discount.`
           : `You're on the WhatsApp alerts list (${whatsapp}) for ${label} — you'll get notified when new discounts go live.`;
       }
       form.classList.add('hidden');

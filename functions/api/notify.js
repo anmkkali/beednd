@@ -23,11 +23,16 @@ async function fetchDealsIndex() {
   return null;
 }
 
-function resolveBrandFromIndex(indexData, brand) {
-  if (!brand || brand === 'any') return { id: 'any', brandName: 'all top brands', category: '' };
+function resolveBrandFromIndex(indexData, brand, detailMap) {
+  if (!brand || brand === 'any') return { id: 'any', brandName: 'all top brands', category: '', country: '' };
+  const detail = detailMap?.get(brand);
   const info = indexData?.brands?.[brand];
-  if (info) return { id: brand, brandName: info.n || brand, category: info.c || '' };
-  return { id: brand, brandName: brand, category: '' };
+  return {
+    id: brand,
+    brandName: detail?.name || info?.n || brand,
+    category: detail?.category || info?.c || '',
+    country: detail?.country || info?.co || '',
+  };
 }
 
 export async function onRequestPost({ request, env }) {
@@ -38,7 +43,9 @@ export async function onRequestPost({ request, env }) {
     const whatsapp = String(body.whatsapp || '').replace(/[^\d+]/g, '').slice(0, 20);
     const selectedCategory = String(body.category || '').trim().slice(0, 60);
     const cleanSelectedCategory = selectedCategory && selectedCategory !== 'all' ? selectedCategory : '';
-    const interests = String(body.interests || '').trim().slice(0, 300);
+    const subscriberCountry = String(body.country || '').trim().toUpperCase().slice(0, 10);
+    const rawInterests = String(body.interests || '').trim().slice(0, 260);
+    const interests = subscriberCountry ? `country:${subscriberCountry}${rawInterests ? `, ${rawInterests}` : ''}` : rawInterests;
     const page = String(body.page || '').trim().slice(0, 400);
 
     const hasValidEmail = /^\S+@\S+\.\S+$/.test(rawEmail);
@@ -62,8 +69,21 @@ export async function onRequestPost({ request, env }) {
     ).slice(0, 6);
     if (!brandIds.length) brandIds.push('any');
 
+    const detailMap = new Map();
+    if (Array.isArray(body.brandDetails)) {
+      for (const item of body.brandDetails) {
+        if (item?.id) {
+          detailMap.set(String(item.id).trim(), {
+            name: String(item.name || '').trim(),
+            category: String(item.category || '').trim(),
+            country: String(item.country || '').trim().toUpperCase(),
+          });
+        }
+      }
+    }
+
     const indexData = await fetchDealsIndex();
-    const resolved = brandIds.map((id) => resolveBrandFromIndex(indexData, id));
+    const resolved = brandIds.map((id) => resolveBrandFromIndex(indexData, id, detailMap));
     const now = new Date().toISOString();
 
     if (env.DB) {
@@ -106,63 +126,7 @@ export async function onRequestPost({ request, env }) {
           categoryLabel: categoryLabels.join(', '),
         }),
       });
-
-      // Same-day instant drop: send exact brand deal if live, otherwise relevant category / top live deals
-      try {
-        const allDeals = indexData?.deals || [];
-        const primary = resolved[0];
-        const exactDeals = primary && primary.id !== 'any' ? allDeals.filter((d) => d.bi === primary.id) : [];
-        if (exactDeals.length > 0) {
-          const d = exactDeals[0];
-          await sendResendEmail(env.RESEND_API_KEY, {
-            from: 'BeeDND Drops <drops@beednd.com>',
-            to: rawEmail,
-            replyTo: 'hey@beednd.com',
-            subject: `${d.bn}: ${d.t} (${d.bg || 'LIVE DEAL'})`,
-            html: dealAlertTemplate({
-              name,
-              brandName: d.bn,
-              logoUrl: d.lg,
-              title: d.t,
-              badgeText: d.bg,
-              code: d.cd,
-              dealUrl: `https://beednd.com/deals/${d.s}/`,
-              expiresText: d.ex ? `Ends ${d.ex}` : '',
-            }),
-          });
-        } else if (allDeals.length > 0) {
-          const targetCat = primary?.category || cleanSelectedCategory;
-          const pool = targetCat ? allDeals.filter((d) => d.c === targetCat && d.bi !== primary?.id) : allDeals;
-          const unique = [];
-          const seen = new Set();
-          for (const d of pool.length ? pool : allDeals) {
-            if (unique.length >= 3) break;
-            if (!seen.has(d.bi)) {
-              seen.add(d.bi);
-              unique.push(d);
-            }
-          }
-          if (unique.length > 0) {
-            const catLabel = CAT_LABELS[targetCat] || 'Top Verified';
-            const subBrand = primary && primary.id !== 'any' ? primary.brandName : 'All Big Brands';
-            await sendResendEmail(env.RESEND_API_KEY, {
-              from: 'BeeDND Drops <drops@beednd.com>',
-              to: rawEmail,
-              replyTo: 'hey@beednd.com',
-              subject:
-                primary && primary.id !== 'any'
-                  ? `Live ${catLabel} deals while we watch ${subBrand}`
-                  : `Today's top ${catLabel} deals on BeeDND`,
-              html: relatedDealsDigestTemplate({
-                name,
-                subscribedBrand: subBrand,
-                categoryLabel: catLabel,
-                deals: unique,
-              }),
-            });
-          }
-        }
-      } catch {}
+      // Relevant follow-up deals (matching subscribed brands / category / country) are sent 6-7 hours later by admin-tasks digest.
     }
 
     if (hasValidWhatsapp && env.WHATSAPP_TOKEN && env.WHATSAPP_PHONE_NUMBER_ID) {
