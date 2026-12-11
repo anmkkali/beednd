@@ -1,0 +1,53 @@
+{
+  "id": "lenovo-india-dec-2026-offer",
+  "slug": "lenovo-india-dec-2026-offer",
+  "title": "Lenovo India Year-End Laptop Deals: ThinkPad, Legion & IdeaPad Markdowns + Cashback",
+  "short_description": "Save on Lenovo India ThinkPad, IdeaPad, Yoga, and Legion gaming laptops with official year-end store markdowns, student offers, and bank cashback.",
+  "brand_id": "lenovo-india",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru",
+    "Hyderabad",
+    "Chennai"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "numeric_discount_percent": 40,
+  "badge_text": "Official Store Deal",
+  "terms_and_conditions": [
+    "Valid on eligible Lenovo India laptops, monitors, and accessories at lenovo.com/in/en/.",
+    "Additional bank card cashback and student perks apply where eligible.",
+    "Verified Dec 11, 2026 via official Admitad partner link."
+  ],
+  "start_date": "2026-12-11T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.lenovo.com/in/en/",
+  "affiliate_url": "https://tjzuh.com/g/ea3sq3dsml629f9736b6e452830f0f/",
+  "last_verified_at": "2026-12-11T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=lenovo.com&sz=128",
+    "alt": "Lenovo India"
+  },
+  "tags": [
+    "laptops",
+    "tech-electronics",
+    "lenovo",
+    "india"
+  ],
+  "seo_title": "Lenovo India Laptop Deals & Cashback Offers (Dec 2026)",
+  "seo_description": "Shop verified Lenovo India laptop deals on ThinkPad, Legion & IdeaPad via BeeDND."
+}
