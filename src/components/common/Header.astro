@@ -24,50 +24,54 @@ const latest = activeSorted
 
 <header class="w-full border-b editorial-rule bg-base-950">
   <div class="relative flex h-14 items-center justify-between px-2.5 sm:grid sm:h-16 sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:gap-2 sm:px-5">
-    <!-- LEFT: Menu button (hamburger + Menu label) -->
-    <div class="flex items-center gap-2">
+    <!-- LEFT: Menu button + Mobile Logo (left-aligned on mobile) -->
+    <div class="flex items-center gap-1.5 sm:gap-2">
       <button
         type="button"
         data-menu-toggle
-        class="inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 py-1 text-ink transition-colors hover:bg-base-900 focus:outline-none sm:h-10 sm:px-3"
+        class="inline-flex h-9 items-center gap-1.5 rounded-full px-2 py-1 text-ink transition-colors hover:bg-base-900 focus:outline-none sm:h-10 sm:px-3"
         aria-label="Open or close menu"
       >
         <Icon name="menu" class="hb-open h-5 w-5" />
         <Icon name="close" class="hb-close h-5 w-5" />
         <span class="hidden text-[13.5px] font-semibold tracking-wide sm:inline">Menu</span>
       </button>
-    </div>
-
-    <!-- CENTER: Brand Logo perfectly centered on desktop and mobile -->
-    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-auto sm:static sm:translate-x-0 sm:translate-y-0 sm:justify-self-center">
-      <a href="/" class="flex items-center justify-center transition-opacity hover:opacity-85" aria-label="BeeDND home">
-        <Logo class="h-5 w-auto max-w-[104px] sm:h-7.5 sm:max-w-[165px]" />
+      <a href="/" class="flex items-center transition-opacity hover:opacity-85 sm:hidden" aria-label="BeeDND home">
+        <Logo class="h-5 w-auto max-w-[96px]" />
       </a>
     </div>
 
-    <!-- RIGHT: Expanding Search (expands only on 2xl+ so it never overlaps logo on laptops), Blog, Cities, Country, Notifications -->
+    <!-- CENTER: Brand Logo centered on desktop -->
+    <div class="hidden text-center pointer-events-auto sm:block sm:justify-self-center">
+      <a href="/" class="flex items-center justify-center transition-opacity hover:opacity-85" aria-label="BeeDND home">
+        <Logo class="h-7.5 w-auto max-w-[165px]" />
+      </a>
+    </div>
+
+    <!-- RIGHT: Near Me (mobile+desktop), Search (expands only on >=1720px so it never overlaps logo on laptops), Blog, Cities, Country, Notifications -->
     <div class="flex items-center justify-end gap-1 sm:gap-1.5">
-      <!-- Search trigger: icon-only on mobile & standard laptops, expands smoothly on 2xl+ monitors -->
+      <!-- Search trigger: icon-only on mobile & laptops, expands smoothly on >=1720px wide screens -->
       <button
         type="button"
         id="header-search-btn"
-        class="group flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border editorial-rule bg-base-900/60 text-ink transition-all duration-300 hover:border-ink/50 hover:bg-base-900 focus:outline-none sm:h-9 sm:w-9 lg:h-10 lg:w-10 2xl:hover:w-48 2xl:hover:justify-start 2xl:hover:px-3"
+        class="group flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border editorial-rule bg-base-900/60 text-ink transition-all duration-300 hover:border-ink/50 hover:bg-base-900 focus:outline-none sm:h-9 sm:w-9 lg:h-10 lg:w-10 min-[1720px]:hover:w-44 min-[1720px]:hover:justify-start min-[1720px]:hover:px-3"
         aria-label="Search deals, brands and categories"
         title="Search (Ctrl+K)"
       >
         <Icon name="search" class="h-4 w-4 shrink-0 text-ink transition-transform group-hover:scale-105" />
-        <span class="hidden flex-1 truncate text-left text-[13px] text-ink-muted 2xl:group-hover:ml-2 2xl:group-hover:inline 2xl:group-hover:text-ink" data-i18n="search_placeholder">Search deals...</span>
-        <kbd class="ml-2 hidden shrink-0 whitespace-nowrap rounded border editorial-rule bg-base-950/70 px-1.5 py-0.5 text-[10px] font-mono leading-none text-ink-muted 2xl:group-hover:inline-flex">Ctrl K</kbd>
+        <span class="hidden flex-1 truncate text-left text-[13px] text-ink-muted min-[1720px]:group-hover:ml-2 min-[1720px]:group-hover:inline min-[1720px]:group-hover:text-ink" data-i18n="search_placeholder">Search deals...</span>
+        <kbd class="ml-2 hidden shrink-0 whitespace-nowrap rounded border editorial-rule bg-base-950/70 px-1.5 py-0.5 text-[10px] font-mono leading-none text-ink-muted min-[1720px]:group-hover:inline-flex">Ctrl K</kbd>
       </button>
 
-      <!-- Deals Near Me button (desktop header; mobile has it in quickbar below) -->
+      <!-- Deals Near Me button (top header on both mobile and desktop) -->
       <a
         href="/near-me/"
-        class="btn-outline hidden sm:inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors lg:h-10 lg:px-3 lg:text-[13px]"
+        class="btn-outline inline-flex h-8 shrink-0 items-center gap-1 rounded-full px-2 text-[11px] font-semibold transition-colors sm:h-9 sm:gap-1.5 sm:px-2.5 sm:text-[12.5px] lg:h-10 lg:px-3 lg:text-[13px]"
         aria-label="Deals Near Me"
         title="Deals Near Me (Live Map)"
       >
-        <Icon name="location" class="h-4 w-4 shrink-0 text-ink" />
+        <Icon name="location" class="h-3.5 w-3.5 shrink-0 text-ink sm:h-4 sm:w-4" />
+        <span class="sm:hidden">Near Me</span>
         <span class="hidden lg:inline">Deals Near Me</span>
       </a>
 
@@ -165,12 +169,8 @@ const latest = activeSorted
   </div>
 </header>
 
-<!-- Mobile quick row: 4 equal expanded buttons with icons, even space across mobile -->
-<div data-quickbar class="grid grid-cols-4 gap-1.5 border-b editorial-rule bg-base-950 px-2.5 py-2 sm:hidden">
-  <a href="/near-me/" class="btn-outline flex h-8 w-full items-center justify-center gap-1 rounded-full px-1.5 text-[11px] font-semibold">
-    <Icon name="location" class="h-3.5 w-3.5 shrink-0 text-ink" />
-    <span class="truncate">Deals Near Me</span>
-  </a>
+<!-- Mobile quick row: 3 equal expanded buttons with icons, even space across mobile -->
+<div data-quickbar class="grid grid-cols-3 gap-1.5 border-b editorial-rule bg-base-950 px-2.5 py-2 sm:hidden">
   <a href="/blog/" class="btn-outline flex h-8 w-full items-center justify-center gap-1.5 rounded-full px-2 text-[12px] font-semibold">
     <Icon name="book" class="h-3.5 w-3.5 shrink-0 text-ink" />
     <span data-i18n="blog">Blog</span>
