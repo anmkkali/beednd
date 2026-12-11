@@ -107,12 +107,13 @@ const homeFaqs = [
     a: 'Co-branded bank credit and debit cards, Platinum/Titanium tiers, and digital wallet cards consistently offer the highest instant discounts (10%–40% off). In the US and UK, Chase, Amex, Capital One, and Barclays lead cashback; in the UAE, Emirates NBD and ADCB lead; in Pakistan, HBL, Meezan, UBL, and Bank Alfalah run year-round merchant offers.',
   },
   {
-    q: 'Which bank in Pakistan gives the best discounts?',
-    a: 'HBL, Meezan Bank, UBL, MCB, Bank Alfalah, and Faysal Bank offer the widest restaurant, fashion, and online shopping discounts in Pakistan, often ranging from 15% to 40% off on Gold, Platinum, and Signature cards, alongside mobile wallet promos like Upaisa (up to 40% off during Daraz 12.12).',
+    id: 'country-bank',
+    q: 'Which bank cards give the best discounts in your country?',
+    a: 'Leading Visa, Mastercard, and American Express cards—plus local partner banks—offer 10%–40% instant discounts on dining, fashion, electronics, and online sales. Select your country above or visit Bank Deals to see live card offers near you.',
   },
   {
     q: 'How to get 50% off free or half-price deals right now?',
-    a: 'Look for verified 50%-off seasonal clearance events, end-of-season brand sales (such as Sapphire, Khaadi, or ASOS), and year-end SaaS promotions on BeeDND’s Store Sales and Trending feeds. No paid membership is needed—browsing and claiming verified 50% off links on BeeDND is 100% free.',
+    a: 'Look for verified 50%-off seasonal clearance events, end-of-season brand sales (such as Best Buy, ASOS, Sapphire, or Nordstrom), and year-end SaaS promotions on BeeDND’s Store Sales and Trending feeds. No paid membership is needed—browsing and claiming verified 50% off links on BeeDND is 100% free.',
   },
   {
     q: 'Is 50% off the same as buy one get one free (BOGO)?',
@@ -356,12 +357,12 @@ const structuredData = [
     <h2 id="beednd-faq-heading" class="mt-1 text-2xl sm:text-3xl text-ink">Verified BDND Deals, Promo Codes &amp; Store Sales</h2>
     <div class="mt-5 divide-y editorial-rule border-y editorial-rule">
       {homeFaqs.map((item) => (
-        <details class="group py-3.5">
+        <details class="group py-3.5" data-country-bank-faq={item.id === 'country-bank' ? '1' : undefined}>
           <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-semibold text-ink">
-            <span>{item.q}</span>
+            <span data-country-bank-q={item.id === 'country-bank' ? '1' : undefined}>{item.q}</span>
             <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
           </summary>
-          <p class="mt-2.5 max-w-3xl text-[14.5px] leading-relaxed text-ink-muted">{item.a}</p>
+          <p class="mt-2.5 max-w-3xl text-[14.5px] leading-relaxed text-ink-muted" data-country-bank-a={item.id === 'country-bank' ? '1' : undefined}>{item.a}</p>
         </details>
       ))}
     </div>
@@ -531,10 +532,69 @@ const structuredData = [
         });
         emptyMsg?.classList.toggle('hidden', wrappers.some(shown));
         window.dispatchEvent(new CustomEvent('dealssite:list-changed'));
+        const bankFaqMap: Record<string, { q: string; a: string }> = {
+          US: {
+            q: 'Which US bank & credit cards give the best shopping discounts?',
+            a: 'Chase, American Express, Capital One, Bank of America, Citi, Discover, and Wells Fargo offer rotating 5%–20% cashback, card-linked merchant offers, and retail statement credits across US stores and dining.',
+          },
+          GB: {
+            q: 'Which UK bank cards give the best shopping & dining discounts?',
+            a: 'Barclays, Monzo, HSBC UK, Lloyds, NatWest, and Santander UK provide merchant cashback rewards, dining offers, and retailer discounts across UK high-street and online stores.',
+          },
+          PK: {
+            q: 'Which bank in Pakistan gives the best discounts?',
+            a: 'HBL, Meezan Bank, UBL, MCB, Bank Alfalah, and Faysal Bank offer the widest restaurant, fashion, and online shopping discounts in Pakistan, often ranging from 15% to 40% off on Gold, Platinum, and Signature cards, alongside mobile wallet promos like Upaisa (up to 40% off during Daraz 12.12).',
+          },
+          AE: {
+            q: 'Which UAE bank cards give the best discounts & offers?',
+            a: 'Emirates NBD, FAB, ADCB, Mashreq, and Dubai Islamic Bank (DIB) lead UAE shopping, dining, and travel offers with 15%–40% off and Buy-1-Get-1 lifestyle perks across Dubai and Abu Dhabi.',
+          },
+          IN: {
+            q: 'Which Indian bank cards give the best instant discounts?',
+            a: 'HDFC Bank, ICICI Bank, SBI Card, Axis Bank, and Kotak Mahindra run year-round 10%–20% instant bank discounts and no-cost EMI offers on Amazon, Flipkart, Lenovo, and travel bookings.',
+          },
+          CA: {
+            q: 'Which Canadian bank cards give the best retail & dining cashback?',
+            a: 'RBC, TD, Scotiabank, BMO, CIBC, and American Express Canada offer partner retail discounts, grocery/dining multipliers, and seasonal cash back across Canadian stores.',
+          },
+          AU: {
+            q: 'Which Australian bank cards give the best shopping discounts?',
+            a: 'CommBank, NAB, ANZ, Westpac, and Amex Australia provide cardholder cashback offers, partner retail perks, and travel discounts across Australia.',
+          },
+          TR: {
+            q: 'Which Turkish bank cards offer the best installment & shopping discounts?',
+            a: 'Garanti BBVA (Bonus), Yapı Kredi (World), İş Bankası (Maximum), and Akbank (Axess) lead Turkey’s retail, electronics, and dining point campaigns.',
+          },
+          QA: {
+            q: 'Which Qatar bank cards give the best dining & shopping discounts?',
+            a: 'QNB, Commercial Bank of Qatar (CBQ), Doha Bank, and QIB offer instant dining, hotel, and retail discounts across Doha and major Qatari malls.',
+          },
+          SA: {
+            q: 'Which Saudi bank cards give the best shopping & dining discounts?',
+            a: 'Al Rajhi, SNB, Riyad Bank, and SABB offer cardholder discounts, seasonal promo codes, and dining perks across Saudi Arabia.',
+          },
+        };
+        const market = document.documentElement.dataset.activeMarket || 'ALL';
+        const name = countryByCode.get(market)?.name || market;
         if (caption) {
-          const market = document.documentElement.dataset.activeMarket || 'ALL';
-          const name = countryByCode.get(market)?.name || market;
           caption.textContent = market === 'ALL' ? 'Offers from every country' : `Offers for ${name} and worldwide`;
+        }
+        const bankQ = document.querySelector<HTMLElement>('[data-country-bank-q]');
+        const bankA = document.querySelector<HTMLElement>('[data-country-bank-a]');
+        if (bankQ && bankA) {
+          const entry =
+            bankFaqMap[market] ||
+            (market === 'ALL'
+              ? {
+                  q: 'Which bank cards give the best discounts in your country?',
+                  a: 'Leading Visa, Mastercard, and American Express cards—plus local partner banks—offer 10%–40% instant discounts on dining, fashion, electronics, and online sales. Select your country above or visit Bank Deals to see live card offers near you.',
+                }
+              : {
+                  q: `Which bank cards in ${name} give the best discounts?`,
+                  a: `Leading Visa, Mastercard, and American Express cards and local partner banks in ${name} run 10%–40% instant discounts on dining, electronics, and seasonal sales—check BeeDND Bank Deals for active offers in ${name}.`,
+                });
+          bankQ.textContent = entry.q;
+          bankA.textContent = entry.a;
         }
       }
 
