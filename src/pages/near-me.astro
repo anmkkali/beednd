@@ -6,20 +6,74 @@ import { categories } from '../data/taxonomy';
 
 const nearMeFaqs = [
   {
+    country: 'ALL',
     q: 'How do Deals Near Me work on BeeDND?',
     a: 'BeeDND Deals Near Me matches verified bank card discounts, restaurant deals, diagnostic lab offers, and in-store promotions to your GPS location or selected city across the USA, Pakistan, UK, UAE, Canada, India, and 18+ countries.',
   },
   {
-    q: 'Which bank card discounts near me are included?',
-    a: 'The bank filter automatically adapts to your country: Chase, American Express, Capital One, Bank of America, Citi, Discover, and Wells Fargo in the US; HBL, Meezan Bank, UBL, MCB, and Bank Alfalah in Pakistan; Barclays, HSBC, and Monzo in the UK; Emirates NBD and ADCB in the UAE.',
+    country: 'ALL',
+    q: 'How to find restaurant and cafe discounts near me right now?',
+    a: 'Select Food & Dining on the BeeDND Near Me map, set your radius (2 km to 50 km), and filter by Card Discounts or Store & Promo to view live 15% to 50% off dining deals with branch areas and card tiers.',
   },
   {
-    q: 'Can I check restaurant and cafe deals near me without turning on GPS?',
-    a: 'Yes. Choose any country in the top bar or pick a city from the quick selector (New York, Los Angeles, Chicago, Islamabad, Rawalpindi, Lahore, Karachi, London, Dubai, Toronto) to view verified nearby deals and card tiers on the live map.',
+    country: 'PK',
+    q: 'Which bank in Pakistan gives the best card discounts at restaurants and labs?',
+    a: 'Bank Alfalah (Premier, Visa Infinite, and Platinum), HBL, Meezan Bank, UBL, MCB, and Bank AL Habib offer the widest dining, diagnostic lab, and retail discounts in Pakistan—often 20% to 40% off at outlets like New Yorker Pizza, Howdy, Chughtai Lab, and CITI Lab.',
   },
   {
-    q: 'Are BeeDND Deals Near Me free to use?',
-    a: 'Yes. Exploring the live map, adjusting your radius (2 km to 50 km), filtering by bank card tier, and claiming verified store or bank discounts on BeeDND is 100% free.',
+    country: 'PK',
+    q: 'Do debit cards also get bank discounts in Pakistan or only credit cards?',
+    a: 'Both work, though credit cards (Visa Infinite, Platinum, Mastercard World) usually carry higher percentage caps. Major Pakistani banks including HBL, Meezan Bank, Bank Alfalah, and UBL also give 15% to 35% off on Gold, Platinum, and Signature debit cards.',
+  },
+  {
+    country: 'US',
+    q: 'Which US credit cards give the best dining, grocery, and retail deals near me?',
+    a: 'In the United States, Chase (Sapphire, Freedom), American Express (Gold, Platinum, Blue Cash), Capital One, Bank of America, Citi, and Discover lead instant merchant offers, cashback dining perks, and statement credits.',
+  },
+  {
+    country: 'GB',
+    q: 'How to find UK restaurant, NHS, and high-street store discounts near me?',
+    a: 'Switch your location to London, Manchester, or Birmingham on BeeDND Near Me to view live UK store sales, NHS/student perks (such as 20% off at Nando’s UK), and Barclays, HSBC, Lloyds, or Monzo card rewards.',
+  },
+  {
+    country: 'AE',
+    q: 'Which UAE bank cards offer the best dining and shopping discounts?',
+    a: 'Emirates NBD, ADCB, FAB, Mashreq, and Dubai Islamic Bank (DIB) provide year-round buy-one-get-one and 20%–50% off dining, theme park, and Dubai Shopping Festival (DSF) retail deals across Dubai and Abu Dhabi.',
+  },
+  {
+    country: 'ALL',
+    q: 'What is the difference between Visa Gold, Platinum, Signature, and World card discounts?',
+    a: 'Higher card tiers (Platinum, Signature, Infinite, Mastercard World) typically unlock bigger percentage discounts (30%–40% vs 15%–20%) and higher maximum rupee or dollar savings caps per bill compared to classic or standard cards.',
+  },
+  {
+    country: 'ALL',
+    q: 'How do maximum discount caps and eligible days work on bank card deals?',
+    a: 'Most restaurant and lab card promotions set a per-visit cap (for example, up to Rs. 2,000 or $25 off per transaction) and may apply only on specific weekdays or weekends. Always inform the cashier before billing.',
+  },
+  {
+    country: 'ALL',
+    q: 'Can I find diagnostic lab and pharmacy discounts near me on BeeDND?',
+    a: 'Yes. Tap the Health & Labs category pill on the Near Me map to see verified 15% to 35% off diagnostic test deals at Chughtai Lab, Islamabad Diagnostic Centre (IDC), CITI Lab, AKUH, and regional pharmacies.',
+  },
+  {
+    country: 'ALL',
+    q: 'How can I get 40% to 50% off dining or shopping deals without paying for an app?',
+    a: 'Browsing BeeDND Deals Near Me, filtering by Biggest % First, and viewing eligible bank card tiers or in-store clearance offers is 100% free with no paid membership required.',
+  },
+  {
+    country: 'ALL',
+    q: 'Can I check restaurant and store deals near me without turning on GPS?',
+    a: 'Yes. Pick any city from the quick city selector (New York, Los Angeles, Chicago, Islamabad, Rawalpindi, Lahore, Karachi, London, Dubai, Toronto) or change your country in the top bar without sharing GPS.',
+  },
+  {
+    country: 'ALL',
+    q: 'Why do online-only websites not show up on the Deals Near Me map?',
+    a: 'BeeDND filters out online-only SaaS and e-commerce sites from the Near Me map so you only see physical in-store offers, restaurants, cafes, labs, and bank card locations within your chosen radius.',
+  },
+  {
+    country: 'ALL',
+    q: 'How does BeeDND verify local and bank card discounts?',
+    a: 'Every BeeDND Near Me listing is checked against official brand sale pages and partner bank discount portals, with verified dates, city coverage, and card tier details.',
   },
 ];
 
@@ -84,7 +138,7 @@ const quickCities = [
     crossorigin=""
   />
 
-  <div class="mx-auto max-w-6xl">
+  <div class="mx-auto max-w-7xl">
     <!-- Breadcrumb & Title -->
     <div class="mb-6 border-b editorial-rule pb-5">
       <nav class="mb-3 flex items-center gap-2 text-[13px] text-ink-muted" aria-label="Breadcrumb">
@@ -127,10 +181,10 @@ const quickCities = [
 
     <!-- Split Layout: Left Map & Controls | Right Results -->
     <div class="grid gap-6 lg:grid-cols-12 lg:items-start">
-      <!-- LEFT COLUMN: Sticky Map + Filters -->
-      <aside class="lg:sticky lg:top-[calc(var(--sticky-top-h,96px)+1rem)] lg:col-span-5 space-y-4">
-        <div class="overflow-hidden border-2 border-[#141413] bg-base-900/40 shadow-sm">
-          <div id="nm-map" class="h-[310px] w-full sm:h-[350px] bg-base-900"></div>
+      <!-- LEFT COLUMN: Sticky Map + Filters (slightly wider map) -->
+      <aside class="lg:sticky lg:top-[calc(var(--sticky-top-h,96px)+1rem)] lg:col-span-6 space-y-4">
+        <div class="overflow-hidden rounded-lg border editorial-rule bg-base-900/40">
+          <div id="nm-map" class="h-[340px] w-full sm:h-[380px] bg-base-900"></div>
         </div>
 
         <!-- Radius & Controls Card -->
@@ -214,8 +268,8 @@ const quickCities = [
         </div>
       </aside>
 
-      <!-- RIGHT COLUMN: Places / Brands Feed -->
-      <section class="lg:col-span-7" aria-label="Nearby verified deals">
+      <!-- RIGHT COLUMN: Places / Brands Feed (compact & organized) -->
+      <section class="lg:col-span-6" aria-label="Nearby verified deals">
         <div class="mb-3 flex flex-wrap items-center justify-between gap-2 border-b editorial-rule pb-2.5">
           <p class="text-[13.5px] font-semibold text-ink">
             <span id="nm-count">Loading nearby deals...</span>
@@ -251,9 +305,9 @@ const quickCities = [
     <section class="mt-10 border-t editorial-rule pt-8" aria-labelledby="nearme-faq-heading">
       <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">BeeDND Deals Near Me Guide</p>
       <h2 id="nearme-faq-heading" class="mt-1 text-2xl sm:text-3xl text-ink">Card Discounts, Restaurants &amp; Store Deals Near You</h2>
-      <div class="mt-5 divide-y editorial-rule border-y editorial-rule">
+      <div id="nearme-faq-list" class="mt-5 divide-y editorial-rule border-y editorial-rule">
         {nearMeFaqs.map((item) => (
-          <details class="group py-3.5">
+          <details class="group py-3.5" data-faq-country={item.country}>
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-semibold text-ink">
               <span>{item.q}</span>
               <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
@@ -434,11 +488,11 @@ const quickCities = [
       markersLayer = L.layerGroup().addTo(map);
       circle = L.circle([userLat, userLng], {
         radius: radiusKm * 1000,
-        color: '#141413',
+        color: '#f8be24',
+        opacity: 0.72,
         fillColor: '#f8be24',
-        fillOpacity: 0.16,
-        weight: 2,
-        dashArray: '6 4',
+        fillOpacity: 0.12,
+        weight: 2.5,
       }).addTo(map);
       userMarker = L.circleMarker([userLat, userLng], {
         radius: 7,
@@ -582,23 +636,23 @@ const quickCities = [
               : `<span class="inline-flex items-center border editorial-rule px-2 py-0.5 text-[11px] font-medium text-ink-muted">${it.is ? 'In-Store & Online' : 'Online & Local'}</span>`;
 
             return `
-              <article data-nm-card="${esc(it.s)}" class="group flex items-start gap-3.5 border editorial-rule bg-base-950 p-3.5 transition-colors hover:bg-base-900/50 cursor-pointer">
-                <div class="relative h-[74px] w-[74px] shrink-0 overflow-hidden border editorial-rule bg-base-900">
-                  <img src="${esc(it.l)}" alt="${esc(it.bn)}" class="h-full w-full object-contain p-2" loading="lazy" onerror="this.style.opacity='0.2'" />
-                  <span class="absolute bottom-0 left-0 right-0 bg-[#141413] px-1.5 py-0.5 text-center text-[10px] font-bold text-[#f8be24] truncate">${esc(it.d)}</span>
+              <article data-nm-card="${esc(it.s)}" class="group flex items-start gap-3 border editorial-rule bg-base-950 p-3 transition-colors hover:bg-base-900/50 cursor-pointer">
+                <div class="relative h-[64px] w-[64px] shrink-0 overflow-hidden border editorial-rule bg-base-900">
+                  <img src="${esc(it.l)}" alt="${esc(it.bn)}" class="h-full w-full object-contain p-1.5" loading="lazy" onerror="this.style.opacity='0.2'" />
+                  <span class="absolute bottom-0 left-0 right-0 bg-[#141413] px-1 py-0.5 text-center text-[9.5px] font-bold text-[#f8be24] truncate">${esc(it.d)}</span>
                 </div>
                 <div class="min-w-0 flex-1">
-                  <div class="flex items-start justify-between gap-2">
-                    <h2 class="truncate text-[16px] font-bold text-ink">${esc(it.bn)}</h2>
-                    <span class="shrink-0 rounded bg-[#f8be24]/30 px-2 py-0.5 text-[11px] font-bold text-ink">${formatDist(dist)}</span>
+                  <div class="flex items-center justify-between gap-2">
+                    <h2 class="truncate text-[15px] font-bold text-ink">${esc(it.bn)}</h2>
+                    <span class="shrink-0 rounded bg-[#f8be24]/30 px-2 py-0.5 text-[10.5px] font-bold text-ink">${formatDist(dist)}</span>
                   </div>
-                  <p class="mt-0.5 truncate text-[12.5px] capitalize text-ink-muted">${esc(catLabel)}${locText ? ` · ${esc(locText)}` : ''}</p>
-                  <p class="mt-1 line-clamp-1 text-[13px] text-ink">${esc(it.t)}</p>
-                  <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+                  <p class="mt-0.5 truncate text-[12px] capitalize text-ink-muted">${esc(catLabel)}${locText ? ` · ${esc(locText)}` : ''}</p>
+                  <p class="mt-1 line-clamp-1 text-[12.5px] text-ink">${esc(it.t)}</p>
+                  <div class="mt-2 flex flex-wrap items-center justify-between gap-1.5">
                     <div class="flex flex-wrap items-center gap-1">${badgeHtml}</div>
-                    <div class="flex items-center gap-2 shrink-0">
-                      <a href="/brands/${esc(it.bs)}/" class="border editorial-rule px-2.5 py-1 text-[11.5px] font-medium text-ink-muted hover:border-ink hover:text-ink">All Offers</a>
-                      <a href="/deals/${esc(it.s)}/" class="border border-[#141413] bg-[#141413] px-3 py-1 text-[12px] font-semibold text-[#f8be24] transition-opacity hover:opacity-90">View Deal &rarr;</a>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <a href="/brands/${esc(it.bs)}/" class="border editorial-rule px-2 py-0.5 text-[11px] font-medium text-ink-muted hover:border-ink hover:text-ink">All Offers</a>
+                      <a href="/deals/${esc(it.s)}/" class="border border-[#141413] bg-[#141413] px-2.5 py-0.5 text-[11.5px] font-semibold text-[#f8be24] transition-opacity hover:opacity-90">View Deal &rarr;</a>
                     </div>
                   </div>
                 </div>
@@ -650,6 +704,7 @@ const quickCities = [
       if (locLabel) locLabel.textContent = citySelect.options[citySelect.selectedIndex]?.textContent || c;
       limit = 30;
       populateBanksForCountry();
+      syncFaqsForCountry();
       updateMapRadiusBounds();
       render();
     });
@@ -661,6 +716,7 @@ const quickCities = [
       } else if (m && m !== activeCountry) {
         syncCityForCountry(m);
         populateBanksForCountry();
+        syncFaqsForCountry();
         updateMapRadiusBounds();
         render();
       }
@@ -767,12 +823,27 @@ const quickCities = [
       }
     });
 
+    function syncFaqsForCountry() {
+      const faqBox = document.getElementById('nearme-faq-list');
+      if (!faqBox) return;
+      const itemsEls = Array.from(faqBox.querySelectorAll<HTMLElement>('[data-faq-country]'));
+      itemsEls.sort((a, b) => {
+        const ac = a.dataset.faqCountry === activeCountry ? 0 : a.dataset.faqCountry === 'ALL' ? 1 : 2;
+        const bc = b.dataset.faqCountry === activeCountry ? 0 : b.dataset.faqCountry === 'ALL' ? 1 : 2;
+        return ac - bc;
+      });
+      const frag = document.createDocumentFragment();
+      itemsEls.forEach((el) => frag.appendChild(el));
+      faqBox.appendChild(frag);
+    }
+
     fetch('/near-me-index.json')
       .then((r) => r.json())
       .then((data) => {
         items = data.items || [];
         centers = data.centers || {};
         populateBanksForCountry();
+        syncFaqsForCountry();
         render();
       })
       .catch(() => {
