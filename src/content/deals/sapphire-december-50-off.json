@@ -23,7 +23,7 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Online Dec 1 · In-Store Dec 2",
+  "badge_text": "Online Dec 1 \u00b7 In-Store Dec 2",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Online sale goes live on December 1, 2026 at pk.sapphireonline.pk.",
@@ -35,7 +35,7 @@
   "source_url": "https://pk.sapphireonline.pk/",
   "affiliate_url": "https://pk.sapphireonline.pk/",
   "last_verified_at": "2026-12-02T06:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
