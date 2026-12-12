@@ -100,10 +100,24 @@ function renderEmailShell({ preheader, eyebrow, title, introText, heroVariant = 
 </html>`;
 }
 
+function toSendingDomainLogo(logoUrl, brandName) {
+  if (!logoUrl) return '';
+  if (logoUrl.startsWith('https://beednd.com/') || logoUrl.startsWith('http://beednd.com/')) return logoUrl;
+  try {
+    const parsed = new URL(logoUrl);
+    const domain = parsed.searchParams.get('domain') || parsed.hostname || '';
+    if (domain) {
+      return `https://beednd.com/api/logo?d=${encodeURIComponent(domain)}&n=${encodeURIComponent(brandName || '')}`;
+    }
+  } catch {}
+  return logoUrl;
+}
+
 export function renderDealCard({ brandName, logoUrl, title, badgeText, code, dealUrl, expiresText }) {
   const initial = esc((brandName || 'B').charAt(0).toUpperCase());
-  const avatarHtml = logoUrl
-    ? `<img src="${esc(logoUrl)}" alt="${esc(brandName)}" width="38" height="38" style="display:block;width:38px;height:38px;object-fit:contain;border:1px solid #E5E2DA;background:#FFFFFF;padding:3px;border-radius:6px;" />`
+  const hostedLogo = toSendingDomainLogo(logoUrl, brandName);
+  const avatarHtml = hostedLogo
+    ? `<img src="${esc(hostedLogo)}" alt="${esc(brandName)}" width="38" height="38" style="display:block;width:38px;height:38px;object-fit:contain;border:1px solid #E5E2DA;background:#FFFFFF;padding:3px;border-radius:6px;" />`
     : `<div style="width:38px;height:38px;line-height:38px;text-align:center;border:1px solid #E5E2DA;background:#F3F2EE;border-radius:6px;font-weight:700;font-size:15px;color:#141413;">${initial}</div>`;
 
   return `
