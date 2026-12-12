@@ -2,7 +2,7 @@
   "id": "nothing-uk-live-offer",
   "slug": "nothing-uk-live-offer",
   "title": "Nothing UK: Up to 10% Off Sale",
-  "short_description": "Verified active promotion detected on Nothing UK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 10% off on tech & electronics at Nothing UK (Black Friday) online in the UK through 2026-12-14.",
   "brand_id": "nothing-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from Nothing UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Nothing UK's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Nothing UK with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-14T23:59:00Z",

@@ -2,7 +2,7 @@
   "id": "anker-live-offer",
   "slug": "anker-live-offer",
   "title": "Anker: Up to 49% Off Sale",
-  "short_description": "Verified active promotion detected on Anker's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 49% off on tech & electronics at Anker (Black Friday) online in the US through 2026-12-08.",
   "brand_id": "anker",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 49% Off",
   "numeric_discount_percent": 49,
   "terms_and_conditions": [
-    "Auto-verified from Anker official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Anker's official storefront (online) through 2026-12-08.",
+    "Markdown applies directly on qualifying items at Anker with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-08T17:19:30Z",

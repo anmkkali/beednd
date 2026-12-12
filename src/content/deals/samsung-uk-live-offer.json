@@ -2,7 +2,7 @@
   "id": "samsung-uk-live-offer",
   "slug": "samsung-uk-live-offer",
   "title": "Samsung UK: Seasonal Sale & Offers",
-  "short_description": "Verified active promotion detected on Samsung UK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on tech & electronics at Samsung UK (Black Friday) online in the UK through 2026-12-01.",
   "brand_id": "samsung-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Samsung UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Samsung UK's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Samsung UK with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-01T23:59:00Z",

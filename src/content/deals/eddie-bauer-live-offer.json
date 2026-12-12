@@ -2,7 +2,7 @@
   "id": "eddie-bauer-live-offer",
   "slug": "eddie-bauer-live-offer",
   "title": "Eddie Bauer: Up to 50% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Eddie Bauer's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on fashion & apparel at Eddie Bauer (Black Friday) online in the US through 2026-11-28.",
   "brand_id": "eddie-bauer",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from Eddie Bauer official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Eddie Bauer's official storefront (online) through 2026-11-28.",
+    "Markdown applies directly on qualifying items at Eddie Bauer with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-11-28T07:21:54Z",

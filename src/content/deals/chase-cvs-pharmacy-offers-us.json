@@ -1,0 +1,63 @@
+{
+  "id": "chase-cvs-pharmacy-offers-us",
+  "slug": "chase-cvs-pharmacy-offers-us",
+  "title": "Chase CVS Pharmacy Offers: 3% Drugstore Cashback + ExtraCare Coupon Stack",
+  "short_description": "Stack Chase Freedom Unlimited 3% drugstore rewards and Chase Offers statement credits with CVS ExtraCare coupons and ExtraBucks in the US.",
+  "brand_id": "cvs-pharmacy",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "badge_text": "Chase + CVS Stack",
+  "numeric_discount_percent": 10,
+  "seo_title": "Chase CVS Pharmacy Offers (Dec 2026) — 3% Cashback + ExtraCare Stack",
+  "seo_description": "How to stack Chase CVS Pharmacy Offers with Freedom 3% drugstore rewards and CVS ExtraCare digital coupons on US pharmacy & wellness orders.",
+  "bank_details": {
+    "bank_id": "chase",
+    "bank_name": "Chase",
+    "eligible_cards": [
+      "Chase Freedom Unlimited",
+      "Chase Freedom Flex",
+      "Chase Sapphire Preferred"
+    ],
+    "card_tier": "Freedom / Sapphire",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Activate any targeted CVS Chase Offer in the Chase mobile app before paying.",
+    "Earn 3% back on drugstore purchases with Chase Freedom Unlimited or Freedom Flex.",
+    "Stack with free CVS ExtraCare digital coupons and ExtraBucks rewards online or in-store."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.cvs.com/extracare/home",
+  "affiliate_url": "https://www.cvs.com/extracare/home",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=cvs.com&sz=128",
+    "alt": "Chase CVS Pharmacy Offers"
+  },
+  "tags": [
+    "chase cvs pharmacy offers",
+    "chase drugstore cashback",
+    "cvs extracare stack",
+    "us bank deals"
+  ]
+}

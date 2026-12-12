@@ -2,7 +2,7 @@
   "id": "moss-bros-live-offer",
   "slug": "moss-bros-live-offer",
   "title": "Moss Bros: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Moss Bros's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on fashion & apparel at Moss Bros (Black Friday) online in the UK through 2026-12-01.",
   "brand_id": "moss-bros",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Moss Bros official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Moss Bros's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Moss Bros with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-01T08:00:37Z",

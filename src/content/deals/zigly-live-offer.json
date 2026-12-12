@@ -2,7 +2,7 @@
   "id": "zigly-live-offer",
   "slug": "zigly-live-offer",
   "title": "Zigly: Up to 10% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Zigly's official store (10% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 10% off on pet food & supplies at Zigly (10% off) online in India through 2026-11-27.",
   "brand_id": "zigly",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from Zigly official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible pet food & supplies on Zigly's official storefront (online) through 2026-11-27.",
+    "Markdown applies directly on qualifying items at Zigly with no separate code required."
   ],
   "start_date": "2026-11-25T21:30:07Z",
   "end_date": "2026-11-27T21:06:17Z",

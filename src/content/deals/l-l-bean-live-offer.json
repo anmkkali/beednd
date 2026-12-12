@@ -2,7 +2,7 @@
   "id": "l-l-bean-live-offer",
   "slug": "l-l-bean-live-offer",
   "title": "L.L.Bean: Up to 15% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on L.L.Bean's official store (15% OFF). Confirm exclusions at checkout.",
+  "short_description": "Save up to 15% off on fashion & apparel at L.L.Bean (15% OFF) online in the US through 2026-11-27.",
   "brand_id": "l-l-bean",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Auto-verified from L.L.Bean official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on L.L.Bean's official storefront (online) through 2026-11-27.",
+    "Markdown applies directly on qualifying items at L.L.Bean with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-11-27T21:06:17Z",

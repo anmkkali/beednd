@@ -2,7 +2,7 @@
   "id": "extra-stores-live-offer",
   "slug": "extra-stores-live-offer",
   "title": "eXtra Stores: Up to 25% Off Sale",
-  "short_description": "Verified active promotion detected on eXtra Stores's official store (5% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on tech & electronics at eXtra Stores (5% off) online in Saudi Arabia through 2026-12-14.",
   "brand_id": "extra-stores",
   "country": "SA",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from eXtra Stores official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on eXtra Stores's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at eXtra Stores with no separate code required."
   ],
   "start_date": "2026-12-01T08:00:37Z",
   "end_date": "2026-12-14T23:59:00Z",

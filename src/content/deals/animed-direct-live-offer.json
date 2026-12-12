@@ -2,7 +2,7 @@
   "id": "animed-direct-live-offer",
   "slug": "animed-direct-live-offer",
   "title": "Animed Direct: Up to 10% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Animed Direct's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 10% off on pet food & supplies at Animed Direct (Black Friday) online in the UK through 2026-12-11.",
   "brand_id": "animed-direct",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from Animed Direct official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible pet food & supplies on Animed Direct's official storefront (online) through 2026-12-11.",
+    "Markdown applies directly on qualifying items at Animed Direct with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-11T23:59:00Z",

@@ -2,7 +2,7 @@
   "id": "banana-republic-live-offer",
   "slug": "banana-republic-live-offer",
   "title": "Banana Republic: Up to 25% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Banana Republic's official store (25% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on fashion & apparel at Banana Republic (25% Off) online in the US through 2026-11-27.",
   "brand_id": "banana-republic",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from Banana Republic official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Banana Republic's official storefront (online) through 2026-11-27.",
+    "Markdown applies directly on qualifying items at Banana Republic with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-11-27T21:06:17Z",

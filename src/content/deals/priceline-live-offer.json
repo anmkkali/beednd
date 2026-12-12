@@ -2,7 +2,7 @@
   "id": "priceline-live-offer",
   "slug": "priceline-live-offer",
   "title": "Priceline: Up to 40% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Priceline's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 40% off on travel & bookings at Priceline (Black Friday) online in the US through 2026-11-27.",
   "brand_id": "priceline",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Auto-verified from Priceline official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Priceline's official storefront (online) through 2026-11-27.",
+    "Markdown applies directly on qualifying items at Priceline with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-11-27T21:06:17Z",

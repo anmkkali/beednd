@@ -2,7 +2,7 @@
   "id": "oddbox-live-offer",
   "slug": "oddbox-live-offer",
   "title": "Oddbox: Up to 45% Off Sale",
-  "short_description": "Verified active promotion detected on Oddbox's official store (up to 45% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 45% off on groceries & daily essentials at Oddbox (up to 45% off) online in the UK through 2026-12-14.",
   "brand_id": "oddbox",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 45% Off",
   "numeric_discount_percent": 45,
   "terms_and_conditions": [
-    "Auto-verified from Oddbox official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible groceries & daily essentials on Oddbox's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Oddbox with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

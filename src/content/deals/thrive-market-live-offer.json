@@ -2,7 +2,7 @@
   "id": "thrive-market-live-offer",
   "slug": "thrive-market-live-offer",
   "title": "Thrive Market: Up to 30% Off Sale",
-  "short_description": "Verified active promotion detected on Thrive Market's official store (30% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 30% off on groceries & daily essentials at Thrive Market (30% Off) online in the US through 2026-12-01.",
   "brand_id": "thrive-market",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Auto-verified from Thrive Market official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible groceries & daily essentials on Thrive Market's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Thrive Market with no separate code required."
   ],
   "start_date": "2026-11-27T20:58:53Z",
   "end_date": "2026-12-01T08:00:37Z",

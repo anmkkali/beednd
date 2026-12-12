@@ -2,7 +2,7 @@
   "id": "fatface-live-offer",
   "slug": "fatface-live-offer",
   "title": "FatFace: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on FatFace's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on fashion & apparel at FatFace (Black Friday) online in the UK through 2026-11-27.",
   "brand_id": "fatface",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from FatFace official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on FatFace's official storefront (online) through 2026-11-27.",
+    "Markdown applies directly on qualifying items at FatFace with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-11-27T21:06:17Z",

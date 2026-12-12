@@ -2,7 +2,7 @@
   "id": "sky-live-offer",
   "slug": "sky-live-offer",
   "title": "Sky: Seasonal Sale & Offers",
-  "short_description": "Verified active promotion detected on Sky's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on tech & electronics at Sky (Black Friday) online in the UK through 2026-12-07.",
   "brand_id": "sky",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Sky official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Sky's official storefront (online) through 2026-12-07.",
+    "Markdown applies directly on qualifying items at Sky with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-07T12:17:31Z",

@@ -2,7 +2,7 @@
   "id": "bose-uk-live-offer",
   "slug": "bose-uk-live-offer",
   "title": "Bose UK: Up to 10% Off Sale",
-  "short_description": "Verified active promotion detected on Bose UK's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save up to 10% off on tech & electronics at Bose UK (BLACK FRIDAY) online in the UK through 2026-12-01.",
   "brand_id": "bose-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from Bose UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Bose UK's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Bose UK with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-01T23:59:00Z",

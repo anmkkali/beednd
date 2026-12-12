@@ -2,7 +2,7 @@
   "id": "kapiva-live-offer",
   "slug": "kapiva-live-offer",
   "title": "Kapiva: Up to 25% Off Sale",
-  "short_description": "Verified active promotion detected on Kapiva's official store (10% OFF). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on beauty & skincare at Kapiva (10% OFF) online in India through 2026-12-14.",
   "brand_id": "kapiva",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from Kapiva official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on Kapiva's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Kapiva with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

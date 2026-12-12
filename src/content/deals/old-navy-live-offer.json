@@ -2,7 +2,7 @@
   "id": "old-navy-live-offer",
   "slug": "old-navy-live-offer",
   "title": "Old Navy: Up to 70% Off on Boys Apparel",
-  "short_description": "Verified active promotion detected on Old Navy's official store (50% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 70% off on fashion & apparel at Old Navy (50% Off) online in the US through 2026-12-14.",
   "brand_id": "old-navy",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 70% Off",
   "numeric_discount_percent": 70,
   "terms_and_conditions": [
-    "Auto-verified from Old Navy official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Old Navy's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Old Navy with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-12-14T23:59:00Z",

@@ -2,7 +2,7 @@
   "id": "premier-inn-live-offer",
   "slug": "premier-inn-live-offer",
   "title": "Premier Inn UK: Winter Saver Room Rates Across London, Manchester & Edinburgh",
-  "short_description": "Verified active promotion detected on Premier Inn's official store (Summer Sale). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on travel & bookings at Premier Inn (Summer Sale) online in the UK through 2026-12-31.",
   "brand_id": "premier-inn",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Premier Inn official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Premier Inn's official storefront (online) through 2026-12-31.",
+    "Markdown applies directly on qualifying items at Premier Inn with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-31T23:59:00Z",

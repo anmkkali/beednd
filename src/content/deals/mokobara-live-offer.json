@@ -2,7 +2,7 @@
   "id": "mokobara-live-offer",
   "slug": "mokobara-live-offer",
   "title": "Mokobara: Up to 60% Off Sale",
-  "short_description": "Verified active promotion detected on Mokobara's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save up to 60% off on fashion & apparel at Mokobara (BLACK FRIDAY) online in India through 2026-11-29.",
   "brand_id": "mokobara",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Auto-verified from Mokobara official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Mokobara's official storefront (online) through 2026-11-29.",
+    "Markdown applies directly on qualifying items at Mokobara with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-11-29T06:53:58Z",

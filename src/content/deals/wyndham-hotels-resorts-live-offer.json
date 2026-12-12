@@ -2,7 +2,7 @@
   "id": "wyndham-hotels-resorts-live-offer",
   "slug": "wyndham-hotels-resorts-live-offer",
   "title": "Wyndham Hotels & Resorts US: Winter Member Deals Up to 20% Off",
-  "short_description": "Verified active promotion detected on Wyndham Hotels & Resorts's official store (Save 15%). Confirm exclusions at checkout.",
+  "short_description": "Save up to 15% off on travel & bookings at Wyndham Hotels & Resorts (Save 15%) online in the US through 2026-12-31.",
   "brand_id": "wyndham-hotels-resorts",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Auto-verified from Wyndham Hotels & Resorts official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Wyndham Hotels & Resorts's official storefront (online) through 2026-12-31.",
+    "Markdown applies directly on qualifying items at Wyndham Hotels & Resorts with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-31T23:59:00Z",

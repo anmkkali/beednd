@@ -2,7 +2,7 @@
   "id": "deliveroo-live-offer",
   "slug": "deliveroo-live-offer",
   "title": "Deliveroo: Up to 25% Off Sale",
-  "short_description": "Verified active promotion detected on Deliveroo's official store (Up to 25% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on dining & food orders at Deliveroo (Up to 25% off) online in the UK through 2026-12-14.",
   "brand_id": "deliveroo",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from Deliveroo official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible dining & food orders on Deliveroo's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Deliveroo with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-14T23:59:00Z",

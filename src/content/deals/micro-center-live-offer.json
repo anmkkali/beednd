@@ -2,7 +2,7 @@
   "id": "micro-center-live-offer",
   "slug": "micro-center-live-offer",
   "title": "Micro Center: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Micro Center's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on tech & electronics at Micro Center (BLACK FRIDAY) online in the US through 2026-12-03.",
   "brand_id": "micro-center",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Micro Center official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Micro Center's official storefront (online) through 2026-12-03.",
+    "Markdown applies directly on qualifying items at Micro Center with no separate code required."
   ],
   "start_date": "2026-11-26T21:17:57Z",
   "end_date": "2026-12-03T23:59:00Z",

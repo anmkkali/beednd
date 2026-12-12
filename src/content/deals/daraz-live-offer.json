@@ -2,7 +2,7 @@
   "id": "daraz-live-offer",
   "slug": "daraz-live-offer",
   "title": "Daraz: Up to 84% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Daraz's official store (Flash Sale). Confirm exclusions at checkout.",
+  "short_description": "Save up to 84% off on tech & electronics at Daraz (Flash Sale) online in Pakistan through 2026-12-14.",
   "brand_id": "daraz",
   "country": "PK",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 84% Off",
   "numeric_discount_percent": 84,
   "terms_and_conditions": [
-    "Auto-verified from Daraz official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Daraz's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Daraz with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-14T23:59:00Z",

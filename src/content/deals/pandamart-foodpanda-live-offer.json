@@ -2,7 +2,7 @@
   "id": "pandamart-foodpanda-live-offer",
   "slug": "pandamart-foodpanda-live-offer",
   "title": "pandamart (foodpanda): Up to 50% Off Sale",
-  "short_description": "Verified active promotion detected on pandamart (foodpanda)'s official store (up to 50% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on groceries & daily essentials at pandamart (foodpanda) (up to 50% off) online in Pakistan through 2026-12-01.",
   "brand_id": "pandamart-foodpanda",
   "country": "PK",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from pandamart (foodpanda) official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible groceries & daily essentials on pandamart (foodpanda)'s official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at pandamart (foodpanda) with no separate code required."
   ],
   "start_date": "2026-11-26T07:52:10Z",
   "end_date": "2026-12-01T23:59:00Z",

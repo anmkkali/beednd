@@ -2,7 +2,7 @@
   "id": "marshall-uk-live-offer",
   "slug": "marshall-uk-live-offer",
   "title": "Marshall UK: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Marshall UK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on tech & electronics at Marshall UK (Black Friday) online in the UK through 2026-12-07.",
   "brand_id": "marshall-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Marshall UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Marshall UK's official storefront (online) through 2026-12-07.",
+    "Markdown applies directly on qualifying items at Marshall UK with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-07T12:17:31Z",

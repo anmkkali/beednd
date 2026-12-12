@@ -2,7 +2,7 @@
   "id": "aldi-uk-live-offer",
   "slug": "aldi-uk-live-offer",
   "title": "Aldi UK: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Aldi UK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on groceries & daily essentials at Aldi UK (Black Friday) online in the UK through 2026-12-11.",
   "brand_id": "aldi-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Aldi UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible groceries & daily essentials on Aldi UK's official storefront (online) through 2026-12-11.",
+    "Markdown applies directly on qualifying items at Aldi UK with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-11T23:59:00Z",

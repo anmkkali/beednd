@@ -1,0 +1,63 @@
+{
+  "id": "monzo-cashback-grocery-coffee-uk",
+  "slug": "monzo-cashback-grocery-coffee-uk",
+  "title": "Monzo Cashback UK: Grocery, Supermarket & Coffee Boosts (Stack with Clubcard)",
+  "short_description": "Activate personalised Monzo Cashback offers in the Monzo app to earn 2%–10% back at UK supermarkets, coffee chains, and retail stores.",
+  "brand_id": "tesco-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "badge_text": "Monzo Cashback",
+  "numeric_discount_percent": 10,
+  "seo_title": "Monzo Cashback Grocery & Coffee Boosts UK (Dec 2026) — How to Stack",
+  "seo_description": "Earn up to 10% UK cashback with Monzo Cashback supermarket and coffee boosts, and stack with Tesco Clubcard Prices in-store & online.",
+  "bank_details": {
+    "bank_id": "monzo",
+    "bank_name": "Monzo",
+    "eligible_cards": [
+      "Monzo Current Account",
+      "Monzo Perks",
+      "Monzo Max"
+    ],
+    "card_tier": "Monzo Debit / Perks",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Tap Activate on your chosen merchant offer in the Monzo Cashback tab before paying with your Monzo debit card.",
+    "Stacks cleanly with supermarket loyalty cards like Tesco Clubcard Prices.",
+    "Offer rates and minimum spend caps refresh regularly in the Monzo app."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://monzo.com/features/cashback/",
+  "affiliate_url": "https://monzo.com/features/cashback/",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=monzo.com&sz=128",
+    "alt": "Monzo Cashback UK"
+  },
+  "tags": [
+    "monzo cashback grocery coffee",
+    "monzo cashback offers uk",
+    "tesco clubcard monzo stack",
+    "uk bank deals"
+  ]
+}

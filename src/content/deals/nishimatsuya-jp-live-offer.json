@@ -2,7 +2,7 @@
   "id": "nishimatsuya-jp-live-offer",
   "slug": "nishimatsuya-jp-live-offer",
   "title": "Nishimatsuya: Seasonal Offers Sale",
-  "short_description": "Verified active promotion detected on Nishimatsuya's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on kids & baby essentials at Nishimatsuya (BLACK FRIDAY) online and in-store in Tokyo, Osaka, Kyoto (Japan) through 2026-12-02.",
   "brand_id": "nishimatsuya-jp",
   "country": "JP",
   "cities": [
@@ -23,8 +23,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Nishimatsuya official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible kids & baby essentials on Nishimatsuya's official storefront (online and in-store) through 2026-12-02.",
+    "Markdown applies directly on qualifying items at Nishimatsuya with no separate code required."
   ],
   "start_date": "2026-11-28T20:10:57Z",
   "end_date": "2026-12-02T06:15:09Z",

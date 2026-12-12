@@ -2,7 +2,7 @@
   "id": "mac-cosmetics-live-offer",
   "slug": "mac-cosmetics-live-offer",
   "title": "MAC Cosmetics: Up to 15% Off Sale",
-  "short_description": "Verified active promotion detected on MAC Cosmetics's official store (up to 40% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 15% off on beauty & skincare at MAC Cosmetics (up to 40% off) online in the US through 2026-12-08.",
   "brand_id": "mac-cosmetics",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Auto-verified from MAC Cosmetics official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on MAC Cosmetics's official storefront (online) through 2026-12-08.",
+    "Markdown applies directly on qualifying items at MAC Cosmetics with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-12-08T17:19:30Z",

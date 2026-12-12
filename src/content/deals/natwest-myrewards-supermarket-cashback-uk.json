@@ -1,0 +1,61 @@
+{
+  "id": "natwest-myrewards-supermarket-cashback-uk",
+  "slug": "natwest-myrewards-supermarket-cashback-uk",
+  "title": "NatWest MyRewards UK: Supermarket, Fuel & Homeware Cashback Retailers",
+  "short_description": "Earn MyRewards cashback at participating UK supermarkets, coffee shops, and homeware retailers with NatWest Reward accounts and credit cards.",
+  "brand_id": "tesco-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Edinburgh"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "badge_text": "NatWest MyRewards",
+  "numeric_discount_percent": 10,
+  "seo_title": "NatWest MyRewards Supermarket Cashback Retailers UK (Dec 2026)",
+  "seo_description": "Check NatWest MyRewards participating UK supermarkets, homeware stores, and credit card cashback rates — stackable with store loyalty prices.",
+  "bank_details": {
+    "bank_id": "natwest",
+    "bank_name": "NatWest",
+    "eligible_cards": [
+      "NatWest Reward Credit Card",
+      "NatWest Reward Debit Card"
+    ],
+    "card_tier": "MyRewards",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Available to eligible NatWest Reward account and Reward Credit Card holders in the UK.",
+    "Check the MyRewards portal in the NatWest app for active partner supermarkets and percentage boosts.",
+    "Redeem earned Rewards directly into your NatWest bank account or as partner e-gift cards."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.natwest.com/current-accounts/reward-accounts/myrewards.html",
+  "affiliate_url": "https://www.natwest.com/current-accounts/reward-accounts/myrewards.html",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=natwest.com&sz=128",
+    "alt": "NatWest MyRewards UK"
+  },
+  "tags": [
+    "natwest myrewards supermarket cashback",
+    "natwest myrewards retailers",
+    "uk bank deals"
+  ]
+}

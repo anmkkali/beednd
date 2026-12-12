@@ -1,0 +1,61 @@
+{
+  "id": "amex-uber-cash-monthly-credits-us",
+  "slug": "amex-uber-cash-monthly-credits-us",
+  "title": "Amex Uber Cash Monthly Credits: $10–$35/Month Rides & Uber Eats Savings (US)",
+  "short_description": "Redeem up to $15/month ($35 in December) on Amex Platinum and $10/month on Amex Gold in Uber Cash for US Uber rides and Uber Eats orders.",
+  "brand_id": "uber",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "fixed_amount",
+  "discount_value": "$10–$35/MO CREDIT",
+  "badge_text": "Amex Uber Cash",
+  "numeric_discount_percent": 20,
+  "seo_title": "Amex Uber Cash Monthly Credits (Dec 2026) — How to Redeem $10–$35",
+  "seo_description": "Claim monthly Amex Uber Cash credits ($15/mo + $20 Dec bonus on Platinum; $10/mo on Gold) and stack with Uber Eats promo codes in the US.",
+  "bank_details": {
+    "bank_id": "amex",
+    "bank_name": "American Express (Amex)",
+    "eligible_cards": [
+      "Amex Platinum Card",
+      "Amex Gold Card"
+    ],
+    "card_tier": "Gold / Platinum",
+    "cashback_percent": 20
+  },
+  "terms_and_conditions": [
+    "Add your eligible Amex Gold or Platinum Card as a payment method inside the Uber app to load monthly Uber Cash.",
+    "Platinum Cardmembers receive $15/month plus a $20 bonus in December ($35 total for Dec).",
+    "Monthly Uber Cash expires at the end of each calendar month and can stack with Uber Eats merchant promos."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.uber.com/us/en/u/amex/",
+  "affiliate_url": "https://www.uber.com/us/en/u/amex/",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=uber.com&sz=128",
+    "alt": "Amex Uber Cash Credits"
+  },
+  "tags": [
+    "amex uber cash monthly credits",
+    "amex gold uber eats credit",
+    "amex platinum december bonus",
+    "us bank deals"
+  ]
+}

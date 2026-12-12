@@ -2,7 +2,7 @@
   "id": "mocciani-live-offer",
   "slug": "mocciani-live-offer",
   "title": "Mocciani: Up to 30% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Mocciani's official store (flat 30%). Confirm exclusions at checkout.",
+  "short_description": "Save up to 30% off on footwear & shoes at Mocciani (flat 30%) online in Pakistan through 2026-11-27.",
   "brand_id": "mocciani",
   "country": "PK",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Auto-verified from Mocciani official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible footwear & shoes on Mocciani's official storefront (online) through 2026-11-27.",
+    "Markdown applies directly on qualifying items at Mocciani with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-11-27T21:06:17Z",

@@ -2,7 +2,7 @@
   "id": "bella-duke-live-offer",
   "slug": "bella-duke-live-offer",
   "title": "Bella+Duke: Up to 40% Off Sale",
-  "short_description": "Verified active promotion detected on Bella+Duke's official store (40% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 40% off on pet food & supplies at Bella+Duke (40% off) online in the UK through 2026-11-29.",
   "brand_id": "bella-duke",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Auto-verified from Bella+Duke official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible pet food & supplies on Bella+Duke's official storefront (online) through 2026-11-29.",
+    "Markdown applies directly on qualifying items at Bella+Duke with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-11-29T06:53:58Z",

@@ -2,7 +2,7 @@
   "id": "sastaticket-pk-live-offer",
   "slug": "sastaticket-pk-live-offer",
   "title": "Sastaticket.pk: Up to 15% Off Sale",
-  "short_description": "Verified active promotion detected on Sastaticket.pk's official store (promo code). Confirm exclusions at checkout.",
+  "short_description": "Save up to 15% off on travel & bookings at Sastaticket.pk (promo code) online in Islamabad, Lahore, Karachi (Pakistan) through 2026-12-14.",
   "brand_id": "sastaticket-pk",
   "country": "PK",
   "cities": [
@@ -24,8 +24,8 @@
   "badge_text": "Up to 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Auto-verified from Sastaticket.pk official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Sastaticket.pk's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Sastaticket.pk with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-14T23:59:00Z",

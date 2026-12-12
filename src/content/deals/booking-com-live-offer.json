@@ -2,7 +2,7 @@
   "id": "booking-com-live-offer",
   "slug": "booking-com-live-offer",
   "title": "Booking.com: Up to 15% Off Sale",
-  "short_description": "Verified active promotion detected on Booking.com's official store (15% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 15% off on travel & bookings at Booking.com (15% off) online in the UK through 2026-12-05.",
   "brand_id": "booking-com",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Auto-verified from Booking.com official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Booking.com's official storefront (online) through 2026-12-05.",
+    "Markdown applies directly on qualifying items at Booking.com with no separate code required."
   ],
   "start_date": "2026-12-04T07:26:59Z",
   "end_date": "2026-12-05T19:37:51Z",

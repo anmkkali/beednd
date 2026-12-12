@@ -1,0 +1,64 @@
+{
+  "id": "meezan-bank-citi-lab-islamabad-discount",
+  "slug": "meezan-bank-citi-lab-islamabad-discount",
+  "title": "Meezan Bank Discount on Citi Lab Islamabad & Rawalpindi: Up to 25% Off Tests",
+  "short_description": "Get up to 25% off diagnostic lab tests at Citi Lab branches in Islamabad and Rawalpindi when paying with Meezan Bank Visa & Mastercard Debit cards.",
+  "brand_id": "citi-lab",
+  "country": "PK",
+  "cities": [
+    "Islamabad",
+    "Rawalpindi"
+  ],
+  "areas": [
+    "Blue Area",
+    "F-10 Markaz",
+    "Saddar"
+  ],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "bank-card",
+  "channels": [
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Meezan • Up to 25%",
+  "numeric_discount_percent": 25,
+  "seo_title": "Meezan Bank Discount on Citi Lab Islamabad & Rawalpindi (Dec 2026)",
+  "seo_description": "Verified Meezan Bank card discount at Citi Lab Islamabad and Rawalpindi: save up to 25% on blood tests and diagnostics with Meezan Debit Cards.",
+  "bank_details": {
+    "bank_id": "meezan",
+    "bank_name": "Meezan Bank",
+    "eligible_cards": [
+      "Meezan Visa Platinum",
+      "Meezan World Mastercard",
+      "Meezan Gold Debit"
+    ],
+    "card_tier": "Platinum / World / Gold",
+    "cashback_percent": 25
+  },
+  "terms_and_conditions": [
+    "Present and pay with your active Meezan Bank Debit Card at Citi Lab reception in Islamabad or Rawalpindi.",
+    "Discount varies by card tier (Gold vs. Platinum/World) and excludes outsourced/specialised panels.",
+    "Cannot be combined with other corporate or lab panel packages."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.meezanbank.com/cards-discounts/",
+  "affiliate_url": "https://www.meezanbank.com/cards-discounts/",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=meezanbank.com&sz=128",
+    "alt": "Meezan Bank Citi Lab Discount"
+  },
+  "tags": [
+    "meezan bank discount citi lab islamabad",
+    "citi lab rawalpindi card discount",
+    "pk bank deals"
+  ]
+}

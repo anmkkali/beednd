@@ -2,7 +2,7 @@
   "id": "mountain-warehouse-live-offer",
   "slug": "mountain-warehouse-live-offer",
   "title": "Mountain Warehouse: Up to 60% Off on Winter Wear",
-  "short_description": "Verified active promotion detected on Mountain Warehouse's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save up to 60% off on fashion & apparel at Mountain Warehouse (BLACK FRIDAY) online in the UK through 2026-12-01.",
   "brand_id": "mountain-warehouse",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Auto-verified from Mountain Warehouse official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Mountain Warehouse's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Mountain Warehouse with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-01T23:59:00Z",

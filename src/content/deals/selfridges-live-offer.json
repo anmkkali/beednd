@@ -2,7 +2,7 @@
   "id": "selfridges-live-offer",
   "slug": "selfridges-live-offer",
   "title": "Selfridges: Up to 50% Off on Toys & Games",
-  "short_description": "Verified active promotion detected on Selfridges's official store (up to 30% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on fashion & apparel at Selfridges (up to 30% off) online in the UK through 2026-12-14.",
   "brand_id": "selfridges",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from Selfridges official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Selfridges's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Selfridges with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

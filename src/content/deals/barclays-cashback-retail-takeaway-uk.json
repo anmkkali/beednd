@@ -1,0 +1,63 @@
+{
+  "id": "barclays-cashback-retail-takeaway-uk",
+  "slug": "barclays-cashback-retail-takeaway-uk",
+  "title": "Barclays Cashback Rewards UK: Retail, Fashion & Takeaway Delivery Offers",
+  "short_description": "Unlock Barclays Cashback Rewards with your Barclays debit card or Barclaycard on UK fashion, dining, and Deliveroo takeaway orders.",
+  "brand_id": "deliveroo-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% BACK",
+  "badge_text": "Barclays Cashback",
+  "numeric_discount_percent": 15,
+  "seo_title": "Barclays Cashback Retail & Takeaway Deals UK (Dec 2026)",
+  "seo_description": "Activate Barclays Cashback Rewards in the Barclays app for UK takeaway, Deliveroo, and high-street retail cashback on eligible Visa cards.",
+  "bank_details": {
+    "bank_id": "barclays",
+    "bank_name": "Barclays",
+    "eligible_cards": [
+      "Barclays Blue Rewards",
+      "Barclaycard Cashback",
+      "Barclays Visa Debit"
+    ],
+    "card_tier": "Blue Rewards / Barclaycard",
+    "cashback_percent": 15
+  },
+  "terms_and_conditions": [
+    "Opt in to Barclays Cashback Rewards in the Barclays mobile banking app.",
+    "Pay directly with your registered Barclays debit or Barclaycard (some third-party wallets may be excluded per merchant terms).",
+    "Can often be stacked with Deliveroo restaurant promo codes and in-app bundle deals."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.barclays.co.uk/current-accounts/blue-rewards/",
+  "affiliate_url": "https://www.barclays.co.uk/current-accounts/blue-rewards/",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=barclays.co.uk&sz=128",
+    "alt": "Barclays Cashback UK"
+  },
+  "tags": [
+    "barclays cashback retail takeaway",
+    "barclays blue rewards uk",
+    "deliveroo barclays cashback",
+    "uk bank deals"
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "gnc-live-offer",
   "slug": "gnc-live-offer",
   "title": "GNC: Up to 80% Off Sale",
-  "short_description": "Verified active promotion detected on GNC's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 80% off on beauty & skincare at GNC (Black Friday) online in the US through 2026-12-01.",
   "brand_id": "gnc",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 80% Off",
   "numeric_discount_percent": 80,
   "terms_and_conditions": [
-    "Auto-verified from GNC official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on GNC's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at GNC with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-12-01T23:59:00Z",

@@ -2,7 +2,7 @@
   "id": "zizzi-live-offer",
   "slug": "zizzi-live-offer",
   "title": "Zizzi: Up to 20% Off Sale",
-  "short_description": "Verified active promotion detected on Zizzi's official store (20% OFF). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on dining & food orders at Zizzi (20% OFF) online in the UK through 2026-12-04.",
   "brand_id": "zizzi",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Zizzi official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible dining & food orders on Zizzi's official storefront (online) through 2026-12-04.",
+    "Markdown applies directly on qualifying items at Zizzi with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-04T07:26:59Z",

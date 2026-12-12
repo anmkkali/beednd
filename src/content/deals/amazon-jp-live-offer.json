@@ -2,7 +2,7 @@
   "id": "amazon-jp-live-offer",
   "slug": "amazon-jp-live-offer",
   "title": "Amazon Japan: Seasonal Offers on Toys & Games",
-  "short_description": "Verified active promotion detected on Amazon Japan's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on tech & electronics at Amazon Japan (Black Friday) online in Japan through 2026-12-14.",
   "brand_id": "amazon-jp",
   "country": "JP",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Amazon Japan official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Amazon Japan's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Amazon Japan with no separate code required."
   ],
   "start_date": "2026-12-02T06:15:09Z",
   "end_date": "2026-12-14T23:59:00Z",

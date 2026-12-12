@@ -2,7 +2,7 @@
   "id": "sam-s-club-live-offer",
   "slug": "sam-s-club-live-offer",
   "title": "Sam's Club: Up to 25% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Sam's Club's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on groceries & daily essentials at Sam's Club (Black Friday) online in the US through 2026-11-28.",
   "brand_id": "sam-s-club",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from Sam's Club official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible groceries & daily essentials on Sam's Club's official storefront (online) through 2026-11-28.",
+    "Markdown applies directly on qualifying items at Sam's Club with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-11-28T07:21:54Z",

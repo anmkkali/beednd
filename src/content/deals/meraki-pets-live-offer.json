@@ -2,7 +2,7 @@
   "id": "meraki-pets-live-offer",
   "slug": "meraki-pets-live-offer",
   "title": "Meraki Pets: Up to 10% Off Sale",
-  "short_description": "Verified active promotion detected on Meraki Pets's official store (10% OFF). Confirm exclusions at checkout.",
+  "short_description": "Save up to 10% off on pet food & supplies at Meraki Pets (10% OFF) online in Pakistan through 2026-12-14.",
   "brand_id": "meraki-pets",
   "country": "PK",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from Meraki Pets official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible pet food & supplies on Meraki Pets's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Meraki Pets with no separate code required."
   ],
   "start_date": "2026-11-25T21:30:07Z",
   "end_date": "2026-12-14T23:59:00Z",

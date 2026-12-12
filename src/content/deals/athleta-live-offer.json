@@ -2,7 +2,7 @@
   "id": "athleta-live-offer",
   "slug": "athleta-live-offer",
   "title": "Athleta: Up to 60% Off on Winter Wear",
-  "short_description": "Verified active promotion detected on Athleta's official store (40% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 60% off on fashion & apparel at Athleta (40% Off) online in the US through 2026-12-14.",
   "brand_id": "athleta",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Auto-verified from Athleta official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Athleta's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Athleta with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-14T23:59:00Z",

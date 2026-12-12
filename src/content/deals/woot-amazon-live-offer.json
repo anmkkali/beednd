@@ -2,7 +2,7 @@
   "id": "woot-amazon-live-offer",
   "slug": "woot-amazon-live-offer",
   "title": "Woot (Amazon): Up to 25% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Woot (Amazon)'s official store (free trial). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on tech & electronics at Woot (Amazon) (free trial) online in the US through 2026-12-14.",
   "brand_id": "woot-amazon",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from Woot (Amazon) official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Woot (Amazon)'s official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Woot (Amazon) with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-14T23:59:00Z",

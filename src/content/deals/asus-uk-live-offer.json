@@ -2,7 +2,7 @@
   "id": "asus-uk-live-offer",
   "slug": "asus-uk-live-offer",
   "title": "ASUS UK: Seasonal Offers Sale",
-  "short_description": "Verified active promotion detected on ASUS UK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on tech & electronics at ASUS UK (Black Friday) online in the UK through 2026-12-10.",
   "brand_id": "asus-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from ASUS UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on ASUS UK's official storefront (online) through 2026-12-10.",
+    "Markdown applies directly on qualifying items at ASUS UK with no separate code required."
   ],
   "start_date": "2026-12-05T00:19:06Z",
   "end_date": "2026-12-10T23:59:00Z",

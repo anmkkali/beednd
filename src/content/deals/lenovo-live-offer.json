@@ -2,7 +2,7 @@
   "id": "lenovo-live-offer",
   "slug": "lenovo-live-offer",
   "title": "Lenovo: Up to 84% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Lenovo's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 84% off on tech & electronics at Lenovo (Black Friday) online in the US through 2026-12-07.",
   "brand_id": "lenovo",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 84% Off",
   "numeric_discount_percent": 84,
   "terms_and_conditions": [
-    "Auto-verified from Lenovo official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Lenovo's official storefront (online) through 2026-12-07.",
+    "Markdown applies directly on qualifying items at Lenovo with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-07T12:17:31Z",

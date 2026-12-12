@@ -2,7 +2,7 @@
   "id": "metro-shoes-live-offer",
   "slug": "metro-shoes-live-offer",
   "title": "Metro Shoes: Up to 70% Off on Footwear",
-  "short_description": "Verified active promotion detected on Metro Shoes's official store (Up to 70% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 70% off on footwear & shoes at Metro Shoes (Up to 70% Off) online and in-store in Mumbai, Delhi, Bengaluru (India) through 2026-12-12.",
   "brand_id": "metro-shoes",
   "country": "IN",
   "cities": [
@@ -24,8 +24,8 @@
   "badge_text": "Up to 70% Off",
   "numeric_discount_percent": 70,
   "terms_and_conditions": [
-    "Auto-verified from Metro Shoes official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible footwear & shoes on Metro Shoes's official storefront (online and in-store) through 2026-12-12.",
+    "Markdown applies directly on qualifying items at Metro Shoes with no separate code required."
   ],
   "start_date": "2026-11-29T06:53:58Z",
   "end_date": "2026-12-12T23:59:00Z",

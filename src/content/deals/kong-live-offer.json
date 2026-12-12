@@ -2,7 +2,7 @@
   "id": "kong-live-offer",
   "slug": "kong-live-offer",
   "title": "KONG: Up to 40% Off on Toys & Games",
-  "short_description": "Verified active promotion detected on KONG's official store (25% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 40% off on pet food & supplies at KONG (25% Off) online in the US through 2026-12-08.",
   "brand_id": "kong",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Auto-verified from KONG official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible pet food & supplies on KONG's official storefront (online) through 2026-12-08.",
+    "Markdown applies directly on qualifying items at KONG with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-12-08T03:51:59Z",

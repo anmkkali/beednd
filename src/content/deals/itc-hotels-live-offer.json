@@ -2,7 +2,7 @@
   "id": "itc-hotels-live-offer",
   "slug": "itc-hotels-live-offer",
   "title": "ITC Hotels India: \"Season of Escape\" Winter Stays Up to 35% Off",
-  "short_description": "Verified active promotion detected on ITC Hotels's official store (Flat 15%). Confirm exclusions at checkout.",
+  "short_description": "Save flat 15% off on travel & bookings at ITC Hotels (Flat 15%) online in India through 2026-12-31.",
   "brand_id": "itc-hotels",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Flat 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Auto-verified from ITC Hotels official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on ITC Hotels's official storefront (online) through 2026-12-31.",
+    "Markdown applies directly on qualifying items at ITC Hotels with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-31T23:59:00Z",

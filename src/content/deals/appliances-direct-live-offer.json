@@ -2,7 +2,7 @@
   "id": "appliances-direct-live-offer",
   "slug": "appliances-direct-live-offer",
   "title": "Appliances Direct: Up to 38% Off Sale",
-  "short_description": "Verified active promotion detected on Appliances Direct's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 38% off on tech & electronics at Appliances Direct (Black Friday) online in the UK through 2026-12-14.",
   "brand_id": "appliances-direct",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 38% Off",
   "numeric_discount_percent": 38,
   "terms_and_conditions": [
-    "Auto-verified from Appliances Direct official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Appliances Direct's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Appliances Direct with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-14T23:59:00Z",

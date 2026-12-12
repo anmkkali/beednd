@@ -2,7 +2,7 @@
   "id": "audionic-live-offer",
   "slug": "audionic-live-offer",
   "title": "Audionic: Up to 80% Off Sale",
-  "short_description": "Verified active promotion detected on Audionic's official store (Up to 80% OFF). Confirm exclusions at checkout.",
+  "short_description": "Save up to 80% off on tech & electronics at Audionic (Up to 80% OFF) online in Pakistan through 2026-12-14.",
   "brand_id": "audionic",
   "country": "PK",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 80% Off",
   "numeric_discount_percent": 80,
   "terms_and_conditions": [
-    "Auto-verified from Audionic official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Audionic's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Audionic with no separate code required."
   ],
   "start_date": "2026-12-03T10:47:26Z",
   "end_date": "2026-12-14T23:59:00Z",

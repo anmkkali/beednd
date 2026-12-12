@@ -2,7 +2,7 @@
   "id": "freshtohome-live-offer",
   "slug": "freshtohome-live-offer",
   "title": "FreshToHome: Seasonal Sale & Offers",
-  "short_description": "Verified active promotion detected on FreshToHome's official store (Flash Sale). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on groceries & daily essentials at FreshToHome (Flash Sale) online in India through 2026-12-14.",
   "brand_id": "freshtohome",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from FreshToHome official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible groceries & daily essentials on FreshToHome's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at FreshToHome with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

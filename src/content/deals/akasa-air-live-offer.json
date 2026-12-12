@@ -2,7 +2,7 @@
   "id": "akasa-air-live-offer",
   "slug": "akasa-air-live-offer",
   "title": "Akasa Air: Up to 20% Off Sale",
-  "short_description": "Verified active promotion detected on Akasa Air's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on travel & bookings at Akasa Air (Black Friday) online in India through 2026-12-03.",
   "brand_id": "akasa-air",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Akasa Air official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Akasa Air's official storefront (online) through 2026-12-03.",
+    "Markdown applies directly on qualifying items at Akasa Air with no separate code required."
   ],
   "start_date": "2026-11-30T17:36:06Z",
   "end_date": "2026-12-03T23:59:00Z",

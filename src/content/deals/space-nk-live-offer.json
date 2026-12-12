@@ -2,7 +2,7 @@
   "id": "space-nk-live-offer",
   "slug": "space-nk-live-offer",
   "title": "Space NK: Up to 20% Off Sale",
-  "short_description": "Verified active promotion detected on Space NK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on beauty & skincare at Space NK (Black Friday) online in the UK through 2026-12-11.",
   "brand_id": "space-nk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Space NK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on Space NK's official storefront (online) through 2026-12-11.",
+    "Markdown applies directly on qualifying items at Space NK with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-11T02:07:05Z",

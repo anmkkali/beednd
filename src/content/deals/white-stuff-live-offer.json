@@ -2,7 +2,7 @@
   "id": "white-stuff-live-offer",
   "slug": "white-stuff-live-offer",
   "title": "White Stuff: Up to 50% Off Sale",
-  "short_description": "Verified active promotion detected on White Stuff's official store (Up to 50% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on fashion & apparel at White Stuff (Up to 50% Off) online in the UK through 2026-12-14.",
   "brand_id": "white-stuff",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from White Stuff official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on White Stuff's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at White Stuff with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

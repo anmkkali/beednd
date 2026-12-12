@@ -2,7 +2,7 @@
   "id": "prezzo-live-offer",
   "slug": "prezzo-live-offer",
   "title": "Prezzo: Up to 30% Off Sale",
-  "short_description": "Verified active promotion detected on Prezzo's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 30% off on dining & food orders at Prezzo (Black Friday) online in the UK through 2026-12-14.",
   "brand_id": "prezzo",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Auto-verified from Prezzo official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible dining & food orders on Prezzo's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Prezzo with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

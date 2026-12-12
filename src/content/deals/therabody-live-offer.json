@@ -2,7 +2,7 @@
   "id": "therabody-live-offer",
   "slug": "therabody-live-offer",
   "title": "Therabody: Up to 50% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on Therabody's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on beauty & skincare at Therabody (Black Friday) online in the US through 2026-11-28.",
   "brand_id": "therabody",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from Therabody official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on Therabody's official storefront (online) through 2026-11-28.",
+    "Markdown applies directly on qualifying items at Therabody with no separate code required."
   ],
   "start_date": "2026-11-27T20:58:53Z",
   "end_date": "2026-11-28T07:21:54Z",

@@ -2,7 +2,7 @@
   "id": "abhibus-live-offer",
   "slug": "abhibus-live-offer",
   "title": "AbhiBus: Flat 10% Off Sale",
-  "short_description": "Verified active promotion detected on AbhiBus's official store (Flat 10% off). Confirm exclusions at checkout.",
+  "short_description": "Save flat 10% off on travel & bookings at AbhiBus (Flat 10% off) online in India through 2026-12-14.",
   "brand_id": "abhibus",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Flat 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from AbhiBus official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on AbhiBus's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at AbhiBus with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

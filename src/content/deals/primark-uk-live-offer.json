@@ -2,7 +2,7 @@
   "id": "primark-uk-live-offer",
   "slug": "primark-uk-live-offer",
   "title": "Primark UK: Seasonal Sale & Offers",
-  "short_description": "Verified active promotion detected on Primark UK's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on fashion & apparel at Primark UK (Black Friday) online in the UK through 2026-12-14.",
   "brand_id": "primark-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Primark UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Primark UK's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Primark UK with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

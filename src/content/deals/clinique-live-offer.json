@@ -2,7 +2,7 @@
   "id": "clinique-live-offer",
   "slug": "clinique-live-offer",
   "title": "Clinique: Up to 30% Off Sale",
-  "short_description": "Verified active promotion detected on Clinique's official store (30% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 30% off on beauty & skincare at Clinique (30% Off) online in the US through 2026-12-04.",
   "brand_id": "clinique",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Auto-verified from Clinique official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on Clinique's official storefront (online) through 2026-12-04.",
+    "Markdown applies directly on qualifying items at Clinique with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-12-04T17:29:55Z",

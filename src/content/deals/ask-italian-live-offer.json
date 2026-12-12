@@ -2,7 +2,7 @@
   "id": "ask-italian-live-offer",
   "slug": "ask-italian-live-offer",
   "title": "ASK Italian: Up to 20% Off Sale",
-  "short_description": "Verified active promotion detected on ASK Italian's official store (20% off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on dining & food orders at ASK Italian (20% off) online in the UK through 2026-12-14.",
   "brand_id": "ask-italian",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from ASK Italian official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible dining & food orders on ASK Italian's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at ASK Italian with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-14T23:59:00Z",

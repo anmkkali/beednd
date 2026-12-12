@@ -2,7 +2,7 @@
   "id": "hellofresh-live-offer",
   "slug": "hellofresh-live-offer",
   "title": "HelloFresh: Up to 60% Off Sale",
-  "short_description": "Verified active promotion detected on HelloFresh's official store (Promo Code). Confirm exclusions at checkout.",
+  "short_description": "Save up to 60% off on dining & food orders at HelloFresh (Promo Code) online in the US through 2026-12-14.",
   "brand_id": "hellofresh",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Auto-verified from HelloFresh official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible dining & food orders on HelloFresh's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at HelloFresh with no separate code required."
   ],
   "start_date": "2026-11-27T20:58:53Z",
   "end_date": "2026-12-14T23:59:00Z",

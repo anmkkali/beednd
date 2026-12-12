@@ -2,7 +2,7 @@
   "id": "1-800-petmeds-live-offer",
   "slug": "1-800-petmeds-live-offer",
   "title": "1-800-PetMeds: Up to 25% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on 1-800-PetMeds's official store (Clearance Sale). Confirm exclusions at checkout.",
+  "short_description": "Save up to 25% off on pet food & supplies at 1-800-PetMeds (Clearance Sale) online in the US through 2026-12-14.",
   "brand_id": "1-800-petmeds",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Auto-verified from 1-800-PetMeds official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible pet food & supplies on 1-800-PetMeds's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at 1-800-PetMeds with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
   "end_date": "2026-12-14T23:59:00Z",

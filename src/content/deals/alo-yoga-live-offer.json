@@ -2,7 +2,7 @@
   "id": "alo-yoga-live-offer",
   "slug": "alo-yoga-live-offer",
   "title": "Alo Yoga: Up to 30% Off Sale",
-  "short_description": "Verified active promotion detected on Alo Yoga's official store (30% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 30% off on fashion & apparel at Alo Yoga (30% Off) online in the US through 2026-12-01.",
   "brand_id": "alo-yoga",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Auto-verified from Alo Yoga official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Alo Yoga's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Alo Yoga with no separate code required."
   ],
   "start_date": "2026-11-26T07:52:10Z",
   "end_date": "2026-12-01T08:00:37Z",

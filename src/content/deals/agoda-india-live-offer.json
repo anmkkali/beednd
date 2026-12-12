@@ -2,7 +2,7 @@
   "id": "agoda-india-live-offer",
   "slug": "agoda-india-live-offer",
   "title": "Agoda India: Up to 40% Off Sale",
-  "short_description": "Verified active promotion detected on Agoda India's official store (up to 25%). Confirm exclusions at checkout.",
+  "short_description": "Save up to 40% off on travel & bookings at Agoda India (up to 25%) online in India through 2026-12-14.",
   "brand_id": "agoda-india",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Auto-verified from Agoda India official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Agoda India's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Agoda India with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

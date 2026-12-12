@@ -2,7 +2,7 @@
   "id": "skechers-live-offer",
   "slug": "skechers-live-offer",
   "title": "Skechers: Up to 20% Off Sale",
-  "short_description": "Verified active promotion detected on Skechers's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on footwear & shoes at Skechers (BLACK FRIDAY) online in the US through 2026-12-14.",
   "brand_id": "skechers",
   "country": "US",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Skechers official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible footwear & shoes on Skechers's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Skechers with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
   "end_date": "2026-12-14T23:59:00Z",

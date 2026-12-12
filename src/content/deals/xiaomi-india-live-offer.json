@@ -2,7 +2,7 @@
   "id": "xiaomi-india-live-offer",
   "slug": "xiaomi-india-live-offer",
   "title": "Xiaomi India: Up to 50% Off Sale",
-  "short_description": "Verified active promotion detected on Xiaomi India's official store (BLACK FRIDAY). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on tech & electronics at Xiaomi India (BLACK FRIDAY) online in India through 2026-12-01.",
   "brand_id": "xiaomi-india",
   "country": "IN",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from Xiaomi India official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible tech & electronics on Xiaomi India's official storefront (online) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Xiaomi India with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-01T08:00:37Z",

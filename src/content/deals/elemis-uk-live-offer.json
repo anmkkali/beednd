@@ -2,7 +2,7 @@
   "id": "elemis-uk-live-offer",
   "slug": "elemis-uk-live-offer",
   "title": "ELEMIS UK: Up to 30% Off Sale",
-  "short_description": "Verified active promotion detected on ELEMIS UK's official store (30% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 30% off on beauty & skincare at ELEMIS UK (30% Off) online in the UK through 2026-12-03.",
   "brand_id": "elemis-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Auto-verified from ELEMIS UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on ELEMIS UK's official storefront (online) through 2026-12-03.",
+    "Markdown applies directly on qualifying items at ELEMIS UK with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-03T10:47:26Z",

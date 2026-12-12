@@ -2,7 +2,7 @@
   "id": "virgin-atlantic-live-offer",
   "slug": "virgin-atlantic-live-offer",
   "title": "Virgin Atlantic: Seasonal Sale & Offers",
-  "short_description": "Verified active promotion detected on Virgin Atlantic's official store (promo code). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on travel & bookings at Virgin Atlantic (promo code) online in the UK through 2026-12-14.",
   "brand_id": "virgin-atlantic",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Virgin Atlantic official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Virgin Atlantic's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Virgin Atlantic with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

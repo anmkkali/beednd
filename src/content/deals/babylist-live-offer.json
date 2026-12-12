@@ -2,7 +2,7 @@
   "id": "babylist-live-offer",
   "slug": "babylist-live-offer",
   "title": "Babylist: Seasonal Offers on Baby Care & Apparel",
-  "short_description": "Verified active promotion detected on Babylist's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save seasonal sale on kids & baby essentials at Babylist (Black Friday) online and in-store in New York, Los Angeles, Chicago (the US) through 2026-12-01.",
   "brand_id": "babylist",
   "country": "US",
   "cities": [
@@ -24,8 +24,8 @@
   "badge_text": "Sale Live",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Auto-verified from Babylist official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible kids & baby essentials on Babylist's official storefront (online and in-store) through 2026-12-01.",
+    "Markdown applies directly on qualifying items at Babylist with no separate code required."
   ],
   "start_date": "2026-11-28T20:10:57Z",
   "end_date": "2026-12-01T08:00:37Z",

@@ -2,7 +2,7 @@
   "id": "lookfantastic-live-offer",
   "slug": "lookfantastic-live-offer",
   "title": "LOOKFANTASTIC: Flat 50% Off Sale",
-  "short_description": "Verified active promotion detected on LOOKFANTASTIC's official store (up to 50% off). Confirm exclusions at checkout.",
+  "short_description": "Save flat 50% off on beauty & skincare at LOOKFANTASTIC (up to 50% off) online in the UK through 2026-12-14.",
   "brand_id": "lookfantastic",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Flat 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from LOOKFANTASTIC official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible beauty & skincare on LOOKFANTASTIC's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at LOOKFANTASTIC with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-14T23:59:00Z",

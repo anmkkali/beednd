@@ -1,0 +1,62 @@
+{
+  "id": "capital-one-shopping-retail-boosts-us",
+  "slug": "capital-one-shopping-retail-boosts-us",
+  "title": "Capital One Shopping & Cardholder Offers: Elevated Portal Cashback Boosts (US)",
+  "short_description": "Stack Capital One Shopping portal rewards and Capital One Offers with Target Circle and US retail holiday promo codes for extra statement credits.",
+  "brand_id": "target",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "badge_text": "Capital One Boosts",
+  "numeric_discount_percent": 10,
+  "seo_title": "Capital One Shopping Offers & Retail Boosts (Dec 2026) — US Stack",
+  "seo_description": "How to use Capital One Shopping rewards and Capital One cardholder portal boosts on Target and US retail holiday sales.",
+  "bank_details": {
+    "bank_id": "capitalone",
+    "bank_name": "Capital One",
+    "eligible_cards": [
+      "Capital One Venture X",
+      "Capital One Savor",
+      "Capital One Quicksilver"
+    ],
+    "card_tier": "Venture / Savor / Quicksilver",
+    "cashback_percent": 10
+  },
+  "terms_and_conditions": [
+    "Click through from your Capital One Offers dashboard or Capital One Shopping extension before checkout.",
+    "Combines with eligible retailer sale prices and Target Circle promotions.",
+    "Rewards post as statement credits or gift card redemptions per Capital One program terms."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://capitaloneshopping.com/",
+  "affiliate_url": "https://capitaloneshopping.com/",
+  "last_verified_at": "2026-12-12T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=capitalone.com&sz=128",
+    "alt": "Capital One Shopping Boosts"
+  },
+  "tags": [
+    "capital one shopping offers",
+    "capital one cardholder boosts",
+    "target cashback stack us",
+    "us bank deals"
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "center-parcs-uk-live-offer",
   "slug": "center-parcs-uk-live-offer",
   "title": "Center Parcs UK: Up to 20% Off Sale",
-  "short_description": "Verified active promotion detected on Center Parcs UK's official store (Save up to 20%). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on travel & bookings at Center Parcs UK (Save up to 20%) online in the UK through 2026-12-14.",
   "brand_id": "center-parcs-uk",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from Center Parcs UK official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible travel & bookings on Center Parcs UK's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Center Parcs UK with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
   "end_date": "2026-12-14T23:59:00Z",

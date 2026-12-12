@@ -2,7 +2,7 @@
   "id": "diners-live-offer",
   "slug": "diners-live-offer",
   "title": "Diners: Up to 50% Off Sale",
-  "short_description": "Verified active promotion detected on Diners's official store (Up to 50% Off). Confirm exclusions at checkout.",
+  "short_description": "Save up to 50% off on fashion & apparel at Diners (Up to 50% Off) online and in-store in Karachi, Lahore, Islamabad (Pakistan) through 2026-12-14.",
   "brand_id": "diners",
   "country": "PK",
   "cities": [
@@ -24,8 +24,8 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Auto-verified from Diners official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on Diners's official storefront (online and in-store) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Diners with no separate code required."
   ],
   "start_date": "2026-11-29T06:53:58Z",
   "end_date": "2026-12-14T23:59:00Z",

@@ -2,7 +2,7 @@
   "id": "allsaints-live-offer",
   "slug": "allsaints-live-offer",
   "title": "AllSaints: Up to 20% Off Seasonal Sale",
-  "short_description": "Verified active promotion detected on AllSaints's official store (Black Friday). Confirm exclusions at checkout.",
+  "short_description": "Save up to 20% off on fashion & apparel at AllSaints (Black Friday) online in the UK through 2026-12-03.",
   "brand_id": "allsaints",
   "country": "GB",
   "cities": [],
@@ -18,8 +18,8 @@
   "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Auto-verified from AllSaints official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Applies to eligible fashion & apparel on AllSaints's official storefront (online) through 2026-12-03.",
+    "Markdown applies directly on qualifying items at AllSaints with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
   "end_date": "2026-12-03T10:47:26Z",
