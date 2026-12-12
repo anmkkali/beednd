@@ -1,7 +1,7 @@
 {
   "id": "mewmewshop-bd-live-offer",
   "slug": "mewmewshop-bd-live-offer",
-  "title": "MewMewShop BD: Up to 36% Off Sale",
+  "title": "MewMewShop BD: Up to 13% Off Sale",
   "short_description": "Save up to 36% off on pet food & supplies at MewMewShop BD (5% OFF) online in Bangladesh through 2026-12-14.",
   "brand_id": "mewmewshop-bd",
   "country": "BD",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 36% OFF",
-  "badge_text": "Up to 36% Off",
-  "numeric_discount_percent": 36,
+  "discount_value": "UP TO 13% OFF",
+  "badge_text": "Up to 13% Off",
+  "numeric_discount_percent": 13,
   "terms_and_conditions": [
     "Applies to eligible pet food & supplies on MewMewShop BD's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at MewMewShop BD with no separate code required."
   ],
   "start_date": "2026-12-06T01:57:12Z",
-  "end_date": "2026-12-14T23:59:00Z",
+  "end_date": "2026-12-15T23:59:00Z",
   "source_url": "https://www.mewmewshopbd.com/",
   "affiliate_url": "https://www.mewmewshopbd.com/",
-  "last_verified_at": "2026-12-11T18:47:41Z",
+  "last_verified_at": "2026-12-12T10:49:02Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

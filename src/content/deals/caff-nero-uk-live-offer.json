@@ -1,8 +1,8 @@
 {
   "id": "caff-nero-uk-live-offer",
   "slug": "caff-nero-uk-live-offer",
-  "title": "Caffè Nero UK: Up to 25% Off Sale",
-  "short_description": "Save up to 25% off on dining & food orders at Caffè Nero UK (BLACK FRIDAY) online in the UK through 2026-12-14.",
+  "title": "Caff\u00e8 Nero UK: Up to 25% Off Sale",
+  "short_description": "Save up to 25% off on dining & food orders at Caff\u00e8 Nero UK (BLACK FRIDAY) online in the UK through 2026-12-14.",
   "brand_id": "caff-nero-uk",
   "country": "GB",
   "cities": [],
@@ -18,14 +18,14 @@
   "badge_text": "Up to 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Applies to eligible dining & food orders on Caffè Nero UK's official storefront (online) through 2026-12-14.",
-    "Markdown applies directly on qualifying items at Caffè Nero UK with no separate code required."
+    "Applies to eligible dining & food orders on Caff\u00e8 Nero UK's official storefront (online) through 2026-12-14.",
+    "Markdown applies directly on qualifying items at Caff\u00e8 Nero UK with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-12-14T23:59:00Z",
+  "end_date": "2026-12-15T23:59:00Z",
   "source_url": "https://www.caffenero.com/uk",
   "affiliate_url": "https://www.caffenero.com/uk",
-  "last_verified_at": "2026-12-11T18:47:41Z",
+  "last_verified_at": "2026-12-12T10:49:02Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -33,7 +33,7 @@
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=caffenero.com&sz=128",
-    "alt": "Caffè Nero UK"
+    "alt": "Caff\u00e8 Nero UK"
   },
   "tags": [
     "all-items"
