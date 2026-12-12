@@ -32,6 +32,22 @@ export async function getStaticPaths() {
       deal.data.status === 'active' &&
       (!deal.data.end_date || Number.isNaN(Date.parse(deal.data.end_date)) || Date.parse(deal.data.end_date) >= nowMs);
     const otherBrandDealsCount = Math.max(0, totalBrandActive - (isSelfActive ? 1 : 0));
+    const relatedDeals = deals
+      .filter((other) => {
+        if (other.data.slug === deal.data.slug || other.data.brand_id === deal.data.brand_id) return false;
+        if (other.data.status !== 'active') return false;
+        if (other.data.end_date && !Number.isNaN(Date.parse(other.data.end_date)) && Date.parse(other.data.end_date) < nowMs) return false;
+        const sameMarket = other.data.country === deal.data.country || other.data.country === 'GLOBAL';
+        return sameMarket && other.data.category === deal.data.category;
+      })
+      .sort((a, b) => (a.data.country === deal.data.country ? -1 : 1) - (b.data.country === deal.data.country ? -1 : 1))
+      .slice(0, 4)
+      .map((other) => ({
+        slug: other.data.slug,
+        title: other.data.title,
+        brandName: brandMap.get(other.data.brand_id)?.name || other.data.brand_id,
+        badge: other.data.badge_text || other.data.discount_value || 'Live Offer',
+      }));
     return {
       params: { slug: deal.data.slug },
       props: {
@@ -39,12 +55,13 @@ export async function getStaticPaths() {
         brand: b,
         relatedBlogs,
         otherBrandDealsCount,
+        relatedDeals,
       },
     };
   });
 }
 
-const { deal, brand, relatedBlogs, otherBrandDealsCount = 0 } = Astro.props;
+const { deal, brand, relatedBlogs, otherBrandDealsCount = 0, relatedDeals = [] } = Astro.props;
 const countryLabel = deal.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(deal.country)?.name || deal.country;
 const brandLabel = brand?.name || deal.brand_id;
 const cleanTitle = deal.title.toLowerCase().startsWith(brandLabel.toLowerCase()) ? deal.title : `${brandLabel} — ${deal.title}`;
@@ -284,6 +301,33 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
       </>
     )}
 
+    <!-- Quick Summary Table (Featured Snippet & 2-Second Scan) -->
+    <div class="mt-6 overflow-x-auto border editorial-rule bg-base-900/25">
+      <table class="w-full text-left text-[13.5px]">
+        <tbody class="divide-y divide-[rgb(var(--ink)/0.1)]">
+          <tr>
+            <th class="w-40 px-4 py-2.5 font-semibold text-ink-muted">Offer</th>
+            <td class="px-4 py-2.5 font-semibold text-ink">{displayBadge} at {brandLabel}</td>
+          </tr>
+          <tr>
+            <th class="px-4 py-2.5 font-semibold text-ink-muted">Promo Code</th>
+            <td class="px-4 py-2.5 font-mono text-ink">{deal.promo_code ? deal.promo_code : 'No code required (auto-applied)'}</td>
+          </tr>
+          <tr>
+            <th class="px-4 py-2.5 font-semibold text-ink-muted">Eligibility</th>
+            <td class="px-4 py-2.5 text-ink">
+              {countryLabel} · {deal.channels.join(' & ')}
+              {deal.bank_details && ` · ${deal.bank_details.bank_name}`}
+            </td>
+          </tr>
+          <tr>
+            <th class="px-4 py-2.5 font-semibold text-ink-muted">Last Verified</th>
+            <td class="px-4 py-2.5 text-ink">{deal.last_verified_at.split('T')[0]}{deal.end_date ? ` (Ends ${deal.end_date.split('T')[0]})` : ''}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
     <!-- How to Claim & Saving Guide -->
     <div class="mt-8 border-t editorial-rule pt-6">
       <h2 class="text-2xl text-ink mb-3">How to Claim This {brandLabel} Offer</h2>
@@ -368,6 +412,35 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
       </div>
     )}
   </article>
+
+  {relatedDeals.length > 0 && (
+    <section class="mt-8 border-t editorial-rule pt-6" aria-labelledby="related-deals-heading">
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+        <h2 id="related-deals-heading" class="text-2xl text-ink">
+          Related {countryLabel} {deal.category.replaceAll('-', ' ')} Deals
+        </h2>
+        <a href={`/categories/${deal.category}/`} class="text-[13px] font-semibold text-ink hover:underline">
+          Browse all &rarr;
+        </a>
+      </div>
+      <div class="grid gap-3 sm:grid-cols-2">
+        {relatedDeals.map((rel) => (
+          <a
+            href={`/deals/${rel.slug}/`}
+            class="group flex flex-col justify-between border editorial-rule bg-base-900/25 p-4 transition-colors hover:bg-base-900/60"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11.5px] font-semibold uppercase tracking-[0.08em] text-ink-muted">{rel.brandName}</span>
+                <span class="border editorial-rule px-2 py-0.5 text-[11px] font-semibold text-ink">{rel.badge}</span>
+              </div>
+              <p class="mt-1.5 line-clamp-2 text-[14.5px] font-semibold text-ink group-hover:underline">{rel.title}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   <BrandBlogGuide brandName={brandLabel} posts={relatedBlogs} class="mt-8" />
 

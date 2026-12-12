@@ -15,14 +15,18 @@ export async function getStaticPaths() {
   return banks.map((bank) => {
     const bankDeals = deals.filter((d) => d.data.bank_details?.bank_id === bank.data.id);
     const partners = [...new Set(bankDeals.map((d) => d.data.brand_id))].map((id) => brandMap.get(id)).filter(Boolean);
+    const peerBanks = banks
+      .filter((other) => other.data.country === bank.data.country && other.data.short_code !== bank.data.short_code)
+      .slice(0, 8)
+      .map((other) => ({ name: other.data.name, slug: other.data.short_code }));
     return {
       params: { slug: bank.data.short_code },
-      props: { bank: bank.data, deals: bankDeals, partners, brandMap },
+      props: { bank: bank.data, deals: bankDeals, partners, brandMap, peerBanks },
     };
   });
 }
 
-const { bank, deals, partners, brandMap } = Astro.props;
+const { bank, deals, partners, brandMap, peerBanks = [] } = Astro.props;
 ---
 
 <BaseLayout
@@ -78,6 +82,29 @@ const { bank, deals, partners, brandMap } = Astro.props;
     )}
   </div>
 
+  {peerBanks.length > 0 && (
+    <section class="mt-8 border-t editorial-rule pt-6" aria-labelledby="peer-banks-heading">
+      <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <h2 id="peer-banks-heading" class="text-xl text-ink">
+          More Bank Card Discounts in {countryByCode.get(bank.country)?.name || bank.country}
+        </h2>
+        <a href="/near-me/" class="text-[13px] font-semibold text-ink hover:underline">
+          View Near Me Map &rarr;
+        </a>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        {peerBanks.map((pb) => (
+          <a
+            href={`/banks/${pb.slug}/`}
+            class="border editorial-rule bg-base-900/30 px-3 py-1.5 text-[13px] font-medium text-ink transition-colors hover:border-ink hover:bg-base-900"
+          >
+            {pb.name} Deals
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
   <div id="bank-deals" class="scroll-mt-24 border-t editorial-rule">
     {deals.length > 0 ? (
       deals.map((deal) => (
@@ -93,5 +120,28 @@ const { bank, deals, partners, brandMap } = Astro.props;
       </div>
     )}
   </div>
+
+  {peerBanks.length > 0 && (
+    <section class="mt-8 border-t editorial-rule pt-6" aria-labelledby="peer-banks-heading">
+      <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <h2 id="peer-banks-heading" class="text-xl text-ink">
+          More Bank Card Discounts in {countryByCode.get(bank.country)?.name || bank.country}
+        </h2>
+        <a href="/near-me/" class="text-[13px] font-semibold text-ink hover:underline">
+          View Near Me Map &rarr;
+        </a>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        {peerBanks.map((pb) => (
+          <a
+            href={`/banks/${pb.slug}/`}
+            class="border editorial-rule bg-base-900/30 px-3 py-1.5 text-[13px] font-medium text-ink transition-colors hover:border-ink hover:bg-base-900"
+          >
+            {pb.name} Deals
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
   <Pagination target="bank-deals" />
 </BaseLayout>
