@@ -193,7 +193,7 @@ const structuredData = [
               </div>
               <div class="mt-4 flex flex-wrap items-center gap-2.5 pt-2">
                 <a
-                  href={`/deals/${deal.slug}/`}
+                  href={`/deals/${deal.data.slug}/`}
                   class="inline-flex items-center gap-1.5 bg-ink px-3.5 py-1.5 text-[12.5px] font-semibold text-base-950 transition-opacity hover:opacity-90"
                 >
                   View Offer
@@ -201,7 +201,7 @@ const structuredData = [
                 </a>
                 {brand && (
                   <a
-                    href={`/brands/${brand.slug}/`}
+                    href={`/brands/${brand.data.slug}/`}
                     class="inline-flex items-center border editorial-rule px-3 py-1.5 text-[12.5px] font-medium text-ink transition-colors hover:bg-base-900"
                   >
                     All {brand.data.name} Deals
