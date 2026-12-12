@@ -1,5 +1,13 @@
 ---
 import LegalPage from '../components/common/LegalPage.astro';
+import { getCollection } from 'astro:content';
+
+const [brands, activeDeals] = await Promise.all([
+  getCollection('brands'),
+  getCollection('deals', ({ data }) => data.status === 'active'),
+]);
+const brandCountLabel = `${Math.floor(brands.length / 10) * 10}+`;
+const dealCountLabel = `${Math.floor(activeDeals.length / 10) * 10}+`;
 ---
 
 <LegalPage
@@ -39,7 +47,7 @@ import LegalPage from '../components/common/LegalPage.astro';
     Every offer links straight to the brand’s official store via <code>/go/</code> so you can confirm live stock and final checkout pricing with confidence.
   </p>
 
-  <h2>18+ Countries, 710+ Brands &amp; 11 Categories</h2>
+  <h2>18+ Countries, {brandCountLabel} Brands &amp; {dealCountLabel} Verified Offers</h2>
   <p>
     BeeDND automatically adapts to visitors from <strong>Pakistan, the US, UK, UAE, Saudi Arabia, Qatar, Kenya, India, South Africa, the Netherlands, Germany, Turkey, Canada, Nigeria, Bangladesh, Singapore, Japan,</strong> and global markets. We organize verified offers across 11 core categories — <strong>Fashion, Footwear, Kids &amp; Baby, AI Tools, Tech &amp; Electronics, Beauty &amp; Wellness, Food &amp; Dining, Travel &amp; Hotels, Pets, Groceries,</strong> and <strong>Health &amp; Labs</strong> — alongside our dedicated <a href="/banks/">Bank Deals Hub</a>.
   </p>
