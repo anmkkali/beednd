@@ -23,6 +23,12 @@ export async function getStaticPaths() {
       filter: (d: any) => !!d.data.is_trending,
     },
     {
+      slug: 'freebies',
+      title: 'Freebies & 100% Free Tools',
+      description: 'Verified 100% free tools, free starter plans, and zero-cost brand freebies on BeeDND.',
+      filter: (d: any) => d.data.offer_kind === 'free' || d.data.discount_type === 'free' || /100%\s*free|freebie/i.test(d.data.discount_value || ''),
+    },
+    {
       slug: 'free-trials',
       title: 'Free Trials & Free Plans',
       description: 'Verified free trials, starter credits, and free plans across AI tools and software.',
@@ -33,6 +39,12 @@ export async function getStaticPaths() {
       title: 'Verified Promo Codes',
       description: 'Working promo codes and coupon codes verified directly from official brand stores.',
       filter: (d: any) => dealKind(d.data) === 'promo',
+    },
+    {
+      slug: 'discounts',
+      title: 'Verified Brand Discounts',
+      description: 'Active percentage-off brand discounts and seasonal markdowns verified on official stores.',
+      filter: (d: any) => dealKind(d.data) === 'discount',
     },
     {
       slug: 'vouchers',

@@ -19,9 +19,13 @@ const allBrands = await getCollection('brands');
 const activeBrandIds = new Set(allDeals.map((d) => d.data.brand_id));
 const brandsWithDeals = allBrands.filter((b) => activeBrandIds.has(b.data.id));
 
+const isFreebie = (d: (typeof allDeals)[number]) =>
+  d.data.offer_kind === 'free' || d.data.discount_type === 'free' || /100%\s*free|freebie/i.test(d.data.discount_value || '');
+
 const dealsMeta = allDeals.map((d) => ({
   m: d.data.country || 'GLOBAL',
   k: dealKind(d.data),
+  f: isFreebie(d),
   t: !!d.data.is_trending,
   s: d.data.deal_type === 'in-store' || (d.data.channels || []).includes('in-store'),
   b: !!d.data.bank_details,
@@ -35,10 +39,12 @@ const brandsMeta = brandsWithDeals.map((b) => ({
 
 const counts: Record<string, number> = {
   'all': allDeals.length,
-  'trending': allDeals.filter((d) => d.data.is_trending).length,
   'brands': brandsWithDeals.length,
+  'trending': allDeals.filter((d) => d.data.is_trending).length,
+  'freebies': allDeals.filter(isFreebie).length,
   'trial': allDeals.filter((d) => dealKind(d.data) === 'trial').length,
   'promo-code': allDeals.filter((d) => dealKind(d.data) === 'promo').length,
+  'discounts': allDeals.filter((d) => dealKind(d.data) === 'discount').length,
   'voucher': allDeals.filter((d) => dealKind(d.data) === 'voucher').length,
   'store-sale': allDeals.filter((d) => d.data.deal_type === 'in-store' || (d.data.channels || []).includes('in-store')).length,
   'bank-deals': allDeals.filter((d) => !!d.data.bank_details).length,
@@ -49,12 +55,17 @@ categories.forEach((cat) => {
   categoryCounts.set(cat.id, allDeals.filter((d) => d.data.category === cat.id).length);
 });
 
-const quickLinks = [
+const topPrimaryLinks = [
   { label: 'All offers', href: '/', icon: 'grid', key: 'all', i18n: 'all_offers' },
-  { label: 'Trending', href: '/trending/', icon: 'trending', key: 'trending', i18n: 'trending' },
   { label: 'Browse Brands', href: '/brands/', icon: 'store', key: 'brands', i18n: 'browse_brands' },
+];
+
+const offerTypeLinks = [
+  { label: 'Trending', href: '/trending/', icon: 'trending', key: 'trending', i18n: 'trending' },
+  { label: 'Freebies', href: '/freebies/', icon: 'gift', key: 'freebies', i18n: 'freebies' },
   { label: 'Free trials', href: '/free-trials/', icon: 'sparkle', key: 'trial', i18n: 'free_trials' },
   { label: 'Promo codes', href: '/promo-codes/', icon: 'ticket', key: 'promo-code', i18n: 'promo_codes' },
+  { label: 'Discounts', href: '/discounts/', icon: 'tag', key: 'discounts', i18n: 'discounts' },
   { label: 'Vouchers', href: '/vouchers/', icon: 'tag', key: 'voucher', i18n: 'vouchers' },
   { label: 'Store sales', href: '/store-sales/', icon: 'store', key: 'store-sale', i18n: 'store_sales' },
   { label: 'Bank deals', href: '/banks/', icon: 'card', key: 'bank-deals', i18n: 'bank_deals' },
@@ -92,8 +103,8 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
   </div>
 
   <div class="sb-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 pb-10">
-    <nav class="space-y-0.5 pt-3" aria-label="Offer types">
-      {quickLinks.map((link) => (
+    <nav class="space-y-0.5 pt-3" aria-label="Categories">
+      {topPrimaryLinks.map((link) => (
         <a href={link.href} data-sb-link data-astro-prefetch class="sb-link group" title={link.label}>
           <Icon name={link.icon} class="h-[18px] w-[18px] shrink-0" />
           <span class="sb-label truncate" data-i18n={link.i18n}>{link.label}</span>
@@ -102,16 +113,7 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
           </span>
         </a>
       ))}
-      <a href="/near-me/" data-sb-link data-astro-prefetch class="sb-link group" title="Deals Near Me">
-        <Icon name="location" class="h-[18px] w-[18px] shrink-0 text-[#d99b00]" />
-        <span class="sb-label truncate">Deals Near Me</span>
-        <span class="sb-badge ml-auto rounded-full bg-[#f8be24] px-2 py-0.5 text-[10px] font-bold text-[#141413]">LIVE</span>
-      </a>
-    </nav>
 
-    <p class="sb-heading mb-2 mt-7 px-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="categories">Categories</p>
-
-    <nav class="space-y-0.5" aria-label="Categories">
       {categories.map((category) => (
         <details class="sb-cat group" data-category={category.id}>
           <summary class="sb-link cursor-pointer list-none group" data-sb-summary title={category.name}>
@@ -145,6 +147,18 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
             ))}
           </div>
         </details>
+      ))}
+    </nav>
+
+    <nav class="mt-4 space-y-0.5 border-t editorial-rule pt-4" aria-label="Offer types">
+      {offerTypeLinks.map((link) => (
+        <a href={link.href} data-sb-link data-astro-prefetch class="sb-link group" title={link.label}>
+          <Icon name={link.icon} class="h-[18px] w-[18px] shrink-0" />
+          <span class="sb-label truncate" data-i18n={link.i18n}>{link.label}</span>
+          <span data-sb-count={link.key} class="sb-badge ml-auto rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted group-hover:text-ink">
+            {counts[link.key] ?? 0}
+          </span>
+        </a>
       ))}
     </nav>
 
@@ -277,10 +291,12 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
 
       const map: Record<string, number> = {
         all: deals.length,
-        trending: deals.filter((d) => d.t).length,
         brands: brands.length,
+        trending: deals.filter((d) => d.t).length,
+        freebies: deals.filter((d) => d.f).length,
         trial: deals.filter((d) => d.k === 'trial').length,
         'promo-code': deals.filter((d) => d.k === 'promo').length,
+        discounts: deals.filter((d) => d.k === 'discount').length,
         voucher: deals.filter((d) => d.k === 'voucher').length,
         'store-sale': deals.filter((d) => d.s).length,
         'bank-deals': deals.filter((d) => d.b).length,

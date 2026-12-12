@@ -1,0 +1,23 @@
+{
+  "id": "all-done",
+  "name": "All-Done",
+  "slug": "all-done",
+  "logo_url": "https://www.google.com/s2/favicons?domain=all-done.xyz&sz=128",
+  "website_url": "https://all-done.xyz/",
+  "country": "GLOBAL",
+  "categories": [
+    "ai-tools",
+    "tech-electronics"
+  ],
+  "short_bio": "100% free online AI, ATS resume, image editing, PDF, and presentation tools with no sign-up or watermark.",
+  "known_for": [
+    "Free ATS Resume & CV Builder",
+    "Free AI Image Generator & Background Remover",
+    "Lossless Image Compressor & PDF Tools",
+    "Free AI Presentation Maker"
+  ],
+  "serving_regions": "Worldwide (Free browser-based tools, no login required)",
+  "target_audience": "Job seekers, students, e-commerce sellers, content creators, and small businesses looking for fast browser-based AI and document utilities without subscriptions.",
+  "customer_favorites": "ATS CV Builder, Free ATS Score Checker, Background Remover, Lossless Image Compressor, AI Image Generator, AI Presentation Maker, and PDF Compressor.",
+  "about": "All-Done (all-done.xyz) is a free browser-based AI and productivity toolkit offering ATS-friendly CV building, resume keyword optimization, AI image generation, one-click background removal, lossless image compression, AI slide deck creation, and PDF compression — completely free with no account required."
+}
