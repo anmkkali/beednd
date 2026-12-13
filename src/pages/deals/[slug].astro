@@ -6,6 +6,7 @@ import BrandAbout from '../../components/common/BrandAbout.astro';
 import BrandBlogGuide from '../../components/common/BrandBlogGuide.astro';
 import Icon from '../../components/common/Icon.astro';
 import AdSlot from '../../components/ads/AdSlot.astro';
+import SimilarDealsSidebar from '../../components/deals/SimilarDealsSidebar.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 import { getBrandBlogs } from '../../utils/brandBlogs';
@@ -54,6 +55,46 @@ export async function getStaticPaths() {
         brandName: brandMap.get(other.data.brand_id)?.name || other.data.brand_id,
         badge: other.data.badge_text || other.data.discount_value || 'Live Offer',
       }));
+
+    const seenSimilarBrands = new Set<string>([deal.data.brand_id]);
+    const similarSidebarItems: Array<{
+      href: string;
+      brandName: string;
+      brandLogo?: string;
+      badge: string;
+      categoryLabel: string;
+      countryLabel: string;
+    }> = [];
+    const sameCatActive = deals
+      .filter((other) => {
+        if (other.data.brand_id === deal.data.brand_id) return false;
+        if (other.data.category !== deal.data.category) return false;
+        if (other.data.status !== 'active') return false;
+        if (other.data.end_date && !Number.isNaN(Date.parse(other.data.end_date)) && Date.parse(other.data.end_date) < nowMs) return false;
+        return true;
+      })
+      .sort((a, b) => {
+        const aCountryScore = a.data.country === deal.data.country ? 0 : a.data.country === 'GLOBAL' ? 1 : 2;
+        const bCountryScore = b.data.country === deal.data.country ? 0 : b.data.country === 'GLOBAL' ? 1 : 2;
+        if (aCountryScore !== bCountryScore) return aCountryScore - bCountryScore;
+        return (b.data.is_affiliate ? 1 : 0) - (a.data.is_affiliate ? 1 : 0);
+      });
+    const catNice = deal.data.category.replaceAll('-', ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+    for (const other of sameCatActive) {
+      if (seenSimilarBrands.has(other.data.brand_id)) continue;
+      seenSimilarBrands.add(other.data.brand_id);
+      const ob = brandMap.get(other.data.brand_id);
+      similarSidebarItems.push({
+        href: `/deals/${other.data.slug}/`,
+        brandName: ob?.name || other.data.brand_id,
+        brandLogo: ob?.logo_url,
+        badge: other.data.badge_text || other.data.discount_value || 'Live Offer',
+        categoryLabel: catNice,
+        countryLabel: other.data.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(other.data.country)?.name || other.data.country,
+      });
+      if (similarSidebarItems.length >= 8) break;
+    }
+
     return {
       params: { slug: deal.data.slug },
       props: {
@@ -62,13 +103,14 @@ export async function getStaticPaths() {
         relatedBlogs,
         otherBrandDealsCount,
         relatedDeals,
+        similarSidebarItems,
         canonicalSlug: duplicateCanonicalMap.get(deal.data.slug) || null,
       },
     };
   });
 }
 
-const { deal, brand, relatedBlogs, otherBrandDealsCount = 0, relatedDeals = [], canonicalSlug = null } = Astro.props;
+const { deal, brand, relatedBlogs, otherBrandDealsCount = 0, relatedDeals = [], similarSidebarItems = [], canonicalSlug = null } = Astro.props;
 const countryLabel = deal.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(deal.country)?.name || deal.country;
 const brandLabel = brand?.name || deal.brand_id;
 const cleanTitle = deal.title.toLowerCase().startsWith(brandLabel.toLowerCase()) ? deal.title : `${brandLabel} — ${deal.title}`;
@@ -191,6 +233,9 @@ const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
   </nav>
 
   <AdSlot slotType="leaderboard" />
+
+  <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+    <div class="min-w-0 lg:col-span-8">
 
   {deal.banner_image && (
     <div class="mb-6 overflow-hidden border editorial-rule bg-base-900">
@@ -485,4 +530,15 @@ const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
       ))}
     </div>
   </section>
+    </div>
+
+    <aside class="space-y-5 lg:sticky lg:top-20 lg:col-span-4" aria-label="Similar deals and partner offers">
+      <SimilarDealsSidebar
+        items={similarSidebarItems}
+        categorySlug={deal.category}
+        categoryLabel={deal.category.replaceAll('-', ' ').replace(/\b\w/g, (c) => c.toUpperCase())}
+      />
+      <AdSlot slotType="rectangle" />
+    </aside>
+  </div>
 </BaseLayout>

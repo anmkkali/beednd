@@ -387,7 +387,8 @@ const structuredData = [
       };
 
       let current = 'all';
-      let personalizedOnce = false;
+      let clickRot = 0;
+      let wasNewTab = false;
       const visitRot = getVisitRotationSeed();
 
       function matches(wrapper: HTMLElement, type: string) {
@@ -424,30 +425,37 @@ const structuredData = [
         return out;
       }
 
-      function rotateTrendingOnVisit() {
+      function rotateTrendingOnVisit(rotStep: number) {
         if (!feed || current === 'new') return;
-        // Keep SSR order on first cold paint to prevent Mobile CLS; rotate on subsequent visits
-        if (visitRot <= 1) return;
         const brandTrending: HTMLElement[] = [];
         const affTrending: HTMLElement[] = [];
         const gadgetTrending: HTMLElement[] = [];
+        const affRegular: HTMLElement[] = [];
         const regular: HTMLElement[] = [];
         wrappers.forEach((w) => {
           if (w.dataset.trending === 'true') {
             if (w.dataset.productGadget === 'true') gadgetTrending.push(w);
             else if (w.dataset.affiliate === 'true') affTrending.push(w);
             else brandTrending.push(w);
+          } else if (w.dataset.affiliate === 'true') {
+            affRegular.push(w);
           } else {
             regular.push(w);
           }
         });
         const divBrands = diversifyByCategory(brandTrending);
         const divAffs = diversifyByCategory(affTrending);
-        const bOff = divBrands.length > 1 ? (visitRot * 2) % divBrands.length : 0;
-        const aOff = divAffs.length > 1 ? (visitRot * 2) % divAffs.length : 0;
-        const gOff = gadgetTrending.length > 1 ? visitRot % gadgetTrending.length : 0;
+        const divAffReg = diversifyByCategory(affRegular);
+        const divReg = diversifyByCategory(regular);
+        const bOff = divBrands.length > 1 ? (rotStep * 2) % divBrands.length : 0;
+        const aOff = divAffs.length > 1 ? (rotStep * 2) % divAffs.length : 0;
+        const arOff = divAffReg.length > 1 ? (rotStep * 2) % divAffReg.length : 0;
+        const rOff = divReg.length > 1 ? (rotStep * 3) % divReg.length : 0;
+        const gOff = gadgetTrending.length > 1 ? rotStep % gadgetTrending.length : 0;
         const rotBrands = [...divBrands.slice(bOff), ...divBrands.slice(0, bOff)];
         const rotAffs = [...divAffs.slice(aOff), ...divAffs.slice(0, aOff)];
+        const rotAffReg = [...divAffReg.slice(arOff), ...divAffReg.slice(0, arOff)];
+        const rotReg = [...divReg.slice(rOff), ...divReg.slice(0, rOff)];
         const rotGadgets = [...gadgetTrending.slice(gOff), ...gadgetTrending.slice(0, gOff)];
 
         // Mix diverse brands + affiliate deals prominently, with 1 gadget every 3 regular items
@@ -469,9 +477,23 @@ const structuredData = [
         }
         while (gi < rotGadgets.length) merged.push(rotGadgets[gi++]);
 
+        // Interleave remaining affiliate deals near the top of regular offers
+        const tail: HTMLElement[] = [];
+        let ari = 0;
+        let ri = 0;
+        let tSlot = 0;
+        while (ari < rotAffReg.length || ri < rotReg.length) {
+          if (ari < rotAffReg.length && (tSlot % 2 === 0 || ri >= rotReg.length)) {
+            tail.push(rotAffReg[ari++]);
+          } else if (ri < rotReg.length) {
+            tail.push(rotReg[ri++]);
+          }
+          tSlot++;
+        }
+
         const frag = document.createDocumentFragment();
         merged.forEach((w) => frag.appendChild(w));
-        diversifyByCategory(regular).forEach((w) => frag.appendChild(w));
+        tail.forEach((w) => frag.appendChild(w));
         feed.appendChild(frag);
       }
 
@@ -507,7 +529,9 @@ const structuredData = [
       }
 
       function refresh() {
+        const rotStep = visitRot + clickRot;
         if (current === 'new' && feed) {
+          wasNewTab = true;
           const sorted = [...wrappers].sort((a, b) => Number(b.dataset.ts || 0) - Number(a.dataset.ts || 0));
           const newOnly = sorted.filter((w) => matches(w, 'new'));
           const rest = sorted.filter((w) => !matches(w, 'new'));
@@ -515,13 +539,13 @@ const structuredData = [
           newOnly.forEach((w) => frag.appendChild(w));
           rest.forEach((w) => frag.appendChild(w));
           feed.appendChild(frag);
-        } else if (!personalizedOnce) {
-          rotateTrendingOnVisit();
+        } else if (rotStep > 1 || wasNewTab) {
+          wasNewTab = false;
+          rotateTrendingOnVisit(rotStep);
           personalizeFeed();
-          personalizedOnce = true;
         }
         wrappers.forEach((wrapper) => wrapper.classList.toggle('hidden', !matches(wrapper, current)));
-        dedupeFeedByBrand(wrappers, visitRot, shown);
+        dedupeFeedByBrand(wrappers, rotStep, shown);
         buttons.forEach((button) => {
           const active = button.dataset.typeFilter === current;
           button.classList.toggle('btn-primary', active);
@@ -599,6 +623,7 @@ const structuredData = [
       buttons.forEach((button) =>
         button.addEventListener('click', () => {
           current = button.dataset.typeFilter || 'all';
+          clickRot += 1;
           try {
             const url = new URL(window.location.href);
             if (current === 'all') url.searchParams.delete('type');

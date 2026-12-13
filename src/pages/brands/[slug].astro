@@ -7,6 +7,7 @@ import BrandAbout from '../../components/common/BrandAbout.astro';
 import BrandBlogGuide from '../../components/common/BrandBlogGuide.astro';
 import Pagination from '../../components/common/Pagination.astro';
 import AdSlot from '../../components/ads/AdSlot.astro';
+import SimilarDealsSidebar from '../../components/deals/SimilarDealsSidebar.astro';
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 import { getBrandBlogs } from '../../utils/brandBlogs';
@@ -18,6 +19,15 @@ export async function getStaticPaths() {
   const allBlogs = await getCollection('blog', ({ data }) => data.is_published);
   const nowMs = Date.now();
 
+  const activeDealsByBrand = new Map<string, typeof allDeals>();
+  for (const d of allDeals) {
+    if (d.data.status !== 'active') continue;
+    if (d.data.end_date && !Number.isNaN(Date.parse(d.data.end_date)) && Date.parse(d.data.end_date) < nowMs) continue;
+    const list = activeDealsByBrand.get(d.data.brand_id);
+    if (list) list.push(d);
+    else activeDealsByBrand.set(d.data.brand_id, [d]);
+  }
+
   return brands.map((brand) => {
     const brandDeals = allDeals.filter((d) => d.data.brand_id === brand.data.id);
     const liveDeals = brandDeals
@@ -28,14 +38,44 @@ export async function getStaticPaths() {
       .sort((a, b) => b.data.last_verified_at.localeCompare(a.data.last_verified_at));
     const relatedBlogs = getBrandBlogs(allBlogs, brand.data.id, brand.data.name);
 
+    const primaryCat = liveDeals[0]?.data.category || brand.data.categories[0] || '';
+    const catNice = primaryCat.replaceAll('-', ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+    const similarBrandItems = brands
+      .filter((other) => {
+        if (other.data.id === brand.data.id) return false;
+        const otherActive = activeDealsByBrand.get(other.data.id);
+        if (!otherActive || otherActive.length === 0) return false;
+        return other.data.categories.includes(primaryCat) || otherActive.some((d) => d.data.category === primaryCat);
+      })
+      .sort((a, b) => {
+        const aCountry = a.data.country === brand.data.country ? 0 : a.data.country === 'GLOBAL' ? 1 : 2;
+        const bCountry = b.data.country === brand.data.country ? 0 : b.data.country === 'GLOBAL' ? 1 : 2;
+        if (aCountry !== bCountry) return aCountry - bCountry;
+        const aAff = (activeDealsByBrand.get(a.data.id) || []).some((d) => d.data.is_affiliate) ? 1 : 0;
+        const bAff = (activeDealsByBrand.get(b.data.id) || []).some((d) => d.data.is_affiliate) ? 1 : 0;
+        return bAff - aAff;
+      })
+      .slice(0, 8)
+      .map((other) => {
+        const topDeal = (activeDealsByBrand.get(other.data.id) || [])[0];
+        return {
+          href: `/brands/${other.data.slug}/`,
+          brandName: other.data.name,
+          brandLogo: other.data.logo_url,
+          badge: topDeal?.data.badge_text || topDeal?.data.discount_value || 'Live Offer',
+          categoryLabel: catNice || 'Deals',
+          countryLabel: other.data.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(other.data.country)?.name || other.data.country,
+        };
+      });
+
     return {
       params: { slug: brand.data.slug },
-      props: { brand: brand.data, deals: liveDeals, expiredDeals, relatedBlogs },
+      props: { brand: brand.data, deals: liveDeals, expiredDeals, relatedBlogs, similarBrandItems, primaryCat, catNice },
     };
   });
 }
 
-const { brand, deals, expiredDeals, relatedBlogs } = Astro.props;
+const { brand, deals, expiredDeals, relatedBlogs, similarBrandItems = [], primaryCat = '', catNice = 'Deals' } = Astro.props;
 const countryName = brand.country === 'GLOBAL' ? 'Available worldwide' : countryByCode.get(brand.country)?.name || brand.country;
 const countryLabel = brand.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(brand.country)?.name || brand.country;
 const topOffer = deals[0]?.data.badge_text || deals[0]?.data.discount_value || 'Latest Sales & Promo Codes';
@@ -95,16 +135,19 @@ const { title: seoBrandTitle, description: seoBrandDesc } = buildClickableBrandM
   ignoreMarket={true}
   structuredData={structuredData}
 >
-  <div class="mb-6 border-b editorial-rule pb-6">
-    <nav class="mb-4 flex items-center gap-2 text-[13.5px] text-ink-muted" aria-label="Breadcrumb">
-      <a href="/" class="hover:text-ink hover:underline">Home</a>
-      <span>/</span>
-      <a href="/brands/" class="hover:text-ink hover:underline">Brands</a>
-      <span>/</span>
-      <span class="text-ink">{brand.name}</span>
-    </nav>
+  <nav class="mb-4 flex items-center gap-2 text-[13.5px] text-ink-muted" aria-label="Breadcrumb">
+    <a href="/" class="hover:text-ink hover:underline">Home</a>
+    <span>/</span>
+    <a href="/brands/" class="hover:text-ink hover:underline">Brands</a>
+    <span>/</span>
+    <span class="text-ink">{brand.name}</span>
+  </nav>
 
-    <AdSlot slotType="leaderboard" />
+  <AdSlot slotType="leaderboard" />
+
+  <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+    <div class="min-w-0 lg:col-span-8">
+      <div class="mb-6 border-b editorial-rule pb-6">
 
     {brand.banner_image && (
       <div class="mb-6 overflow-hidden border editorial-rule bg-base-900">
@@ -208,4 +251,15 @@ const { title: seoBrandTitle, description: seoBrandDesc } = buildClickableBrandM
       ))}
     </div>
   </section>
+    </div>
+
+    <aside class="space-y-5 lg:sticky lg:top-20 lg:col-span-4" aria-label="Similar brands and alternatives">
+      <SimilarDealsSidebar
+        items={similarBrandItems}
+        categorySlug={primaryCat}
+        categoryLabel={catNice}
+      />
+      <AdSlot slotType="rectangle" />
+    </aside>
+  </div>
 </BaseLayout>

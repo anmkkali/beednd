@@ -1,0 +1,57 @@
+---
+import BrandMark from '../common/BrandMark.astro';
+
+export interface SimilarDealItem {
+  href: string;
+  brandName: string;
+  brandLogo?: string;
+  badge: string;
+  categoryLabel: string;
+  countryLabel: string;
+}
+
+interface Props {
+  items: SimilarDealItem[];
+  categorySlug?: string;
+  categoryLabel: string;
+}
+
+const { items, categorySlug, categoryLabel } = Astro.props;
+---
+
+{items.length > 0 && (
+  <section class="border editorial-rule bg-base-900/20" aria-labelledby="similar-deals-heading">
+    <div class="flex items-center justify-between gap-2 border-b editorial-rule px-3.5 py-2.5">
+      <h2 id="similar-deals-heading" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
+        Similar Deals &amp; Alternatives
+      </h2>
+      {categorySlug && (
+        <a href={`/categories/${categorySlug}/`} class="text-[11px] font-semibold text-ink hover:underline">
+          All {categoryLabel} &rarr;
+        </a>
+      )}
+    </div>
+
+    <div class="divide-y divide-[rgb(var(--ink)/0.1)]">
+      {items.map((item) => (
+        <a
+          href={item.href}
+          class="group flex items-start gap-3 px-3.5 py-2.5 transition-colors hover:bg-base-900/55"
+        >
+          <BrandMark name={item.brandName} logoUrl={item.brandLogo} size="sm" class="mt-0.5 shrink-0" />
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-[13.5px] font-semibold text-ink group-hover:underline">
+              {item.brandName}
+            </p>
+            <span class="mt-1 inline-block border editorial-rule bg-base-900/60 px-2 py-0.5 text-[11px] font-medium text-ink">
+              {item.badge}
+            </span>
+            <p class="mt-1 truncate text-[11px] text-ink-muted">
+              #{item.categoryLabel} · {item.countryLabel}
+            </p>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
