@@ -1,5 +1,6 @@
 import { esc, jsonResponse, sendResendEmail } from './_resend.js';
 import { submissionReceivedTemplate } from './_templates.js';
+import { validateRealEmail } from './_email_guard.js';
 
 export async function onRequestPost({ request, env }) {
   try {
@@ -16,6 +17,10 @@ export async function onRequestPost({ request, env }) {
     const isUrl = (u) => /^https?:\/\/\S+\.\S+/.test(u);
     if (!title || !details || !isUrl(claimUrl) || !/^\S+@\S+\.\S+$/.test(email)) {
       return jsonResponse({ error: 'Please provide title, details, valid claim link and email.' }, 400);
+    }
+    const emailCheck = await validateRealEmail(email);
+    if (!emailCheck.ok) {
+      return jsonResponse({ error: emailCheck.error }, 400);
     }
     if (sourceUrl && !isUrl(sourceUrl)) {
       return jsonResponse({ error: 'Deal page link must start with http:// or https://' }, 400);

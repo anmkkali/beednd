@@ -435,7 +435,7 @@ const hiveSchema = [
     <!-- Section 4: Custom & Main Sponsorship Form (Exact Figma Golden Split Box) -->
     <section id="custom-sponsorship" class="mt-14 border border-[#141413] bg-[#f8be24] text-[#141413]">
       <div class="grid lg:grid-cols-12">
-        <div class="flex flex-col justify-between p-6 sm:p-10 lg:col-span-5 lg:border-r lg:border-[#141413]/25">
+        <div class="flex flex-col justify-center p-6 sm:p-10 lg:col-span-5 lg:border-r lg:border-[#141413]/25">
           <div>
             <p class="text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#141413]/80">
               Custom &amp; Main Sponsorships
@@ -446,19 +446,6 @@ const hiveSchema = [
             <p class="mt-4 text-[14px] leading-relaxed text-[#141413]/85">
               Book exclusive <strong>SPONSORED</strong> slots in our top global ticker bar, homepage hero spotlight, multi-country blog roundups, and <strong>Notify Me</strong> brand alert blasts.
             </p>
-            <div class="mt-6 space-y-2 text-[13px] text-[#141413]">
-              <p>Direct Sponsorship Desk: <a href="mailto:sponsor@beednd.com" class="font-bold underline">sponsor@beednd.com</a></p>
-              <p>Deal Submissions: <a href="mailto:nectar@beednd.com" class="font-bold underline">nectar@beednd.com</a></p>
-            </div>
-          </div>
-          <div class="mt-6">
-            <a
-              href="mailto:sponsor@beednd.com"
-              class="inline-flex items-center gap-2 bg-[#141413] px-5 py-3 text-[12.5px] font-bold text-white transition-opacity hover:opacity-90"
-            >
-              <Icon name="mail" class="h-4 w-4" />
-              <span>Email sponsor@beednd.com</span>
-            </a>
           </div>
         </div>
 
@@ -620,8 +607,23 @@ const hiveSchema = [
     const markets = String(fd.get('markets') || '').trim();
     const message = String(fd.get('message') || '').trim();
 
-    if (!name || !designation || !brand || !website || !/^\S+@\S+\.\S+$/.test(email) || !message) {
+    const DISPOSABLE_DOMAINS = new Set([
+      'mailinator.com', 'guerrillamail.com', 'guerrillamail.info', 'guerrillamail.org', 'guerrillamail.net',
+      'sharklasers.com', 'grr.la', '10minutemail.com', '10minutemail.net', 'temp-mail.org', 'temp-mail.io',
+      'tempmail.com', 'tempmail.net', 'tempmailo.com', 'tmpmail.org', 'tmpmail.net', 'yopmail.com',
+      'yopmail.fr', 'throwawaymail.com', 'trashmail.com', 'getnada.com', 'nada.email', 'dispostable.com',
+      'maildrop.cc', 'mintemail.com', 'mohmal.com', 'emailondeck.com', 'fakeinbox.com', 'mailnesia.com',
+      'mytemp.email', 'burnermail.io', 'tempr.email', 'discard.email', 'mailcatch.com', 'dropmail.me',
+      'harakirimail.com', 'mail.tm', 'mail.gw', '1secmail.com', '1secmail.org', '1secmail.net', 'emailfake.com',
+    ]);
+
+    if (!name || !designation || !brand || !website || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || !message) {
       setStatus('Please fill in all required fields including your designation, brand website, and valid work email.', false);
+      return;
+    }
+    const emailDomain = email.split('@')[1]?.toLowerCase() || '';
+    if (DISPOSABLE_DOMAINS.has(emailDomain)) {
+      setStatus('Temporary or disposable email addresses are not accepted. Please enter your real brand or regular email.', false);
       return;
     }
 
@@ -649,16 +651,20 @@ const hiveSchema = [
           type: 'contact',
           name: `${name} (${designation} @ ${brand})`,
           email,
-          subject: `Custom Sponsorship Request — ${brand}`,
+          topic: `Custom Sponsorship Request — ${brand}`,
           message: fullMessage,
           page: location.href,
         }),
       });
-      if (!res.ok) throw new Error(String(res.status));
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setStatus(data.error || 'Could not send request right now. Please try again shortly.', false);
+        return;
+      }
       form.reset();
       setStatus('Request sent! Our sponsorship desk (sponsor@beednd.com) will reply within 12 hours.', true);
     } catch {
-      setStatus('Could not send request right now. Please email sponsor@beednd.com directly.', false);
+      setStatus('Could not send request right now. Please try again shortly.', false);
     } finally {
       if (submitBtn) {
         submitBtn.disabled = false;

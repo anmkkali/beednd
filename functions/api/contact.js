@@ -1,5 +1,6 @@
 import { esc, jsonResponse, sendResendEmail } from './_resend.js';
 import { heyAutoReplyTemplate } from './_templates.js';
+import { validateRealEmail } from './_email_guard.js';
 
 export async function onRequestPost({ request, env }) {
   try {
@@ -13,6 +14,10 @@ export async function onRequestPost({ request, env }) {
 
     if (!name || !/^\S+@\S+\.\S+$/.test(email) || message.length < 5) {
       return jsonResponse({ error: 'Please enter your name, a valid email, and a message.' }, 400);
+    }
+    const emailCheck = await validateRealEmail(email);
+    if (!emailCheck.ok) {
+      return jsonResponse({ error: emailCheck.error }, 400);
     }
 
     const isSponsor = /sponsor|advertis|partner/i.test(topic);
