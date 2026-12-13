@@ -24,9 +24,103 @@ const grouped = categories.map((cat) => {
     .sort((a, b) => (dealCounts.get(b.data.id) || 0) - (dealCounts.get(a.data.id) || 0) || a.data.name.localeCompare(b.data.name));
   return { category: cat, brands: catBrands };
 }).filter((g) => g.brands.length > 0);
+
+const brandDirFaqs = [
+  {
+    country: 'ALL',
+    q: 'How many verified brands and active offers are listed on BeeDND (Dec 2026)?',
+    a: `BeeDND tracks ${brands.length} verified brands and ${deals.length} active offers across Fashion & Clothing, Footwear, AI Tools, Tech, Food & Dining, Travel, Groceries, Pets, and Health & Labs.`,
+  },
+  {
+    country: 'US',
+    q: 'Which US brands have the best promo codes and bank card offers on BeeDND?',
+    a: 'Top US brands on BeeDND include Best Buy, Walmart, Target, Nike, Aerie, Birddogs, BTOD, DoorDash (Chase), Dunkin’ & Resy (Amex), and 1-800-PetMeds—plus global AI tools like Synthesys, Claude, and Bolt.new.',
+  },
+  {
+    country: 'PK',
+    q: 'Which Pakistani clothing, footwear, and lab brands are on BeeDND?',
+    a: 'BeeDND tracks Khaadi, Sapphire, Gul Ahmed, J., Limelight, Nishat Linen, Daraz, Bata, Servis, Ndure, Chughtai Lab, IDC, and partner bank card discounts from HBL, Meezan Bank, Bank Alfalah, and UBL.',
+  },
+  {
+    country: 'GB',
+    q: 'Which UK brands and voucher codes can I browse on BeeDND?',
+    a: 'UK shoppers can browse Argos, Boots, Tesco, Sainsbury’s, Pret A Manger, Greggs, PizzaExpress, Zooplus UK, Next, and Monzo/Barclays/NatWest cashback stacking guides.',
+  },
+  {
+    country: 'AE',
+    q: 'Which UAE & Dubai brands offer active sales and bank card deals?',
+    a: 'Popular UAE brands include Noon, Amazon.ae, Carrefour UAE, 6thStreet, Namshi, Ounass, Sephora UAE, Talabat (ADCB), and Emirates NBD Bon Appétit dining partners.',
+  },
+  {
+    country: 'IN',
+    q: 'Which Indian brands and bank card discounts are listed on BeeDND?',
+    a: 'Explore Flipkart, Myntra, Swiggy (HDFC 10% cashback), Zomato, Nykaa, Agoda India, Zepto, and Lenovo/Xiaomi India instant bank card discounts.',
+  },
+  {
+    country: 'ALL',
+    q: 'How do I filter the BeeDND Brands directory by country or category?',
+    a: 'Use the category pills above to jump to Fashion & Clothing, AI Tools, Food & Dining, or Travel, and use the country selector in the top header to show only brands available in your country.',
+  },
+  {
+    country: 'ALL',
+    q: 'Which AI tools on BeeDND offer free trials or annual plan discounts?',
+    a: 'Under AI Tools, you can find verified free trials, starter credits, and up to 35%–40% annual billing savings for Synthesys AI, Bolt.new, Claude, Krea AI, Hailuo AI, Napkin AI, and All-Done free tools.',
+  },
+  {
+    country: 'ALL',
+    q: 'How does BeeDND verify brand promo codes and official store links?',
+    a: 'Every brand listing links directly to official storefronts or verified affiliate/bank portals, and expired promotions are automatically moved to each brand’s archive.',
+  },
+  {
+    country: 'ALL',
+    q: 'Can I get notified when my favorite brand drops a new sale?',
+    a: 'Yes — open any brand page from this directory and click "Notify me" to receive an instant email alert as soon as a new verified sale or promo code goes live.',
+  },
+  {
+    country: 'ALL',
+    q: 'Can brand owners or marketers list their store for free on BeeDND?',
+    a: 'Yes! Verified brands, Shopify stores, and AI tools can submit their deals 100% free until January 5, 2027 via the Submit a Deal / BeeDND Hive page.',
+  },
+  {
+    country: 'ALL',
+    q: 'Why do some brands show 0% or "Free Trial" instead of a coupon code?',
+    a: 'Many official storewide markdowns, bank card discounts, and AI free trials apply automatically via the official store link without needing a manual promo code.',
+  },
+];
+
+const brandDirSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Browse Brands & Verified Promo Codes (Dec 2026) | BeeDND',
+    description: `Explore ${brands.length} verified brands and ${deals.length} active discounts, promo codes & bank card offers across 18+ countries on BeeDND.`,
+    url: 'https://beednd.com/brands/',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Brands', item: 'https://beednd.com/brands/' },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: brandDirFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
 ---
 
-<BaseLayout title="Browse Brands on Sale" description="Explore verified brands by category with active discounts, promo codes, and upcoming sales.">
+<BaseLayout
+  title="Browse Brands & Verified Promo Codes (Dec 2026) — Store Directory | BeeDND"
+  description={`Explore ${brands.length} verified brands and ${deals.length} live promo codes, seasonal sales & bank card offers across USA, Pakistan, UK, UAE, India & Worldwide on BeeDND.`}
+  structuredData={brandDirSchema}
+>
   <div class="mb-6 border-b editorial-rule pb-6">
     <nav class="mb-3 flex items-center gap-2 text-[13px] text-ink-muted" aria-label="Breadcrumb">
       <a href="/" class="hover:text-ink hover:underline">Home</a>
@@ -120,6 +214,22 @@ const grouped = categories.map((cat) => {
     ))}
   </div>
 
+  <section class="mt-12 border-t editorial-rule pt-8" aria-labelledby="brands-faq-heading">
+    <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">BeeDND Brand Directory · Dec 2026</p>
+    <h2 id="brands-faq-heading" class="mt-1 text-2xl sm:text-3xl text-ink">Browse Brands — Frequently Asked Questions</h2>
+    <div id="brands-faq-list" class="mt-5 divide-y divide-[rgb(var(--ink)/0.12)] border-t border-b editorial-rule">
+      {brandDirFaqs.map((item) => (
+        <details class="group py-3.5" data-faq-country={item.country}>
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-semibold text-ink">
+            <span>{item.q}</span>
+            <span class="text-ink-muted transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-2.5 max-w-3xl text-[14.5px] leading-relaxed text-ink-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
   <script>
     function initBrandsPage() {
       const catBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-brand-cat]'));
@@ -147,6 +257,24 @@ const grouped = categories.map((cat) => {
           btn.classList.toggle('text-ink-muted', !on);
           btn.setAttribute('aria-pressed', String(on));
         });
+
+        const faqBox = document.getElementById('brands-faq-list');
+        if (faqBox) {
+          const faqEls = Array.from(faqBox.querySelectorAll<HTMLElement>('[data-faq-country]'));
+          faqEls.forEach((el) => {
+            const fc = el.dataset.faqCountry || 'ALL';
+            const show = market === 'ALL' || fc === 'ALL' || fc === market;
+            el.classList.toggle('hidden', !show);
+          });
+          faqEls.sort((a, b) => {
+            const ac = a.dataset.faqCountry === market ? 0 : a.dataset.faqCountry === 'ALL' ? 1 : 2;
+            const bc = b.dataset.faqCountry === market ? 0 : b.dataset.faqCountry === 'ALL' ? 1 : 2;
+            return ac - bc;
+          });
+          const frag = document.createDocumentFragment();
+          faqEls.forEach((el) => frag.appendChild(el));
+          faqBox.appendChild(frag);
+        }
       }
 
       catBtns.forEach((btn) =>

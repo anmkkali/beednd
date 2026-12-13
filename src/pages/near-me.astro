@@ -31,9 +31,19 @@ const nearMeFaqs = [
     a: 'In the United States, Chase (Sapphire, Freedom), American Express (Gold, Platinum, Blue Cash), Capital One, Bank of America, Citi, and Discover lead instant merchant offers, cashback dining perks, and statement credits.',
   },
   {
+    country: 'US',
+    q: 'How do Amex Gold Dunkin’, Resy, and Chase DoorDash credits work near me?',
+    a: 'Enroll your Amex Gold Card for up to $7/month at US Dunkin’ cafes, $10/month at The Cheesecake Factory/Five Guys, and $100/year at Resy restaurants—or link Chase Sapphire on DoorDash for free DashPass and up to $35/month in promos.',
+  },
+  {
     country: 'GB',
-    q: 'How to find UK restaurant, NHS, and high-street store discounts near me?',
-    a: 'Switch your location to London, Manchester, or Birmingham on BeeDND Near Me to view live UK store sales, NHS/student perks (such as 20% off at Nando’s UK), and Barclays, HSBC, Lloyds, or Monzo card rewards.',
+    q: 'How to find UK restaurant, cafe, NHS, and high-street store discounts near me?',
+    a: 'Switch your location to London, Manchester, or Birmingham on BeeDND Near Me to view live UK store sales, Club Pret 50% off barista drinks, Greggs & PizzaExpress offers, NHS/student perks, and Barclays or Monzo card rewards.',
+  },
+  {
+    country: 'IN',
+    q: 'Which Indian bank cards give the best restaurant, Swiggy, and Zomato discounts near me?',
+    a: 'HDFC Bank (including Swiggy HDFC 10% cashback), ICICI Bank, SBI Card, Axis Bank, and Kotak Mahindra offer year-round instant discounts on Swiggy Dineout, Zomato Gold, and local cafes across Mumbai, Delhi, and Bengaluru.',
   },
   {
     country: 'AE',
@@ -851,6 +861,11 @@ const quickCities = [
       const faqBox = document.getElementById('nearme-faq-list');
       if (!faqBox) return;
       const itemsEls = Array.from(faqBox.querySelectorAll<HTMLElement>('[data-faq-country]'));
+      itemsEls.forEach((el) => {
+        const fc = el.dataset.faqCountry || 'ALL';
+        const show = activeCountry === 'ALL' || fc === 'ALL' || fc === activeCountry;
+        el.classList.toggle('hidden', !show);
+      });
       itemsEls.sort((a, b) => {
         const ac = a.dataset.faqCountry === activeCountry ? 0 : a.dataset.faqCountry === 'ALL' ? 1 : 2;
         const bc = b.dataset.faqCountry === activeCountry ? 0 : b.dataset.faqCountry === 'ALL' ? 1 : 2;

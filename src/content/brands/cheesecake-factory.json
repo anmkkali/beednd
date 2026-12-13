@@ -1,0 +1,12 @@
+{
+  "id": "cheesecake-factory",
+  "name": "The Cheesecake Factory",
+  "slug": "cheesecake-factory",
+  "logo_url": "https://www.google.com/s2/favicons?domain=thecheesecakefactory.com&sz=128",
+  "website_url": "https://www.thecheesecakefactory.com",
+  "country": "US",
+  "categories": ["food-dining"],
+  "short_bio": "The Cheesecake Factory is a popular US restaurant chain eligible for Amex Gold $10/month dining credits.",
+  "known_for": ["Casual Dining", "Signature Cheesecakes", "Amex Gold $10/mo Dining Credit"],
+  "seo_keywords": ["cheesecake factory promo code", "cheesecake factory amex gold", "restaurant deals near me"]
+}

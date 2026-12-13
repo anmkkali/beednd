@@ -1,0 +1,41 @@
+{
+  "id": "swiggy-hdfc-dineout-in",
+  "slug": "swiggy-hdfc-dineout-in",
+  "title": "Swiggy & Dineout India: Flat 10% Cashback with Swiggy HDFC Card",
+  "short_description": "Save flat 10% on Swiggy food delivery, Instamart & Dineout restaurant bills across Mumbai, Delhi & Bengaluru using the Swiggy HDFC Credit Card.",
+  "brand_id": "swiggy",
+  "country": "IN",
+  "cities": ["Mumbai", "Delhi", "Bengaluru"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "hdfc",
+    "eligible_cards": ["Swiggy HDFC Credit Card", "HDFC Millennia", "HDFC Regalia Gold"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "FLAT 10% CASHBACK",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "10% cashback applies on Swiggy app orders, Instamart, and Swiggy Dineout bills paid with Swiggy HDFC Credit Card.",
+    "Monthly cashback caps apply per HDFC Bank terms."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.swiggy.com",
+  "affiliate_url": "https://www.swiggy.com",
+  "last_verified_at": "2026-12-13T15:00:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Flat 10% Cashback",
+  "applies_to": "HDFC Cards · India",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=swiggy.com&sz=128", "alt": "Swiggy HDFC Dineout India" },
+  "tags": ["swiggy", "hdfc", "dineout", "restaurant deals india"]
+}

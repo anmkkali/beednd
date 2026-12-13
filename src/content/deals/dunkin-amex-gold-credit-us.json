@@ -1,0 +1,41 @@
+{
+  "id": "dunkin-amex-gold-credit-us",
+  "slug": "dunkin-amex-gold-credit-us",
+  "title": "Dunkin' US: Up to $84/Year ($7/Month) Amex Gold Coffee & Bakery Credit",
+  "short_description": "Enroll your American Express Gold Card to get up to $7/month ($84/year) in statement credits at participating US Dunkin' locations.",
+  "brand_id": "dunkin",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "amex",
+    "eligible_cards": ["Amex Gold Card"]
+  },
+  "discount_type": "fixed_amount",
+  "discount_value": "$7/MO CREDIT",
+  "terms_and_conditions": [
+    "Enrollment required in your American Express online account prior to purchase.",
+    "Applies to eligible purchases at US Dunkin' cafes and app reloads.",
+    "Up to $7 statement credit per calendar month ($84/year)."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.dunkindonuts.com",
+  "affiliate_url": "https://www.dunkindonuts.com",
+  "last_verified_at": "2026-12-13T15:00:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["in-store", "online"],
+  "offer_kind": "discount",
+  "badge_text": "$7/mo Credit",
+  "applies_to": "Amex Gold · US Cafes",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=dunkindonuts.com&sz=128", "alt": "Dunkin Amex Gold Credit" },
+  "tags": ["dunkin", "amex gold", "cafe deals near me", "coffee discount"]
+}

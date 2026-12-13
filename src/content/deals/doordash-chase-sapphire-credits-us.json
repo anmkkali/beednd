@@ -1,0 +1,41 @@
+{
+  "id": "doordash-chase-sapphire-credits-us",
+  "slug": "doordash-chase-sapphire-credits-us",
+  "title": "DoorDash: Complimentary DashPass + Up to $35/Month Chase Sapphire Credits",
+  "short_description": "Chase Sapphire Reserve & Preferred cardholders get free DashPass plus up to $35/month in DoorDash promos ($15 restaurant + 2x $10 grocery/retail).",
+  "brand_id": "doordash",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "chase",
+    "eligible_cards": ["Chase Sapphire Reserve", "Chase Sapphire Preferred", "Chase Freedom"]
+  },
+  "discount_type": "fixed_amount",
+  "discount_value": "UP TO $35/MO OFF",
+  "terms_and_conditions": [
+    "Enroll your eligible Chase Sapphire or Freedom card inside the DoorDash app.",
+    "Chase Sapphire Reserve includes complimentary DashPass plus $15 monthly restaurant promo and two $10 non-restaurant promos.",
+    "Valid across US delivery & pickup locations."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.doordash.com",
+  "affiliate_url": "https://www.doordash.com",
+  "last_verified_at": "2026-12-13T15:00:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Up to $35/mo Off",
+  "applies_to": "Chase Cardholders · US",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=doordash.com&sz=128", "alt": "DoorDash Chase Sapphire Credits" },
+  "tags": ["doordash", "chase", "food delivery", "restaurant deals usa"]
+}

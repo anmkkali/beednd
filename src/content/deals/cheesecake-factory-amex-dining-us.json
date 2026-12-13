@@ -1,0 +1,40 @@
+{
+  "id": "cheesecake-factory-amex-dining-us",
+  "slug": "cheesecake-factory-amex-dining-us",
+  "title": "The Cheesecake Factory: Up to $120/Year ($10/Month) Amex Gold Dining Credit",
+  "short_description": "Pay with your enrolled Amex Gold Card at The Cheesecake Factory, Five Guys, or Grubhub for up to $10/month in automatic statement credits.",
+  "brand_id": "cheesecake-factory",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "amex",
+    "eligible_cards": ["Amex Gold Card"]
+  },
+  "discount_type": "fixed_amount",
+  "discount_value": "$10/MO CREDIT",
+  "terms_and_conditions": [
+    "Enrollment required in Amex Benefits tab.",
+    "Up to $10 monthly statement credit across The Cheesecake Factory, Five Guys, Grubhub, Buffalo Wild Wings, and Wonder."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.thecheesecakefactory.com",
+  "affiliate_url": "https://www.thecheesecakefactory.com",
+  "last_verified_at": "2026-12-13T15:00:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["in-store", "online"],
+  "offer_kind": "discount",
+  "badge_text": "$10/mo Credit",
+  "applies_to": "Amex Gold · US Dining",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=thecheesecakefactory.com&sz=128", "alt": "Cheesecake Factory Amex Credit" },
+  "tags": ["cheesecake factory", "amex gold", "dining credit usa"]
+}
