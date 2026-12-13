@@ -240,6 +240,38 @@ export function buildBrandFaqs(params: {
       q: `How do I get notified when a new ${brand.name} sale or coupon goes live?`,
       a: `Click the "Notify me" button at the top of this ${brand.name} page and enter your email. BeeDND will alert you as soon as a fresh ${brand.name} promo code, flash sale, or bank offer is verified in ${countryLabel}.`,
     },
+    ...(isAI
+      ? [
+          {
+            q: `What is the best ${brand.known_for?.[0]?.toLowerCase() || 'AI tool'} with a free trial or annual discount in 2026?`,
+            a: `${brand.name} is one of the top-rated options for ${knownText.toLowerCase()} in ${countryLabel}. You can claim ${topOffer} directly via BeeDND without hunting through expired coupon sites.`,
+          },
+          {
+            q: `Can I use ${brand.known_for?.[0]?.toLowerCase() || 'this AI software'} for commercial projects, YouTube, or UGC ads without hiring a studio?`,
+            a: `Yes — ${brand.name} is built for ${brand.target_audience || 'creators, marketers, and agencies'}${brand.customer_favorites ? `, especially ${brand.customer_favorites}` : ''}, helping teams cut production costs while keeping commercial usage rights.`,
+          },
+        ]
+      : isTravel
+        ? [
+            {
+              q: `How can travelers save money on ${brand.known_for?.[0]?.toLowerCase() || 'hotels, flights & travel eSIMs'} in ${countryLabel} (Dec 2026)?`,
+              a: `Booking through verified partner offers like ${brand.name} (${topOffer}) lets travelers lock in lower rates, avoid expensive roaming or walk-in fees, and stack card rewards.`,
+            },
+            {
+              q: `What is the easiest way to compare verified ${brand.known_for?.slice(0, 2).join(' & ').toLowerCase() || 'travel'} deals without hidden fees?`,
+              a: `BeeDND lists verified promotions from ${brand.name} alongside ${knownText.toLowerCase()} alternatives in ${countryLabel}, complete with exact terms and last-checked dates (${latestVerified}).`,
+            },
+          ]
+        : [
+            {
+              q: `Where can I find verified ${brand.known_for?.[0]?.toLowerCase() || brand.categories[0]?.replaceAll('-', ' ') || 'shopping'} discounts in ${countryLabel} right now?`,
+              a: `${brand.name} currently leads with ${topOffer} in ${countryLabel}${brand.customer_favorites ? ` across ${brand.customer_favorites}` : ''}, verified by BeeDND on ${latestVerified}.`,
+            },
+            {
+              q: `How do shoppers save 20%–50% on ${knownText.toLowerCase()} without fake coupon codes?`,
+              a: `Instead of testing expired codes, use verified brand pages like ${brand.name} on BeeDND to combine official storewide markdowns, seasonal sales, and eligible bank card offers.`,
+            },
+          ]),
   ];
 }
 
@@ -359,6 +391,23 @@ export function buildDealFaqs(params: {
         ? `${brandLabel} is popular in ${countryLabel} for ${brandKnownFor.join(', ').toLowerCase()}, with seasonal markdowns and verified offers tracked regularly on BeeDND.`
         : `${brandLabel} is a tracked ${deal.category.replaceAll('-', ' ')} brand on BeeDND with verified promotions checked against official store announcements.`,
     },
+    ...(isAI
+      ? [
+          {
+            q: `Is there a free trial or discount for ${brandKnownFor?.[0]?.toLowerCase() || 'AI tools'} like ${brandLabel} in Dec 2026?`,
+            a: `Yes — ${brandLabel} currently offers ${displayBadge} (${verifiedDate}), making it easy to test ${brandKnownFor?.slice(0, 3).join(', ').toLowerCase() || 'AI workflows'} before committing to a full plan.`,
+          },
+          {
+            q: `What is the best alternative to expensive studio software for ${brandKnownFor?.[0]?.toLowerCase() || 'AI creation'}?`,
+            a: `Tools like ${brandLabel} combine ${brandKnownFor?.join(', ').toLowerCase() || 'automation and AI generation'} in one workspace, and claiming ${displayBadge} via BeeDND keeps monthly costs low.`,
+          },
+        ]
+      : [
+          {
+            q: `How do I get the best ${deal.category.replaceAll('-', ' ')} discount in ${countryLabel} today (Dec 2026)?`,
+            a: `Claiming verified deals like ${brandLabel} (${displayBadge}) on BeeDND lets you lock in real storewide savings${deal.promo_code ? ` with code ${deal.promo_code}` : ''} checked on ${verifiedDate}.`,
+          },
+        ]),
   ];
 }
 
