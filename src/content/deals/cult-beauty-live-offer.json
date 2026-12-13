@@ -1,7 +1,7 @@
 {
   "id": "cult-beauty-live-offer",
   "slug": "cult-beauty-live-offer",
-  "title": "Cult Beauty: Up to 20% Off Sale",
+  "title": "Cult Beauty: Up to 15% Off Sale",
   "short_description": "Save up to 20% off on beauty & skincare at Cult Beauty (15% off) online in the UK through 2026-12-14.",
   "brand_id": "cult-beauty",
   "country": "GB",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up to 20% Off",
-  "numeric_discount_percent": 20,
+  "discount_value": "UP TO 15% OFF",
+  "badge_text": "Up to 15% Off",
+  "numeric_discount_percent": 15,
   "terms_and_conditions": [
     "Applies to eligible beauty & skincare on Cult Beauty's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Cult Beauty with no separate code required."
   ],
   "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-12-15T23:59:00Z",
+  "end_date": "2026-12-16T23:59:00Z",
   "source_url": "https://www.cultbeauty.co.uk/c/sale/",
   "affiliate_url": "https://www.cultbeauty.co.uk/c/sale/",
-  "last_verified_at": "2026-12-12T10:49:02Z",
+  "last_verified_at": "2026-12-13T03:26:10Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

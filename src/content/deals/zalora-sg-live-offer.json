@@ -1,0 +1,47 @@
+{
+  "id": "zalora-sg-live-offer",
+  "slug": "zalora-sg-live-offer",
+  "title": "ZALORA Singapore: Seasonal Offers on Winter Wear",
+  "short_description": "Verified active promotion detected on ZALORA Singapore's official store (Black Friday). Confirm exclusions at checkout.",
+  "brand_id": "zalora-sg",
+  "country": "SG",
+  "cities": [
+    "Singapore"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "SEASONAL SALE",
+  "badge_text": "Sale Live",
+  "numeric_discount_percent": 0,
+  "terms_and_conditions": [
+    "Auto-verified from ZALORA Singapore official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-13T03:26:10Z",
+  "end_date": "2026-12-16T23:59:00Z",
+  "source_url": "https://www.zalora.sg/",
+  "affiliate_url": "https://www.zalora.sg/",
+  "last_verified_at": "2026-12-13T03:26:10Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=zalora.sg&sz=128",
+    "alt": "ZALORA Singapore"
+  },
+  "tags": [
+    "winter",
+    "footwear",
+    "men",
+    "women"
+  ]
+}
