@@ -10,7 +10,7 @@ type DealLike = {
 export const KIND_LABELS: Record<string, string> = {
   discount: 'Discounts',
   trial: 'Free trial',
-  free: 'Free',
+  free: 'Freebies',
   promo: 'Promo codes',
   credits: 'Credits',
 };

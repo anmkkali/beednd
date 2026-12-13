@@ -7,7 +7,7 @@ export type Category = { id: string; name: string; icon: string; blurb: string; 
 export const KIND_FILTERS: Filter[] = [
   { label: 'Discounts', kind: 'discount' },
   { label: 'Free trials', kind: 'trial' },
-  { label: 'Free', kind: 'free' },
+  { label: 'Freebies', kind: 'free' },
   { label: 'Promo codes', kind: 'promo' },
   { label: 'Credits & bonus', kind: 'credits' },
 ];
@@ -21,7 +21,7 @@ export const SHOPPING_KINDS: Filter[] = [
 export const ALL_KIND_LABELS: Record<string, string> = {
   discount: 'Discounts',
   trial: 'Free trials',
-  free: 'Free',
+  free: 'Freebies',
   promo: 'Promo codes',
   voucher: 'Vouchers',
   credits: 'Credits & bonus',
