@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import DealBannerCard from '../../components/deals/DealBannerCard.astro';
 import BrandMark from '../../components/common/BrandMark.astro';
 import Pagination from '../../components/common/Pagination.astro';
+import SynthesysBannerAd from '../../components/deals/SynthesysBannerAd.astro';
 import { getCollection } from 'astro:content';
 import { categories, ALL_KIND_LABELS } from '../../data/taxonomy';
 import { dealKind, dealTokens } from '../../lib/deals';
@@ -122,6 +123,8 @@ const topCatBrands = categoryBrands.slice(0, 5).map((b) => b.data.name).join(', 
       <button type="button" id="brands-more" class="btn-outline mt-3 hidden px-4 py-2 text-[13.5px] font-semibold"></button>
     </section>
   )}
+
+  <SynthesysBannerAd />
 
   <section>
     <h2 class="mb-2 text-3xl text-ink">Offers</h2>

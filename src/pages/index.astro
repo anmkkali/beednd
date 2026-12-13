@@ -5,6 +5,7 @@ import BrandMark from '../components/common/BrandMark.astro';
 import Pagination from '../components/common/Pagination.astro';
 import Icon from '../components/common/Icon.astro';
 import AdSlot from '../components/ads/AdSlot.astro';
+import SynthesysBannerAd from '../components/deals/SynthesysBannerAd.astro';
 import { getCollection } from 'astro:content';
 import { dealKind } from '../lib/deals';
 import { categories, categoryById } from '../data/taxonomy';
@@ -285,6 +286,8 @@ const structuredData = [
       ))}
     </div>
   </section>
+
+  <SynthesysBannerAd />
 
   <section aria-labelledby="deals-heading">
     <div class="mb-2 flex flex-col justify-between gap-2.5 lg:flex-row lg:items-end">
