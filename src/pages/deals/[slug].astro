@@ -486,35 +486,6 @@ const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
     )}
   </article>
 
-  {relatedDeals.length > 0 && (
-    <section class="mt-8 border-t editorial-rule pt-6" aria-labelledby="related-deals-heading">
-      <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
-        <h2 id="related-deals-heading" class="text-2xl text-ink">
-          Related {countryLabel} {deal.category.replaceAll('-', ' ')} Deals
-        </h2>
-        <a href={`/categories/${deal.category}/`} class="text-[13px] font-semibold text-ink hover:underline">
-          Browse all &rarr;
-        </a>
-      </div>
-      <div class="grid gap-3 sm:grid-cols-2">
-        {relatedDeals.map((rel) => (
-          <a
-            href={`/deals/${rel.slug}/`}
-            class="group flex flex-col justify-between border editorial-rule bg-base-900/25 p-4 transition-colors hover:bg-base-900/60"
-          >
-            <div>
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-[11.5px] font-semibold uppercase tracking-[0.08em] text-ink-muted">{rel.brandName}</span>
-                <span class="border editorial-rule px-2 py-0.5 text-[11px] font-semibold text-ink">{rel.badge}</span>
-              </div>
-              <p class="mt-1.5 line-clamp-2 text-[14.5px] font-semibold text-ink group-hover:underline">{rel.title}</p>
-            </div>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
-
   <BrandBlogGuide brandName={brandLabel} posts={relatedBlogs} class="mt-8" />
 
   {brand && <BrandAbout brand={brand} class="mt-8" />}
