@@ -402,7 +402,209 @@ export function buildCategorySeo(params: {
     `To maximize savings in ${catLower} during December 2026, use the sub-category filter pills above to narrow down by product type, then check whether your bank card (Visa, Mastercard, Amex, HBL, Chase, Monzo, Emirates NBD, or HDFC) stacks with storewide markdowns at checkout.`,
   ];
 
+  const categorySpecificFaqs: Record<string, FaqItem[]> = {
+    'clothing-fashion': [
+      {
+        q: 'Which clothing & fashion brands have the biggest sales right now (Dec 2026)?',
+        a: `Top ${catLower} markdowns in December 2026 include seasonal winter clearance, unstitched & pret drops, and up to 50%–70% off at leading stores like ${brandSample || 'Khaadi, Sapphire, Gul Ahmed, Zara, H&M, and Aerie'}.`,
+      },
+      {
+        q: 'How do I find unstitched lawn, winter Pret, and festive clothing discounts in Pakistan?',
+        a: 'Switch your country to Pakistan in the top bar and use the Women’s or Men’s filter pills above to compare live Khaadi, Sapphire, J., Limelight, Gul Ahmed, and Nishat Linen winter sales.',
+      },
+      {
+        q: 'Can I stack fashion promo codes with bank card or app-only discounts?',
+        a: 'Many online fashion stores allow a first-order newsletter code (10%–15% off) or app voucher on full-price items, plus extra cashback when paying with HBL, Meezan, Chase, Amex, or Monzo cards.',
+      },
+      {
+        q: 'When do the biggest clothing & fashion clearance sales happen?',
+        a: 'Fashion retailers drop their steepest 40%–70% markdowns during December Year-End Clearance, Winter End-of-Season Sales, 12.12, Black Friday, and Boxing Day.',
+      },
+    ],
+    footwear: [
+      {
+        q: 'How can I get the best sneaker, formal shoe, and winter boot promo codes?',
+        a: `Compare ${dealsCount} verified footwear offers from brands like ${brandSample || 'Nike, Adidas, Bata, Ndure, Clarks, and Reebok'} above—including member-only codes, bundle deals, and end-of-season clearance.`,
+      },
+      {
+        q: 'Do footwear brands offer student, birthday, or first-order shoe discounts?',
+        a: 'Yes — Nike, Adidas, Reebok, and Clarks frequently provide 10%–20% student or first-order member codes when you register an account on their official store.',
+      },
+      {
+        q: 'Are Bata, Servis, Ndure, and Hush Puppies footwear sales valid both online and in-store?',
+        a: 'Most Pakistani and regional footwear sales apply both online and at physical outlets. Check each deal badge for Online, In-Store, or Both before visiting.',
+      },
+      {
+        q: 'What is the best time to buy winter boots and running shoes at 50% off?',
+        a: 'December Year-End Clearance and post-holiday Boxing Day sales are peak times for 30%–60% off running shoes, loafers, and winter boots.',
+      },
+    ],
+    'kids-baby': [
+      {
+        q: 'Where can I find verified baby gear, stroller, and kids clothing discounts?',
+        a: `Browse ${dealsCount} active kids & baby offers from trusted stores like ${brandSample || 'Carter’s, Mothercare, Bachaa Party, FirstCry, and Hopscotch'}—covering newborn essentials, winter sets, and toys.`,
+      },
+      {
+        q: 'How do parents save extra on diapers, formula, and baby bundles?',
+        a: 'Look for multi-pack bundle markdowns, AutoShip/subscribe-and-save discounts (15%–30% off), and bank card grocery promos on BeeDND.',
+      },
+      {
+        q: 'Are kids winter clothing and school-wear sales available year-round?',
+        a: 'Seasonal transitions (December winter clearance and back-to-school drops) bring the deepest 30%–50% discounts on kids jackets, sweaters, and footwear.',
+      },
+      {
+        q: 'Can I return or exchange kids clothes bought during a clearance sale?',
+        a: 'Most brands allow 14–30 day exchanges on unworn items with tags, though final-sale clearance items may be exchange-only. Check each brand page for return policy days.',
+      },
+    ],
+    'ai-tools': [
+      {
+        q: 'Which AI tools offer free trials, free credits, or 100% free tiers in Dec 2026?',
+        a: `Use the Free Trials pill above to filter ${dealsCount} AI offers—including Synthesys AI, Bolt.new, Claude, Krea AI, and All-Done free tools—without paying upfront.`,
+      },
+      {
+        q: 'How much can I save on AI video, voice, and coding tools with annual billing?',
+        a: 'Switching from monthly to annual billing on AI platforms like Synthesys, Runway, ElevenLabs, and Cursor typically saves 20% to 40% automatically—no promo code needed.',
+      },
+      {
+        q: 'Are there student, startup, or developer API credits available on AI tools?',
+        a: 'Yes — many AI coding, cloud, and generative video platforms grant free starter API credits or educational discounts. Check each AI tool’s deal card for eligibility.',
+      },
+      {
+        q: 'Do AI tool promo codes work worldwide?',
+        a: 'Yes, nearly all AI software, SaaS, and video/image generator deals on BeeDND are marked Worldwide (GLOBAL) and work from Pakistan, USA, UK, UAE, India, and Europe.',
+      },
+    ],
+    'tech-electronics': [
+      {
+        q: 'How do I find verified laptop, smartphone, and accessory promo codes?',
+        a: `Compare ${dealsCount} active tech deals across ${brandSample || 'Lenovo, Dell, Samsung, Best Buy, Anker, and Acer Recertified'}—including refurbished savings, holiday flash sales, and student discounts.`,
+      },
+      {
+        q: 'Are certified refurbished laptops and phones covered by warranty?',
+        a: 'Yes — official manufacturer refurbished stores like Acer Recertified, Dell Outlet, and Apple Refurbished include standard warranties while cutting 20%–45% off retail prices.',
+      },
+      {
+        q: 'Which bank cards give instant discounts on electronics and appliances?',
+        a: 'In Pakistan, UAE, India, and the US, partner banks (HBL, Alfalah, HDFC, ICICI, Emirates NBD, Chase) frequently offer 10%–20% instant off or 0% installment plans on tech purchases.',
+      },
+      {
+        q: 'When are electronics prices lowest during the year?',
+        a: 'December Year-End / Green Monday / Boxing Week sales and Black Friday offer the steepest markdowns on SSDs, monitors, smartwatches, and gaming laptops.',
+      },
+    ],
+    'beauty-wellness': [
+      {
+        q: 'Where can I find verified skincare, makeup, and fragrance discount codes?',
+        a: `Explore ${dealsCount} live beauty offers from ${brandSample || 'Sephora, Boots, Nykaa, Rituals, and Bath & Body Works'}—including gift sets, BOGO promos, and loyalty perks.`,
+      },
+      {
+        q: 'How can I stack beauty loyalty points with promo codes?',
+        a: 'Join free programs like Sephora Beauty Insider or Boots Advantage Card to earn points on discounted holiday gift sets and redeem app-only sample codes.',
+      },
+      {
+        q: 'Are beauty & skincare deals valid on gift sets and holiday bundles?',
+        a: 'Many December promotions apply directly to value gift sets, while some brand exclusions apply to luxury fragrances—always check the deal terms on BeeDND.',
+      },
+      {
+        q: 'Can I get free shipping on beauty orders?',
+        a: 'Most beauty retailers waive shipping above a minimum basket threshold or for loyalty members; check each brand page for free shipping minimums.',
+      },
+    ],
+    'food-dining': [
+      {
+        q: 'How do I get 20% to 50% off restaurants, cafes, and lounges near me?',
+        a: `Filter by your country above or open BeeDND Deals Near Me to see live ${dealsCount} dining & cafe offers from ${brandSample || 'Nando’s, McDonald’s, Domino’s, Talabat, and Zomato'}, including bank card discounts.`,
+      },
+      {
+        q: 'Which bank cards give the best restaurant & cafe discounts?',
+        a: 'HBL, Bank Alfalah, Meezan, UBL (Pakistan), Emirates NBD, ADCB, FAB (UAE), Chase & Amex (US), and Monzo/Barclays (UK) offer 15%–40% off or Buy-1-Get-1 dining deals.',
+      },
+      {
+        q: 'Do food delivery apps like Talabat, Foodpanda, Zomato, and Deliveroo have promo codes?',
+        a: 'Yes — look for first-order voucher codes, bank-card payday promos, and zero-delivery-fee membership passes listed on each brand page.',
+      },
+      {
+        q: 'Are restaurant bank card discounts valid on weekends and public holidays?',
+        a: 'Some card promos apply only on specific weekdays or exclude public holidays/festive menus. Check the Valid Days and Max Cap details on each BeeDND deal card.',
+      },
+    ],
+    'travel-lifestyle': [
+      {
+        q: 'How do I find verified flight, hotel, and eSIM promo codes (Dec 2026)?',
+        a: `Browse ${dealsCount} active travel deals from ${brandSample || 'Booking.com, Agoda, Klook, Airalo, Kiwi.com, and Serena Hotels'}—including winter staycations and unlimited travel eSIMs.`,
+      },
+      {
+        q: 'Do hotel and flight booking apps give extra discounts for mobile app or bank card users?',
+        a: 'Yes — Agoda, Trip.com, and Klook often give an extra 5%–15% off inside their mobile app or when paying with partner Visa/Mastercard/Amex cards.',
+      },
+      {
+        q: 'How much can I save using an international travel eSIM like Airalo or Yesim?',
+        a: 'Using Airalo or Yesim promo codes via BeeDND cuts roaming costs by 50%–80% compared to carrier roaming passes in 150+ countries.',
+      },
+      {
+        q: 'When is the best time to book winter holiday flights and hotels?',
+        a: 'December early-bird, Travel Tuesday, and flash member deals offer the steepest discounts on refundable hotel stays and attraction passes.',
+      },
+    ],
+    'groceries-essentials': [
+      {
+        q: 'How can I save on weekly groceries, supermarkets, and cash-and-carry orders?',
+        a: `Compare ${dealsCount} active grocery deals from ${brandSample || 'Carrefour, Imtiaz, Metro, Tesco, Sainsbury’s, and Zepto'}—including bulk bundle offers and bank cashback.`,
+      },
+      {
+        q: 'Which bank cards give cashback on supermarket and grocery bills?',
+        a: 'Amex Blue Cash, Chase Freedom, Monzo Cashback, NatWest MyRewards, Emirates NBD, and Pakistani Platinum/World cards offer 3%–15% back at participating supermarkets.',
+      },
+      {
+        q: 'Are same-day grocery delivery apps cheaper with promo codes?',
+        a: 'Yes — quick-commerce apps frequently run first-3-order flat discounts and bank-card weekend drops with free delivery thresholds.',
+      },
+      {
+        q: 'Do grocery vouchers apply to fresh produce and household essentials?',
+        a: 'Most storewide promo codes cover pantry staples, cleaning supplies, and fresh groceries, though baby formula or tobacco may be excluded by local rules.',
+      },
+    ],
+    pets: [
+      {
+        q: 'How do I get 30%–35% off pet food, AutoShip, and vet supplies?',
+        a: `Check ${dealsCount} verified pet deals from ${brandSample || 'Chewy, 1-800-PetMeds, Zooplus, Pets at Home, and Zigly'}—especially first-order AutoShip discounts.`,
+      },
+      {
+        q: 'How does pet food AutoShip & repeat delivery stacking work?',
+        a: 'Most pet stores give 25%–35% off your first AutoShip order plus 5%–10% off repeat deliveries—and you can pause or adjust frequency anytime.',
+      },
+      {
+        q: 'Are pet medication and flea/tick treatments eligible for promo codes?',
+        a: 'Many pet pharmacy promos apply to prescription and OTC treatments, though some manufacturer-restricted brands require cart-level verification.',
+      },
+      {
+        q: 'Do pet stores offer free shipping on heavy kibble and litter bags?',
+        a: 'Yes — retailers like Chewy, Zooplus, and Pets at Home typically waive shipping above $35–$49 / £39 even on bulk food and litter orders.',
+      },
+    ],
+    'health-labs': [
+      {
+        q: 'How do I get 15% to 40% off diagnostic lab tests and blood work?',
+        a: `Browse ${dealsCount} verified health & lab offers from ${brandSample || 'Chughtai Lab, Islamabad Diagnostic Centre (IDC), CITI Lab, AKUH, and CVS'}—including bank card and senior citizen discounts.`,
+      },
+      {
+        q: 'Which bank cards offer diagnostic lab discounts in Pakistan?',
+        a: 'HBL, Bank Alfalah, Meezan Bank, UBL, and MCB cards provide 15%–30% instant discounts on lab tests, MRI/CT scans, and home sampling at partner labs.',
+      },
+      {
+        q: 'Do lab test discounts apply to home sample collection as well?',
+        a: 'Yes — most major diagnostic labs apply card and promo discounts at both walk-in collection centers and home sampling bookings (mention your card before billing).',
+      },
+      {
+        q: 'Can I combine health insurance or corporate panels with bank card discounts?',
+        a: 'Usually only one primary discount (either corporate panel rate or bank card percentage off) applies per invoice; compare both before checkout.',
+      },
+    ],
+  };
+
   const faqs: FaqItem[] = [
+    ...(categorySpecificFaqs[categoryId] || []),
     {
       q: `What are the best ${catLower} deals and promo codes live right now (Dec 2026)?`,
       a: `BeeDND currently tracks ${dealsCount} active ${catLower} offers across ${brandsCount} brands${brandSample ? ` such as ${brandSample}` : ''}. Select your country in the top bar to see deals valid in your region.`,
