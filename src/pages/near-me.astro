@@ -81,11 +81,11 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Deals Near Me — Live Map of Bank Card Discounts, Restaurants & Stores | BeeDND',
+    name: 'Deals Near Me — Restaurant, Cafe, Lounge & Bank Card Discounts (Dec 2026) | BeeDND',
     description:
-      'Find verified bank card discounts, restaurant deals, lab offers, and store sales near you on BeeDND’s live interactive map across USA, Pakistan, UK, UAE & Canada.',
+      'Find verified restaurant deals, cafe discounts, lounge offers, diagnostic lab promos & bank card discounts near you on BeeDND’s live map across USA, Pakistan, UK, UAE, Canada & India.',
     url: 'https://beednd.com/near-me/',
-    keywords: 'deals near me, discounts near me, card discounts near me, restaurant deals near me, bank card offers near me, lab discounts near me',
+    keywords: 'deals near me, discounts near me, restaurant deals near me, cafe discounts near me, lounge discounts near me, bank card offers near me, card discounts near me, lab discounts near me',
   },
   {
     '@context': 'https://schema.org',
@@ -127,8 +127,8 @@ const quickCities = [
 ---
 
 <BaseLayout
-  title="Deals Near Me — Live Map of Card Discounts, Restaurants & Stores"
-  description="Find verified bank card discounts, restaurant deals, diagnostic lab offers, and store sales near you on BeeDND's live interactive map across USA, Pakistan, UK, UAE & Canada."
+  title="Deals Near Me — Restaurants, Cafes, Lounges & Card Discounts (Dec 2026)"
+  description="Find live restaurant deals, cafe discounts, lounge offers, lab promos & bank card discounts near you on BeeDND's interactive map across USA, Pakistan, UK, UAE, Canada & India."
   wideMain={true}
   structuredData={structuredData}
 >
@@ -153,7 +153,7 @@ const quickCities = [
           </span>
           <h1 class="mt-2 text-3xl leading-[1.05] text-ink sm:text-5xl">Deals near you</h1>
           <p class="mt-1.5 max-w-2xl text-[14.5px] text-ink-muted">
-            Verified bank card discounts (Gold, Platinum, World, Visa), restaurants, labs, and local store sales within your selected radius.
+            Verified bank card discounts (Gold, Platinum, Signature, World, Visa), restaurants, cafes, lounges, diagnostic labs, and local store sales within your selected radius.
           </p>
         </div>
 
@@ -300,6 +300,30 @@ const quickCities = [
     <div class="mt-10">
       <AdSlot slotType="leaderboard" />
     </div>
+
+    <!-- Country-by-Country Local Dining, Cafes, Lounges & Card Deals Guide -->
+    <section class="mt-8 border editorial-rule bg-base-900/20 p-5 sm:p-6" aria-labelledby="nearme-regional-heading">
+      <p class="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Local Dining, Cafes &amp; Card Perks · Dec 2026</p>
+      <h2 id="nearme-regional-heading" class="mt-1 text-2xl text-ink">Where to Use BeeDND Deals Near Me by Country</h2>
+      <div class="mt-4 grid gap-4 text-[13.5px] leading-relaxed text-ink-muted sm:grid-cols-2 lg:grid-cols-4">
+        <div class="border editorial-rule bg-base-950/60 p-3.5">
+          <h3 class="text-[14.5px] font-semibold text-ink">Pakistan (PK)</h3>
+          <p class="mt-1">Up to 40% off restaurants, cafes, lounges &amp; diagnostic labs across Islamabad, Rawalpindi, Lahore &amp; Karachi with HBL, Meezan Bank, Bank Alfalah, UBL, and MCB cards.</p>
+        </div>
+        <div class="border editorial-rule bg-base-950/60 p-3.5">
+          <h3 class="text-[14.5px] font-semibold text-ink">United States (US)</h3>
+          <p class="mt-1">Instant dining, coffee, grocery &amp; retail offers in New York, LA, Chicago, Dallas &amp; Miami with Chase, Amex, Capital One, Citi, and Discover card perks.</p>
+        </div>
+        <div class="border editorial-rule bg-base-950/60 p-3.5">
+          <h3 class="text-[14.5px] font-semibold text-ink">United Kingdom (UK)</h3>
+          <p class="mt-1">Local restaurant, cafe, and high-street store markdowns across London, Manchester &amp; Birmingham plus Barclays, Monzo, HSBC UK, and NatWest cashback.</p>
+        </div>
+        <div class="border editorial-rule bg-base-950/60 p-3.5">
+          <h3 class="text-[14.5px] font-semibold text-ink">UAE &amp; Gulf (AE / SA)</h3>
+          <p class="mt-1">Buy-1-Get-1 &amp; 20%–50% off dining, lounges, cafes &amp; attractions in Dubai, Abu Dhabi &amp; Riyadh with Emirates NBD, FAB, ADCB, Mashreq, and DIB cards.</p>
+        </div>
+      </div>
+    </section>
 
     <!-- SEO & People Also Ask FAQs -->
     <section class="mt-10 border-t editorial-rule pt-8" aria-labelledby="nearme-faq-heading">

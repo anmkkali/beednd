@@ -115,38 +115,20 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
       ))}
 
       {categories.map((category) => (
-        <details class="sb-cat group" data-category={category.id}>
-          <summary class="sb-link cursor-pointer list-none group" data-sb-summary title={category.name}>
-            <Icon name={category.icon} class="h-[18px] w-[18px] shrink-0" />
-            <span class="sb-label flex-1 truncate">{category.name}</span>
-            <span data-sb-cat-count={category.id} class="sb-badge mr-1 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted opacity-0 transition-opacity duration-100 group-hover:text-ink">
-              {categoryCounts.get(category.id) ?? 0}
-            </span>
-            <Icon name="chevron" class="sb-chevron h-4 w-4 shrink-0 text-ink-muted" />
-          </summary>
-
-          <div class="sb-nested ml-[1.4rem] border-l editorial-rule pl-2">
-            <a href={`/categories/${category.id}/`} data-sb-link data-astro-prefetch class="sb-link">
-              All {category.name}
-            </a>
-
-            {category.groups.map((group) => (
-              <details class="sb-group" data-group={group.id}>
-                <summary class="sb-link cursor-pointer list-none" data-sb-summary>
-                  <span class="flex-1 truncate">{group.label}</span>
-                  <Icon name="chevron" class="h-3.5 w-3.5 shrink-0 text-ink-muted" />
-                </summary>
-                <div class="ml-3 border-l editorial-rule pl-2">
-                  {group.filters.map((filter) => (
-                    <a href={filterHref(category.id, group.id, filter)} data-sb-link data-astro-prefetch class="sb-link">
-                      {filter.label}
-                    </a>
-                  ))}
-                </div>
-              </details>
-            ))}
-          </div>
-        </details>
+        <a
+          href={`/categories/${category.id}/`}
+          data-sb-link
+          data-astro-prefetch
+          class="sb-link group"
+          data-category={category.id}
+          title={category.name}
+        >
+          <Icon name={category.icon} class="h-[18px] w-[18px] shrink-0" />
+          <span class="sb-label truncate">{category.name}</span>
+          <span data-sb-cat-count={category.id} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted opacity-0 transition-opacity duration-100 group-hover:text-ink">
+            {categoryCounts.get(category.id) ?? 0}
+          </span>
+        </a>
       ))}
     </nav>
 

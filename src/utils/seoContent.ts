@@ -361,3 +361,83 @@ export function buildDealFaqs(params: {
     },
   ];
 }
+
+export function buildCategorySeo(params: {
+  categoryId: string;
+  categoryName: string;
+  categoryBlurb: string;
+  dealsCount: number;
+  brandsCount: number;
+  topBrandNames: string[];
+  topOfferBadge?: string;
+  countryHighlights?: string[];
+}): {
+  title: string;
+  description: string;
+  marketSubtitles: Record<string, string>;
+  guideParagraphs: string[];
+  faqs: FaqItem[];
+} {
+  const { categoryId, categoryName, categoryBlurb, dealsCount, brandsCount, topBrandNames, topOfferBadge } = params;
+  const catLower = categoryName.toLowerCase();
+  const brandSample = topBrandNames.slice(0, 5).join(', ');
+  const badgeSnippet = topOfferBadge ? ` — Up to ${topOfferBadge.replace(/^up to\s+/i, '')}` : '';
+
+  const title = `${categoryName} Deals, Promo Codes & Sales${badgeSnippet} (Dec 2026) | BeeDND`;
+  const description = `Browse ${dealsCount} verified ${catLower} discounts, promo codes & seasonal sales across ${brandsCount} brands${brandSample ? ` (${brandSample})` : ''} — updated Dec 2026 on BeeDND.`;
+
+  const marketSubtitles: Record<string, string> = {
+    ALL: `Verified ${catLower} sales, promo codes, and bank card offers across 18+ countries — updated December 2026.`,
+    PK: `Live ${catLower} deals in Pakistan (Dec 2026) — verified store sales, bank card discounts & seasonal markdowns across Karachi, Lahore & Islamabad.`,
+    US: `Verified US ${catLower} promo codes, seasonal sales & credit card cashback deals (Dec 2026) — updated daily on BeeDND.`,
+    GB: `Active UK ${catLower} voucher codes, Boxing Day / Winter sales & bank card perks (Dec 2026) — verified on BeeDND.`,
+    AE: `Live UAE ${catLower} offers, DSF seasonal sales & Emirates NBD / ADCB / FAB card discounts across Dubai & Abu Dhabi (Dec 2026).`,
+    CA: `Verified Canadian ${catLower} deals, Boxing Week markdowns & promo codes (Dec 2026) on BeeDND.`,
+    IN: `Live India ${catLower} discounts, bank card instant-off promos & seasonal sales (Dec 2026) on BeeDND.`,
+    AU: `Verified Australia ${catLower} promo codes, end-of-year sales & card cashback deals (Dec 2026) on BeeDND.`,
+  };
+
+  const guideParagraphs = [
+    `${categoryBlurb} On BeeDND, you can compare ${dealsCount} active ${catLower} promotions across ${brandsCount} tracked brands${brandSample ? ` including ${brandSample}` : ''}, automatically matched to your selected country.`,
+    `To maximize savings in ${catLower} during December 2026, use the sub-category filter pills above to narrow down by product type, then check whether your bank card (Visa, Mastercard, Amex, HBL, Chase, Monzo, Emirates NBD, or HDFC) stacks with storewide markdowns at checkout.`,
+  ];
+
+  const faqs: FaqItem[] = [
+    {
+      q: `What are the best ${catLower} deals and promo codes live right now (Dec 2026)?`,
+      a: `BeeDND currently tracks ${dealsCount} active ${catLower} offers across ${brandsCount} brands${brandSample ? ` such as ${brandSample}` : ''}. Select your country in the top bar to see deals valid in your region.`,
+    },
+    {
+      q: `How do I filter ${catLower} deals by sub-category or country?`,
+      a: `Use the pill buttons right below the ${categoryName} heading to filter by product group, and use the country selector in the top navigation bar to switch between Pakistan, USA, UK, UAE, Canada, India, or Worldwide.`,
+    },
+    {
+      q: `Are ${catLower} promo codes on BeeDND verified before publishing?`,
+      a: `Yes — every ${catLower} listing on BeeDND is checked against official brand websites, partner apps, or bank discount portals, with expired promotions moved to each brand's archive automatically.`,
+    },
+    {
+      q: `Can I stack bank card discounts with ${catLower} store sales?`,
+      a: `In many markets—especially Pakistan, UAE, India, US, and UK—paying with eligible bank cards or cashback wallets adds 5%–30% extra savings on top of seasonal ${catLower} markdowns unless excluded at checkout.`,
+    },
+    {
+      q: `Which ${catLower} brands are featured in this category on BeeDND?`,
+      a: brandSample
+        ? `Popular brands in ${categoryName} include ${brandSample}, along with ${Math.max(0, brandsCount - 5)} more verified stores listed in the Brands directory below the offers.`
+        : `All verified ${catLower} brands with active December 2026 promotions are listed in the Brands section below.`,
+    },
+    {
+      q: `Do ${catLower} offers work both online and in-store?`,
+      a: `Each offer card clearly shows whether it applies Online, In-Store, or Both. For in-store dining, retail, and outlet deals near you, check BeeDND Deals Near Me on the live map.`,
+    },
+    {
+      q: `Why does a ${catLower} promo code sometimes not apply in my cart?`,
+      a: `Check minimum spend thresholds, excluded new arrivals or clearance items, and ensure you are shopping on the matching regional storefront for your selected country.`,
+    },
+    {
+      q: `How can I get alerts when new ${catLower} sales drop?`,
+      a: `Open any brand page inside ${categoryName} and click "Notify me" to receive instant email alerts whenever BeeDND verifies a new sale or promo code for that brand.`,
+    },
+  ];
+
+  return { title, description, marketSubtitles, guideParagraphs, faqs };
+}
