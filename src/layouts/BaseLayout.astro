@@ -23,6 +23,7 @@ interface Props {
   ignoreMarket?: boolean;
   wideMain?: boolean;
   preloadImage?: string;
+  canonical?: string;
 }
 
 const {
@@ -38,9 +39,10 @@ const {
   ignoreMarket = false,
   wideMain = false,
   preloadImage,
+  canonical,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://beednd.com');
+const canonicalURL = canonical ? new URL(canonical, Astro.site || 'https://beednd.com') : new URL(Astro.url.pathname, Astro.site || 'https://beednd.com');
 const absImage = image.startsWith('http') ? image : new URL(image.startsWith('/') ? image : `/${image}`, Astro.site || 'https://beednd.com').toString();
 const orgSchema = {
   '@context': 'https://schema.org',

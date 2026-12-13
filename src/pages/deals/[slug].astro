@@ -10,6 +10,8 @@ import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 import { getBrandBlogs } from '../../utils/brandBlogs';
 import { expiryLabel } from '../../lib/deals';
+import { buildDuplicateDealCanonicalMap } from '../../utils/dealCanonical';
+import { buildDealFaqs, buildClickableDealMeta, currencyForCountry, formatReadableDate } from '../../utils/seoContent';
 
 export async function getStaticPaths() {
   const deals = await getCollection('deals');
@@ -17,6 +19,10 @@ export async function getStaticPaths() {
   const allBlogs = await getCollection('blog', ({ data }) => data.is_published);
   const brandMap = new Map(brands.map((b) => [b.data.id, b.data]));
   const nowMs = Date.now();
+  const duplicateCanonicalMap = buildDuplicateDealCanonicalMap(
+    deals.map((d) => d.data),
+    nowMs,
+  );
   const activeCountByBrand = new Map<string, number>();
   for (const d of deals) {
     if (d.data.status !== 'active') continue;
@@ -56,12 +62,13 @@ export async function getStaticPaths() {
         relatedBlogs,
         otherBrandDealsCount,
         relatedDeals,
+        canonicalSlug: duplicateCanonicalMap.get(deal.data.slug) || null,
       },
     };
   });
 }
 
-const { deal, brand, relatedBlogs, otherBrandDealsCount = 0, relatedDeals = [] } = Astro.props;
+const { deal, brand, relatedBlogs, otherBrandDealsCount = 0, relatedDeals = [], canonicalSlug = null } = Astro.props;
 const countryLabel = deal.country === 'GLOBAL' ? 'Worldwide' : countryByCode.get(deal.country)?.name || deal.country;
 const brandLabel = brand?.name || deal.brand_id;
 const cleanTitle = deal.title.toLowerCase().startsWith(brandLabel.toLowerCase()) ? deal.title : `${brandLabel} — ${deal.title}`;
@@ -96,33 +103,38 @@ const redeemText = isAI
 
 const ctaLabel = isAI ? (isFreeOrTrial ? 'Claim Free Plan' : 'Get Offer') : isTravel ? 'View Official Offer' : 'Visit Store';
 
-const dealFaqs = [
-  {
-    q: `How do I claim this ${brandLabel} ${displayBadge} offer?`,
-    a: deal.promo_code
-      ? `Copy the promo code ${deal.promo_code} above and apply it at checkout on the official ${brandLabel} store link (${countryLabel}).`
-      : `Click "Visit Store" above to go directly to ${brandLabel}'s official offer page — no code is needed, as the discount applies directly on eligible items.`,
-  },
-  {
-    q: `Where is this ${brandLabel} deal valid?`,
-    a: deal.cities?.length
-      ? `This offer is valid in ${countryLabel}, including ${deal.cities.join(', ')}${deal.channels?.length ? ` (${deal.channels.join(' & ')})` : ''}.`
-      : `This offer is available for ${countryLabel} shoppers on ${brandLabel}'s official website. Always check product exclusions at checkout.`,
-  },
-  {
-    q: `Is this ${brandLabel} discount verified?`,
-    a: `Yes — BeeDND verified this offer from ${brandLabel}'s official announcement on ${deal.last_verified_at.split('T')[0]}.`,
-  },
-];
+const dealFaqs = buildDealFaqs({
+  deal,
+  brandLabel,
+  brandReturnDays: brand?.return_policy_days,
+  brandKnownFor: brand?.known_for,
+  displayBadge,
+  countryLabel,
+  isExpired,
+  isAI,
+  isFreeOrTrial,
+  otherBrandDealsCount,
+});
 
+const dealPageUrl = `https://beednd.com/deals/${canonicalSlug || deal.slug}/`;
 const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'Offer',
-    name: deal.title,
+    name: cleanTitle,
     description: deal.short_description,
-    category: deal.category,
-    url: deal.affiliate_url,
+    category: deal.category.replaceAll('-', ' '),
+    url: dealPageUrl,
+    priceCurrency: currencyForCountry(deal.country),
+    availability: isExpired ? 'https://schema.org/Discontinued' : 'https://schema.org/InStock',
+    validFrom: deal.start_date || deal.last_verified_at,
+    ...(deal.end_date ? { validThrough: deal.end_date } : {}),
+    areaServed: countryLabel,
+    seller: {
+      '@type': 'Organization',
+      name: brandLabel,
+      ...(brand?.website_url ? { url: brand.website_url } : {}),
+    },
   },
   {
     '@context': 'https://schema.org',
@@ -144,19 +156,25 @@ const structuredData = [
     })),
   },
 ];
-const hasDiscountKw = /discount|promo|coupon/i.test(cleanTitle);
-const fallbackTitle = !hasDiscountKw
-  ? `${brandLabel} ${deal.promo_code ? 'Promo Code & ' : ''}Discount: ${deal.badge_text || displayBadge} (${countryLabel})`
-  : cleanTitle.length > 48
-    ? `${brandLabel} ${deal.badge_text || displayBadge} Discount — ${countryLabel}`
-    : `${cleanTitle} (${countryLabel}) — ${displayBadge}`;
-const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : ''}${deal.short_description} Verified ${brandLabel} discounts, promo codes & deals (${displayBadge}) in ${countryLabel} on BeeDND.`;
+
+const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
+  brandLabel,
+  cleanTitle,
+  displayBadge,
+  countryLabel,
+  promoCode: deal.promo_code,
+  shortDescription: deal.short_description,
+  lastVerifiedAt: deal.last_verified_at,
+  existingTitle: deal.seo_title,
+  existingDesc: deal.seo_description,
+});
 ---
 
 <BaseLayout
-  title={deal.seo_title || fallbackTitle}
-  description={deal.seo_description || fallbackDesc}
+  title={seoTitle}
+  description={seoDesc}
   image={deal.banner_image}
+  canonical={canonicalSlug ? `https://beednd.com/deals/${canonicalSlug}/` : undefined}
   structuredData={structuredData}
 >
   <!-- Breadcrumb -->
@@ -341,10 +359,20 @@ const fallbackDesc = `${deal.promo_code ? `Promo code: ${deal.promo_code}. ` : '
               : ` No manual coupon code is required — click "${ctaLabel}" above to go straight to the official ${brandLabel} offer page where qualifying markdowns apply automatically.`}
         </p>
         <p>
-          Offer verified on {deal.last_verified_at.split('T')[0]}{deal.end_date ? ` and scheduled to remain valid through ${deal.end_date.split('T')[0]}` : ''}. {isAI
+          Offer verified on {formatReadableDate(deal.last_verified_at)}{deal.end_date ? ` and scheduled to remain valid through ${formatReadableDate(deal.end_date)}` : ''}. {isAI
             ? `Check ${brandLabel}'s official pricing page for usage limits, student/startup credits, or annual billing discounts.`
             : `To maximize savings, check if your bank card or loyalty membership stacks with this ${brandLabel} promotion at checkout.`}
         </p>
+        {deal.bank_details?.bank_name && (
+          <p>
+            <strong>Bank Card Advantage:</strong> Eligible {deal.bank_details.bank_name} cardholders{deal.bank_details.card_tiers?.length ? ` (${deal.bank_details.card_tiers.join(', ')})` : ''} can unlock this offer{deal.bank_details.max_cap ? ` up to ${deal.bank_details.max_cap}` : ''}{deal.bank_details.min_spend ? ` with a minimum spend of ${deal.bank_details.min_spend}` : ''}.
+          </p>
+        )}
+        {brand?.known_for?.length ? (
+          <p>
+            <strong>Best Picks at {brandLabel}:</strong> Shoppers in {countryLabel} most frequently use {brandLabel} promos on {brand.known_for.slice(0, 4).join(', ').toLowerCase()}.
+          </p>
+        ) : null}
       </div>
     </div>
 

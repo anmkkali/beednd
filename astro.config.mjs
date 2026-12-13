@@ -17,19 +17,81 @@ const slugify = (value) =>
 
 // City, brand and bank pages are only listed in the sitemap once at least one active deal exists for them,
 // so search engines are not asked to index empty pages.
-function pagesWithDeals() {
-  const dir = path.join(root, 'src/content/deals');
-  const found = new Set();
-  for (const file of fs.readdirSync(dir).filter((name) => name.endsWith('.json'))) {
-    const deal = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf-8'));
-    if (deal.status === 'draft' || deal.status === 'expired') continue;
+function buildSitemapMetadata() {
+  const dealsDir = path.join(root, 'src/content/deals');
+  const blogDir = path.join(root, 'src/content/blog');
+  const indexable = new Set();
+  const lastmodByPath = new Map();
+  const supersededDealPaths = new Set();
+  const byBrand = new Map();
+  const nowMs = Date.now();
+
+  for (const file of fs.readdirSync(dealsDir).filter((name) => name.endsWith('.json'))) {
+    const deal = JSON.parse(fs.readFileSync(path.join(dealsDir, file), 'utf-8'));
+    if (deal.status === 'draft') continue;
+
+    const dealDate = (deal.last_verified_at || '').split('T')[0];
+    if (dealDate) lastmodByPath.set(`/deals/${deal.slug}/`, dealDate);
+
+    const list = byBrand.get(deal.brand_id) || [];
+    list.push(deal);
+    byBrand.set(deal.brand_id, list);
+
+    const isExpired = deal.status === 'expired' || (deal.end_date && !Number.isNaN(Date.parse(deal.end_date)) && Date.parse(deal.end_date) < nowMs);
+    if (isExpired) continue;
+
     for (const city of deal.cities || []) {
-      found.add(`/city/${String(deal.country || '').toLowerCase()}/${slugify(city)}/`);
+      const cityPath = `/city/${String(deal.country || '').toLowerCase()}/${slugify(city)}/`;
+      indexable.add(cityPath);
+      if (dealDate && (!lastmodByPath.has(cityPath) || dealDate > lastmodByPath.get(cityPath))) {
+        lastmodByPath.set(cityPath, dealDate);
+      }
     }
-    found.add(`/brands/${deal.brand_id}/`);
-    if (deal.bank_details?.bank_id) found.add(`/banks/${deal.bank_details.bank_id}/`);
+    const brandPath = `/brands/${deal.brand_id}/`;
+    indexable.add(brandPath);
+    if (dealDate && (!lastmodByPath.has(brandPath) || dealDate > lastmodByPath.get(brandPath))) {
+      lastmodByPath.set(brandPath, dealDate);
+    }
+    if (deal.bank_details?.bank_id) {
+      const bankPath = `/banks/${deal.bank_details.bank_id}/`;
+      indexable.add(bankPath);
+      if (dealDate && (!lastmodByPath.has(bankPath) || dealDate > lastmodByPath.get(bankPath))) {
+        lastmodByPath.set(bankPath, dealDate);
+      }
+    }
   }
-  return found;
+
+  for (const list of byBrand.values()) {
+    const live = list.find((x) => x.slug.endsWith('-live-offer'));
+    const dec = list.find((x) => x.slug.endsWith('-dec-2026-offer'));
+    if (!live || !dec) continue;
+    const isLiveActive = live.status === 'active' && (!live.end_date || Number.isNaN(Date.parse(live.end_date)) || Date.parse(live.end_date) >= nowMs);
+    const isDecActive = dec.status === 'active' && (!dec.end_date || Number.isNaN(Date.parse(dec.end_date)) || Date.parse(dec.end_date) >= nowMs);
+    let loser = live;
+    if (isLiveActive !== isDecActive) {
+      loser = isLiveActive ? dec : live;
+    } else {
+      const livePct = Number(live.numeric_discount_percent || 0);
+      const decPct = Number(dec.numeric_discount_percent || 0);
+      if ((livePct > decPct && decPct === 0) || livePct > decPct + 5) {
+        loser = dec;
+      }
+    }
+    supersededDealPaths.add(`/deals/${loser.slug}/`);
+  }
+
+  if (fs.existsSync(blogDir)) {
+    for (const file of fs.readdirSync(blogDir).filter((name) => name.endsWith('.md') || name.endsWith('.mdx'))) {
+      const raw = fs.readFileSync(path.join(blogDir, file), 'utf-8');
+      const slug = file.replace(/\.mdx?$/, '');
+      const updatedMatch = raw.match(/^updated_date:\s*["']?(\d{4}-\d{2}-\d{2})/m);
+      const pubMatch = raw.match(/^published_date:\s*["']?(\d{4}-\d{2}-\d{2})/m);
+      const d = updatedMatch?.[1] || pubMatch?.[1];
+      if (d) lastmodByPath.set(`/blog/${slug}/`, d);
+    }
+  }
+
+  return { indexable, lastmodByPath, supersededDealPaths };
 }
 
 const needsDeals = (pathname) =>
@@ -41,21 +103,24 @@ function customSitemap() {
     hooks: {
       'astro:build:done': async ({ dir, pages }) => {
         const outDir = fileURLToPath(dir);
-        const indexable = pagesWithDeals();
+        const { indexable, lastmodByPath, supersededDealPaths } = buildSitemapMetadata();
         const today = new Date().toISOString().split('T')[0];
 
         const urls = pages
           .map((page) => '/' + page.pathname.replace(/^\/+/, '').replace(/index\.html$/, ''))
           .filter((pathname) => !pathname.startsWith('/go/'))
+          .filter((pathname) => !pathname.startsWith('/hive/'))
+          .filter((pathname) => pathname !== '/404/' && pathname !== '/404.html')
+          .filter((pathname) => !supersededDealPaths.has(pathname))
           .filter((pathname) => !needsDeals(pathname) || indexable.has(pathname))
-          .map(
-            (pathname) =>
-              `  <url>\n    <loc>${SITE}${pathname}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${pathname === '/' ? '1.0' : '0.7'}</priority>\n  </url>`
-          );
+          .map((pathname) => {
+            const lastmod = lastmodByPath.get(pathname) || today;
+            return `  <url>\n    <loc>${SITE}${pathname}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`;
+          });
 
         const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>`;
         fs.writeFileSync(path.join(outDir, 'sitemap.xml'), xml, 'utf-8');
-        console.log(`[sitemap] sitemap.xml written with ${urls.length} URLs`);
+        console.log(`[sitemap] sitemap.xml written with ${urls.length} URLs (excluded ${supersededDealPaths.size} duplicate deals)`);
       },
     },
   };
