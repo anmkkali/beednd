@@ -127,7 +127,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           const US = /^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Detroit|Anchorage|Boise|Indiana|Kentucky|North_Dakota|Juneau|Nome|Sitka|Yakutat|Adak|Metlakatla|Menominee|Puerto_Rico)|Pacific\/Honolulu|US\/)/;
           const detect = () => {
             try {
-              const ipCached = sessionStorage.getItem('dealssite_ip_country');
+              const ipCached = sessionStorage.getItem('dealssite_ip_country') || localStorage.getItem('dealssite_ip_country');
               if (ipCached && /^[A-Z]{2}$/.test(ipCached)) return ipCached;
             } catch {}
             const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
@@ -509,6 +509,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
             }
             if (ipCountry && /^[A-Z]{2}$/.test(ipCountry)) {
               sessionStorage.setItem('dealssite_ip_country', ipCountry);
+              try { localStorage.setItem('dealssite_ip_country', ipCountry); } catch {}
               if (root.dataset.marketMode === 'auto' && root.dataset.activeMarket !== ipCountry) {
                 applyMarket(ipCountry, true);
               }
@@ -953,7 +954,6 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           document.head.appendChild(link);
         };
         document.addEventListener('pointerenter', (e) => prefetch(e.target), { capture: true, passive: true });
-        document.addEventListener('touchstart', (e) => prefetch(e.target), { capture: true, passive: true });
       })();
     </script>
     <!-- BeeDND Hive lightweight analytics beacon + paused deal visibility -->
