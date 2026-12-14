@@ -32,8 +32,16 @@
 /deals/nike-members-extra-25-off/ /deals/nike-dec-2026-offer/ 301
 /categories/clothing-fashion/kids/winter /categories/kids-baby/ 301
 /categories/clothing-fashion/kids/winter/ /categories/kids-baby/ 301
+/categories/clothing-fashion/kids/footwear /categories/footwear/ 301
+/categories/clothing-fashion/kids/footwear/ /categories/footwear/ 301
+/categories/clothing-fashion/kids/baby /categories/kids-baby/ 301
+/categories/clothing-fashion/kids/baby/ /categories/kids-baby/ 301
 /category/* /categories/:splat 301
 /go/babymarkt-de-live-offer /categories/kids-baby/ 301
 /go/babymarkt-de-live-offer/ /categories/kids-baby/ 301
 /go/mothercare-sg-live-offer /categories/kids-baby/ 301
 /go/mothercare-sg-live-offer/ /categories/kids-baby/ 301
+/go/tata-cliq-cyber-drop-soon /categories/tech-electronics/ 301
+/go/tata-cliq-cyber-drop-soon/ /categories/tech-electronics/ 301
+/go/boqii-cn-pet-deals /categories/pets/ 301
+/go/boqii-cn-pet-deals/ /categories/pets/ 301
