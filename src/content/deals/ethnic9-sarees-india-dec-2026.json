@@ -1,0 +1,49 @@
+{
+  "id": "ethnic9-sarees-india-dec-2026",
+  "slug": "ethnic9-sarees-india-dec-2026",
+  "title": "Ethnic9 Sarees India: Up to 50% Off Daily, Party & Wedding Sarees",
+  "short_description": "Shop Surat-made Ethnic9 daily wear, embroidered organza, party wear, and wedding sarees in India with up to 50% off seasonal markdowns.",
+  "brand_id": "ethnic9",
+  "country": "IN",
+  "cities": ["Mumbai", "Delhi", "Bengaluru", "Ahmedabad", "Surat"],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "online",
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Valid on Ethnic9 daily wear, party wear, and wedding saree collections in India.",
+    "Check official Ethnic9 store and authorized Indian fashion marketplaces (AJIO/Myntra/Flipkart) for seasonal up to 50%+ markdowns and bank card offers."
+  ],
+  "start_date": "2026-12-14T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://ethnic9.com",
+  "affiliate_url": "https://ethnic9.com",
+  "last_verified_at": "2026-12-14T11:30:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online"],
+  "offer_kind": "discount",
+  "badge_text": "Up to 50% Off",
+  "applies_to": "Daily, Party & Wedding Sarees",
+  "seo_title": "Ethnic9 Sarees India: Up to 50% Off Festive & Party Sarees (Dec 2026) | BeeDND",
+  "seo_description": "Save up to 50% on Ethnic9 (Surat, India) daily wear, organza, and wedding sarees. Verified India clothing deal on BeeDND (Dec 2026).",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ethnic9.com&sz=128",
+    "alt": "Ethnic9 Sarees India Sale"
+  },
+  "tags": [
+    "women",
+    "festive",
+    "ethnic9",
+    "sarees",
+    "indian ethnic wear",
+    "surat sarees"
+  ]
+}
