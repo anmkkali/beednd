@@ -1,0 +1,41 @@
+{
+  "id": "woolworths-au-amex-cashback",
+  "slug": "woolworths-au-amex-cashback",
+  "title": "Woolworths Australia: Everyday Rewards + Amex Supermarket Cashback",
+  "short_description": "Stack Woolworths half-price weekly specials and Everyday Rewards points with targeted Amex Australia supermarket cashback offers.",
+  "brand_id": "woolworths-au",
+  "country": "AU",
+  "cities": ["Sydney", "Melbourne"],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "amex",
+    "eligible_cards": ["Amex Essential", "Amex Platinum Edge", "Amex Explorer"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% + REWARDS",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Scan Everyday Rewards at Woolworths Australia checkouts or link online.",
+    "Save Amex Australia supermarket offers in your Amex app before shopping."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.woolworths.com.au/",
+  "affiliate_url": "https://www.woolworths.com.au/",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Specials + Amex",
+  "applies_to": "Supermarkets · Australia",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=woolworths.com.au&sz=128", "alt": "Woolworths Australia Deals" },
+  "tags": ["woolworths", "amex", "groceries", "australia deals"]
+}

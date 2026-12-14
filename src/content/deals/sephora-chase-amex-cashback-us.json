@@ -1,0 +1,41 @@
+{
+  "id": "sephora-chase-amex-cashback-us",
+  "slug": "sephora-chase-amex-cashback-us",
+  "title": "Sephora US: Up to 10% Back with Chase Offers & Amex Beauty Perks",
+  "short_description": "Activate targeted Chase Offers or Amex cashback on Sephora US skincare, makeup & holiday gift sets—stackable with Beauty Insider points.",
+  "brand_id": "sephora",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "chase",
+    "eligible_cards": ["Chase Sapphire", "Chase Freedom Unlimited", "Chase Freedom Flex"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Add the Sephora offer in your Chase or Amex mobile app before paying online or in-store.",
+    "Stackable with Sephora Beauty Insider points and sale markdowns."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.sephora.com/sale",
+  "affiliate_url": "https://www.sephora.com/sale",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Up to 10% Back · Chase",
+  "applies_to": "Beauty Insider + Card Stack",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=sephora.com&sz=128", "alt": "Sephora Chase Offer" },
+  "tags": ["sephora", "chase", "beauty deals usa", "skincare"]
+}

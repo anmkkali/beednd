@@ -1,0 +1,40 @@
+{
+  "id": "chewy-amex-chase-pet-cashback-us",
+  "slug": "chewy-amex-chase-pet-cashback-us",
+  "title": "Chewy US: $15–$20 Back with Amex & Chase Pet Food Card Offers",
+  "short_description": "Stack targeted Amex Offers ($15–$20 back on $49+) or Chase Offers with Chewy's 35% off first AutoShip pet food & supplies deal.",
+  "brand_id": "chewy",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "amex",
+    "eligible_cards": ["Amex Blue Cash Preferred", "Amex Gold Card", "Amex Platinum Card"]
+  },
+  "discount_type": "fixed_amount",
+  "discount_value": "$15–$20 BACK",
+  "terms_and_conditions": [
+    "Enroll in the Chewy offer inside Amex Offers or Chase Offers before placing your order.",
+    "Stackable with Chewy first-order AutoShip discounts on chewy.com."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.chewy.com/deals/todays-deals-2723",
+  "affiliate_url": "https://www.chewy.com/deals/todays-deals-2723",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online"],
+  "offer_kind": "discount",
+  "badge_text": "$15–$20 Back · Amex",
+  "applies_to": "Pet Food & AutoShip · US",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=chewy.com&sz=128", "alt": "Chewy Amex Offer" },
+  "tags": ["chewy", "amex", "pets", "pet food deals usa"]
+}

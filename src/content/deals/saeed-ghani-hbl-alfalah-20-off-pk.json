@@ -1,0 +1,41 @@
+{
+  "id": "saeed-ghani-hbl-alfalah-20-off-pk",
+  "slug": "saeed-ghani-hbl-alfalah-20-off-pk",
+  "title": "Saeed Ghani: Up to 20% Off Skincare & Perfumes with HBL & Alfalah Cards",
+  "short_description": "Save up to 20% on Saeed Ghani skincare, haircare, and fragrances across Karachi, Lahore & Islamabad when paying with eligible HBL or Bank Alfalah cards.",
+  "brand_id": "saeed-ghani",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "hbl",
+    "eligible_cards": ["HBL Credit Card", "HBL Platinum", "HBL Gold"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Valid on eligible HBL Debit and Credit cards at participating Saeed Ghani outlets and online.",
+    "Cannot be combined with other clearance bundles unless stated at checkout."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://saeedghani.pk/collections/deals-kits",
+  "affiliate_url": "https://saeedghani.pk/collections/deals-kits",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Up to 20% Off · HBL",
+  "applies_to": "Skincare & Fragrances · PK",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=saeedghani.pk&sz=128", "alt": "Saeed Ghani HBL Discount" },
+  "tags": ["saeed ghani", "hbl", "skincare", "beauty deals pk"]
+}

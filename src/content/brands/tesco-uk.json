@@ -3,7 +3,7 @@
   "name": "Tesco",
   "slug": "tesco-uk",
   "logo_url": "/api/logo?d=tesco.com",
-  "website_url": "https://www.tesco.com/groceries/en-GB/buylists/offers",
+  "website_url": "https://www.tesco.com/",
   "country": "UK",
   "categories": [
     "groceries-essentials"

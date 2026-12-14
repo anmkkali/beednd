@@ -1,0 +1,40 @@
+{
+  "id": "air-canada-amex-travel-perks-ca",
+  "slug": "air-canada-amex-travel-perks-ca",
+  "title": "Air Canada: Aeroplan Bonus Points, Free Checked Bag & Amex Travel Credits",
+  "short_description": "Book Air Canada flights with eligible Amex Aeroplan & Platinum cards for free first checked bag, priority boarding, and travel statement credits.",
+  "brand_id": "air-canada",
+  "country": "CA",
+  "cities": ["Toronto", "Vancouver", "Montreal", "Calgary"],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "amex",
+    "eligible_cards": ["Amex Aeroplan Reserve", "Amex Platinum Canada", "Amex Cobalt"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "FLIGHT PERKS + CREDITS",
+  "terms_and_conditions": [
+    "Link your Aeroplan number to your eligible Amex card before booking on aircanada.com.",
+    "Free first checked bag and travel credits apply per card tier terms."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.aircanada.com/ca/en/aco/home/book/special-offers.html",
+  "affiliate_url": "https://www.aircanada.com/ca/en/aco/home/book/special-offers.html",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online"],
+  "offer_kind": "promo",
+  "badge_text": "Travel Perks · Amex",
+  "applies_to": "Flights & Baggage · Canada",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=aircanada.com&sz=128", "alt": "Air Canada Amex Perks" },
+  "tags": ["air canada", "amex", "travel", "canada flights"]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "bachaa-party-meezan-alfalah-15-off",
+  "slug": "bachaa-party-meezan-alfalah-15-off",
+  "title": "Bachaa Party: Up to 15% Off Kids & Baby Gear with Meezan & Alfalah Cards",
+  "short_description": "Save up to 15% on kids clothing, toys, and newborn essentials at Bachaa Party stores and online using eligible Meezan Bank or Bank Alfalah cards.",
+  "brand_id": "bachaa-party",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad"],
+  "areas": [],
+  "branch_info": [],
+  "category": "kids-baby",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "meezan",
+    "eligible_cards": ["Meezan Platinum", "Meezan Gold", "Meezan Visa Debit"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "numeric_discount_percent": 15,
+  "terms_and_conditions": [
+    "Valid on regular-priced kids apparel, toys & baby gear at Bachaa Party outlets.",
+    "Present eligible Meezan Bank or Bank Alfalah card at billing."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://bachaaparty.com/",
+  "affiliate_url": "https://bachaaparty.com/",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Up to 15% Off · Meezan",
+  "applies_to": "Kids & Baby · PK",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=bachaaparty.com&sz=128", "alt": "Bachaa Party Bank Deal" },
+  "tags": ["bachaa party", "meezan", "kids-baby", "baby deals pk"]
+}

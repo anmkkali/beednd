@@ -1,0 +1,41 @@
+{
+  "id": "nike-us-amex-chase-cashback",
+  "slug": "nike-us-amex-chase-cashback",
+  "title": "Nike US: Stack Up to 10% Card Cashback with Nike Sale Markdowns",
+  "short_description": "Combine Amex Offers & Chase merchant cashback with Nike's official US sale prices on sneakers, running shoes, and apparel.",
+  "brand_id": "nike",
+  "country": "US",
+  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "amex",
+    "eligible_cards": ["Amex Gold Card", "Amex Platinum Card", "Amex Blue Cash"]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% BACK",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Activate targeted Nike cashback in your Amex or Chase app before checkout.",
+    "Valid on Nike.com and participating US Nike Factory Stores."
+  ],
+  "start_date": "2026-12-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.nike.com/w/sale-3yaep",
+  "affiliate_url": "https://www.nike.com/w/sale-3yaep",
+  "last_verified_at": "2026-12-14T20:50:00Z",
+  "status": "active",
+  "is_featured": true,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": ["online", "in-store"],
+  "offer_kind": "discount",
+  "badge_text": "Up to 10% Back · Amex",
+  "applies_to": "Sneakers & Apparel · US",
+  "image": { "src": "https://www.google.com/s2/favicons?domain=nike.com&sz=128", "alt": "Nike Amex Cashback" },
+  "tags": ["nike", "amex", "sneakers", "footwear deals usa"]
+}
