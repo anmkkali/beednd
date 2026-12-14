@@ -2,7 +2,7 @@
   "id": "deliveroo-uk-dec-2026-offer",
   "slug": "deliveroo-uk-dec-2026-offer",
   "title": "Deliveroo UK: 50% off",
-  "short_description": "Official Deliveroo promotion terms: 50% off up to a maximum £15 per order on up to 12 orders when you spend £20 excl fees at selected partners; weekends Fri to Sun only; selected existing customers only; code entered in app or website voucher tab",
+  "short_description": "Official Deliveroo promotion terms: 50% off up to a maximum \u00a315 per order on up to 12 orders when you spend \u00a320 excl fees at selected partners; weekends Fri to Sun only; selected existing customers only; code entered in app or website voucher tab",
   "brand_id": "deliveroo-uk",
   "country": "GB",
   "cities": [
@@ -28,7 +28,7 @@
   "source_url": "https://a.storyblok.com/f/62776/x/745887f28e/t-cs_-cl-15-launch-drax-50wknd.pdf",
   "affiliate_url": "https://a.storyblok.com/f/62776/x/745887f28e/t-cs_-cl-15-launch-drax-50wknd.pdf",
   "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
@@ -42,8 +42,8 @@
     "deliveroo-uk-promo-code-first-order",
     "deliveroo-15-off-first-order-uk"
   ],
-  "seo_title": "Deliveroo UK 50% OFF (Dec 2026) — Code 50WKND",
-  "seo_description": "Use code 50WKND. Official Deliveroo promotion terms: 50% off up to a maximum £15 per order on up to 12 orders when you spend £20 exc Verified Dec 4, 2026 on Bee",
+  "seo_title": "Deliveroo UK 50% OFF (Dec 2026) \u2014 Code 50WKND",
+  "seo_description": "Use code 50WKND. Official Deliveroo promotion terms: 50% off up to a maximum \u00a315 per order on up to 12 orders when you spend \u00a320 exc Verified Dec 4, 2026 on Bee",
   "promo_code": "50WKND",
   "numeric_discount_percent": 50
 }

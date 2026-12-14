@@ -1,7 +1,7 @@
 {
   "id": "gul-ahmed-ideas-live-offer",
   "slug": "gul-ahmed-ideas-live-offer",
-  "title": "Gul Ahmed Ideas: Up to 50% Off on Trousers & Denim",
+  "title": "Gul Ahmed Ideas: Up to 70% Off on Winter Wear",
   "short_description": "Save up to 50% off on fashion & apparel at Gul Ahmed Ideas (Blessed Friday) online and in-store in Karachi, Lahore, Islamabad (Pakistan) through 2026-12-14.",
   "brand_id": "gul-ahmed-ideas",
   "country": "PK",
@@ -20,18 +20,18 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up to 70% Off",
+  "numeric_discount_percent": 70,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Gul Ahmed Ideas's official storefront (online and in-store) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Gul Ahmed Ideas with no separate code required."
   ],
   "start_date": "2026-12-03T10:47:26Z",
-  "end_date": "2026-12-16T23:59:00Z",
+  "end_date": "2026-12-17T23:59:00Z",
   "source_url": "https://www.gulahmedshop.com/collections/sale",
   "affiliate_url": "https://www.gulahmedshop.com/collections/sale",
-  "last_verified_at": "2026-12-13T20:30:50Z",
+  "last_verified_at": "2026-12-14T09:13:49Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

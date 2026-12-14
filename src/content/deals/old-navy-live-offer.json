@@ -1,7 +1,7 @@
 {
   "id": "old-navy-live-offer",
   "slug": "old-navy-live-offer",
-  "title": "Old Navy: Up to 70% Off on Boys Apparel",
+  "title": "Old Navy: Up to 70% Off on Winter Wear",
   "short_description": "Save up to 70% off on fashion & apparel at Old Navy (50% Off) online in the US through 2026-12-14.",
   "brand_id": "old-navy",
   "country": "US",
@@ -22,10 +22,10 @@
     "Markdown applies directly on qualifying items at Old Navy with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
-  "end_date": "2026-12-16T23:59:00Z",
+  "end_date": "2026-12-17T23:59:00Z",
   "source_url": "https://oldnavy.gap.com/",
   "affiliate_url": "https://oldnavy.gap.com/",
-  "last_verified_at": "2026-12-13T20:30:50Z",
+  "last_verified_at": "2026-12-14T09:13:49Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
