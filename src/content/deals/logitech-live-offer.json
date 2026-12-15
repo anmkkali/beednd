@@ -1,7 +1,7 @@
 {
   "id": "logitech-live-offer",
   "slug": "logitech-live-offer",
-  "title": "Logitech: Up to 50% Off Sale",
+  "title": "Logitech: Up to 30% Off Sale",
   "short_description": "Save up to 25% off on tech & electronics at Logitech (Black Friday) online in the US through 2026-12-14.",
   "brand_id": "logitech",
   "country": "US",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 30% OFF",
+  "badge_text": "Up to 30% Off",
+  "numeric_discount_percent": 30,
   "terms_and_conditions": [
     "Applies to eligible tech & electronics on Logitech's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Logitech with no separate code required."
   ],
   "start_date": "2026-11-25T07:59:59Z",
-  "end_date": "2026-12-17T23:59:00Z",
+  "end_date": "2026-12-18T23:59:00Z",
   "source_url": "https://www.logitech.com/en-us/shop/deals",
   "affiliate_url": "https://www.logitech.com/en-us/shop/deals",
-  "last_verified_at": "2026-12-14T09:13:49Z",
+  "last_verified_at": "2026-12-15T09:00:43Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

@@ -1,7 +1,7 @@
 {
   "id": "mochi-shoes-live-offer",
   "slug": "mochi-shoes-live-offer",
-  "title": "Mochi Shoes: Up to 5% Off on Footwear",
+  "title": "Mochi Shoes: Up to 70% Off on Footwear",
   "short_description": "Save up to 5% off on footwear & shoes at Mochi Shoes (5% Off) online in India through 2026-12-14.",
   "brand_id": "mochi-shoes",
   "country": "IN",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 5% OFF",
-  "badge_text": "Up to 5% Off",
-  "numeric_discount_percent": 5,
+  "discount_value": "UP TO 70% OFF",
+  "badge_text": "Up to 70% Off",
+  "numeric_discount_percent": 70,
   "terms_and_conditions": [
     "Applies to eligible footwear & shoes on Mochi Shoes's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Mochi Shoes with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-17T23:59:00Z",
+  "end_date": "2026-12-18T23:59:00Z",
   "source_url": "https://www.mochishoes.com/",
   "affiliate_url": "https://www.mochishoes.com/",
-  "last_verified_at": "2026-12-14T09:13:49Z",
+  "last_verified_at": "2026-12-15T09:00:43Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

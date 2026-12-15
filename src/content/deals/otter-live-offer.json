@@ -1,7 +1,7 @@
 {
   "id": "otter-live-offer",
   "slug": "otter-live-offer",
-  "title": "Otter.ai: Free Plan & Starter Credits",
+  "title": "Otter.ai: Free Trial & Plan Discounts",
   "short_description": "Verified active AI offer on Otter.ai (Start for free). Confirm plan limits and billing terms on the official pricing page.",
   "brand_id": "otter",
   "country": "GLOBAL",
@@ -14,23 +14,23 @@
     "online"
   ],
   "discount_type": "freebie",
-  "discount_value": "FREE PLAN",
-  "badge_text": "Free Plan",
-  "numeric_discount_percent": 0,
+  "discount_value": "FREE TRIAL",
+  "badge_text": "Free Trial",
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Auto-verified from Otter.ai official pricing/home page.",
     "Confirm current credit limits and renewal terms before upgrading."
   ],
   "start_date": "2026-11-28T20:51:08Z",
-  "end_date": "2026-12-17T23:59:00Z",
+  "end_date": "2026-12-18T23:59:00Z",
   "source_url": "https://otter.ai",
   "affiliate_url": "https://otter.ai",
-  "last_verified_at": "2026-12-14T09:13:49Z",
+  "last_verified_at": "2026-12-15T09:00:43Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
-  "offer_kind": "free",
+  "offer_kind": "trial",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=otter.ai&sz=128",
     "alt": "Otter.ai"
