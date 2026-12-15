@@ -868,19 +868,104 @@ const SUB_CATEGORY_PROFILES: Record<string, SubCategoryProfile> = {
     ],
   },
   image: {
-    headline: 'Free AI Image Generators, Background Removers & Photo Tools',
+    headline: 'Free AI Image Generators (No Sign Up), Background Removers & Photo Tools',
     keywords: [
+      'ai image generator free no sign up',
       'free ai image generator no login',
+      'text to image ai free',
       'ai background remover free',
-      'ai photo enhancer free',
+      'ai portrait generator free',
     ],
     guide: [
-      'Generate product visuals, remove backgrounds cleanly, and upscale photos without expensive software subscriptions using verified free AI image tools and pro trial discounts.',
+      'Generate product visuals, remove backgrounds cleanly, and create text-to-image artwork with free AI image generators that require no sign up or credit card. BeeDND highlights browser-based free tools alongside creator plan promo codes.',
+      'Compare daily free limits, commercial usage rights, and image-to-image editing features across the verified AI image tools listed above.',
     ],
     faqs: [
       {
-        q: 'Are there 100% free AI image generators and background removers without login?',
-        a: 'Yes—check the Freebies-tagged tools above (including browser-based image generators, compressors, and background removers) for zero-signup access.',
+        q: 'Are there 100% free AI image generators with no sign up or login?',
+        a: 'Yes—check the Freebies-tagged tools above (such as All-Done) for browser-based AI image generation, photo compression, and background removal with zero login required.',
+      },
+      {
+        q: 'Which free AI image generator works best for text-to-image and product photos?',
+        a: 'All-Done, Canva, and Krea AI offer fast text-to-image and background tools—use free tiers for quick concepts and verified annual promo codes for commercial batch work.',
+      },
+    ],
+  },
+  shirts: {
+    headline: 'Men’s Shirts, Polo Tees & Casual Tops Discounts',
+    keywords: ['mens shirts sale online', 'polo t shirts discount', 'casual shirts promo code'],
+    guide: [
+      'Compare seasonal markdowns on formal dress shirts, Oxford button-downs, and everyday polo tees across verified fashion brands.',
+    ],
+    faqs: [
+      {
+        q: 'When do men’s casual and formal shirts go on 30%–50% off sale?',
+        a: 'Mid-season clearances, 12.12 drops, and year-end sales bring the steepest discounts on multi-pack tees and dress shirts.',
+      },
+    ],
+  },
+  coord: {
+    headline: 'Co-ord Sets, Matching Two-Piece & Loungewear Sales',
+    keywords: ['co ord sets sale online', '2 piece matching set discount', 'ladies coord set sale'],
+    guide: [
+      'Two-piece printed and solid co-ord sets are among the fastest-moving seasonal drops—track verified brand markdowns above before popular sizes sell out.',
+    ],
+    faqs: [
+      {
+        q: 'Are co-ord sets included in flat percentage storewide sales?',
+        a: 'Yes—both summer lawn/cotton and winter velvet/khaddar co-ord sets are regularly included in seasonal clearances.',
+      },
+    ],
+  },
+  western: {
+    headline: 'Western Wear, Tops, Denim & Streetwear Discounts',
+    keywords: ['western wear sale online', 'womens tops & denim discount', 'streetwear promo code'],
+    guide: [
+      'Shop verified discounts on women’s western tops, hoodies, wide-leg denim, and outerwear with direct brand links and bank card stacking.',
+    ],
+    faqs: [
+      {
+        q: 'How do I save extra on western wear and denim online?',
+        a: 'Pair end-of-season markdowns with first-order newsletter codes or eligible debit/credit card offers at checkout.',
+      },
+    ],
+  },
+  bags: {
+    headline: 'Handbags, Totes, Backpacks & Travel Bags Sales',
+    keywords: ['handbags sale online', 'leather bags discount', 'backpacks promo code'],
+    guide: [
+      'Save on everyday tote bags, structured work handbags, and travel backpacks through verified seasonal brand sales.',
+    ],
+    faqs: [
+      {
+        q: 'Do bag and luggage discounts apply to new-season totes and backpacks?',
+        a: 'Seasonal 20%–50% off events typically cover classic totes, crossbody bags, and laptop backpacks.',
+      },
+    ],
+  },
+  formal: {
+    headline: 'Formal Wear, Bridal & Leather Dress Shoes Discounts',
+    keywords: ['formal wear sale', 'leather formal shoes discount', 'mens dress shoes sale'],
+    guide: [
+      'Compare verified seasonal markdowns and bank card offers on formal leather loafers, Oxfords, and festive formalwear.',
+    ],
+    faqs: [
+      {
+        q: 'Are formal leather shoes and festive outfits included in bank card deals?',
+        a: 'Yes—participating banks frequently offer 10%–25% instant discounts on partner footwear and formalwear brands.',
+      },
+    ],
+  },
+  writing: {
+    headline: 'AI Writing Assistants, Copywriting & SEO Content Deals',
+    keywords: ['ai writing tool free trial', 'ai copywriting discount code', 'grammar & seo ai promo'],
+    guide: [
+      'Compare free starter plans and annual billing discounts across top AI writing, editing, and SEO workflow platforms.',
+    ],
+    faqs: [
+      {
+        q: 'Which AI writing tools offer generous free plans before upgrading?',
+        a: 'Most leading AI assistants offer permanent free tiers with daily prompt allowances—check the Free Trials and Freebies tags above.',
       },
     ],
   },
