@@ -2,7 +2,7 @@
 
 // Top sponsorship bar. Set enabled to false to hide it, or point it at a paying sponsor.
 export const sponsor = {
-  enabled: true,
+  enabled: false,
   label: 'Sponsored',
   text: 'Your brand here. Reach shoppers who are looking for discounts.',
   cta: 'Advertise with us',

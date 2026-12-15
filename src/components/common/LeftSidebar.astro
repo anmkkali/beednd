@@ -105,7 +105,7 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
   <div class="sb-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 pb-10">
     <nav class="space-y-0.5 pt-3" aria-label="Categories">
       {topPrimaryLinks.map((link) => (
-        <a href={link.href} data-sb-link data-astro-prefetch class="sb-link group" title={link.label}>
+        <a href={link.href} data-sb-link class="sb-link group" title={link.label}>
           <Icon name={link.icon} class="h-[18px] w-[18px] shrink-0" />
           <span class="sb-label truncate" data-i18n={link.i18n}>{link.label}</span>
           <span data-sb-count={link.key} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted group-hover:text-ink">
@@ -118,7 +118,6 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
         <a
           href={`/categories/${category.id}/`}
           data-sb-link
-          data-astro-prefetch
           class="sb-link group"
           data-category={category.id}
           title={category.name}
@@ -134,7 +133,7 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
 
     <nav class="mt-4 space-y-0.5 border-t editorial-rule pt-4" aria-label="Offer types">
       {offerTypeLinks.map((link) => (
-        <a href={link.href} data-sb-link data-astro-prefetch class="sb-link group" title={link.label}>
+        <a href={link.href} data-sb-link class="sb-link group" title={link.label}>
           <Icon name={link.icon} class="h-[18px] w-[18px] shrink-0" />
           <span class="sb-label truncate" data-i18n={link.i18n}>{link.label}</span>
           <span data-sb-count={link.key} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted group-hover:text-ink">

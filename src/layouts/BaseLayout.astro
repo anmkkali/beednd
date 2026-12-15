@@ -881,18 +881,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       #bee-cursor.is-hover .bee-wing-r {
         animation-duration: 0.12s;
       }
-      html.has-bee-cursor,
-      html.has-bee-cursor a,
-      html.has-bee-cursor button,
-      html.has-bee-cursor summary,
-      html.has-bee-cursor select,
-      html.has-bee-cursor input,
-      html.has-bee-cursor textarea,
-      html.has-bee-cursor label,
-      html.has-bee-cursor [role="button"],
-      html.has-bee-cursor .cursor-pointer {
-        cursor: none !important;
-      }
+      /* Keep native hardware OS cursor visible so pointer never freezes during navigation or heavy DOM work */
       .bee-sting-spark {
         position: fixed;
         left: 0;
