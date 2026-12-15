@@ -5,8 +5,21 @@
   "logo_url": "https://www.google.com/s2/favicons?domain=starbucks.com&sz=128",
   "website_url": "https://www.starbucks.com",
   "country": "US",
-  "categories": ["food-dining"],
+  "categories": [
+    "food-dining"
+  ],
   "short_bio": "Starbucks offers seasonal BOGO/50% off app promos, Rewards Stars, and targeted Amex/Chase card cashback.",
-  "known_for": ["Coffee & Frappuccinos", "Starbucks Rewards", "App BOGO & Card Offers"],
-  "seo_keywords": ["starbucks promo code", "starbucks bogo deals", "coffee deals near me"]
+  "known_for": [
+    "Coffee & Frappuccinos",
+    "Starbucks Rewards",
+    "App BOGO & Card Offers"
+  ],
+  "seo_keywords": [
+    "starbucks promo code",
+    "starbucks bogo deals",
+    "coffee deals near me",
+    "restaurant bank card discounts",
+    "pizza & burger deals",
+    "food delivery promo code"
+  ]
 }

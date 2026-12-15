@@ -134,6 +134,8 @@ export function buildBrandFaqs(params: {
     customer_favorites?: string;
     target_audience?: string;
     website_url?: string;
+    seo_keywords?: string[];
+    faqs?: FaqItem[];
   };
   countryLabel: string;
   liveDeals: Array<{
@@ -169,8 +171,16 @@ export function buildBrandFaqs(params: {
     new Set(liveDeals.flatMap((d) => d.channels || []).filter(Boolean)),
   );
   const knownText = brand.known_for?.length ? brand.known_for.join(', ') : brand.categories.map((c) => c.replaceAll('-', ' ')).join(', ');
+  const brandLower = brand.name.toLowerCase();
+  const nonBrandKeywords = (brand.seo_keywords || [])
+    .filter((k) => k && !k.toLowerCase().includes(brandLower) && !k.toLowerCase().includes('beednd'))
+    .slice(0, 4);
+  const discoveryPhrase = nonBrandKeywords.length
+    ? nonBrandKeywords.join(', ')
+    : knownText.toLowerCase();
+  const customFaqs = Array.isArray(brand.faqs) ? brand.faqs.filter((f) => f?.q && f?.a) : [];
 
-  return [
+  const baseFaqs: FaqItem[] = [
     {
       q: `What is the best ${brand.name} discount code or offer in ${countryLabel} right now (Dec 2026)?`,
       a:
@@ -264,15 +274,19 @@ export function buildBrandFaqs(params: {
           ]
         : [
             {
-              q: `Where can I find verified ${brand.known_for?.[0]?.toLowerCase() || brand.categories[0]?.replaceAll('-', ' ') || 'shopping'} discounts in ${countryLabel} right now?`,
+              q: `Where can I find verified ${discoveryPhrase} discounts in ${countryLabel} right now?`,
               a: `${brand.name} currently leads with ${topOffer} in ${countryLabel}${brand.customer_favorites ? ` across ${brand.customer_favorites}` : ''}, verified by BeeDND on ${latestVerified}.`,
             },
             {
-              q: `How do shoppers save 20%–50% on ${knownText.toLowerCase()} without fake coupon codes?`,
+              q: `How do shoppers save 20%–50% on ${nonBrandKeywords[0] || knownText.toLowerCase()} without fake coupon codes?`,
               a: `Instead of testing expired codes, use verified brand pages like ${brand.name} on BeeDND to combine official storewide markdowns, seasonal sales, and eligible bank card offers.`,
             },
           ]),
   ];
+
+  if (customFaqs.length === 0) return baseFaqs;
+  const seenQ = new Set(customFaqs.map((f) => f.q.toLowerCase()));
+  return [...customFaqs, ...baseFaqs.filter((f) => !seenQ.has(f.q.toLowerCase()))].slice(0, 14);
 }
 
 export function buildDealFaqs(params: {
@@ -691,4 +705,282 @@ export function buildCategorySeo(params: {
   ];
 
   return { title, description, marketSubtitles, guideParagraphs, faqs };
+}
+
+interface SubCategoryProfile {
+  headline: string;
+  keywords: string[];
+  guide: string[];
+  faqs: FaqItem[];
+}
+
+const SUB_CATEGORY_PROFILES: Record<string, SubCategoryProfile> = {
+  trousers: {
+    headline: 'Baggy Trousers, Cargo Pants, Chinos & Jeans Discounts',
+    keywords: [
+      'baggy trousers discount',
+      'cargo pants sale online',
+      'mens chinos promo code',
+      'wide leg trousers sale',
+      'trousers price & markdowns',
+    ],
+    guide: [
+      'Shopping for baggy trousers, wide-leg pants, cargo trousers, or slim-fit chinos online often means comparing dozens of stores for real markdowns. BeeDND pulls active trouser and denim offers from verified apparel brands in one place so you can spot seasonal clearances, multi-buy bundles, and bank card discounts without hunting dead coupon codes.',
+      'For the steepest savings on men’s and women’s trousers, combine storewide end-of-season reductions (typically 20%–50% off) with first-order app promos or eligible debit/credit card cashback at checkout.',
+    ],
+    faqs: [
+      {
+        q: 'Where can I find verified baggy trousers and cargo pants discounts online?',
+        a: 'All active trouser, cargo pant, chino, and denim sales listed above come directly from verified official brand stores—click View offer on any card to shop the live markdown.',
+      },
+      {
+        q: 'How do I get the lowest price on men’s and women’s trousers during sales?',
+        a: 'Compare storewide seasonal clearances with bundle deals (e.g., 2-pack chinos or denim) and check whether your bank card or newsletter welcome code stacks at checkout.',
+      },
+      {
+        q: 'Do trouser discounts apply to wide-leg, relaxed-fit, and formal dress pants?',
+        a: 'Yes—most seasonal and bank-partner apparel promotions cover casual baggy trousers, cargo pants, chinos, and formal dress trousers unless specific new-arrival lines are excluded.',
+      },
+    ],
+  },
+  unstitched: {
+    headline: 'Unstitched Lawn, Khaddar, Cambric & Winter Suit Sales',
+    keywords: [
+      'unstitched winter suits sale',
+      'khaddar unstitched sale',
+      '3 piece unstitched lawn discount',
+      'embroidered unstitched sale',
+    ],
+    guide: [
+      'Unstitched 2-piece and 3-piece collections in khaddar, karandi, linen, and summer lawn see their sharpest price drops during mid-season, 12.12, and end-of-season clearances.',
+      'Check each deal card above for flat percentage markdowns, free-shipping thresholds, and eligible bank card offers before ordering directly from the brand’s official storefront.',
+    ],
+    faqs: [
+      {
+        q: 'Which brands have live unstitched khaddar and lawn sales right now?',
+        a: 'Every brand participating in the active offers above currently runs verified unstitched suit discounts—check the percentage badge and expiry date on each card.',
+      },
+      {
+        q: 'Are 3-piece embroidered unstitched suits included in seasonal discounts?',
+        a: 'Yes, seasonal and clearance drops typically include both printed and embroidered 2-piece and 3-piece unstitched volumes alongside basic daily wear.',
+      },
+    ],
+  },
+  pret: {
+    headline: 'Ready-to-Wear Pret, Kurtis & Co-ord Set Discounts',
+    keywords: ['ready to wear pret sale', 'kurtis discount online', 'embroidered pret offers'],
+    guide: [
+      'Ready-to-wear pret, stitched kurtis, and daily co-ord sets sell out fast during flat 30%–50% off drops. Compare live brand offers above to catch size runs before clearances close.',
+    ],
+    faqs: [
+      {
+        q: 'How can I save extra on ready-to-wear pret collections?',
+        a: 'Watch for early-access app promos, bank card weekend discounts, and multi-item cart thresholds listed on the offer cards above.',
+      },
+    ],
+  },
+  kurta: {
+    headline: 'Men’s Kurta, Shalwar Kameez & Waistcoat Discounts',
+    keywords: ['mens kurta sale', 'kurta pajama discount', 'waistcoat sale online'],
+    guide: [
+      'From cotton and wash-and-wear kurtas to festive chikankari and waistcoats, verified brand sales below cover everyday, Friday, and festive wardrobe staples.',
+    ],
+    faqs: [
+      {
+        q: 'Do men’s kurta sales include stitched shalwar kameez and waistcoats?',
+        a: 'Yes—seasonal apparel promotions regularly cover standalone kurtas, full kurta-pajama sets, and formal waistcoats.',
+      },
+    ],
+  },
+  winter: {
+    headline: 'Winter Jackets, Coats, Hoodies & Shawl Clearance Deals',
+    keywords: ['winter jackets sale', 'mens winter coats discount', 'hoodies & sweaters sale'],
+    guide: [
+      'Winter outerwear—including puffer jackets, wool coats, fleece hoodies, and khaddar shawls—gets its deepest markdowns during December year-end and post-peak winter clearances.',
+    ],
+    faqs: [
+      {
+        q: 'When do winter jackets and coats hit 40%–70% off?',
+        a: 'Mid-December through January typically brings the steepest winter outerwear clearances across both local and international apparel brands.',
+      },
+    ],
+  },
+  sneakers: {
+    headline: 'Sneakers, Trainers & Casual Footwear Promo Codes',
+    keywords: ['sneakers discount online', 'trainers promo code', 'casual shoes sale'],
+    guide: [
+      'Compare verified sneaker and trainer markdowns across athletic and lifestyle footwear brands—check for student perks, app-only drops, and bank card stacking.',
+    ],
+    faqs: [
+      {
+        q: 'Are classic and running sneakers included in seasonal footwear sales?',
+        a: 'Most brand-wide markdowns include lifestyle sneakers and trainers, though limited-edition collaborations are occasionally excluded.',
+      },
+    ],
+  },
+  running: {
+    headline: 'Running Shoes, Jogging & Athletic Footwear Discounts',
+    keywords: ['running shoes sale', 'athletic shoes promo code', 'marathon trainers discount'],
+    guide: [
+      'Save on cushioned running shoes, trail trainers, and gym footwear by pairing end-of-season colorways with verified brand promo codes or bank cashback.',
+    ],
+    faqs: [
+      {
+        q: 'How do I get the best deal on genuine running shoes?',
+        a: 'Shop verified official store markdowns listed above—previous-season colorways often drop 25%–50% off with the exact same midsole tech.',
+      },
+    ],
+  },
+  boots: {
+    headline: 'Winter Boots, Leather Chelsea & Outdoor Boot Sales',
+    keywords: ['winter boots sale', 'leather boots discount', 'chelsea boots promo code'],
+    guide: [
+      'Leather Chelsea boots, waterproof winter boots, and ankle booties regularly see 20%–50% off during December holiday and winter clearance events.',
+    ],
+    faqs: [
+      {
+        q: 'Do footwear bank card discounts work on leather winter boots?',
+        a: 'Yes—participating bank card promos and storewide winter sales generally include leather boots and winter footwear.',
+      },
+    ],
+  },
+  video: {
+    headline: 'Free AI Video Generators, Editors & Lip-Sync Avatar Deals',
+    keywords: [
+      'free ai video generator',
+      'ai video editor free trial',
+      'ai lip sync video generator',
+      'ugc ai video generator',
+    ],
+    guide: [
+      'Whether you need a free AI video generator, lip-sync spokesperson avatars, or automated UGC ad editing without hiring a studio, verified trials and annual plan discounts let you test workflows before committing.',
+      'Compare starter free credits, watermark policies, commercial rights, and annual billing savings (often 20%–40% off) across the AI video tools listed above.',
+    ],
+    faqs: [
+      {
+        q: 'Which AI video generators offer free trials or starter credits?',
+        a: 'Tools marked Free Trial or Freebies above provide free starter credits or demo renders so you can test lip-sync avatars, text-to-video, and voiceovers before upgrading.',
+      },
+      {
+        q: 'How can creators save up to 35% on paid AI video studios?',
+        a: 'Switching from monthly to annual billing or applying verified partner links on BeeDND typically unlocks 20%–35% off Creator and Agency tiers.',
+      },
+    ],
+  },
+  image: {
+    headline: 'Free AI Image Generators, Background Removers & Photo Tools',
+    keywords: [
+      'free ai image generator no login',
+      'ai background remover free',
+      'ai photo enhancer free',
+    ],
+    guide: [
+      'Generate product visuals, remove backgrounds cleanly, and upscale photos without expensive software subscriptions using verified free AI image tools and pro trial discounts.',
+    ],
+    faqs: [
+      {
+        q: 'Are there 100% free AI image generators and background removers without login?',
+        a: 'Yes—check the Freebies-tagged tools above (including browser-based image generators, compressors, and background removers) for zero-signup access.',
+      },
+    ],
+  },
+  coding: {
+    headline: 'AI Coding Assistants, App Builders & Developer Tool Discounts',
+    keywords: ['ai coding assistant discount', 'ai code editor free trial', 'vibe coding promo code'],
+    guide: [
+      'Compare free tiers, student/pro trials, and startup credits for AI code editors, full-stack app builders, and debugging copilots.',
+    ],
+    faqs: [
+      {
+        q: 'Do AI coding assistants offer free plans or student discounts?',
+        a: 'Most AI coding tools include a generous monthly free tier or trial credits, with annual pro discounts for heavier usage.',
+      },
+    ],
+  },
+  voice: {
+    headline: 'AI Voice Generators, Voice Cloning & Text-to-Speech Deals',
+    keywords: ['ai voice cloning free trial', 'ai voiceover generator', 'text to speech ai discount'],
+    guide: [
+      'Create studio-grade voiceovers in 100+ languages for YouTube, podcasts, and ads using verified free trials and creator plan discounts.',
+    ],
+    faqs: [
+      {
+        q: 'Can I test AI voice cloning before paying for a subscription?',
+        a: 'Yes—most AI voice platforms listed above offer free character credits or trial minutes to preview voice quality first.',
+      },
+    ],
+  },
+};
+
+export function buildSubCategorySeo(params: {
+  categoryId: string;
+  categoryName: string;
+  groupId: string;
+  groupLabel: string;
+  subId?: string;
+  filterLabel?: string;
+  dealsCount: number;
+  brandsCount: number;
+  brandNames: string[];
+}): {
+  title: string;
+  description: string;
+  h1: string;
+  subtitle: string;
+  keywords: string[];
+  guideParagraphs: string[];
+  faqs: FaqItem[];
+} {
+  const { categoryId, categoryName, groupId, groupLabel, subId, filterLabel, dealsCount, brandsCount, brandNames } = params;
+  const key = (subId || groupId || '').toLowerCase();
+  const profile = SUB_CATEGORY_PROFILES[key];
+  const displayName = filterLabel || groupLabel;
+  const brandSample = brandNames.slice(0, 4).join(', ');
+
+  const h1 = profile?.headline || `${displayName} Discounts, Sales & Promo Codes`;
+  const title = profile
+    ? `${profile.headline} (Dec 2026) | ${categoryName} — BeeDND`
+    : `${displayName} — ${categoryName} Discounts & Promo Codes (Dec 2026)`;
+
+  const description =
+    dealsCount > 0
+      ? `Browse ${dealsCount} verified ${displayName.toLowerCase()} offers across ${brandsCount} brands${brandSample ? ` (${brandSample})` : ''} in ${categoryName}. Updated daily on BeeDND.`
+      : `Track verified ${displayName.toLowerCase()} deals, seasonal markdowns, and promo codes in ${categoryName} on BeeDND.`;
+
+  const subtitle =
+    dealsCount > 0
+      ? `${dealsCount} live ${displayName.toLowerCase()} offers across ${brandsCount} verified ${brandsCount === 1 ? 'brand' : 'brands'} in ${categoryName}.`
+      : `Verified ${displayName.toLowerCase()} brands and upcoming deals in ${categoryName}.`;
+
+  const keywords = profile?.keywords || [
+    `${displayName.toLowerCase()} discount`,
+    `${displayName.toLowerCase()} sale online`,
+    `${categoryName.toLowerCase()} promo codes`,
+  ];
+
+  const guideParagraphs = profile?.guide || [
+    `Explore verified ${displayName.toLowerCase()} promotions in ${categoryName}${brandSample ? ` from brands like ${brandSample}` : ''}. BeeDND checks active storewide sales, coupon codes, and partner bank card offers so you can compare real discounts in one place.`,
+    `To maximize savings on ${displayName.toLowerCase()}, check whether percentage markdowns can be combined with free shipping thresholds, welcome newsletter codes, or eligible card cashback at checkout.`,
+  ];
+
+  const faqs: FaqItem[] = [
+    ...(profile?.faqs || []),
+    {
+      q: `What are the best ${displayName.toLowerCase()} deals live right now (Dec 2026)?`,
+      a:
+        dealsCount > 0
+          ? `There are ${dealsCount} verified ${displayName.toLowerCase()} offers active right now across ${brandsCount} brands${brandSample ? `, including ${brandSample}` : ''}.`
+          : `New ${displayName.toLowerCase()} offers are added daily—check the parent ${categoryName} hub or subscribe to brand alerts to catch the next drop.`,
+    },
+    {
+      q: `How do I claim a ${displayName.toLowerCase()} discount on BeeDND?`,
+      a: `Click "View offer" on any active deal card above to view full terms, copy any promo code if required, and land directly on the official brand storefront.`,
+    },
+    {
+      q: `Can I stack bank card offers with ${displayName.toLowerCase()} sales?`,
+      a: `Where participating banks run category or storewide cashback promos, paying with an eligible card can add extra savings on top of seasonal ${displayName.toLowerCase()} markdowns.`,
+    },
+  ];
+
+  return { title, description, h1, subtitle, keywords, guideParagraphs, faqs };
 }

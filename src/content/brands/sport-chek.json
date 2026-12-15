@@ -5,8 +5,33 @@
   "logo_url": "https://www.google.com/s2/favicons?domain=sportchek.ca&sz=128",
   "website_url": "https://www.sportchek.ca/en/deals.html",
   "country": "CA",
-  "categories": ["clothing-fashion", "footwear"],
+  "categories": [
+    "clothing-fashion",
+    "footwear"
+  ],
   "short_bio": "Sport Chek is Canada's leading sporting goods, winter boots, outerwear, and athletic apparel retailer.",
-  "known_for": ["Winter Outerwear & Boots", "Athletic Footwear", "Holiday Red Tag Clearance"],
-  "seo_keywords": ["sport chek promo code", "sport chek holiday sale canada", "sport chek deals"]
+  "known_for": [
+    "Winter Outerwear & Boots",
+    "Athletic Footwear",
+    "Holiday Red Tag Clearance"
+  ],
+  "seo_keywords": [
+    "sport chek promo code",
+    "sport chek holiday sale canada",
+    "sport chek deals",
+    "baggy trousers discount online",
+    "mens chinos sale",
+    "cargo pants promo code",
+    "winter coats clearance sale",
+    "running shoes sale online",
+    "sneakers discount code",
+    "winter boots clearance sale",
+    "leather formal shoes discount"
+  ],
+  "faqs": [
+    {
+      "q": "Do these footwear discounts cover running shoes, sneakers, and winter boots?",
+      "a": "Yes—storewide seasonal sales and partner bank card offers regularly apply to casual sneakers, athletic running shoes, and winter boots."
+    }
+  ]
 }

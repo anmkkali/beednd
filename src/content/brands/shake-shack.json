@@ -5,8 +5,21 @@
   "logo_url": "https://www.google.com/s2/favicons?domain=shakeshack.com&sz=128",
   "website_url": "https://www.shakeshack.com",
   "country": "US",
-  "categories": ["food-dining"],
+  "categories": [
+    "food-dining"
+  ],
   "short_bio": "Shake Shack runs app-only BOGO burger/shake promos and qualifies for Amex Gold & Chase 4x dining rewards.",
-  "known_for": ["Burgers & Shakes", "App BOGO Deals", "Dining Card Rewards"],
-  "seo_keywords": ["shake shack promo code", "shake shack bogo", "burger deals near me"]
+  "known_for": [
+    "Burgers & Shakes",
+    "App BOGO Deals",
+    "Dining Card Rewards"
+  ],
+  "seo_keywords": [
+    "shake shack promo code",
+    "shake shack bogo",
+    "burger deals near me",
+    "restaurant bank card discounts",
+    "pizza & burger deals",
+    "food delivery promo code"
+  ]
 }

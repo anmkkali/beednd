@@ -222,22 +222,31 @@ const { title: seoBrandTitle, description: seoBrandDesc } = buildClickableBrandM
 
   <section class="mt-10 border editorial-rule bg-base-900/25 p-5 sm:p-6" aria-labelledby="brand-saving-guide-heading">
     <p class="text-[11.5px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-      Verified {latestVerified} · {countryLabel}
+      Verified {latestVerified} · {countryLabel} · <a href={`/categories/${primaryCat}/`} class="underline hover:text-ink">{catNice}</a>
     </p>
     <h2 id="brand-saving-guide-heading" class="mt-1 text-2xl text-ink">
-      How to Save More at {brand.name} in {countryLabel}
+      {brand.known_for?.[0]
+        ? `${brand.name} ${brand.known_for[0]} & Product Deals in ${countryLabel}`
+        : `How to Save More at ${brand.name} in ${countryLabel}`}
     </h2>
     <div class="mt-3 space-y-2.5 text-[14.5px] leading-relaxed text-ink-muted">
       <p>
         {deals.length > 0
           ? `${brand.name} currently runs ${deals.length} active ${deals.length === 1 ? 'promotion' : 'promotions'} in ${countryLabel}, highlighted by ${topOffer}${topCode ? ` (use code ${topCode} at checkout)` : ''}.`
           : `While ${brand.name} has no active public promo listed right now, ${expiredDeals.length} archived offers below show the typical discount patterns to expect next.`}{' '}
-        {brand.known_for?.length ? `Popular categories include ${brand.known_for.join(', ').toLowerCase()}.` : ''}
+        {brand.customer_favorites ? `${brand.customer_favorites}` : brand.known_for?.length ? `Popular product lines include ${brand.known_for.join(', ').toLowerCase()}.` : ''}
       </p>
       <p>
-        Before checking out on {brand.name}, compare whether a direct storewide markdown can be paired with partner bank card cashback, loyalty wallet rewards, or first-order newsletter perks{brand.return_policy_days ? `, and note the ${brand.return_policy_days}-day return policy on eligible items` : ''}.
+        {brand.target_audience ? `${brand.target_audience} ` : ''}Compare direct storewide markdowns at {brand.name} with eligible bank card offers and <a href={`/categories/${primaryCat}/`} class="underline hover:text-ink">more {catNice.toLowerCase()} deals</a>{brand.return_policy_days ? `, backed by a ${brand.return_policy_days}-day return policy on eligible orders` : ''}.
       </p>
     </div>
+    {brand.seo_keywords && brand.seo_keywords.length > 0 && (
+      <div class="mt-4 flex flex-wrap gap-2">
+        {brand.seo_keywords.slice(0, 8).map((kw: string) => (
+          <span class="editorial-pill px-3 py-1 text-[12px] text-ink-muted">{kw}</span>
+        ))}
+      </div>
+    )}
   </section>
 
   <section class="mt-10 border-t editorial-rule pt-8" aria-labelledby="brand-faq-heading">

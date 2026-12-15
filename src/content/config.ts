@@ -102,7 +102,8 @@ const brandsCollection = defineCollection({
     seo_keywords: z.array(z.string()).default([]).optional(),
     known_for: z.array(z.string()).default([]),
     return_policy_days: z.number().optional(),
-    free_shipping_min_order: z.number().optional()
+    free_shipping_min_order: z.number().optional(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })).optional()
   })
 });
 

@@ -6,6 +6,7 @@ import Pagination from '../../../../components/common/Pagination.astro';
 import { getCollection } from 'astro:content';
 import { categories } from '../../../../data/taxonomy';
 import { dealTokens } from '../../../../lib/deals';
+import { buildSubCategorySeo } from '../../../../utils/seoContent';
 
 export async function getStaticPaths() {
   const nowMs = Date.now();
@@ -39,13 +40,52 @@ export async function getStaticPaths() {
 }
 
 const { category, group, deals, groupBrands, brandMap } = Astro.props;
+const seo = buildSubCategorySeo({
+  categoryId: category.id,
+  categoryName: category.name,
+  groupId: group.id,
+  groupLabel: group.label,
+  dealsCount: deals.length,
+  brandsCount: groupBrands.length,
+  brandNames: groupBrands.map((b: any) => b.data.name),
+});
+const pageUrl = `https://beednd.com/categories/${category.id}/${group.id}/`;
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: seo.h1,
+    description: seo.description,
+    url: pageUrl,
+    keywords: seo.keywords.join(', '),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://beednd.com/' },
+      { '@type': 'ListItem', position: 2, name: category.name, item: `https://beednd.com/categories/${category.id}/` },
+      { '@type': 'ListItem', position: 3, name: group.label, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: seo.faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
 ---
 
 <BaseLayout
-  title={`${group.label} — ${category.name} Discounts`}
-  description={`Browse verified ${group.label.toLowerCase()} discounts, promo codes and deals in ${category.name}.`}
+  title={seo.title}
+  description={seo.description}
   activeTopic={category.id}
   noindex={deals.length === 0}
+  structuredData={structuredData}
 >
   <div class="mb-6 border-b editorial-rule pb-6">
     <nav class="mb-4 flex flex-wrap items-center gap-2 text-[13.5px] text-ink-muted" aria-label="Breadcrumb">
@@ -55,32 +95,14 @@ const { category, group, deals, groupBrands, brandMap } = Astro.props;
       <span>/</span>
       <span class="text-ink">{group.label}</span>
     </nav>
-    <h1 class="text-4xl leading-[1.02] text-ink sm:text-5xl">{group.label}</h1>
+    <h1 class="text-4xl leading-[1.02] text-ink sm:text-5xl">{seo.h1}</h1>
     <p class="mt-3 max-w-2xl text-[15.5px] leading-relaxed text-ink-muted">
-      Verified {group.label.toLowerCase()} offers and participating brands in {category.name}.
+      {seo.subtitle}
     </p>
   </div>
 
-  {groupBrands.length > 0 && (
-    <section class="mb-8">
-      <h2 class="mb-3 text-2xl sm:text-3xl text-ink">Brands</h2>
-      <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-4">
-        {groupBrands.map((brand) => (
-          <a
-            href={`/brands/${brand.data.slug}/`}
-            data-market={brand.data.country}
-            class="flex items-center gap-3 border-b border-r editorial-rule p-3 transition-colors hover:bg-base-900/70 sm:p-4"
-          >
-            <BrandMark name={brand.data.name} logoUrl={brand.data.logo_url} size="sm" />
-            <span class="truncate text-[14px] font-semibold text-ink">{brand.data.name}</span>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
-
   <section>
-    <h2 class="mb-2 text-2xl sm:text-3xl text-ink">Offers</h2>
+    <h2 class="mb-2 text-2xl sm:text-3xl text-ink">Active Offers</h2>
     <div id="group-deals" class="scroll-mt-24 border-t editorial-rule">
       {deals.map((deal) => (
         <div data-market={deal.data.country}>
@@ -98,5 +120,49 @@ const { category, group, deals, groupBrands, brandMap } = Astro.props;
       </p>
     )}
     <Pagination target="group-deals" />
+  </section>
+
+  {groupBrands.length > 0 && (
+    <section class="mt-10">
+      <h2 class="mb-3 text-2xl sm:text-3xl text-ink">Participating Brands</h2>
+      <div class="grid grid-cols-2 border-l border-t editorial-rule sm:grid-cols-4">
+        {groupBrands.map((brand) => (
+          <a
+            href={`/brands/${brand.data.slug}/`}
+            data-market={brand.data.country}
+            class="flex items-center gap-3 border-b border-r editorial-rule p-3 transition-colors hover:bg-base-900/70 sm:p-4"
+          >
+            <BrandMark name={brand.data.name} logoUrl={brand.data.logo_url} size="sm" />
+            <span class="truncate text-[14px] font-semibold text-ink">{brand.data.name}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="mt-10 border editorial-rule bg-base-900/25 p-5 sm:p-6">
+    <h2 class="text-2xl text-ink">{group.label} Buying &amp; Discount Guide</h2>
+    <div class="mt-3 space-y-2.5 text-[14.5px] leading-relaxed text-ink-muted">
+      {seo.guideParagraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+    </div>
+    <div class="mt-4 flex flex-wrap gap-2">
+      {seo.keywords.map((kw) => (
+        <span class="editorial-pill px-3 py-1 text-[12px] text-ink-muted">{kw}</span>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-10 border-t editorial-rule pt-8">
+    <h2 class="mb-4 text-2xl text-ink">{group.label} — Frequently Asked Questions</h2>
+    <div class="divide-y divide-[rgb(var(--ink)/0.12)] border-t border-b editorial-rule">
+      {seo.faqs.map((item) => (
+        <div class="py-4">
+          <h3 class="text-[16px] font-semibold text-ink">{item.q}</h3>
+          <p class="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{item.a}</p>
+        </div>
+      ))}
+    </div>
   </section>
 </BaseLayout>

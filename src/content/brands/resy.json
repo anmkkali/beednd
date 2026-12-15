@@ -5,8 +5,21 @@
   "logo_url": "https://www.google.com/s2/favicons?domain=resy.com&sz=128",
   "website_url": "https://resy.com",
   "country": "US",
-  "categories": ["food-dining"],
+  "categories": [
+    "food-dining"
+  ],
   "short_bio": "Resy connects diners to 10,000+ top US restaurants with Amex Platinum & Gold dining statement credits.",
-  "known_for": ["Fine Dining Reservations", "Amex Platinum $400/yr Credit", "Amex Gold $100/yr Credit"],
-  "seo_keywords": ["resy amex credit", "resy restaurant discounts", "dining deals near me usa"]
+  "known_for": [
+    "Fine Dining Reservations",
+    "Amex Platinum $400/yr Credit",
+    "Amex Gold $100/yr Credit"
+  ],
+  "seo_keywords": [
+    "resy amex credit",
+    "resy restaurant discounts",
+    "dining deals near me usa",
+    "restaurant bank card discounts",
+    "pizza & burger deals",
+    "food delivery promo code"
+  ]
 }
