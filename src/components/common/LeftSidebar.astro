@@ -108,7 +108,7 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
         <a href={link.href} data-sb-link data-astro-prefetch class="sb-link group" title={link.label}>
           <Icon name={link.icon} class="h-[18px] w-[18px] shrink-0" />
           <span class="sb-label truncate" data-i18n={link.i18n}>{link.label}</span>
-          <span data-sb-count={link.key} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted opacity-0 transition-opacity duration-100 group-hover:text-ink">
+          <span data-sb-count={link.key} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted group-hover:text-ink">
             {counts[link.key] ?? 0}
           </span>
         </a>
@@ -125,7 +125,7 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
         >
           <Icon name={category.icon} class="h-[18px] w-[18px] shrink-0" />
           <span class="sb-label truncate">{category.name}</span>
-          <span data-sb-cat-count={category.id} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted opacity-0 transition-opacity duration-100 group-hover:text-ink">
+          <span data-sb-cat-count={category.id} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted group-hover:text-ink">
             {categoryCounts.get(category.id) ?? 0}
           </span>
         </a>
@@ -137,7 +137,7 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
         <a href={link.href} data-sb-link data-astro-prefetch class="sb-link group" title={link.label}>
           <Icon name={link.icon} class="h-[18px] w-[18px] shrink-0" />
           <span class="sb-label truncate" data-i18n={link.i18n}>{link.label}</span>
-          <span data-sb-count={link.key} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted opacity-0 transition-opacity duration-100 group-hover:text-ink">
+          <span data-sb-count={link.key} class="sb-badge ml-auto mr-5 rounded-full bg-base-900 border editorial-rule px-2 py-0.5 text-[11px] font-mono font-medium text-ink-muted group-hover:text-ink">
             {counts[link.key] ?? 0}
           </span>
         </a>
@@ -228,7 +228,6 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
   function syncSidebarActive() {
     const currentPath = window.location.pathname;
     const currentFull = window.location.pathname + window.location.search;
-    document.querySelectorAll<HTMLElement>('[data-sb-summary]').forEach((s) => delete s.dataset.ancestor);
     document.querySelectorAll<HTMLAnchorElement>('[data-sb-link]').forEach((a) => {
       delete a.dataset.active;
       const href = a.getAttribute('href') || '';
@@ -236,12 +235,6 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
       const pathMatch = !href.includes('?') && (href === currentPath || (href !== '/' && currentPath.startsWith(href) && !window.location.search));
       if (exact || pathMatch) {
         a.dataset.active = 'true';
-        const details = a.closest('details');
-        if (details) {
-          details.open = true;
-          const summaryLink = details.querySelector<HTMLElement>('[data-sb-summary]');
-          if (summaryLink) summaryLink.dataset.ancestor = 'true';
-        }
       }
     });
     closeDrawer();
@@ -256,43 +249,64 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
   function updateSidebarCounts() {
     if (!sidebar) return;
     try {
-      if (!cachedDealsMeta) cachedDealsMeta = JSON.parse(sidebar.dataset.dealsMeta || '[]');
-      if (!cachedBrandsMeta) cachedBrandsMeta = JSON.parse(sidebar.dataset.brandsMeta || '[]');
       const market = root.dataset.activeMarket || 'ALL';
-      const now = Date.now();
-      const deals = cachedDealsMeta!.filter((d) => {
-        if (d.ed) {
-          const t = Date.parse(d.ed);
-          if (!Number.isNaN(t) && t < now) return false;
+      const cacheKey = `beednd_sb_counts_v1_${market}`;
+      let map: Record<string, number> | null = null;
+      let catMap: Record<string, number> | null = null;
+      try {
+        const cached = sessionStorage.getItem(cacheKey);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed && parsed.map && parsed.catMap) {
+            map = parsed.map;
+            catMap = parsed.catMap;
+          }
         }
-        return market === 'ALL' || d.m === market || d.m === 'GLOBAL';
-      });
-      const brands = cachedBrandsMeta!.filter(
-        (b) => market === 'ALL' || b.m === market || b.m === 'GLOBAL'
-      );
+      } catch {}
 
-      const map: Record<string, number> = {
-        all: deals.length,
-        brands: brands.length,
-        trending: deals.filter((d) => d.t).length,
-        freebies: deals.filter((d) => d.f).length,
-        trial: deals.filter((d) => d.k === 'trial').length,
-        'promo-code': deals.filter((d) => d.k === 'promo').length,
-        discounts: deals.filter((d) => d.k === 'discount').length,
-        voucher: deals.filter((d) => d.k === 'voucher').length,
-        'store-sale': deals.filter((d) => d.s).length,
-        'bank-deals': deals.filter((d) => d.b).length,
-      };
+      if (!map || !catMap) {
+        if (!cachedDealsMeta) cachedDealsMeta = JSON.parse(sidebar.dataset.dealsMeta || '[]');
+        if (!cachedBrandsMeta) cachedBrandsMeta = JSON.parse(sidebar.dataset.brandsMeta || '[]');
+        const now = Date.now();
+        const deals = cachedDealsMeta!.filter((d) => {
+          if (d.ed) {
+            const t = Date.parse(d.ed);
+            if (!Number.isNaN(t) && t < now) return false;
+          }
+          return market === 'ALL' || d.m === market || d.m === 'GLOBAL';
+        });
+        const brands = cachedBrandsMeta!.filter(
+          (b) => market === 'ALL' || b.m === market || b.m === 'GLOBAL'
+        );
+
+        map = {
+          all: deals.length,
+          brands: brands.length,
+          trending: deals.filter((d) => d.t).length,
+          freebies: deals.filter((d) => d.f).length,
+          trial: deals.filter((d) => d.k === 'trial').length,
+          'promo-code': deals.filter((d) => d.k === 'promo').length,
+          discounts: deals.filter((d) => d.k === 'discount').length,
+          voucher: deals.filter((d) => d.k === 'voucher').length,
+          'store-sale': deals.filter((d) => d.s).length,
+          'bank-deals': deals.filter((d) => d.b).length,
+        };
+        catMap = {};
+        for (const d of deals) {
+          catMap[d.c] = (catMap[d.c] || 0) + 1;
+        }
+        try {
+          sessionStorage.setItem(cacheKey, JSON.stringify({ map, catMap }));
+        } catch {}
+      }
 
       document.querySelectorAll<HTMLElement>('[data-sb-count]').forEach((el) => {
         const key = el.dataset.sbCount || '';
-        if (key in map) el.textContent = String(map[key]);
-        el.classList.remove('opacity-0');
+        if (map && key in map) el.textContent = String(map[key]);
       });
       document.querySelectorAll<HTMLElement>('[data-sb-cat-count]').forEach((el) => {
         const cat = el.dataset.sbCatCount || '';
-        el.textContent = String(deals.filter((d) => d.c === cat).length);
-        el.classList.remove('opacity-0');
+        if (catMap) el.textContent = String(catMap[cat] || 0);
       });
     } catch {}
   }

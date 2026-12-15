@@ -560,3 +560,10 @@ html[data-theme='dark'] .theme-text-light {
 html[data-theme='dark'] .theme-text-dark {
   display: none;
 }
+
+/* Skip offscreen layout & paint for long deal feeds so scrolling, clicks, and cursor stay 60fps */
+[data-deal-wrapper],
+[data-cat-deal] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 136px;
+}

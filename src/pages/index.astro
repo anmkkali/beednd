@@ -348,6 +348,44 @@ const structuredData = [
         </div>
       ))}
     </div>
+    <script is:inline>
+      // Pre-paint synchronous slice rotation so refresh/back never shows a flash/jerk
+      (function () {
+        var feed = document.getElementById('deal-feed');
+        if (!feed) return;
+        try {
+          var qType = new URLSearchParams(window.location.search).get('type') || 'all';
+          if (qType === 'new') return;
+          var rot = Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1 + (Math.floor(Date.now() / 300000) % 97);
+          var track = document.getElementById('brand-track');
+          if (track && track.children.length > 3) {
+            var bCards = Array.prototype.slice.call(track.children);
+            var bOff = (rot * 3) % bCards.length;
+            if (bOff > 0) {
+              var bf = document.createDocumentFragment();
+              bCards.slice(bOff).concat(bCards.slice(0, bOff)).forEach(function (c) { bf.appendChild(c); });
+              track.appendChild(bf);
+            }
+          }
+          var mkt = document.documentElement.dataset.activeMarket || 'ALL';
+          var nodes = Array.prototype.slice.call(feed.children);
+          var matching = [];
+          for (var i = 0; i < nodes.length && matching.length < 36; i++) {
+            var dm = nodes[i].getAttribute('data-market') || 'GLOBAL';
+            if (mkt === 'ALL' || dm === mkt || dm === 'GLOBAL') matching.push(nodes[i]);
+          }
+          if (matching.length > 4) {
+            var dOff = (rot * 2) % matching.length;
+            if (dOff > 0) {
+              var df = document.createDocumentFragment();
+              matching.slice(dOff).concat(matching.slice(0, dOff)).forEach(function (n) { df.appendChild(n); });
+              feed.insertBefore(df, feed.firstChild);
+            }
+          }
+          feed.dataset.preRotated = '1';
+        } catch (e) {}
+      })();
+    </script>
     <p id="deals-empty-msg" class="hidden border-y editorial-rule py-10 text-center text-[15px] text-ink-muted">
       No offers match this filter for your country yet. Try "All offers" or change the country.
     </p>
@@ -392,6 +430,7 @@ const structuredData = [
       let current = 'all';
       let clickRot = 0;
       let wasNewTab = false;
+      let firstRun = true;
       const visitRot = getVisitRotationSeed();
 
       function matches(wrapper: HTMLElement, type: string) {
@@ -531,21 +570,39 @@ const structuredData = [
         } catch {}
       }
 
+      function rotateBrandTrack(rotStep: number) {
+        const track = document.getElementById('brand-track');
+        if (!track) return;
+        const cards = Array.from(track.querySelectorAll<HTMLElement>('[data-brand-card]'));
+        if (cards.length <= 2) return;
+        const offset = (rotStep * 3) % cards.length;
+        if (offset === 0) return;
+        const rotated = [...cards.slice(offset), ...cards.slice(0, offset)];
+        const frag = document.createDocumentFragment();
+        rotated.forEach((c) => frag.appendChild(c));
+        track.appendChild(frag);
+      }
+
       function refresh() {
         const rotStep = visitRot + clickRot;
-        if (current === 'new' && feed) {
-          wasNewTab = true;
-          const sorted = [...wrappers].sort((a, b) => Number(b.dataset.ts || 0) - Number(a.dataset.ts || 0));
-          const newOnly = sorted.filter((w) => matches(w, 'new'));
-          const rest = sorted.filter((w) => !matches(w, 'new'));
-          const frag = document.createDocumentFragment();
-          newOnly.forEach((w) => frag.appendChild(w));
-          rest.forEach((w) => frag.appendChild(w));
-          feed.appendChild(frag);
-        } else if (rotStep > 1 || wasNewTab) {
-          wasNewTab = false;
-          rotateTrendingOnVisit(rotStep);
-          personalizeFeed();
+        const skipInitialReorder = firstRun && feed?.dataset.preRotated === '1' && current !== 'new';
+        firstRun = false;
+        if (!skipInitialReorder) {
+          rotateBrandTrack(rotStep);
+          if (current === 'new' && feed) {
+            wasNewTab = true;
+            const sorted = [...wrappers].sort((a, b) => Number(b.dataset.ts || 0) - Number(a.dataset.ts || 0));
+            const newOnly = sorted.filter((w) => matches(w, 'new'));
+            const rest = sorted.filter((w) => !matches(w, 'new'));
+            const frag = document.createDocumentFragment();
+            newOnly.forEach((w) => frag.appendChild(w));
+            rest.forEach((w) => frag.appendChild(w));
+            feed.appendChild(frag);
+          } else {
+            wasNewTab = false;
+            rotateTrendingOnVisit(rotStep);
+            personalizeFeed();
+          }
         }
         wrappers.forEach((wrapper) => wrapper.classList.toggle('hidden', !matches(wrapper, current)));
         dedupeFeedByBrand(wrappers, rotStep, shown);
@@ -646,6 +703,13 @@ const structuredData = [
       current = new URLSearchParams(window.location.search).get('type') || 'all';
       window.addEventListener('dealssite:market-updated', refresh);
       refresh();
+
+      const autoRotateTimer = window.setInterval(() => {
+        if (document.visibilityState !== 'visible' || current === 'new') return;
+        clickRot += 1;
+        refresh();
+      }, 5 * 60 * 1000);
+      document.addEventListener('astro:before-swap', () => window.clearInterval(autoRotateTimer), { once: true });
     }
 
     document.addEventListener('astro:page-load', initHomeFeed);

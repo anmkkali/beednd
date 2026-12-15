@@ -8,11 +8,13 @@ export function normalizeBrandKey(nameOrId: string): string {
 
 export function getVisitRotationSeed(): number {
   try {
-    const next = (Number(sessionStorage.getItem('beednd_feed_rot') || '0') + 1) % 1000;
+    const slot5m = Math.floor(Date.now() / (5 * 60 * 1000)) % 97;
+    const prev = Number(sessionStorage.getItem('beednd_feed_rot') || '0');
+    const next = (prev + 1) % 1000;
     sessionStorage.setItem('beednd_feed_rot', String(next));
-    return next;
+    return next + slot5m;
   } catch {
-    return 1;
+    return (Math.floor(Date.now() / (5 * 60 * 1000)) % 97) + 1;
   }
 }
 
