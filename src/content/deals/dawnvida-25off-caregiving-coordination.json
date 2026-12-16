@@ -1,0 +1,40 @@
+{
+  "id": "dawnvida-25off-caregiving-coordination",
+  "slug": "dawnvida-25off-caregiving-coordination",
+  "title": "DawnVida: 25% Off DawnVida Caregiving Coordination Store Items with Code 25OFF",
+  "short_description": "Use verified code 25OFF for 25% off eligible DawnVida store items. DawnVida offers a shared care calendar, care record, help buttons, and family connection tools ($12.99/mo or $99.99/yr).",
+  "brand_id": "dawnvida",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "promo-code",
+  "channels": ["online"],
+  "discount_type": "percentage",
+  "discount_value": "25% OFF",
+  "badge_text": "25% Off · Code 25OFF",
+  "numeric_discount_percent": 25,
+  "promo_code": "25OFF",
+  "seo_title": "DawnVida Promo Code 25OFF (25% Off Store Items) — Verified Dec 2026 | BeeDND",
+  "seo_description": "Claim 25% off eligible DawnVida caregiving coordination store items with code 25OFF in the United States. Excludes memberships & gift plans.",
+  "terms_and_conditions": [
+    "Use promo code 25OFF at checkout for 25% off eligible DawnVida store items.",
+    "Excludes DawnVida memberships ($12.99/month or $99.99/year) and gift plans."
+  ],
+  "start_date": "2026-12-16T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.ulackc.com/dawnvida",
+  "affiliate_url": "https://www.ulackc.com/dawnvida",
+  "last_verified_at": "2026-12-17T04:25:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dawnvida.com&sz=128",
+    "alt": "DawnVida 25% Off with Code 25OFF"
+  },
+  "tags": ["dawnvida", "caregiving", "health", "promo-code"]
+}

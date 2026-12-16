@@ -74,6 +74,11 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
     const brandSlug = slugify(inferredBrand) || `brand-${row.id}`;
     const dealSlug = slugify(row.title) || `${brandSlug}-live-offer`;
     const targetLink = row.claim_url || row.source_url || 'https://beednd.com/';
+    const detailsText = String(row.details || '');
+    const countryMatch = detailsText.match(/Country\s*\/\s*Market:\s*[^\n(]*\(([A-Z]{2}|GLOBAL)\)/i);
+    const parsedCountry = countryMatch ? countryMatch[1].toUpperCase() : 'GLOBAL';
+    const codeMatch = detailsText.match(/Code:\s*([A-Za-z0-9_-]+)/i);
+    const parsedCode = code || (codeMatch && codeMatch[1].toLowerCase() !== 'none' ? codeMatch[1] : undefined);
     let domain = '';
     try {
       domain = new URL(targetLink).hostname.replace(/^www\./, '');
@@ -88,11 +93,11 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
         slug: brandSlug,
         logo_url: logoUrl,
         website_url: targetLink,
-        country: 'GLOBAL',
+        country: parsedCountry,
         categories: ['tech-electronics'],
         short_bio: (row.details || row.title).slice(0, 180),
         known_for: ['Verified partner deal', 'Official store offer'],
-        serving_regions: 'Global / Worldwide',
+        serving_regions: parsedCountry === 'GLOBAL' ? 'Global / Worldwide' : parsedCountry,
         about: row.details || row.title,
       };
       const dealJson = {
@@ -101,20 +106,20 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
         title: row.title,
         short_description: (row.details || row.title).slice(0, 220),
         brand_id: brandSlug,
-        country: 'GLOBAL',
+        country: parsedCountry,
         cities: [],
         areas: [],
         branch_info: [],
         category: 'tech-electronics',
-        deal_type: code ? 'promo-code' : 'store-sale',
+        deal_type: parsedCode ? 'promo-code' : 'store-sale',
         channels: ['online'],
         discount_type: 'percentage',
         discount_value: badgeText || 'VERIFIED OFFER',
         badge_text: badgeText || 'Verified Live',
-        promo_code: code || undefined,
+        promo_code: parsedCode,
         terms_and_conditions: [
           `Valid at ${targetLink}.`,
-          code ? `Apply promo code ${code} at checkout.` : 'Discount applies automatically on eligible items.',
+          parsedCode ? `Apply promo code ${parsedCode} at checkout.` : 'Discount applies automatically on eligible items.',
         ],
         start_date: nowIso,
         end_date: null,
@@ -125,7 +130,7 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
         is_trending: true,
         is_coming_soon: false,
         limited_time: false,
-        offer_kind: 'discount',
+        offer_kind: parsedCode ? 'promo' : 'discount',
         image: { src: logoUrl, alt: inferredBrand },
         tags: [brandSlug, 'verified-partner'],
       };
@@ -135,6 +140,15 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
         autoPublished = true;
         publishedUrl = `https://beednd.com/deals/${dealSlug}/`;
       }
+    }
+
+    if (!autoPublished) {
+      return wantsJson
+        ? jsonResponse({ ok: false, status: 'approved_pending_publish', error: 'GITHUB_TOKEN missing or GitHub commit failed; partner email NOT sent.' }, 200)
+        : htmlPage(
+            'Approved (Pending Publish)',
+            `<h2>Approved in DB — Auto-Publish Not Configured</h2><p><strong>${esc(row.title)}</strong> was marked approved, but <code>GITHUB_TOKEN</code> is not set in Cloudflare Pages so the deal file was not created yet.</p><p>No misleading "Deal is Live" email was sent to <code>${esc(row.email)}</code>.</p>`
+          );
     }
 
     await sendResendEmail(env.RESEND_API_KEY, {
