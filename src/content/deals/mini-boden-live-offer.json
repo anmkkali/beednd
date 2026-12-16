@@ -1,7 +1,7 @@
 {
   "id": "mini-boden-live-offer",
   "slug": "mini-boden-live-offer",
-  "title": "Mini Boden: Up to 20% Off on Boys Apparel",
+  "title": "Mini Boden: Up to 50% Off on Winter Wear",
   "short_description": "Save up to 20% off on kids & baby essentials at Mini Boden (40% off) online and in-store in London, Manchester, Birmingham (the UK) through 2026-12-14.",
   "brand_id": "mini-boden",
   "country": "GB",
@@ -20,9 +20,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up to 20% Off",
-  "numeric_discount_percent": 20,
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Applies to eligible kids & baby essentials on Mini Boden's official storefront (online and in-store) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Mini Boden with no separate code required."
@@ -31,7 +31,7 @@
   "end_date": "2026-12-19T23:59:00Z",
   "source_url": "https://www.boden.co.uk/en-gb/clearance/kids",
   "affiliate_url": "https://www.boden.co.uk/en-gb/clearance/kids",
-  "last_verified_at": "2026-12-16T05:19:07Z",
+  "last_verified_at": "2026-12-16T16:24:16Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
