@@ -417,6 +417,43 @@ export function buildDealFaqs(params: {
           },
         ]
       : [
+          ...(deal.category === 'beauty-wellness'
+            ? [
+                {
+                  q: `How do shoppers buy original perfumes and skincare deals like ${brandLabel} at a discount in ${countryLabel}?`,
+                  a: `Verified offers like ${brandLabel} (${displayBadge}) let shoppers lock in authentic fragrances, gift sets, and serums without risking counterfeit marketplace sellers.`,
+                },
+                {
+                  q: `Can you find long-lasting perfume gift bundles or vitamin C serum discounts under store sales?`,
+                  a: `Yes — seasonal drops and verified bundles on ${brandLabel} pair multi-bottle gift pricing with bank card or platform vouchers for up to 50%–77% off retail.`,
+                },
+              ]
+            : deal.category === 'tech-electronics'
+              ? [
+                  {
+                    q: `How do I get genuine software, hosting, or electronics discounts like ${brandLabel} (${displayBadge})?`,
+                    a: `Always redeem directly through verified official links on BeeDND—${brandLabel} currently runs ${displayBadge}${deal.promo_code ? ` with code ${deal.promo_code}` : ''}, checked on ${verifiedDate}.`,
+                  },
+                  {
+                    q: `Are bundle codes and student/year-end tech discounts valid on ${brandLabel}?`,
+                    a: `Yes — year-end and multi-license bundles on ${brandLabel} routinely deliver 30%–70% off standard monthly or single-device pricing.`,
+                  },
+                ]
+              : deal.category === 'clothing-fashion'
+                ? [
+                    {
+                      q: `Where can I find verified trousers, kurta, unstitched, or activewear discounts at ${brandLabel}?`,
+                      a: `${brandLabel} regularly discounts seasonal apparel including trousers, winter wear, and daily staples—this verified offer gives ${displayBadge} in ${countryLabel}.`,
+                    },
+                  ]
+                : deal.category === 'food-dining'
+                  ? [
+                      {
+                        q: `Which bank cards or app combos save the most on ${brandLabel} orders in ${countryLabel}?`,
+                        a: `Combining ${brandLabel}'s active ${displayBadge} deal with eligible debit/credit card dining promos delivers 15%–50% off dine-in, takeaway, and delivery.`,
+                      },
+                    ]
+                  : []),
           {
             q: `How do I get the best ${deal.category.replaceAll('-', ' ')} discount in ${countryLabel} today (Dec 2026)?`,
             a: `Claiming verified deals like ${brandLabel} (${displayBadge}) on BeeDND lets you lock in real storewide savings${deal.promo_code ? ` with code ${deal.promo_code}` : ''} checked on ${verifiedDate}.`,
@@ -992,6 +1029,55 @@ const SUB_CATEGORY_PROFILES: Record<string, SubCategoryProfile> = {
       {
         q: 'Can I test AI voice cloning before paying for a subscription?',
         a: 'Yes—most AI voice platforms listed above offer free character credits or trial minutes to preview voice quality first.',
+      },
+    ],
+  },
+  activewear: {
+    headline: 'Activewear, Gym Wear, Hoodies & Tracksuits Discounts',
+    keywords: [
+      'activewear sale online',
+      'gym wear discount code',
+      'mens tracksuits & joggers sale',
+      'athletic hoodies promo code',
+    ],
+    guide: [
+      'Shop verified markdowns on breathable gym tees, joggers, athletic hoodies, and training tracksuits across leading sportswear and casual apparel brands.',
+      'Pair seasonal 30%–50% off apparel drops with eligible bank card discounts or multi-buy promos at checkout.',
+    ],
+    faqs: [
+      {
+        q: 'Which brands have live activewear, joggers, and gym wear discounts right now?',
+        a: 'Every activewear and sportswear offer listed above is currently verified live—click View offer on any card to shop discounted tees, joggers, and hoodies.',
+      },
+      {
+        q: 'Do seasonal fashion sales include men’s and women’s activewear and tracksuits?',
+        a: 'Yes—both lifestyle apparel brands and dedicated athletic labels include activewear, tracksuits, and performance tees in seasonal clearances.',
+      },
+    ],
+  },
+  stitched: {
+    headline: 'Stitched Shalwar Kameez, Pret & Ready-to-Wear Discounts',
+    keywords: ['stitched shalwar kameez sale', 'ready to wear suits discount', 'embroidered stitched sale'],
+    guide: [
+      'Compare verified seasonal markdowns on stitched 2-piece and 3-piece shalwar kameez, festive kurtas, and everyday ready-to-wear outfits.',
+    ],
+    faqs: [
+      {
+        q: 'Are stitched 2-piece and 3-piece suits included in seasonal brand sales?',
+        a: 'Yes—most seasonal and winter clearances cover both stitched ready-to-wear suits and unstitched collections.',
+      },
+    ],
+  },
+  accessories: {
+    headline: 'Fashion Accessories, Belts, Watches & Sunglasses Discounts',
+    keywords: ['fashion accessories sale', 'mens belts & wallets discount', 'sunglasses promo code'],
+    guide: [
+      'Save on everyday accessories including leather belts, wallets, scarves, watches, and sunglasses during verified brand sales.',
+    ],
+    faqs: [
+      {
+        q: 'Can I use promo codes and bank card offers on fashion accessories?',
+        a: 'Yes—storewide promo codes and bank card discounts typically apply to accessories alongside main apparel.',
       },
     ],
   },

@@ -302,11 +302,18 @@ const catStructuredData = [
           return;
         }
         const pills = [{ label: `All ${gObj.label}`, sub: '', kind: '' }, ...gObj.filters];
+        const catPath = window.location.pathname.replace(/\/+$/, '').split('/').slice(0, 3).join('/');
         subBox.innerHTML = pills
           .map((f) => {
             const fSub = f.sub || '';
             const fKind = f.kind || '';
             const active = sub === fSub && kind === fKind;
+            const leaf = fSub || fKind;
+            if (leaf) {
+              return `<a href="${catPath}/${group}/${leaf}/" class="editorial-pill shrink-0 whitespace-nowrap px-3 py-1 text-[12px] font-medium transition-colors ${
+                active ? 'btn-primary' : 'text-ink-muted hover:text-ink'
+              }">${f.label}</a>`;
+            }
             return `<button type="button" data-cat-sub="${fSub}" data-cat-kind="${fKind}" aria-pressed="${active}" class="editorial-pill shrink-0 whitespace-nowrap px-3 py-1 text-[12px] font-medium transition-colors ${
               active ? 'btn-primary' : 'text-ink-muted hover:text-ink'
             }">${f.label}</button>`;
