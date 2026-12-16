@@ -1,7 +1,7 @@
 {
   "id": "yumove-live-offer",
   "slug": "yumove-live-offer",
-  "title": "YuMOVE: Up to 50% Off Sale",
+  "title": "YuMOVE: Up to 40% Off Sale",
   "short_description": "Save up to 50% off on pet food & supplies at YuMOVE (Black Friday) online in the UK through 2026-12-14.",
   "brand_id": "yumove",
   "country": "GB",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Applies to eligible pet food & supplies on YuMOVE's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at YuMOVE with no separate code required."
@@ -25,7 +25,7 @@
   "end_date": "2026-12-19T23:59:00Z",
   "source_url": "https://yumove.co.uk/collections/shop-the-sale",
   "affiliate_url": "https://yumove.co.uk/collections/shop-the-sale",
-  "last_verified_at": "2026-12-16T16:24:16Z",
+  "last_verified_at": "2026-12-16T23:37:37Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
