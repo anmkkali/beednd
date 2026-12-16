@@ -1,7 +1,7 @@
 {
   "id": "breakout-live-offer",
   "slug": "breakout-live-offer",
-  "title": "Breakout: Seasonal Offers on Winter Wear",
+  "title": "Breakout: Flat 50% Off on Winter Wear",
   "short_description": "Save seasonal sale on fashion & apparel at Breakout (BLESSED FRIDAY) online and in-store in Karachi, Lahore, Islamabad (Pakistan) through 2026-12-14.",
   "brand_id": "breakout",
   "country": "PK",
@@ -20,18 +20,18 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
-  "numeric_discount_percent": 0,
+  "discount_value": "FLAT 50% OFF",
+  "badge_text": "Flat 50% Off",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Breakout's official storefront (online and in-store) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Breakout with no separate code required."
   ],
   "start_date": "2026-12-01T08:00:37Z",
-  "end_date": "2026-12-18T23:59:00Z",
+  "end_date": "2026-12-19T23:59:00Z",
   "source_url": "https://www.breakout.com.pk/collections/blessed-friday-sale",
   "affiliate_url": "https://www.breakout.com.pk/collections/blessed-friday-sale",
-  "last_verified_at": "2026-12-15T09:00:43Z",
+  "last_verified_at": "2026-12-16T05:19:07Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
