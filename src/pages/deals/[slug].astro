@@ -335,15 +335,30 @@ const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
         </div>
       )}
 
-      <a
-        href={`/go/${deal.slug}`}
-        target="_blank"
-        rel="nofollow sponsored noopener noreferrer"
-        class="btn-primary inline-flex shrink-0 items-center justify-center gap-2 px-6 py-3 text-[14px] font-semibold"
-      >
-        <span>{ctaLabel}</span>
-        <Icon name="arrow" class="h-4 w-4" />
-      </a>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a
+          href={`/go/${deal.slug}`}
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+          class="btn-primary inline-flex shrink-0 items-center justify-center gap-2 px-6 py-3 text-[14px] font-semibold"
+        >
+          <span>{ctaLabel}</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </a>
+        <button
+          type="button"
+          data-share-trigger
+          data-share-heading="Share this discount"
+          data-share-subtitle={`Share this verified ${brandLabel} offer on WhatsApp, Facebook, X, or copy the link.`}
+          data-share-title={cleanTitle}
+          data-share-text={`Check out this discount: ${cleanTitle} (${displayBadge})${deal.promo_code ? ` · Code: ${deal.promo_code}` : ''} on BeeDND!`}
+          data-share-url={dealPageUrl}
+          class="btn-outline inline-flex shrink-0 items-center justify-center gap-2 px-4 py-3 text-[13.5px] font-semibold"
+        >
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+          <span>Share this discount</span>
+        </button>
+      </div>
     </div>
 
     {deal.bank_details && (

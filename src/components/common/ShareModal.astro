@@ -1,0 +1,186 @@
+<div
+  id="share-modal"
+  class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/60 p-4 backdrop-blur-[2px]"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="share-modal-title"
+>
+  <div class="relative w-full max-w-md rounded-xl border border-[#141413]/15 bg-white p-6 text-[#141413] shadow-2xl">
+    <button
+      type="button"
+      data-share-close
+      class="absolute right-3.5 top-3.5 inline-flex h-8 w-8 items-center justify-center rounded-full text-[#57534e] transition-colors hover:bg-black/5 hover:text-[#141413]"
+      aria-label="Close share dialog"
+    >
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+
+    <div class="text-center">
+      <h2 id="share-modal-title" class="text-2xl font-bold tracking-tight text-[#141413]">Share this discount</h2>
+      <p id="share-modal-subtitle" class="mt-1.5 text-[13.5px] text-[#57534e]">
+        Share this verified BeeDND offer with friends or your community.
+      </p>
+    </div>
+
+    <div class="mt-6 grid grid-cols-5 gap-2 text-center">
+      <a
+        id="share-fb"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group flex flex-col items-center gap-1.5"
+      >
+        <span class="flex h-12 w-12 items-center justify-center rounded-full bg-[#1877F2] text-white shadow-sm transition-transform group-hover:scale-105">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2V11H8v3h2.3v8h3.2z"/></svg>
+        </span>
+        <span class="text-[11.5px] font-medium text-[#44403c]">Facebook</span>
+      </a>
+
+      <a
+        id="share-li"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group flex flex-col items-center gap-1.5"
+      >
+        <span class="flex h-12 w-12 items-center justify-center rounded-full bg-[#0A66C2] text-white shadow-sm transition-transform group-hover:scale-105">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/></svg>
+        </span>
+        <span class="text-[11.5px] font-medium text-[#44403c]">LinkedIn</span>
+      </a>
+
+      <a
+        id="share-x"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group flex flex-col items-center gap-1.5"
+      >
+        <span class="flex h-12 w-12 items-center justify-center rounded-full bg-[#141413] text-white shadow-sm transition-transform group-hover:scale-105">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </span>
+        <span class="text-[11.5px] font-medium text-[#44403c]">X</span>
+      </a>
+
+      <a
+        id="share-wa"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group flex flex-col items-center gap-1.5"
+      >
+        <span class="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-sm transition-transform group-hover:scale-105">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.93-4.38-.15-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+        <span class="text-[11.5px] font-medium text-[#44403c]">WhatsApp</span>
+      </a>
+
+      <button
+        type="button"
+        id="share-copy"
+        class="group flex flex-col items-center gap-1.5"
+      >
+        <span class="flex h-12 w-12 items-center justify-center rounded-full border border-[#141413]/20 bg-[#f5f5f4] text-[#141413] shadow-sm transition-transform group-hover:scale-105">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        </span>
+        <span id="share-copy-label" class="text-[11.5px] font-medium text-[#44403c]">Copy Link</span>
+      </button>
+    </div>
+
+    <p class="mt-4 text-center text-[11.5px] text-[#78716c]">
+      Tip: Use <strong>Copy Link</strong> to paste into Instagram or Snapchat stories.
+    </p>
+  </div>
+</div>
+
+<script>
+  (() => {
+    if ((window as any).__dsShareBound) return;
+    (window as any).__dsShareBound = true;
+
+    const modal = document.getElementById('share-modal');
+    const titleEl = document.getElementById('share-modal-title');
+    const subEl = document.getElementById('share-modal-subtitle');
+    const fbLink = document.getElementById('share-fb') as HTMLAnchorElement | null;
+    const liLink = document.getElementById('share-li') as HTMLAnchorElement | null;
+    const xLink = document.getElementById('share-x') as HTMLAnchorElement | null;
+    const waLink = document.getElementById('share-wa') as HTMLAnchorElement | null;
+    const copyBtn = document.getElementById('share-copy');
+    const copyLabel = document.getElementById('share-copy-label');
+
+    let activeUrl = window.location.href;
+
+    function openShareModal(heading: string, subtitle: string, shareText: string, url: string) {
+      if (!modal) return;
+      activeUrl = url;
+      if (titleEl) titleEl.textContent = heading;
+      if (subEl) subEl.textContent = subtitle;
+
+      const encUrl = encodeURIComponent(url);
+      const encText = encodeURIComponent(shareText);
+      const encWa = encodeURIComponent(`${shareText}\n${url}`);
+
+      if (fbLink) fbLink.href = `https://www.facebook.com/sharer/sharer.php?u=${encUrl}`;
+      if (liLink) liLink.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encUrl}`;
+      if (xLink) xLink.href = `https://twitter.com/intent/tweet?text=${encText}&url=${encUrl}`;
+      if (waLink) waLink.href = `https://api.whatsapp.com/send/?text=${encWa}`;
+      if (copyLabel) copyLabel.textContent = 'Copy Link';
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeShareModal() {
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('click', async (e) => {
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+
+      const trigger = target.closest<HTMLElement>('[data-share-trigger]');
+      if (trigger) {
+        e.preventDefault();
+        const url = trigger.dataset.shareUrl || window.location.href;
+        const title = trigger.dataset.shareTitle || document.title;
+        const text = trigger.dataset.shareText || title;
+        const heading = trigger.dataset.shareHeading || 'Share this discount';
+        const subtitle = trigger.dataset.shareSubtitle || 'Share this verified BeeDND offer with friends or your community.';
+
+        const isMobileTouch = window.matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        if (isMobileTouch && typeof navigator.share === 'function') {
+          try {
+            await navigator.share({ title, text, url });
+            return;
+          } catch (err: any) {
+            if (err?.name === 'AbortError') return;
+          }
+        }
+        openShareModal(heading, subtitle, text, url);
+        return;
+      }
+
+      if (target.closest('[data-share-close]') || target === modal) {
+        closeShareModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeShareModal();
+    });
+
+    copyBtn?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(activeUrl);
+        if (copyLabel) {
+          copyLabel.textContent = 'Copied!';
+          window.setTimeout(() => {
+            if (copyLabel) copyLabel.textContent = 'Copy Link';
+          }, 1800);
+        }
+      } catch {}
+    });
+  })();
+</script>

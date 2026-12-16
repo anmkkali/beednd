@@ -1,0 +1,39 @@
+{
+  "id": "daraz-flash-sale-80-off",
+  "slug": "daraz-flash-sale-80-off",
+  "title": "Daraz Pakistan Flash Sale: Up to 80% Off Electronics, Home & Gadgets",
+  "short_description": "Daily limited-time Daraz Flash Sale markdowns up to 80% off earbuds, smartwatches, kitchen tools, and essentials across Pakistan.",
+  "brand_id": "daraz",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": ["online"],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 80% OFF",
+  "badge_text": "Up to 80% Off",
+  "numeric_discount_percent": 80,
+  "seo_title": "Daraz Flash Sale Today Pakistan (Dec 2026) — Up to 80% Off",
+  "seo_description": "Catch today's verified Daraz Pakistan Flash Sale with up to 80% off electronics, wireless earbuds, and daily essentials on BeeDND.",
+  "terms_and_conditions": [
+    "Flash Sale stock is limited per time slot and refreshes daily.",
+    "Check seller ratings and Daraz Mall badges before checkout."
+  ],
+  "start_date": "2026-12-15T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://www.daraz.pk/",
+  "affiliate_url": "https://s.daraz.pk/s.2Oxhz?cc&sub_id1=beednd",
+  "last_verified_at": "2026-12-16T01:30:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=daraz.pk&sz=128",
+    "alt": "Daraz Pakistan Flash Sale Up to 80% Off"
+  },
+  "tags": ["flash-sale", "electronics", "gadgets", "daraz"]
+}
