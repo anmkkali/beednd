@@ -535,6 +535,26 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       const catPathMatch = window.location.pathname.match(/^\/categories\/([^/]+)/);
       if (catPathMatch?.[1]) recordInterest(catPathMatch[1], 3);
 
+      // 1st-time visitor signal: detect entry category from referrer or 1.2s hover dwell on any deal card
+      try {
+        const ref = document.referrer || '';
+        const refCat = ref.match(/\/categories\/([^/]+)/);
+        if (refCat?.[1]) recordInterest(refCat[1], 3);
+      } catch {}
+
+      let hoverDwellTimer = 0;
+      document.addEventListener(
+        'pointerover',
+        (e) => {
+          const card = (e.target as HTMLElement | null)?.closest<HTMLElement>('[data-deal-wrapper][data-category]');
+          if (!card?.dataset.category) return;
+          window.clearTimeout(hoverDwellTimer);
+          const cat = card.dataset.category;
+          hoverDwellTimer = window.setTimeout(() => recordInterest(cat, 1), 1200);
+        },
+        { passive: true }
+      );
+
       // Preserve theme, sidebar, market, and language state across Astro ClientRouter transitions (zero flicker)
       document.addEventListener('astro:before-swap', (ev: any) => {
         const newDoc = ev.newDocument as Document;
