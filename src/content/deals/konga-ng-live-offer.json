@@ -1,0 +1,46 @@
+{
+  "id": "konga-ng-live-offer",
+  "slug": "konga-ng-live-offer",
+  "title": "Konga: Seasonal Offers Sale",
+  "short_description": "Verified active promotion detected on Konga's official store (Flash Sale). Confirm exclusions at checkout.",
+  "brand_id": "konga-ng",
+  "country": "NG",
+  "cities": [
+    "Lagos",
+    "Abuja"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "SEASONAL SALE",
+  "badge_text": "Sale Live",
+  "numeric_discount_percent": 0,
+  "terms_and_conditions": [
+    "Auto-verified from Konga official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-17T11:59:17Z",
+  "end_date": "2026-12-20T23:59:00Z",
+  "source_url": "https://www.konga.com/",
+  "affiliate_url": "https://www.konga.com/",
+  "last_verified_at": "2026-12-17T11:59:17Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=konga.com&sz=128",
+    "alt": "Konga"
+  },
+  "tags": [
+    "men",
+    "women"
+  ]
+}
