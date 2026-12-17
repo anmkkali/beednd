@@ -1,0 +1,41 @@
+{
+  "id": "captain-zack-live-offer",
+  "slug": "captain-zack-live-offer",
+  "title": "Captain Zack: Up to 10% Off Sale",
+  "short_description": "Verified active promotion detected on Captain Zack's official store (10% OFF). Confirm exclusions at checkout.",
+  "brand_id": "captain-zack",
+  "country": "IN",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "online",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 10% OFF",
+  "badge_text": "Up to 10% Off",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Auto-verified from Captain Zack official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-17T21:34:38Z",
+  "end_date": "2026-12-20T23:59:00Z",
+  "source_url": "https://captainzack.in/",
+  "affiliate_url": "https://captainzack.in/",
+  "last_verified_at": "2026-12-17T21:34:38Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=captainzack.in&sz=128",
+    "alt": "Captain Zack"
+  },
+  "tags": [
+    "all-items"
+  ]
+}
