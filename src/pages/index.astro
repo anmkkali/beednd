@@ -295,24 +295,9 @@ const structuredData = [
 
   <section aria-labelledby="deals-heading">
     <div class="mb-2 flex flex-col justify-between gap-2.5 lg:flex-row lg:items-end">
-      <div class="flex items-center justify-between gap-3">
-        <div>
-          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="verified_markdowns">Verified markdowns</p>
-          <h2 id="deals-heading" class="mt-0.5 text-2xl text-ink sm:text-[26px]" data-i18n="active_offers">Active offers</h2>
-        </div>
-        <button
-          type="button"
-          data-share-trigger
-          data-share-heading="Share BeeDND"
-          data-share-subtitle="Share BeeDND's live verified deals, promo codes, and bank discounts."
-          data-share-title="BeeDND — Bee Deals and Discounts"
-          data-share-text="Check out BeeDND for live verified brand discounts, promo codes, AI free trials & bank card offers!"
-          data-share-url="https://beednd.com/"
-          class="editorial-pill inline-flex shrink-0 items-center gap-1.5 px-3 py-1 text-[12px] font-semibold text-ink transition-colors hover:border-ink"
-        >
-          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
-          <span>Share</span>
-        </button>
+      <div>
+        <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted" data-i18n="verified_markdowns">Verified markdowns</p>
+        <h2 id="deals-heading" class="mt-0.5 text-2xl text-ink sm:text-[26px]" data-i18n="active_offers">Active offers</h2>
       </div>
       <div class="flex gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible" id="deal-type-filters">
         {filterPills.map((filter) => (

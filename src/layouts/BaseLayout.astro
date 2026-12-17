@@ -683,7 +683,115 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
           delete root.dataset.sidebarOpen;
         }
       });
+
+      // Fast 1:1 3D Bee Cursor (bee-only, no OS arrow, zero RAF lag)
+      (() => {
+        if (
+          (window as any).__dsBeeBound ||
+          !window.matchMedia('(any-pointer: fine)').matches ||
+          window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ) {
+          return;
+        }
+        (window as any).__dsBeeBound = true;
+        const bee = document.getElementById('bee-cursor');
+        if (!bee) return;
+        let visibleBee = false;
+        let lastX = 0;
+
+        document.addEventListener(
+          'pointermove',
+          (e) => {
+            if (e.pointerType && e.pointerType !== 'mouse') return;
+            const dx = e.clientX - lastX;
+            lastX = e.clientX;
+            const tilt = dx > 1 ? 8 : dx < -1 ? -18 : -8;
+            bee.style.transform = `translate3d(${e.clientX - 14}px, ${e.clientY - 14}px, 0) rotate(${tilt}deg)`;
+            if (!visibleBee) {
+              visibleBee = true;
+              (window as any).__dsBeeVisible = true;
+              document.documentElement.classList.add('has-bee-cursor');
+              bee.style.opacity = '1';
+            }
+          },
+          { passive: true }
+        );
+
+        document.addEventListener('pointerdown', (e) => {
+          if (e.pointerType && e.pointerType !== 'mouse') return;
+          bee.classList.add('is-sting');
+          window.setTimeout(() => bee.classList.remove('is-sting'), 120);
+        });
+
+        document.addEventListener('pointerleave', () => {
+          visibleBee = false;
+          (window as any).__dsBeeVisible = false;
+          bee.style.opacity = '0';
+          document.documentElement.classList.remove('has-bee-cursor');
+        });
+      })();
     </script>
+
+    <!-- 3D Bee Mouse Follower (Bee-only on Desktop) -->
+    <div
+      id="bee-cursor"
+      aria-hidden="true"
+      class="pointer-events-none fixed left-0 top-0 z-[999] opacity-0"
+      style="will-change: transform;"
+    >
+      <svg class="h-7 w-7" viewBox="0 0 64 64" fill="none">
+        <defs>
+          <radialGradient id="beeBody3d" cx="38%" cy="32%" r="68%">
+            <stop offset="0%" stop-color="#FFE066" />
+            <stop offset="55%" stop-color="#F59E0B" />
+            <stop offset="100%" stop-color="#B45309" />
+          </radialGradient>
+          <linearGradient id="beeWing3d" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+            <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.55" />
+          </linearGradient>
+        </defs>
+        <ellipse class="bee-wing-l" cx="25" cy="21" rx="11" ry="7" transform="rotate(-28 25 21)" fill="url(#beeWing3d)" stroke="#94A3B8" stroke-width="1" />
+        <ellipse class="bee-wing-r" cx="39" cy="21" rx="11" ry="7" transform="rotate(28 39 21)" fill="url(#beeWing3d)" stroke="#94A3B8" stroke-width="1" />
+        <path d="M32 52 L29 45 L35 45 Z" fill="#1A1917" />
+        <ellipse cx="32" cy="35" rx="12" ry="13.5" fill="url(#beeBody3d)" stroke="#1A1917" stroke-width="1.6" />
+        <path d="M21 31 Q32 34 43 31" stroke="#1A1917" stroke-width="3.4" stroke-linecap="round" />
+        <path d="M20.5 37.5 Q32 40.5 43.5 37.5" stroke="#1A1917" stroke-width="3.4" stroke-linecap="round" />
+        <path d="M23 43.5 Q32 46 41 43.5" stroke="#1A1917" stroke-width="2.6" stroke-linecap="round" />
+        <ellipse cx="28" cy="28" rx="4.5" ry="2.2" transform="rotate(-20 28 28)" fill="#FFFFFF" fill-opacity="0.45" />
+        <circle cx="32" cy="21" r="7.2" fill="#1A1917" />
+        <circle cx="29.5" cy="20" r="1.4" fill="#FFFFFF" />
+        <circle cx="34.5" cy="20" r="1.4" fill="#FFFFFF" />
+        <path d="M29 15 Q26 10 23 11" stroke="#1A1917" stroke-width="1.6" stroke-linecap="round" />
+        <path d="M35 15 Q38 10 41 11" stroke="#1A1917" stroke-width="1.6" stroke-linecap="round" />
+      </svg>
+    </div>
+
+    <style is:global>
+      @keyframes beeWingL {
+        0%, 100% { transform: rotate(-28deg) scaleY(1); }
+        50% { transform: rotate(-42deg) scaleY(0.55); }
+      }
+      @keyframes beeWingR {
+        0%, 100% { transform: rotate(28deg) scaleY(1); }
+        50% { transform: rotate(42deg) scaleY(0.55); }
+      }
+      #bee-cursor .bee-wing-l { transform-origin: 30px 23px; animation: beeWingL 0.22s ease-in-out infinite; }
+      #bee-cursor .bee-wing-r { transform-origin: 34px 23px; animation: beeWingR 0.22s ease-in-out infinite; }
+      #bee-cursor.is-sting svg { transform: scale(0.84) rotate(-14deg); }
+      html.has-bee-cursor,
+      html.has-bee-cursor a,
+      html.has-bee-cursor button,
+      html.has-bee-cursor summary,
+      html.has-bee-cursor select,
+      html.has-bee-cursor input,
+      html.has-bee-cursor textarea,
+      html.has-bee-cursor label,
+      html.has-bee-cursor [role="button"],
+      html.has-bee-cursor .cursor-pointer {
+        cursor: none !important;
+      }
+    </style>
     <!-- Google Tag Manager (GTM-525RSF4R) & AdSense loaded after DOM to avoid render delay -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -698,42 +806,7 @@ const pageTitle = title.startsWith('BeeDND') ? title : `${title} | BeeDND`;
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8854524426032804"
       crossorigin="anonymous"
     ></script>
-    <!-- Instant navigation: lightweight Speculation Rules prefetch (no heavy background tab prerender) -->
-    <script type="speculationrules" is:inline>
-      {
-        "prefetch": [
-          {
-            "where": {
-              "and": [
-                { "href_matches": "/*" },
-                { "not": { "href_matches": "/go/*" } },
-                { "not": { "href_matches": "/api/*" } }
-              ]
-            },
-            "eagerness": "conservative"
-          }
-        ]
-      }
-    </script>
-    <script is:inline>
-      (() => {
-        if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) return;
-        const seen = new Set();
-        const prefetch = (el) => {
-          const a = el && el.closest ? el.closest('a[href]') : null;
-          if (!a || a.target === '_blank') return;
-          const href = a.getAttribute('href') || '';
-          if (!href.startsWith('/') || href.startsWith('/go/') || href.startsWith('/api/') || href.startsWith('#')) return;
-          if (seen.has(href) || seen.size >= 12) return;
-          seen.add(href);
-          const link = document.createElement('link');
-          link.rel = 'prefetch';
-          link.href = href;
-          document.head.appendChild(link);
-        };
-        document.addEventListener('pointerenter', (e) => prefetch(e.target), { capture: true, passive: true });
-      })();
-    </script>
+    <!-- Speculation / pointerenter prefetch disabled to keep sidebar clicks instant -->
     <!-- BeeDND Hive lightweight analytics beacon + paused deal visibility -->
     <script is:inline>
       (() => {

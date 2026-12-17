@@ -1,3 +1,16 @@
+<!-- Global Floating Share Button (Bottom-right on Desktop, TikTok/Reels-style circle on Mobile) -->
+<button
+  type="button"
+  id="floating-share-btn"
+  data-share-trigger
+  aria-label="Share this page"
+  title="Share"
+  class="fixed bottom-5 right-4 z-[90] inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#141413]/20 bg-[#141413] text-[#fdf9ed] shadow-lg transition-transform hover:scale-105 active:scale-95 sm:h-auto sm:w-auto sm:gap-2 sm:px-4 sm:py-2.5"
+>
+  <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+  <span class="hidden text-[13px] font-semibold sm:inline">Share</span>
+</button>
+
 <div
   id="share-modal"
   class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/60 p-4 backdrop-blur-[2px]"
@@ -16,9 +29,9 @@
     </button>
 
     <div class="text-center">
-      <h2 id="share-modal-title" class="text-2xl font-bold tracking-tight text-[#141413]">Share this discount</h2>
+      <h2 id="share-modal-title" class="text-2xl font-bold tracking-tight text-[#141413]">Share this page</h2>
       <p id="share-modal-subtitle" class="mt-1.5 text-[13.5px] text-[#57534e]">
-        Share this verified BeeDND offer with friends or your community.
+        Share this verified BeeDND page with friends or your community.
       </p>
     </div>
 
@@ -110,6 +123,58 @@
 
     let activeUrl = window.location.href;
 
+    function getCurrentPageShareMeta() {
+      const path = window.location.pathname;
+      const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href;
+      const url = path === '/' ? 'https://beednd.com/' : (canonical || window.location.href);
+      const h1 = document.querySelector('h1')?.textContent?.trim() || '';
+      const cleanTitle = (document.title || 'BeeDND — Bee Deals and Discounts').split('|')[0].trim();
+
+      if (path.startsWith('/deals/')) {
+        return {
+          heading: 'Share this discount',
+          subtitle: `Share this verified ${h1 || cleanTitle} offer on WhatsApp, Facebook, X, or copy link.`,
+          title: cleanTitle,
+          text: `Check out this discount: ${h1 || cleanTitle} on BeeDND!`,
+          url,
+        };
+      }
+      if (path.startsWith('/brands/')) {
+        return {
+          heading: `Share ${h1 || 'brand'} deals`,
+          subtitle: `Share verified ${h1 || cleanTitle} discounts & promo codes.`,
+          title: cleanTitle,
+          text: `Check out verified ${h1 || cleanTitle} discounts & promo codes on BeeDND!`,
+          url,
+        };
+      }
+      if (path.startsWith('/categories/')) {
+        return {
+          heading: `Share ${h1 || 'category'} deals`,
+          subtitle: `Share verified ${h1 || cleanTitle} offers on BeeDND.`,
+          title: cleanTitle,
+          text: `Browse verified ${h1 || cleanTitle} discounts & promo codes on BeeDND!`,
+          url,
+        };
+      }
+      if (path.startsWith('/blog/')) {
+        return {
+          heading: 'Share this guide',
+          subtitle: 'Share this BeeDND savings guide with friends or your community.',
+          title: cleanTitle,
+          text: `${h1 || cleanTitle} — Read on BeeDND`,
+          url,
+        };
+      }
+      return {
+        heading: 'Share BeeDND',
+        subtitle: "Share BeeDND's live verified deals, promo codes, and bank discounts.",
+        title: 'BeeDND — Bee Deals and Discounts',
+        text: 'Check out BeeDND for live verified brand discounts, promo codes, AI free trials & bank card offers!',
+        url,
+      };
+    }
+
     function openShareModal(heading: string, subtitle: string, shareText: string, url: string) {
       if (!modal) return;
       activeUrl = url;
@@ -143,11 +208,12 @@
       const trigger = target.closest<HTMLElement>('[data-share-trigger]');
       if (trigger) {
         e.preventDefault();
-        const url = trigger.dataset.shareUrl || window.location.href;
-        const title = trigger.dataset.shareTitle || document.title;
-        const text = trigger.dataset.shareText || title;
-        const heading = trigger.dataset.shareHeading || 'Share this discount';
-        const subtitle = trigger.dataset.shareSubtitle || 'Share this verified BeeDND offer with friends or your community.';
+        const pageMeta = getCurrentPageShareMeta();
+        const url = trigger.dataset.shareUrl || pageMeta.url;
+        const title = trigger.dataset.shareTitle || pageMeta.title;
+        const text = trigger.dataset.shareText || pageMeta.text;
+        const heading = trigger.dataset.shareHeading || pageMeta.heading;
+        const subtitle = trigger.dataset.shareSubtitle || pageMeta.subtitle;
 
         const isMobileTouch = window.matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
         if (isMobileTouch && typeof navigator.share === 'function') {

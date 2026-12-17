@@ -311,5 +311,9 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
   }
 
   window.addEventListener('dealssite:market-updated', updateSidebarCounts);
-  updateSidebarCounts();
+  if ('requestIdleCallback' in window) {
+    (window as any).requestIdleCallback(updateSidebarCounts, { timeout: 300 });
+  } else {
+    window.setTimeout(updateSidebarCounts, 0);
+  }
 </script>
