@@ -1,0 +1,247 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/common/Icon.astro';
+
+const field =
+  'mt-1.5 w-full border editorial-rule bg-base-950/60 px-3.5 py-2.5 text-[14px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
+
+const countries = [
+  'Pakistan',
+  'United States',
+  'United Kingdom',
+  'Canada',
+  'United Arab Emirates',
+  'Saudi Arabia',
+  'India',
+  'Australia',
+  'Germany',
+  'France',
+  'Turkey',
+  'Netherlands',
+  'Singapore',
+  'Malaysia',
+  'Bangladesh',
+  'Nigeria',
+  'South Africa',
+  'Global / Multi-Country',
+  'Other',
+];
+
+const niches = [
+  'Shopping, Deals & Promo Codes',
+  'Fashion, Apparel & Footwear',
+  'Beauty, Skincare & Wellness',
+  'Tech, Gadgets & AI Tools',
+  'Lifestyle & Home',
+  'Travel & Hotels',
+  'Food & Dining',
+  'Multi-Niche / Entertainment',
+];
+---
+
+<BaseLayout
+  title="Creators & Influencers Collaboration — BeeDND"
+  description="Apply to collaborate with BeeDND — a global deals and discounts platform. Open to Instagram, TikTok, YouTube, and Facebook creators with 10K+ genuine followers."
+  canonical="https://beednd.com/creators/"
+  wideMain={true}
+  showTopAd={false}
+  showBottom={false}
+>
+  <section class="mx-auto max-w-4xl py-4 sm:py-8">
+    <!-- Top Banner -->
+    <div class="border editorial-rule bg-[#f8be24] p-6 text-[#141413] sm:p-8">
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#141413]/35 px-3 py-1 text-[10.5px] font-bold uppercase tracking-[0.14em]">
+        BeeDND Creator Program
+      </span>
+      <h1 class="mt-3 font-serif text-3xl font-semibold leading-tight sm:text-5xl">
+        Influencers &amp; Content Creators Wanted
+      </h1>
+      <p class="mt-2.5 max-w-2xl text-[14.5px] leading-relaxed text-[#141413]/90 sm:text-[15.5px]">
+        Collaborate with <strong>BeeDND</strong>, a global deals and verified discounts platform across 18+ countries. Fill out the application below so our partnerships team can review your profile.
+      </p>
+      <div class="mt-4 flex flex-wrap gap-2 text-[12px] font-semibold">
+        <span class="border border-[#141413]/30 bg-[#f5f4ef] px-3 py-1">10K+ Genuine Followers</span>
+        <span class="border border-[#141413]/30 bg-[#f5f4ef] px-3 py-1">Instagram · TikTok · YouTube · FB</span>
+        <span class="border border-[#141413]/30 bg-[#f5f4ef] px-3 py-1">Consistent Views &amp; Engagement</span>
+      </div>
+    </div>
+
+    <!-- Application Form -->
+    <div class="mt-6 border editorial-rule bg-base-900/50 p-5 sm:p-8">
+      <div class="mb-5 border-b editorial-rule pb-4">
+        <h2 class="font-serif text-2xl text-ink">Creator Collaboration Application</h2>
+        <p class="mt-1 text-[13px] text-ink-muted">
+          All core fields marked with <strong>*</strong> are required. Do not include passwords, ID documents, or payment details.
+        </p>
+      </div>
+
+      <form id="creator-apply-form" class="space-y-4">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Full Name *
+            <input name="name" type="text" required placeholder="e.g. Ayesha Khan" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Email Address *
+            <input name="email" type="email" required placeholder="creator@example.com" class={field} />
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            WhatsApp Number (with Country Code) *
+            <input name="whatsapp" type="tel" required placeholder="e.g. +92 300 1234567" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Country / Primary Audience Location *
+            <select name="country" required class={field}>
+              <option value="">Select your country / audience...</option>
+              {countries.map((c) => <option value={c}>{c}</option>)}
+            </select>
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Primary Platform *
+            <select name="primary_platform" required class={field}>
+              <option value="">Select platform...</option>
+              <option value="Instagram">Instagram</option>
+              <option value="TikTok">TikTok</option>
+              <option value="YouTube">YouTube</option>
+              <option value="Facebook">Facebook</option>
+              <option value="Threads">Threads</option>
+              <option value="Multi-Platform">Multi-Platform</option>
+            </select>
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Content Niche *
+            <select name="niche" required class={field}>
+              <option value="">Select niche...</option>
+              {niches.map((n) => <option value={n}>{n}</option>)}
+            </select>
+          </label>
+        </div>
+
+        <label class="block text-[13px] font-semibold text-ink">
+          Primary Profile Link (URL) *
+          <input name="profile_url" type="url" required placeholder="https://www.instagram.com/yourhandle/" class={field} />
+        </label>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="block text-[13px] font-semibold text-ink">
+            Follower / Subscriber Count *
+            <input name="followers" type="text" required placeholder="e.g. 45K" class={field} />
+          </label>
+          <label class="block text-[13px] font-semibold text-ink">
+            Average Views per Post / Reel / Video *
+            <input name="avg_views" type="text" required placeholder="e.g. 12K–20K views" class={field} />
+          </label>
+        </div>
+
+        <div class="border editorial-rule bg-base-950/35 p-4">
+          <p class="text-[12px] font-semibold uppercase tracking-wider text-ink-muted">
+            Other Active Social IDs / Links (add whichever you also run)
+          </p>
+          <div class="mt-3 grid gap-3 sm:grid-cols-2">
+            <input name="instagram" type="text" placeholder="Instagram @handle or URL" class={field} />
+            <input name="tiktok" type="text" placeholder="TikTok @handle or URL" class={field} />
+            <input name="youtube" type="text" placeholder="YouTube channel URL" class={field} />
+            <input name="facebook" type="text" placeholder="Facebook page URL" class={field} />
+          </div>
+        </div>
+
+        <label class="block text-[13px] font-semibold text-ink">
+          About Your Audience &amp; Collaboration Idea *
+          <textarea
+            name="pitch"
+            rows={3}
+            required
+            placeholder="Briefly share your audience demographics, engagement style, and what deals/categories your followers love..."
+            class={field}
+          ></textarea>
+        </label>
+
+        <!-- Terms & Conditions Box -->
+        <div class="border editorial-rule bg-base-950/50 p-4 text-[12.5px] leading-relaxed text-ink-muted">
+          <p class="font-semibold text-ink">Terms &amp; Conditions</p>
+          <p class="mt-1.5">
+            Submitting an application does not guarantee selection, payment, or a collaboration. BeeDND reviews applications based on audience fit, content quality, and campaign needs. Deliverables, timelines, compensation (if any), and content usage rights will be agreed in writing before work begins. Creators must use original or properly licensed content, share accurate offer details, and clearly disclose paid, gifted, or affiliate relationships in line with applicable rules and platform policies. Please don’t include passwords, ID documents, or payment details in your application.
+          </p>
+          <label class="mt-3 flex items-start gap-2.5 text-[13px] font-medium text-ink">
+            <input type="checkbox" name="agreed_terms" required class="mt-0.5 h-4 w-4 shrink-0 accent-ink" />
+            <span>I have read and agree to the Creator Collaboration Terms &amp; Conditions above. *</span>
+          </label>
+        </div>
+
+        <p id="creator-form-status" class="hidden text-[13.5px] font-medium"></p>
+
+        <button
+          type="submit"
+          id="creator-submit-btn"
+          class="btn-primary inline-flex w-full items-center justify-center gap-2 px-6 py-3 text-[14.5px] font-semibold sm:w-auto"
+        >
+          <span>Submit Creator Application</span>
+          <Icon name="arrow" class="h-4 w-4" />
+        </button>
+      </form>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const form = document.getElementById('creator-apply-form') as HTMLFormElement | null;
+  const statusEl = document.getElementById('creator-form-status');
+  const submitBtn = document.getElementById('creator-submit-btn') as HTMLButtonElement | null;
+
+  function showStatus(msg: string, ok: boolean) {
+    if (!statusEl) return;
+    statusEl.textContent = msg;
+    statusEl.classList.remove('hidden', 'text-emerald-500', 'text-red-500');
+    statusEl.classList.add(ok ? 'text-emerald-500' : 'text-red-500');
+  }
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const payload = {
+      name: String(fd.get('name') || '').trim(),
+      email: String(fd.get('email') || '').trim(),
+      whatsapp: String(fd.get('whatsapp') || '').trim(),
+      country: String(fd.get('country') || '').trim(),
+      primary_platform: String(fd.get('primary_platform') || '').trim(),
+      niche: String(fd.get('niche') || '').trim(),
+      profile_url: String(fd.get('profile_url') || '').trim(),
+      followers: String(fd.get('followers') || '').trim(),
+      avg_views: String(fd.get('avg_views') || '').trim(),
+      instagram: String(fd.get('instagram') || '').trim(),
+      tiktok: String(fd.get('tiktok') || '').trim(),
+      youtube: String(fd.get('youtube') || '').trim(),
+      facebook: String(fd.get('facebook') || '').trim(),
+      pitch: String(fd.get('pitch') || '').trim(),
+      agreed_terms: fd.get('agreed_terms') === 'on',
+    };
+
+    if (submitBtn) submitBtn.disabled = true;
+    showStatus('Submitting your application...', true);
+
+    try {
+      const res = await fetch('/api/creator-apply', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        showStatus(data.error || 'Could not submit application. Please check all required fields.', false);
+        return;
+      }
+      showStatus('✓ Application received! Our partnerships team will review your profile and reach out via WhatsApp or email.', true);
+      form.reset();
+    } catch {
+      showStatus('Network error. Please try again.', false);
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+  });
+</script>
