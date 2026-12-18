@@ -1,0 +1,50 @@
+{
+  "id": "vevor-eu-christmas-8-off-vvaf8eu",
+  "slug": "vevor-eu-christmas-8-off-vvaf8eu",
+  "title": "VEVOR Europe Christmas Sale: Extra 8% Off All Products (Code VVAF8EU)",
+  "short_description": "EU shoppers save an extra 8% on all VEVOR tools, kitchen equipment, and workshop gear through Dec 31, 2026 with code VVAF8EU.",
+  "brand_id": "vevor",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "8% OFF · VVAF8EU",
+  "badge_text": "8% Off · VVAF8EU",
+  "numeric_discount_percent": 8,
+  "promo_code": "VVAF8EU",
+  "seo_title": "VEVOR EU Christmas Promo Code VVAF8EU (8% Off) | BeeDND",
+  "seo_description": "Save 8% sitewide on VEVOR Europe through Dec 31, 2026 using code VVAF8EU.",
+  "terms_and_conditions": [
+    "Valid for VEVOR EU stores through Dec 31, 2026.",
+    "Apply VVAF8EU at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.vevor.com",
+  "affiliate_url": "https://rzekl.com/g/1omwcdutj7629f9736b6fcfaae913b/?i=3",
+  "last_verified_at": "2026-12-19T03:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=vevor.com&sz=128",
+    "alt": "VEVOR EU 8% Off"
+  },
+  "tags": [
+    "vevor",
+    "christmas-sale",
+    "germany",
+    "eu"
+  ]
+}

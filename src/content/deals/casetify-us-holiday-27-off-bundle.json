@@ -1,0 +1,48 @@
+{
+  "id": "casetify-us-holiday-27-off-bundle",
+  "slug": "casetify-us-holiday-27-off-bundle",
+  "title": "CASETiFY USA Holiday Sale: Buy 2 Get 20% Off / Buy 4 Get 27% Off",
+  "short_description": "US shoppers save 20% on 2 items or 27% on 4+ CASETiFY cases and holiday tech gifts automatically through Jan 5, 2027.",
+  "brand_id": "casetify",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 27% OFF",
+  "badge_text": "Up to 27% Off · US",
+  "numeric_discount_percent": 27,
+  "seo_title": "CASETiFY USA Holiday Sale (Up to 27% Off) | BeeDND",
+  "seo_description": "Buy 2 get 20% off or buy 4 get 27% off CASETiFY phone cases in the US through Jan 5, 2027.",
+  "terms_and_conditions": [
+    "Discount auto-applies in US cart through Jan 5, 2027."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2027-01-05T23:59:00Z",
+  "source_url": "https://www.casetify.com/",
+  "affiliate_url": "https://bywiola.com/g/b6jdo4n0t9629f9736b62f7a77e67e/?i=3",
+  "last_verified_at": "2026-12-19T03:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=casetify.com&sz=128",
+    "alt": "CASETiFY USA Holiday Sale"
+  },
+  "tags": [
+    "casetify",
+    "christmas-sale",
+    "usa",
+    "phone-cases"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "alibaba-apparel-fashion-wholesale-deals",
+  "slug": "alibaba-apparel-fashion-wholesale-deals",
+  "title": "Alibaba Global: Apparel, Winterwear & Accessories Wholesale Deals",
+  "short_description": "Bulk factory-direct pricing on winter jackets, hoodies, activewear, and fashion accessories on Alibaba.",
+  "brand_id": "alibaba",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FACTORY DIRECT",
+  "badge_text": "Wholesale Fashion",
+  "seo_title": "Alibaba Apparel & Fashion Wholesale Deals | BeeDND",
+  "seo_description": "Shop verified Alibaba apparel, hoodies, and winterwear factory-direct wholesale offers.",
+  "terms_and_conditions": [
+    "Verified Alibaba Admitad affiliate link.",
+    "Bulk order pricing varies by supplier."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.alibaba.com/Apparel-Accessories_p3",
+  "affiliate_url": "https://rzekl.com/g/pm1aev55cl629f9736b6219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com%2FApparel-Accessories_p3&subid=beednd",
+  "last_verified_at": "2026-12-19T03:00:00Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=alibaba.com&sz=128",
+    "alt": "Alibaba Wholesale Deals"
+  },
+  "tags": [
+    "alibaba",
+    "wholesale",
+    "apparel",
+    "fashion"
+  ]
+}

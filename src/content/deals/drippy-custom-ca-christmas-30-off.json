@@ -1,0 +1,48 @@
+{
+  "id": "drippy-custom-ca-christmas-30-off",
+  "slug": "drippy-custom-ca-christmas-30-off",
+  "title": "Drippy Custom Canada Holiday Sale: $30 Off Custom Sneakers (Code JB5RK5NPW1QT)",
+  "short_description": "Canada sneaker shoppers get $30 off custom hand-painted sneakers over $100 through Jan 9, 2027 with code JB5RK5NPW1QT.",
+  "brand_id": "drippy-custom",
+  "country": "CA",
+  "cities": [
+    "Toronto",
+    "Vancouver"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "$30 OFF · CA",
+  "badge_text": "$30 Off · Canada",
+  "promo_code": "JB5RK5NPW1QT",
+  "seo_title": "Drippy Custom Canada Holiday Code JB5RK5NPW1QT ($30 Off) | BeeDND",
+  "seo_description": "Save $30 on custom sneakers over $100 in Canada with code JB5RK5NPW1QT.",
+  "terms_and_conditions": [
+    "Valid on orders over $100 through Jan 9, 2027."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2027-01-09T23:59:00Z",
+  "source_url": "https://drippycustom.com/",
+  "affiliate_url": "https://xpuvo.com/g/ckrq8lz6eb629f9736b611c83c348e/?i=3",
+  "last_verified_at": "2026-12-19T03:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=drippycustom.com&sz=128",
+    "alt": "Drippy Custom Canada Holiday Sale"
+  },
+  "tags": [
+    "drippy-custom",
+    "christmas-sale",
+    "canada",
+    "sneakers"
+  ]
+}

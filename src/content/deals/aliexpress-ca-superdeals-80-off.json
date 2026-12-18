@@ -1,0 +1,50 @@
+{
+  "id": "aliexpress-ca-superdeals-80-off",
+  "slug": "aliexpress-ca-superdeals-80-off",
+  "title": "AliExpress Canada SuperDeals & Christmas Sale: Up to 80% Off",
+  "short_description": "Shop AliExpress Canada SuperDeals with up to 80% off electronics, smartwatches, winter fashion, home gadgets, and holiday gifts via verified Admitad link.",
+  "brand_id": "aliexpress",
+  "country": "CA",
+  "cities": [
+    "Toronto",
+    "Vancouver",
+    "Montreal"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 80% OFF",
+  "badge_text": "Up to 80% Off · SuperDeals",
+  "numeric_discount_percent": 80,
+  "seo_title": "AliExpress Canada SuperDeals & Christmas Sale (Up to 80% Off) | BeeDND",
+  "seo_description": "Save up to 80% on AliExpress Canada Today's SuperDeals across electronics, fashion, home & gifts.",
+  "terms_and_conditions": [
+    "Up to 80% off limited-time AliExpress SuperDeals & Choice offers.",
+    "Available for online delivery in Canada."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2027-01-10T23:59:00Z",
+  "source_url": "https://www.aliexpress.com/ssr/300002660/Deals-HomePage",
+  "affiliate_url": "https://rzekl.com/g/1e8d114494629f9736b616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300002660%2FDeals-HomePage&subid=beednd",
+  "last_verified_at": "2026-12-19T03:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aliexpress.com&sz=128",
+    "alt": "AliExpress SuperDeals Up to 80% Off"
+  },
+  "tags": [
+    "aliexpress",
+    "superdeals",
+    "christmas-sale",
+    "canada"
+  ]
+}

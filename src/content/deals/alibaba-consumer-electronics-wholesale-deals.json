@@ -1,0 +1,44 @@
+{
+  "id": "alibaba-consumer-electronics-wholesale-deals",
+  "slug": "alibaba-consumer-electronics-wholesale-deals",
+  "title": "Alibaba Global: Consumer Electronics & Smart Tech Factory-Direct Deals",
+  "short_description": "Source smartwatches, earbuds, solar gadgets, and consumer electronics directly from verified Alibaba suppliers.",
+  "brand_id": "alibaba",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "FACTORY DIRECT",
+  "badge_text": "Wholesale Tech Deals",
+  "seo_title": "Alibaba Consumer Electronics Wholesale Deals | BeeDND",
+  "seo_description": "Explore verified Alibaba consumer electronics factory-direct pricing and bulk discounts.",
+  "terms_and_conditions": [
+    "Verified Alibaba Admitad affiliate link.",
+    "MOQ and bulk tier pricing vary by supplier."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.alibaba.com/Consumer-Electronics_p44",
+  "affiliate_url": "https://rzekl.com/g/pm1aev55cl629f9736b6219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com%2FConsumer-Electronics_p44&subid=beednd",
+  "last_verified_at": "2026-12-19T03:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=alibaba.com&sz=128",
+    "alt": "Alibaba Wholesale Deals"
+  },
+  "tags": [
+    "alibaba",
+    "wholesale",
+    "electronics"
+  ]
+}
