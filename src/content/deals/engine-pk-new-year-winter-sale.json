@@ -1,0 +1,39 @@
+{
+  "id": "engine-pk-new-year-winter-sale",
+  "slug": "engine-pk-new-year-winter-sale",
+  "title": "Engine New Year & Winter Sale Pakistan: Flat 50% & 30% Off Entire Winter Stock",
+  "short_description": "Your New Year fits ready for less — Engine Pakistan offers Flat 50% & 30% off the entire winter stock across men's, women's, and kids' jackets, hoodies, sweaters & trousers, in stores & online.",
+  "brand_id": "engine",
+  "country": "PK",
+  "cities": ["Lahore", "Karachi", "Islamabad", "Rawalpindi"],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": ["online", "in-store"],
+  "discount_type": "percentage",
+  "discount_value": "FLAT 50% & 30% OFF",
+  "badge_text": "Flat 50% & 30% Off",
+  "numeric_discount_percent": 50,
+  "seo_title": "Engine New Year Winter Sale Pakistan (Dec 2026) — Flat 50% & 30% Off | BeeDND",
+  "seo_description": "Shop Engine Pakistan New Year & Winter Sale: Flat 50% and 30% off the entire winter stock (jackets, hoodies, sweaters, denim & trousers) in stores and online at engine.com.pk.",
+  "terms_and_conditions": [
+    "Flat 50% & 30% off applies across Engine's entire winter stock in Pakistan.",
+    "Valid both in Engine retail stores across Pakistan and online at engine.com.pk."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2027-01-05T23:59:00Z",
+  "source_url": "https://engine.com.pk/",
+  "affiliate_url": "https://engine.com.pk/",
+  "last_verified_at": "2026-12-18T15:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "/images/logos/engine.png",
+    "alt": "Engine Pakistan New Year Winter Sale Flat 50% & 30% Off"
+  },
+  "tags": ["engine", "men", "women", "winter", "trousers", "western", "activewear", "new-year"]
+}
