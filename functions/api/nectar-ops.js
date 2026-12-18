@@ -44,12 +44,13 @@ async function verifyCookie(request, secret) {
 }
 
 async function isAuthorized(request, env) {
-  if (!env.ADMIN_SECRET) return false;
+  const opsSecret = env.OPS_ACCESS_KEY || env.ADMIN_SECRET;
+  if (!opsSecret) return false;
   const auth = request.headers.get('Authorization') || '';
-  if (auth.startsWith('Bearer ') && safeEqual(auth.slice(7).trim(), env.ADMIN_SECRET)) {
+  if (auth.startsWith('Bearer ') && safeEqual(auth.slice(7).trim(), opsSecret)) {
     return true;
   }
-  return verifyCookie(request, env.ADMIN_SECRET);
+  return verifyCookie(request, opsSecret);
 }
 
 function cookieHeader(value, maxAgeSeconds) {
@@ -58,8 +59,9 @@ function cookieHeader(value, maxAgeSeconds) {
 
 export async function onRequestPost({ request, env }) {
   try {
-    if (!env.ADMIN_SECRET) {
-      return jsonResponse({ error: 'ADMIN_SECRET is not configured on Cloudflare Pages.' }, 500);
+    const opsSecret = env.OPS_ACCESS_KEY || env.ADMIN_SECRET;
+    if (!opsSecret) {
+      return jsonResponse({ error: 'OPS_ACCESS_KEY is not configured on Cloudflare Pages.' }, 500);
     }
     const body = await request.json().catch(() => ({}));
     if (body.action === 'logout') {
@@ -73,12 +75,12 @@ export async function onRequestPost({ request, env }) {
     }
 
     const secret = String(body.secret || '').trim();
-    if (!safeEqual(secret, env.ADMIN_SECRET)) {
+    if (!safeEqual(secret, opsSecret)) {
       return jsonResponse({ error: 'Invalid access key.' }, 401);
     }
 
     const expMs = Date.now() + 7 * 24 * 60 * 60 * 1000;
-    const token = await signToken(env.ADMIN_SECRET, expMs);
+    const token = await signToken(opsSecret, expMs);
     return new Response(JSON.stringify({ ok: true }), {
       status: 200,
       headers: {
