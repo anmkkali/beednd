@@ -1,11 +1,18 @@
 {
   "id": "best-buy-gift-ready-deals-dec-2026",
   "slug": "best-buy-gift-ready-deals-dec-2026",
-  "title": "Best Buy US: Gift-Ready Tech Deals — Up to 50% Off Laptops, TVs & Audio",
+  "title": "Best Buy US: Gift-Ready Tech Deals \u2014 Up to 50% Off Laptops, TVs & Audio",
   "short_description": "Best Buy's Gift-Ready Deals event (through Dec 17) cuts up to 50% off laptops, 4K TVs, headphones & gaming gifts with same-day US pickup.",
   "brand_id": "best-buy",
   "country": "US",
-  "cities": ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Miami"],
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Dallas",
+    "Houston",
+    "Miami"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -22,16 +29,27 @@
   "source_url": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c",
   "affiliate_url": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c",
   "last_verified_at": "2026-12-15T18:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_featured": true,
   "is_sponsored": false,
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
-  "channels": ["online", "in-store"],
+  "channels": [
+    "online",
+    "in-store"
+  ],
   "offer_kind": "discount",
-  "badge_text": "Up to 50% Off · Ends Dec 17",
+  "badge_text": "Up to 50% Off \u00b7 Ends Dec 17",
   "applies_to": "Gift-Ready Tech Deals",
-  "image": { "src": "https://www.google.com/s2/favicons?domain=bestbuy.com&sz=128", "alt": "Best Buy Gift-Ready Deals" },
-  "tags": ["best buy", "laptops", "tvs", "holiday tech usa"]
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bestbuy.com&sz=128",
+    "alt": "Best Buy Gift-Ready Deals"
+  },
+  "tags": [
+    "best buy",
+    "laptops",
+    "tvs",
+    "holiday tech usa"
+  ]
 }
