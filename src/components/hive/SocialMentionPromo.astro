@@ -1,0 +1,219 @@
+---
+interface Props {
+  idPrefix?: string;
+  compact?: boolean;
+}
+
+const { idPrefix = 'hive-mention', compact = false } = Astro.props;
+---
+
+<div
+  data-social-mention-widget
+  data-prefix={idPrefix}
+  class:list={[
+    'border editorial-rule bg-base-950/50',
+    compact ? 'p-4' : 'p-5 sm:p-6',
+  ]}
+>
+  <div class="flex flex-wrap items-start justify-between gap-3">
+    <div>
+      <span class="inline-flex items-center gap-1.5 rounded border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-0.5 text-[10.5px] font-bold uppercase tracking-wider text-emerald-500">
+        Priority Approval Perk
+      </span>
+      <h3 class="mt-2 font-serif text-xl text-ink sm:text-2xl">
+        Mention BeeDND on Social Media for Fast Priority Listing
+      </h3>
+      <p class="mt-1 text-[13px] leading-relaxed text-ink-muted">
+        Tag our official page and include <strong class="text-ink">https://beednd.com</strong> on Instagram, Facebook, Threads, or Pinterest. Partners who share a mention get <strong class="text-ink">instant priority review</strong>.
+      </p>
+    </div>
+  </div>
+
+  <!-- Official Handles Strip -->
+  <div class="mt-3.5 flex flex-wrap gap-2 text-[11.5px]">
+    <a href="https://www.instagram.com/beednd.official/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 border editorial-rule bg-base-900/70 px-2.5 py-1 font-semibold text-ink hover:border-ink">
+      <span>Instagram:</span>
+      <span class="font-mono">@beednd.official</span>
+    </a>
+    <a href="https://www.facebook.com/beednd.official" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 border editorial-rule bg-base-900/70 px-2.5 py-1 font-semibold text-ink hover:border-ink">
+      <span>Facebook:</span>
+      <span class="font-mono">beednd.official</span>
+    </a>
+    <a href="https://www.threads.net/@beednd.official" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 border editorial-rule bg-base-900/70 px-2.5 py-1 font-semibold text-ink hover:border-ink">
+      <span>Threads:</span>
+      <span class="font-mono">@beednd.official</span>
+    </a>
+    <a href="https://www.pinterest.com/beedndofficial/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 border editorial-rule bg-base-900/70 px-2.5 py-1 font-semibold text-ink hover:border-ink">
+      <span>Pinterest:</span>
+      <span class="font-mono">@beednd.official</span>
+    </a>
+  </div>
+
+  <!-- Rotating Copy-Paste Template Box -->
+  <div class="mt-4 border editorial-rule bg-base-900/60 p-3.5 sm:p-4">
+    <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span data-tpl-badge class="text-[11px] font-bold uppercase tracking-wider text-ink-muted">
+          Template 1 / 20
+        </span>
+        <span data-tpl-tag class="rounded border editorial-rule px-2 py-0.5 text-[10.5px] font-semibold text-ink">
+          Promo Code Launch
+        </span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          data-tpl-next
+          class="border editorial-rule px-2.5 py-1 text-[11.5px] font-semibold text-ink hover:border-ink"
+        >
+          ↻ Next Copy
+        </button>
+        <button
+          type="button"
+          data-tpl-copy
+          class="btn-primary px-3 py-1 text-[11.5px] font-semibold"
+        >
+          Copy Post Text
+        </button>
+      </div>
+    </div>
+
+    <textarea
+      data-tpl-text
+      rows={compact ? 3 : 4}
+      readonly
+      aria-label="Copyable BeeDND social media mention template"
+      class="w-full resize-none border editorial-rule bg-base-950/70 p-3 font-sans text-[13px] leading-relaxed text-ink focus:border-ink focus:outline-none"
+    ></textarea>
+    <p data-tpl-copied class="mt-1.5 hidden text-[12px] font-semibold text-emerald-500">
+      ✓ Copied! Paste it on Instagram, Facebook, Threads, or Pinterest and tag @beednd.official.
+    </p>
+  </div>
+</div>
+
+<script>
+  const TEMPLATES = [
+    {
+      tag: 'Promo Code Launch',
+      text: 'Our official promo code is now live on BeeDND! Grab verified savings on our store without expired coupon clutter. Check our deal page on https://beednd.com and follow @beednd.official for fresh drops.',
+    },
+    {
+      tag: 'Discount Platform',
+      text: 'We just partnered with BeeDND — a clean, verified global discount & promo marketplace! Find our latest active offers at https://beednd.com and tag @beednd.official when you shop.',
+    },
+    {
+      tag: 'Verified Partner',
+      text: 'Proud to be a Verified Brand Partner on BeeDND! Shop our newest markdowns and exclusive codes directly via https://beednd.com • Shoutout to @beednd.official!',
+    },
+    {
+      tag: 'Exclusive Offer',
+      text: 'Looking for a working discount code for our store? We have listed our verified offer on BeeDND — visit https://beednd.com and follow @beednd.official so you never miss a price drop.',
+    },
+    {
+      tag: 'Flash Sale Alert',
+      text: 'Flash sale live now! Our verified store discount is featured on @beednd.official. Claim the code directly at https://beednd.com before it ends.',
+    },
+    {
+      tag: 'Seasonal Savings',
+      text: 'Seasonal savings are officially here! We teamed up with @beednd.official to bring shoppers verified deals with zero expired codes. Browse our live offers at https://beednd.com.',
+    },
+    {
+      tag: 'Code + Freebie',
+      text: 'Unlock our verified store code & special perks now listed on BeeDND! Visit https://beednd.com to claim yours and follow @beednd.official for daily verified deals.',
+    },
+    {
+      tag: 'Community Drop',
+      text: 'Big news for our community: our latest discount is now verified and live on BeeDND! Grab it on https://beednd.com and check out @beednd.official for more curated brand offers.',
+    },
+    {
+      tag: 'No Expired Clutter',
+      text: 'Tired of fake coupon sites? Our real, brand-verified promo codes live on @beednd.official! Head to https://beednd.com to grab our active discount today.',
+    },
+    {
+      tag: 'Global Shoppers',
+      text: 'Shopping from the US, UK, Canada, UAE, or Pakistan? Our verified store deal is live on BeeDND! Visit https://beednd.com and follow @beednd.official for country-matched offers.',
+    },
+    {
+      tag: 'Limited-Time Deal',
+      text: 'Limited-time offer alert! We just published our newest promo code on BeeDND. Claim it at https://beednd.com and follow @beednd.official for instant deal updates.',
+    },
+    {
+      tag: 'Instagram Story / Reel',
+      text: 'Verified discount alert! Tap https://beednd.com to find our active promo code on @beednd.official — tested, real, and ready at checkout.',
+    },
+    {
+      tag: 'New Arrival Promo',
+      text: 'Save on our newest arrivals with our verified BeeDND partner offer! Visit https://beednd.com and follow @beednd.official for upcoming brand drops.',
+    },
+    {
+      tag: 'Weekend Markdown',
+      text: 'Weekend markdowns just went live! Find our verified store sale and promo details on https://beednd.com via @beednd.official.',
+    },
+    {
+      tag: 'VIP Code Share',
+      text: 'Sharing a verified savings code with our followers! Grab our live BeeDND offer at https://beednd.com and give @beednd.official a follow for more verified brands.',
+    },
+    {
+      tag: 'Direct Store Offer',
+      text: 'Our official brand hub is now live on BeeDND! Visit https://beednd.com for verified discounts and connect with @beednd.official on social.',
+    },
+    {
+      tag: 'Smart Shopping',
+      text: 'Smart shoppers check BeeDND first! Our latest verified discount is up now at https://beednd.com — shoutout to @beednd.official for featuring our brand.',
+    },
+    {
+      tag: 'Bundle & Save',
+      text: 'Bundle & save more on our store! See our verified promo terms on https://beednd.com and follow @beednd.official for fresh seasonal offers.',
+    },
+    {
+      tag: 'Holiday / Special Drop',
+      text: 'Special offer live now! We partnered with @beednd.official so you can grab our verified discount with confidence at https://beednd.com.',
+    },
+    {
+      tag: 'Quick Mention',
+      text: 'Find our verified deals & promo codes anytime on BeeDND → https://beednd.com | Follow @beednd.official!',
+    },
+  ];
+
+  function initWidget(root: HTMLElement) {
+    if (root.dataset.bound === '1') return;
+    root.dataset.bound = '1';
+
+    let idx = Math.floor(Math.random() * TEMPLATES.length);
+    const badgeEl = root.querySelector<HTMLElement>('[data-tpl-badge]');
+    const tagEl = root.querySelector<HTMLElement>('[data-tpl-tag]');
+    const textEl = root.querySelector<HTMLTextAreaElement>('[data-tpl-text]');
+    const copiedEl = root.querySelector<HTMLElement>('[data-tpl-copied]');
+    const nextBtn = root.querySelector<HTMLButtonElement>('[data-tpl-next]');
+    const copyBtn = root.querySelector<HTMLButtonElement>('[data-tpl-copy]');
+
+    function render() {
+      const tpl = TEMPLATES[idx];
+      if (badgeEl) badgeEl.textContent = `Template ${idx + 1} / ${TEMPLATES.length}`;
+      if (tagEl) tagEl.textContent = tpl.tag;
+      if (textEl) textEl.value = tpl.text;
+    }
+
+    nextBtn?.addEventListener('click', () => {
+      idx = (idx + 1) % TEMPLATES.length;
+      copiedEl?.classList.add('hidden');
+      render();
+    });
+
+    copyBtn?.addEventListener('click', async () => {
+      if (!textEl) return;
+      try {
+        await navigator.clipboard.writeText(textEl.value);
+      } catch {
+        textEl.select();
+        document.execCommand('copy');
+      }
+      copiedEl?.classList.remove('hidden');
+      setTimeout(() => copiedEl?.classList.add('hidden'), 2600);
+    });
+
+    render();
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-social-mention-widget]').forEach(initWidget);
+</script>

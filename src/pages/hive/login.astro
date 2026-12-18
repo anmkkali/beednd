@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../../components/common/Icon.astro';
+import SocialMentionPromo from '../../components/hive/SocialMentionPromo.astro';
 
 const field =
   'mt-1.5 w-full border editorial-rule bg-base-950/60 px-3.5 py-2.5 text-[14.5px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
@@ -113,6 +114,20 @@ const countries = [
           <input type="checkbox" name="remember_me" checked class="h-4 w-4 accent-ink" />
           <span>Keep me signed in for 30 days (if unchecked, session expires after 1 day)</span>
         </label>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 border editorial-rule bg-base-950/40 px-3.5 py-2.5 text-[13px]">
+          <label class="flex items-center gap-2.5 text-ink">
+            <input type="checkbox" id="signup-terms-check" name="agree_terms" required class="h-4 w-4 accent-ink" />
+            <span>I agree to the <strong>BeeDND Partner Terms &amp; Social Mention Policy</strong></span>
+          </label>
+          <button
+            type="button"
+            id="open-terms-modal-btn"
+            class="text-[12.5px] font-semibold text-ink underline underline-offset-4 hover:opacity-80"
+          >
+            Read Terms &amp; Copy Mention Post
+          </button>
+        </div>
 
         <p id="signup-err" class="hidden text-[13.5px] font-medium text-red-500"></p>
 
@@ -231,7 +246,73 @@ const countries = [
         </button>
       </form>
     </div>
+
+    <!-- Social Media Mention & 20 Rotating Copy Templates -->
+    <div class="mt-6">
+      <SocialMentionPromo idPrefix="signup-mention" />
+    </div>
   </section>
+
+  <!-- Partner Terms & Conditions Popup Modal -->
+  <div
+    id="hive-terms-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="hive-terms-modal-title"
+  >
+    <div class="max-h-[90vh] w-full max-w-2xl overflow-y-auto border editorial-rule bg-base-900 p-5 shadow-2xl sm:p-7">
+      <div class="flex items-start justify-between gap-4 border-b editorial-rule pb-3.5">
+        <div>
+          <span class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink-muted">BeeDND Hive Partner Agreement</span>
+          <h2 id="hive-terms-modal-title" class="mt-1 font-serif text-2xl text-ink">
+            Terms, Social Mention &amp; Priority Approval
+          </h2>
+        </div>
+        <button
+          type="button"
+          id="close-terms-modal-btn"
+          aria-label="Close Terms modal"
+          class="border editorial-rule px-2.5 py-1 text-[13px] font-semibold text-ink-muted hover:text-ink"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-3 text-[13px] leading-relaxed text-ink-muted">
+        <p>
+          <strong class="text-ink">1. Reciprocal Social Media Mention:</strong> By signing up on BeeDND Hive for free listing, you agree to share a mention of <strong class="text-ink">@beednd.official</strong> (Instagram, Facebook, Threads, or Pinterest) along with <strong class="text-ink">https://beednd.com</strong> on your brand's social account so shoppers can verify your live offers.
+        </p>
+        <p>
+          <strong class="text-ink">2. Instant Priority Approval:</strong> Our team checks social mentions automatically/manually — partners who post a BeeDND mention receive <strong class="text-ink">immediate priority approval</strong> and faster indexing across country &amp; category feeds.
+        </p>
+        <p>
+          <strong class="text-ink">3. Accurate Offers &amp; Official Links:</strong> All submitted promo codes, discounts, and store URLs must be active and verifiable on your official domain.
+        </p>
+      </div>
+
+      <div class="mt-4">
+        <SocialMentionPromo idPrefix="modal-mention" compact={true} />
+      </div>
+
+      <div class="mt-5 flex flex-wrap items-center justify-end gap-3 border-t editorial-rule pt-4">
+        <button
+          type="button"
+          id="cancel-terms-modal-btn"
+          class="border editorial-rule px-4 py-2 text-[13px] font-semibold text-ink-muted hover:text-ink"
+        >
+          Close
+        </button>
+        <button
+          type="button"
+          id="accept-terms-modal-btn"
+          class="btn-primary px-5 py-2 text-[13px] font-semibold"
+        >
+          I Agree &amp; Continue Signup →
+        </button>
+      </div>
+    </div>
+  </div>
 </BaseLayout>
 
 <script>
@@ -244,6 +325,32 @@ const countries = [
   const planForm = document.getElementById('hive-plan-form') as HTMLFormElement | null;
 
   const signupErr = document.getElementById('signup-err');
+  const termsModal = document.getElementById('hive-terms-modal');
+  const termsCheck = document.getElementById('signup-terms-check') as HTMLInputElement | null;
+  const openTermsBtn = document.getElementById('open-terms-modal-btn');
+  const closeTermsBtn = document.getElementById('close-terms-modal-btn');
+  const cancelTermsBtn = document.getElementById('cancel-terms-modal-btn');
+  const acceptTermsBtn = document.getElementById('accept-terms-modal-btn');
+
+  function openTermsModal() {
+    termsModal?.classList.remove('hidden');
+    termsModal?.classList.add('flex');
+  }
+  function closeTermsModal() {
+    termsModal?.classList.add('hidden');
+    termsModal?.classList.remove('flex');
+  }
+
+  openTermsBtn?.addEventListener('click', openTermsModal);
+  closeTermsBtn?.addEventListener('click', closeTermsModal);
+  cancelTermsBtn?.addEventListener('click', closeTermsModal);
+  termsModal?.addEventListener('click', (e) => {
+    if (e.target === termsModal) closeTermsModal();
+  });
+  acceptTermsBtn?.addEventListener('click', () => {
+    if (termsCheck) termsCheck.checked = true;
+    closeTermsModal();
+  });
   const loginErr = document.getElementById('login-err');
   const otpErr = document.getElementById('otp-err');
   const planErr = document.getElementById('plan-err');
@@ -298,6 +405,10 @@ const countries = [
 
   signupForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (termsCheck && !termsCheck.checked) {
+      openTermsModal();
+      return;
+    }
     signupErr?.classList.add('hidden');
     const fd = new FormData(signupForm);
     const btn = document.getElementById('signup-btn') as HTMLButtonElement | null;

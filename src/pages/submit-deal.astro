@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/common/Icon.astro';
+import SocialMentionPromo from '../components/hive/SocialMentionPromo.astro';
 
 const field =
   'mt-1.5 w-full border editorial-rule bg-base-950/60 px-3.5 py-2.5 text-[14.5px] font-normal text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none';
@@ -522,7 +523,11 @@ const hiveSchema = [
         ))}
       </div>
 
-      <div id="submission-terms" class="mt-10 border editorial-rule bg-base-900/40 p-6 sm:p-8">
+      <div class="mt-10">
+        <SocialMentionPromo idPrefix="submit-deal-mention" />
+      </div>
+
+      <div id="submission-terms" class="mt-8 border editorial-rule bg-base-900/40 p-6 sm:p-8">
         <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">Legal &amp; Editorial Policy</p>
         <h2 class="mt-1 font-serif text-2xl text-ink">BeeDND Hive Deal Submission Terms &amp; Conditions</h2>
         <div class="mt-4 space-y-4 text-[13.5px] leading-relaxed text-ink-muted">
@@ -554,6 +559,12 @@ const hiveSchema = [
             <h3 class="font-semibold text-ink">5. Sponsored Placements &amp; Brand Liability</h3>
             <p class="mt-1">
               Custom Sponsorship placements are subject to approval via <a href="mailto:sponsor@beednd.com" class="underline hover:text-ink">sponsor@beednd.com</a> and are labeled <strong>SPONSORED</strong>. Brands remain solely responsible for order fulfillment, pricing accuracy, shipping, returns, and customer support on their own websites.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-ink">6. Social Media Mention &amp; Priority Approval</h3>
+            <p class="mt-1">
+              Partners submitting free listings agree to mention <strong class="text-ink">@beednd.official</strong> (Instagram, Facebook, Threads, or Pinterest) along with <strong class="text-ink">https://beednd.com</strong>. Verified social mentions receive immediate priority review and faster live placement.
             </p>
           </div>
         </div>
