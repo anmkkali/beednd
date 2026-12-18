@@ -4,6 +4,7 @@ import AdSlot from '../../components/ads/AdSlot.astro';
 import Icon from '../../components/common/Icon.astro';
 import BrandMark from '../../components/common/BrandMark.astro';
 import { getCollection } from 'astro:content';
+import { formatDate } from '../../lib/deals';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => data.is_published);
@@ -119,7 +120,7 @@ const structuredData = [
         <a href="/blog/" class="hover:text-ink hover:underline">Blog &amp; articles</a>
       </nav>
       <span class="text-[12.5px] text-ink-muted">
-        By <strong class="font-semibold text-ink">{post.data.author || 'BeeDND Team'}</strong> · {post.data.published_date.split('T')[0]}
+        By <strong class="font-semibold text-ink">{post.data.author || 'BeeDND Team'}</strong> · {formatDate(post.data.published_date)}
       </span>
     </div>
 

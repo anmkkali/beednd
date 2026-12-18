@@ -25,8 +25,15 @@ export const dealTokens = (deal: DealLike) =>
     .join('|') +
   '|';
 
-export const shortDate = (iso: string) =>
-  new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+export const formatDate = (iso: string | null | undefined) => {
+  if (!iso) return '';
+  const clean = iso.includes('T') ? iso : `${iso}T00:00:00Z`;
+  const d = new Date(clean);
+  if (Number.isNaN(d.getTime())) return iso.split('T')[0];
+  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+};
+
+export const shortDate = (iso: string) => formatDate(iso);
 
 export const expiryLabel = (end: string | null | undefined, limited: boolean, now = Date.now()) => {
   if (end) {

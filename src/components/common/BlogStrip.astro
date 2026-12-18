@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Icon from './Icon.astro';
+import { formatDate } from '../../lib/deals';
 
 const allPosts = (await getCollection('blog', ({ data }) => data.is_published))
   .sort((a, b) => b.data.published_date.localeCompare(a.data.published_date));
@@ -128,7 +129,7 @@ const totalPages = Math.max(1, Math.ceil(orderedPosts.length / pageSize));
         <div class="flex flex-1 flex-col p-4">
           <div class="mb-1 flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">
             <span>{post.data.target_country === 'GLOBAL' ? 'Global' : post.data.target_country}</span>
-            <span>{post.data.published_date}</span>
+            <span>{formatDate(post.data.published_date)}</span>
           </div>
           <h3 class="line-clamp-2 text-[19px] leading-[1.2] text-ink group-hover:underline">{post.data.title}</h3>
           <p class="mt-1.5 line-clamp-1 text-[13.5px] leading-snug text-ink-muted">{post.data.description}</p>

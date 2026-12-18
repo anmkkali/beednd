@@ -10,7 +10,7 @@ import SimilarDealsSidebar from '../../components/deals/SimilarDealsSidebar.astr
 import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 import { getBrandBlogs } from '../../utils/brandBlogs';
-import { expiryLabel } from '../../lib/deals';
+import { expiryLabel, formatDate } from '../../lib/deals';
 import { buildDuplicateDealCanonicalMap } from '../../utils/dealCanonical';
 import { buildDealFaqs, buildClickableDealMeta, currencyForCountry, formatReadableDate } from '../../utils/seoContent';
 
@@ -272,7 +272,7 @@ const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
             {brand?.name || deal.brand_id}
           </a>
           <p class="text-[13px] text-ink-muted">
-            Updated {deal.last_verified_at.split('T')[0]} · {deal.country === 'GLOBAL' ? 'Worldwide' : deal.country}
+            Updated {formatDate(deal.last_verified_at)} · {deal.country === 'GLOBAL' ? 'Worldwide' : deal.country}
           </p>
         </div>
       </div>
@@ -385,7 +385,7 @@ const { title: seoTitle, description: seoDesc } = buildClickableDealMeta({
           </tr>
           <tr>
             <th class="px-4 py-2.5 font-semibold text-ink-muted">Last Verified</th>
-            <td class="px-4 py-2.5 text-ink">{deal.last_verified_at.split('T')[0]}{deal.end_date ? ` (Ends ${deal.end_date.split('T')[0]})` : ''}</td>
+            <td class="px-4 py-2.5 text-ink">{formatDate(deal.last_verified_at)}{deal.end_date ? ` (Ends ${formatDate(deal.end_date)})` : ''}</td>
           </tr>
         </tbody>
       </table>

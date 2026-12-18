@@ -311,7 +311,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
       const limited = el.dataset.limited === 'true';
       let label = '';
       if (!Number.isNaN(end)) {
-        const dStr = new Date(end).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+        const dStr = new Date(end).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
         const days = Math.ceil((end - now) / DAY);
         if (days < 0) label = `Ended ${dStr}`;
         else if (days === 0) label = 'Ends Today';
