@@ -1,0 +1,41 @@
+{
+  "id": "blocparis-france-10-off-bijoux-blocbee10",
+  "slug": "blocparis-france-10-off-bijoux-blocbee10",
+  "title": "BLOCPARIS France: 10% Off Selected Jewelry with Code BLOCBEE10",
+  "short_description": "Offre valable en France métropolitaine : saisissez BLOCBEE10 au panier pour 10 % de remise sur une sélection de bijoux, sans minimum d'achat (18 déc. 2026 – 31 janv. 2027).",
+  "brand_id": "blocparis",
+  "country": "FR",
+  "cities": ["Paris", "Lyon", "Marseille"],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": ["online"],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF · BLOCBEE10",
+  "badge_text": "10% Off · Code BLOCBEE10",
+  "numeric_discount_percent": 10,
+  "promo_code": "BLOCBEE10",
+  "seo_title": "BLOCPARIS Code Promo BLOCBEE10 (10% Off Bijoux France) | BeeDND",
+  "seo_description": "Save 10% on selected BLOCPARIS jewelry in metropolitan France using verified promo code BLOCBEE10 (no minimum spend, valid Dec 18 2026 – Jan 31 2027).",
+  "terms_and_conditions": [
+    "Offre valable en France métropolitaine uniquement, du 18 décembre 2026 au 31 janvier 2027 inclus.",
+    "Saisissez BLOCBEE10 au panier pour bénéficier de 10 % de réduction sur une sélection de bijoux, sans minimum d'achat (hors frais de livraison).",
+    "Offre non cumulable : si le prix affiché à Noël est déjà plus avantageux, le panier conserve automatiquement la meilleure promotion."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://blocparis.com/catalogue",
+  "affiliate_url": "https://blocparis.com/catalogue",
+  "last_verified_at": "2026-12-19T01:16:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=blocparis.com&sz=128",
+    "alt": "BLOCPARIS France 10% Off Jewelry Code BLOCBEE10"
+  },
+  "tags": ["blocparis", "women", "accessories", "jewelry", "bijoux", "france"]
+}
