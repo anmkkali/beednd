@@ -25,6 +25,23 @@ export const dealTokens = (deal: DealLike) =>
     .join('|') +
   '|';
 
+export const isAffiliateUrl = (url: string | null | undefined): boolean => {
+  if (!url) return false;
+  return /s\.daraz\.pk|click\.daraz\.|sub_id1=beednd|subid=beednd|sca_ref=|admitad|rzekl\.com|bywiola\.com|kjuzv\.com|tjzuh\.com|codeaven\.com|rthsu\.com|ziejy\.com|plrvq\.com|ujhjj\.com|xpuvo\.com|zmgig\.com|bednari\.com|ficca2021\.com|vxrlm\.com|flcoz\.com|ntzgd\.com|ewwhk\.com|dhwnh\.com|dorinebeaumont\.com|qwpeg\.com|dhjhk\.com|fas\.st|alitems\.|tp\.media|tpx\.lt|travelpayouts|sjv\.io|pxf\.io|awin1\.com|anrdoezrs\.net|tkqlhce\.com|kqzyfj\.com|dpbolvw\.net|jdoqocy\.com|linksynergy\.com|[?&](ref|via|aff|affiliate)=/i.test(
+    url
+  );
+};
+
+export const isAffiliateDeal = (deal: { affiliate_url?: string | null; source_url?: string | null }): boolean => {
+  if (isAffiliateUrl(deal.affiliate_url)) return true;
+  if (deal.affiliate_url && deal.source_url) {
+    const a = deal.affiliate_url.trim().replace(/\/+$/, '');
+    const s = deal.source_url.trim().replace(/\/+$/, '');
+    if (a && s && a !== s) return true;
+  }
+  return false;
+};
+
 export const formatDate = (iso: string | null | undefined) => {
   if (!iso) return '';
   const clean = iso.includes('T') ? iso : `${iso}T00:00:00Z`;

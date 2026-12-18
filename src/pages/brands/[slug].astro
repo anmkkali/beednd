@@ -12,6 +12,7 @@ import { getCollection } from 'astro:content';
 import { countryByCode } from '../../data/countries';
 import { getBrandBlogs } from '../../utils/brandBlogs';
 import { buildBrandFaqs, buildClickableBrandMeta, formatReadableDate } from '../../utils/seoContent';
+import { isAffiliateDeal, isAffiliateUrl } from '../../lib/deals';
 
 export async function getStaticPaths() {
   const brands = await getCollection('brands');
@@ -125,6 +126,7 @@ const { title: seoBrandTitle, description: seoBrandDesc } = buildClickableBrandM
   existingTitle: brand.seo_title,
   existingDesc: brand.seo_description,
 });
+const isAffiliateBrand = isAffiliateUrl(brand.website_url) || deals.some((d) => isAffiliateDeal(d));
 ---
 
 <BaseLayout
@@ -146,7 +148,7 @@ const { title: seoBrandTitle, description: seoBrandDesc } = buildClickableBrandM
   <AdSlot slotType="leaderboard" />
 
   <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
-    <div class="min-w-0 lg:col-span-8">
+    <div class={isAffiliateBrand ? 'min-w-0 lg:col-span-12' : 'min-w-0 lg:col-span-8'}>
       <div class="mb-6 border-b editorial-rule pb-6">
 
     {brand.banner_image && (
@@ -262,13 +264,15 @@ const { title: seoBrandTitle, description: seoBrandDesc } = buildClickableBrandM
   </section>
     </div>
 
-    <aside class="space-y-5 lg:sticky lg:top-20 lg:col-span-4" aria-label="Similar brands and alternatives">
-      <SimilarDealsSidebar
-        items={similarBrandItems}
-        categorySlug={primaryCat}
-        categoryLabel={catNice}
-      />
-      <AdSlot slotType="rectangle" />
-    </aside>
+    {!isAffiliateBrand && (
+      <aside class="space-y-5 lg:sticky lg:top-20 lg:col-span-4" aria-label="Similar brands and alternatives">
+        <SimilarDealsSidebar
+          items={similarBrandItems}
+          categorySlug={primaryCat}
+          categoryLabel={catNice}
+        />
+        <AdSlot slotType="rectangle" />
+      </aside>
+    )}
   </div>
 </BaseLayout>
