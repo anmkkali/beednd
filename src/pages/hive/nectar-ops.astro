@@ -1,0 +1,377 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="BeeDND Nectar Ops — Private Partner Overview"
+  description="Private BeeDND owner overview for Hive brand signups, deal statuses, views, and outbound clicks."
+  canonical="https://beednd.com/hive/nectar-ops/"
+  noindex={true}
+  wideMain={true}
+  showTopAd={false}
+  showBottom={false}
+>
+  <section class="mx-auto max-w-6xl py-6">
+    <!-- Auth Gate -->
+    <div id="ops-gate" class="mx-auto max-w-md border editorial-rule bg-base-900/60 p-6 sm:p-8">
+      <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-ink-muted">Private Access</span>
+      <h1 class="mt-2 font-serif text-3xl text-ink">BeeDND Nectar Ops</h1>
+      <p class="mt-1.5 text-[13.5px] text-ink-muted">
+        Enter your owner access key (<code class="text-ink">ADMIN_SECRET</code>) to view brand signups, deal statuses, views, and clicks.
+      </p>
+      <form id="ops-login-form" class="mt-5 space-y-4">
+        <label class="block text-[13px] font-semibold text-ink">
+          Access Key *
+          <input
+            id="ops-secret-input"
+            type="password"
+            required
+            autocomplete="current-password"
+            placeholder="••••••••••••••••"
+            class="mt-1.5 w-full border editorial-rule bg-base-950/70 px-3.5 py-2.5 text-[14px] text-ink focus:border-ink focus:outline-none"
+          />
+        </label>
+        <p id="ops-auth-err" class="hidden text-[13px] font-medium text-red-500"></p>
+        <button type="submit" id="ops-login-btn" class="btn-primary w-full px-5 py-2.5 text-[14px] font-semibold">
+          Unlock Ops Overview →
+        </button>
+      </form>
+    </div>
+
+    <!-- Main Ops View -->
+    <div id="ops-root" class="hidden space-y-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b editorial-rule pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-ink-muted">Owner Overview</span>
+          <h1 class="mt-1 font-serif text-3xl text-ink">Hive Signups, Deals &amp; Traffic</h1>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button type="button" id="ops-refresh-btn" class="border editorial-rule px-3.5 py-2 text-[13px] font-semibold text-ink hover:border-ink">
+            ↻ Refresh
+          </button>
+          <button type="button" id="ops-logout-btn" class="border editorial-rule px-3.5 py-2 text-[13px] font-semibold text-ink-muted hover:text-ink">
+            Lock / Log Out
+          </button>
+        </div>
+      </div>
+
+      <!-- KPIs -->
+      <div class="grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Signed-Up Brands</p>
+          <p id="kpi-brands" class="mt-1 font-serif text-3xl text-ink">0</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Live / Pending</p>
+          <p id="kpi-deals" class="mt-1 font-serif text-3xl text-ink">0 / 0</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Total Views</p>
+          <p id="kpi-views" class="mt-1 font-serif text-3xl text-ink">0</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Banner Clicks</p>
+          <p id="kpi-banner" class="mt-1 font-serif text-3xl text-ink">0</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Code Copies</p>
+          <p id="kpi-copies" class="mt-1 font-serif text-3xl text-ink">0</p>
+        </div>
+        <div class="border editorial-rule bg-base-900/40 p-4">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Outbound /go/</p>
+          <p id="kpi-outbound" class="mt-1 font-serif text-3xl text-ink">0</p>
+        </div>
+      </div>
+
+      <!-- Search & Filter -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <input
+          id="ops-search"
+          type="search"
+          placeholder="Search brand, email, deal title, or promo code..."
+          class="w-full max-w-md border editorial-rule bg-base-950/60 px-3.5 py-2 text-[13.5px] text-ink placeholder:text-ink-muted focus:border-ink focus:outline-none"
+        />
+        <div class="flex flex-wrap gap-1.5" id="ops-status-filters">
+          {['all', 'live', 'pending', 'paused', 'rejected'].map((st, i) => (
+            <button
+              type="button"
+              data-status-filter={st}
+              class:list={[
+                'border px-3 py-1.5 text-[12px] font-semibold capitalize',
+                i === 0 ? 'border-ink bg-ink text-base-950' : 'editorial-rule text-ink-muted hover:text-ink',
+              ]}
+            >
+              {st}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <!-- Signed-up Brands Table -->
+      <section class="border editorial-rule bg-base-900/40">
+        <div class="border-b editorial-rule px-5 py-3.5">
+          <h2 class="font-serif text-2xl text-ink">Signed-Up Brand Accounts</h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-[13px]">
+            <thead class="border-b editorial-rule bg-base-950/50 text-[11px] uppercase tracking-wider text-ink-muted">
+              <tr>
+                <th class="px-4 py-2.5">Brand</th>
+                <th class="px-4 py-2.5">Work Email</th>
+                <th class="px-4 py-2.5">Market &amp; Plan</th>
+                <th class="px-4 py-2.5">Deals</th>
+                <th class="px-4 py-2.5">Views</th>
+                <th class="px-4 py-2.5">Clicks (/go/)</th>
+                <th class="px-4 py-2.5">Joined</th>
+              </tr>
+            </thead>
+            <tbody id="ops-accounts-body" class="divide-y divide-[var(--editorial-rule)]"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Deals Table -->
+      <section class="border editorial-rule bg-base-900/40">
+        <div class="border-b editorial-rule px-5 py-3.5">
+          <h2 class="font-serif text-2xl text-ink">Submitted Hive Deals &amp; Performance</h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-[13px]">
+            <thead class="border-b editorial-rule bg-base-950/50 text-[11px] uppercase tracking-wider text-ink-muted">
+              <tr>
+                <th class="px-4 py-2.5">Brand</th>
+                <th class="px-4 py-2.5">Deal &amp; Code</th>
+                <th class="px-4 py-2.5">Market</th>
+                <th class="px-4 py-2.5">Status</th>
+                <th class="px-4 py-2.5">Views</th>
+                <th class="px-4 py-2.5">Banner</th>
+                <th class="px-4 py-2.5">Copies</th>
+                <th class="px-4 py-2.5">Outbound</th>
+                <th class="px-4 py-2.5">Submitted</th>
+              </tr>
+            </thead>
+            <tbody id="ops-deals-body" class="divide-y divide-[var(--editorial-rule)]"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Direct /submit-deal Submissions -->
+      <section class="border editorial-rule bg-base-900/40">
+        <div class="border-b editorial-rule px-5 py-3.5">
+          <h2 class="font-serif text-2xl text-ink">All Deal Submissions Queue</h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-[13px]">
+            <thead class="border-b editorial-rule bg-base-950/50 text-[11px] uppercase tracking-wider text-ink-muted">
+              <tr>
+                <th class="px-4 py-2.5">ID</th>
+                <th class="px-4 py-2.5">Title</th>
+                <th class="px-4 py-2.5">Email</th>
+                <th class="px-4 py-2.5">Status</th>
+                <th class="px-4 py-2.5">Submitted</th>
+              </tr>
+            </thead>
+            <tbody id="ops-subs-body" class="divide-y divide-[var(--editorial-rule)]"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const gate = document.getElementById('ops-gate');
+  const root = document.getElementById('ops-root');
+  const loginForm = document.getElementById('ops-login-form') as HTMLFormElement | null;
+  const secretInput = document.getElementById('ops-secret-input') as HTMLInputElement | null;
+  const authErr = document.getElementById('ops-auth-err');
+  const searchInput = document.getElementById('ops-search') as HTMLInputElement | null;
+  const refreshBtn = document.getElementById('ops-refresh-btn');
+  const logoutBtn = document.getElementById('ops-logout-btn');
+
+  let cachedData: any = null;
+  let statusFilter = 'all';
+
+  function fmtDate(iso: string) {
+    if (!iso) return '—';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return iso.split('T')[0];
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  }
+
+  function escHtml(v: unknown) {
+    return String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] || c));
+  }
+
+  function badgeClass(status: string) {
+    if (status === 'live' || status === 'approved') return 'border-emerald-500/40 bg-emerald-500/10 text-emerald-500';
+    if (status === 'paused') return 'border-amber-500/40 bg-amber-500/10 text-amber-400';
+    if (status === 'rejected') return 'border-red-500/40 bg-red-500/10 text-red-400';
+    return 'editorial-rule bg-base-950/60 text-ink-muted';
+  }
+
+  function renderTables() {
+    if (!cachedData) return;
+    const q = (searchInput?.value || '').trim().toLowerCase();
+
+    const accounts = (cachedData.accounts || []).filter((a: any) =>
+      !q || `${a.brand_name} ${a.email} ${a.country} ${a.website_url}`.toLowerCase().includes(q)
+    );
+    const deals = (cachedData.deals || []).filter((d: any) => {
+      const okStatus = statusFilter === 'all' || d.effective_status === statusFilter;
+      const okQ = !q || `${d.brand_name} ${d.brand_email} ${d.title} ${d.code} ${d.country}`.toLowerCase().includes(q);
+      return okStatus && okQ;
+    });
+    const subs = (cachedData.submissions || []).filter((s: any) => {
+      const st = s.status === 'approved' ? 'live' : s.status;
+      const okStatus = statusFilter === 'all' || st === statusFilter;
+      const okQ = !q || `${s.title} ${s.email}`.toLowerCase().includes(q);
+      return okStatus && okQ;
+    });
+
+    const accBody = document.getElementById('ops-accounts-body');
+    if (accBody) {
+      accBody.innerHTML = accounts.length
+        ? accounts
+            .map(
+              (a: any) => `
+              <tr>
+                <td class="px-4 py-3 font-semibold text-ink">
+                  <div>${escHtml(a.brand_name)}</div>
+                  <a href="${escHtml(a.website_url)}" target="_blank" rel="noopener" class="text-[11.5px] font-normal text-ink-muted hover:underline">${escHtml(a.brand_domain || a.website_url)}</a>
+                </td>
+                <td class="px-4 py-3 text-ink-muted">${escHtml(a.email)}</td>
+                <td class="px-4 py-3 text-ink-muted">${escHtml(a.country)} · <span class="uppercase">${escHtml(a.plan_tier)}</span></td>
+                <td class="px-4 py-3 font-semibold text-ink">${a.deal_count}</td>
+                <td class="px-4 py-3 text-ink">${a.stats?.view ?? 0}</td>
+                <td class="px-4 py-3 text-ink">${a.stats?.banner_click ?? 0} / ${a.stats?.outbound_click ?? 0}</td>
+                <td class="px-4 py-3 text-ink-muted">${fmtDate(a.created_at)}</td>
+              </tr>`
+            )
+            .join('')
+        : '<tr><td colspan="7" class="px-4 py-6 text-center text-ink-muted">No matching brand accounts.</td></tr>';
+    }
+
+    const dealsBody = document.getElementById('ops-deals-body');
+    if (dealsBody) {
+      dealsBody.innerHTML = deals.length
+        ? deals
+            .map(
+              (d: any) => `
+              <tr>
+                <td class="px-4 py-3 font-semibold text-ink">
+                  <div>${escHtml(d.brand_name || d.brand_id)}</div>
+                  <div class="text-[11.5px] font-normal text-ink-muted">${escHtml(d.brand_email || '')}</div>
+                </td>
+                <td class="px-4 py-3">
+                  <div class="font-medium text-ink">${escHtml(d.title)}</div>
+                  ${d.code ? `<span class="mt-0.5 inline-block border editorial-rule px-1.5 py-0.2 font-mono text-[11px] text-ink">${escHtml(d.code)}</span>` : ''}
+                </td>
+                <td class="px-4 py-3 text-ink-muted">${escHtml(d.country)}</td>
+                <td class="px-4 py-3"><span class="rounded border px-2 py-0.5 text-[11px] font-semibold uppercase ${badgeClass(d.effective_status)}">${escHtml(d.effective_status)}</span></td>
+                <td class="px-4 py-3 text-ink">${d.stats?.view ?? 0}</td>
+                <td class="px-4 py-3 text-ink">${d.stats?.banner_click ?? 0}</td>
+                <td class="px-4 py-3 text-ink">${d.stats?.code_copy ?? 0}</td>
+                <td class="px-4 py-3 text-ink">${d.stats?.outbound_click ?? 0}</td>
+                <td class="px-4 py-3 text-ink-muted">${fmtDate(d.created_at)}</td>
+              </tr>`
+            )
+            .join('')
+        : '<tr><td colspan="9" class="px-4 py-6 text-center text-ink-muted">No matching Hive deals.</td></tr>';
+    }
+
+    const subsBody = document.getElementById('ops-subs-body');
+    if (subsBody) {
+      subsBody.innerHTML = subs.length
+        ? subs
+            .map(
+              (s: any) => `
+              <tr>
+                <td class="px-4 py-3 font-mono text-ink-muted">#${s.id}</td>
+                <td class="px-4 py-3 font-medium text-ink">${escHtml(s.title)}</td>
+                <td class="px-4 py-3 text-ink-muted">${escHtml(s.email)}</td>
+                <td class="px-4 py-3"><span class="rounded border px-2 py-0.5 text-[11px] font-semibold uppercase ${badgeClass(s.status)}">${escHtml(s.status)}</span></td>
+                <td class="px-4 py-3 text-ink-muted">${fmtDate(s.created_at)}</td>
+              </tr>`
+            )
+            .join('')
+        : '<tr><td colspan="5" class="px-4 py-6 text-center text-ink-muted">No matching submissions.</td></tr>';
+    }
+  }
+
+  async function loadOps() {
+    const res = await fetch('/api/nectar-ops');
+    if (!res.ok) {
+      gate?.classList.remove('hidden');
+      root?.classList.add('hidden');
+      return false;
+    }
+    const data = await res.json();
+    cachedData = data;
+    gate?.classList.add('hidden');
+    root?.classList.remove('hidden');
+
+    const t = data.totals || {};
+    const set = (id: string, val: string | number) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = String(val);
+    };
+    set('kpi-brands', t.brands ?? 0);
+    set('kpi-deals', `${t.live ?? 0} / ${t.pending ?? 0}`);
+    set('kpi-views', t.views ?? 0);
+    set('kpi-banner', t.banner_clicks ?? 0);
+    set('kpi-copies', t.code_copies ?? 0);
+    set('kpi-outbound', t.outbound_clicks ?? 0);
+
+    renderTables();
+    return true;
+  }
+
+  loginForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    authErr?.classList.add('hidden');
+    const res = await fetch('/api/nectar-ops', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ secret: secretInput?.value || '' }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      if (authErr) {
+        authErr.textContent = data.error || 'Access denied.';
+        authErr.classList.remove('hidden');
+      }
+      return;
+    }
+    if (secretInput) secretInput.value = '';
+    await loadOps();
+  });
+
+  logoutBtn?.addEventListener('click', async () => {
+    await fetch('/api/nectar-ops', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'logout' }),
+    });
+    location.reload();
+  });
+
+  refreshBtn?.addEventListener('click', () => loadOps());
+  searchInput?.addEventListener('input', renderTables);
+  document.querySelectorAll<HTMLButtonElement>('[data-status-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      statusFilter = btn.dataset.statusFilter || 'all';
+      document.querySelectorAll<HTMLButtonElement>('[data-status-filter]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('border-ink', active);
+        b.classList.toggle('bg-ink', active);
+        b.classList.toggle('text-base-950', active);
+        b.classList.toggle('editorial-rule', !active);
+        b.classList.toggle('text-ink-muted', !active);
+      });
+      renderTables();
+    });
+  });
+
+  loadOps();
+</script>
