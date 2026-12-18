@@ -26,7 +26,7 @@ export async function onRequestGet({ request, env }) {
       effective_status:
         d.status === 'paused'
           ? 'paused'
-          : d.review_status === 'approved'
+          : d.review_status === 'live' || d.review_status === 'approved'
             ? 'live'
             : d.review_status === 'rejected'
               ? 'rejected'
