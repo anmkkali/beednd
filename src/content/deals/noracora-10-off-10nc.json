@@ -1,0 +1,47 @@
+{
+  "id": "noracora-10-off-10nc",
+  "slug": "noracora-10-off-10nc",
+  "title": "Noracora: 10% Off First Order (Code 10NC) + Free Gift Over $79",
+  "short_description": "New shoppers get 10% off at Noracora with code 10NC, plus a free gift on orders over $79.",
+  "brand_id": "noracora",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF · 10NC",
+  "badge_text": "10% Off · Code 10NC",
+  "numeric_discount_percent": 10,
+  "promo_code": "10NC",
+  "seo_title": "Noracora: 10% Off First Order (Code 10NC) + Free Gift Over $79 | BeeDND",
+  "seo_description": "New shoppers get 10% off at Noracora with code 10NC, plus a free gift on orders over $79.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for Noracora.",
+    "Apply promo code 10NC at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://noracora.com/",
+  "affiliate_url": "https://qwpeg.com/g/vc2bdb98w6629f9736b6c8dbeb8f0d/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=noracora.com&sz=128",
+    "alt": "Noracora: 10% Off First Order (Code 10NC) + Free Gift Over $79"
+  },
+  "tags": [
+    "noracora",
+    "women",
+    "dresses",
+    "fashion"
+  ]
+}

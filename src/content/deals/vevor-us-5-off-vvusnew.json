@@ -1,0 +1,51 @@
+{
+  "id": "vevor-us-5-off-vvusnew",
+  "slug": "vevor-us-5-off-vvusnew",
+  "title": "VEVOR US: Extra 5% Off New Arrivals with Code VVUSNEW",
+  "short_description": "Save an extra 5% on VEVOR US tools, workshop gear, and commercial equipment using code VVUSNEW.",
+  "brand_id": "vevor",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Houston"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5% OFF · VVUSNEW",
+  "badge_text": "5% Off · Code VVUSNEW",
+  "numeric_discount_percent": 5,
+  "promo_code": "VVUSNEW",
+  "seo_title": "VEVOR US: Extra 5% Off New Arrivals with Code VVUSNEW | BeeDND",
+  "seo_description": "Save an extra 5% on VEVOR US tools, workshop gear, and commercial equipment using code VVUSNEW.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for VEVOR.",
+    "Apply promo code VVUSNEW at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://vevor.com/",
+  "affiliate_url": "https://rzekl.com/g/hpow0408pn629f9736b6fcfaae913b/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=vevor.com&sz=128",
+    "alt": "VEVOR US: Extra 5% Off New Arrivals with Code VVUSNEW"
+  },
+  "tags": [
+    "vevor",
+    "tools",
+    "home-improvement",
+    "usa"
+  ]
+}

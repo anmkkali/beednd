@@ -1,0 +1,50 @@
+{
+  "id": "the-luxury-closet-10-off-new10",
+  "slug": "the-luxury-closet-10-off-new10",
+  "title": "The Luxury Closet: 10% Off First Purchase (Up to $250) with Code NEW10",
+  "short_description": "Save 10% (up to $250) on your first authenticated designer handbag, watch, or footwear order using code NEW10.",
+  "brand_id": "the-luxury-closet",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF · NEW10",
+  "badge_text": "10% Off · Code NEW10",
+  "numeric_discount_percent": 10,
+  "promo_code": "NEW10",
+  "seo_title": "The Luxury Closet: 10% Off First Purchase (Up to $250) with Code NEW10 | BeeDND",
+  "seo_description": "Save 10% (up to $250) on your first authenticated designer handbag, watch, or footwear order using code NEW10.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for The Luxury Closet.",
+    "Apply promo code NEW10 at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://theluxurycloset.com/",
+  "affiliate_url": "https://ad.admitad.com/g/6n6yip06xe629f9736b64413e8fc1b/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=theluxurycloset.com&sz=128",
+    "alt": "The Luxury Closet: 10% Off First Purchase (Up to $250) with Code NEW10"
+  },
+  "tags": [
+    "luxury",
+    "designer-bags",
+    "watches",
+    "uae"
+  ]
+}

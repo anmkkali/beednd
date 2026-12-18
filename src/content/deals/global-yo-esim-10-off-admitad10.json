@@ -1,0 +1,47 @@
+{
+  "id": "global-yo-esim-10-off-admitad10",
+  "slug": "global-yo-esim-10-off-admitad10",
+  "title": "Global YO Travel eSIM: 10% Off All Data Plans with Code ADMITAD10",
+  "short_description": "Save 10% on international eSIM data plans across 200+ destinations using promo code ADMITAD10.",
+  "brand_id": "global-yo",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF · ADMITAD10",
+  "badge_text": "10% Off · ADMITAD10",
+  "numeric_discount_percent": 10,
+  "promo_code": "ADMITAD10",
+  "seo_title": "Global YO Travel eSIM: 10% Off All Data Plans with Code ADMITAD10 | BeeDND",
+  "seo_description": "Save 10% on international eSIM data plans across 200+ destinations using promo code ADMITAD10.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for Global YO.",
+    "Apply promo code ADMITAD10 at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://globalyo.com/",
+  "affiliate_url": "https://zmgig.com/g/2peoq50lv4629f9736b67801e98dae/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=globalyo.com&sz=128",
+    "alt": "Global YO Travel eSIM: 10% Off All Data Plans with Code ADMITAD10"
+  },
+  "tags": [
+    "global-yo",
+    "esim",
+    "travel",
+    "roaming"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wild-fork-mx-gourmet-meat-offers",
+  "slug": "wild-fork-mx-gourmet-meat-offers",
+  "title": "Wild Fork Mexico: Premium Cuts, Seafood & Cold-Chain Delivery Offers",
+  "short_description": "Order blast-frozen steaks, seafood, and gourmet cuts online at Wild Fork Mexico.",
+  "brand_id": "wild-fork-mx",
+  "country": "MX",
+  "cities": [
+    "Mexico City",
+    "Monterrey"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Official MX Store",
+  "seo_title": "Wild Fork Mexico: Premium Cuts, Seafood & Cold-Chain Delivery Offers | BeeDND",
+  "seo_description": "Order blast-frozen steaks, seafood, and gourmet cuts online at Wild Fork Mexico.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for Wild Fork Mexico.",
+    "Discount applies on qualifying items on the official store."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://wildfork.mx/",
+  "affiliate_url": "https://ujhjj.com/g/yod9v3b82v629f9736b6030f2cdcde/",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=wildfork.mx&sz=128",
+    "alt": "Wild Fork Mexico: Premium Cuts, Seafood & Cold-Chain Delivery Offers"
+  },
+  "tags": [
+    "wild-fork",
+    "groceries",
+    "mexico"
+  ]
+}

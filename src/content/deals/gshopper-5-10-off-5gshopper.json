@@ -1,0 +1,46 @@
+{
+  "id": "gshopper-5-10-off-5gshopper",
+  "slug": "gshopper-5-10-off-5gshopper",
+  "title": "Gshopper: $5 Off $50+ / $10 Off $100+ Tech Orders (Code 5gshopper)",
+  "short_description": "Save $5 on orders over $50 or $10 over $100 on Xiaomi gadgets and electronics using code 5gshopper / 10gshopper.",
+  "brand_id": "gshopper",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% OFF · 5gshopper",
+  "badge_text": "$5-$10 Off · 5gshopper",
+  "numeric_discount_percent": 10,
+  "promo_code": "5gshopper",
+  "seo_title": "Gshopper: $5 Off $50+ / $10 Off $100+ Tech Orders (Code 5gshopper) | BeeDND",
+  "seo_description": "Save $5 on orders over $50 or $10 over $100 on Xiaomi gadgets and electronics using code 5gshopper / 10gshopper.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for Gshopper.",
+    "Apply promo code 5gshopper at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://gshopper.com/",
+  "affiliate_url": "https://bywiola.com/g/ib8zhnijtm629f9736b6d497214fca/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=gshopper.com&sz=128",
+    "alt": "Gshopper: $5 Off $50+ / $10 Off $100+ Tech Orders (Code 5gshopper)"
+  },
+  "tags": [
+    "gshopper",
+    "xiaomi",
+    "electronics"
+  ]
+}

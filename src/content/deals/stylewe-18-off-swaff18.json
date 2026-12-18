@@ -1,0 +1,50 @@
+{
+  "id": "stylewe-18-off-swaff18",
+  "slug": "stylewe-18-off-swaff18",
+  "title": "StyleWe: 18% Off Sitewide on Designer Dresses & Coats (Code SWAFF18)",
+  "short_description": "Save 18% sitewide on StyleWe dresses, tops, and outerwear with code SWAFF18, or $60 off $300+ with AFF60.",
+  "brand_id": "stylewe",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "18% OFF · SWAFF18",
+  "badge_text": "18% Off · SWAFF18",
+  "numeric_discount_percent": 18,
+  "promo_code": "SWAFF18",
+  "seo_title": "StyleWe: 18% Off Sitewide on Designer Dresses & Coats (Code SWAFF18) | BeeDND",
+  "seo_description": "Save 18% sitewide on StyleWe dresses, tops, and outerwear with code SWAFF18, or $60 off $300+ with AFF60.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for StyleWe.",
+    "Apply promo code SWAFF18 at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://stylewe.com/",
+  "affiliate_url": "https://codeaven.com/g/6k4t4xua1d629f9736b6806f4427c0/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=stylewe.com&sz=128",
+    "alt": "StyleWe: 18% Off Sitewide on Designer Dresses & Coats (Code SWAFF18)"
+  },
+  "tags": [
+    "stylewe",
+    "women",
+    "dresses",
+    "fashion"
+  ]
+}

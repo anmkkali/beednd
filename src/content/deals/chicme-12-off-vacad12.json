@@ -1,0 +1,47 @@
+{
+  "id": "chicme-12-off-vacad12",
+  "slug": "chicme-12-off-vacad12",
+  "title": "ChicMe: Extra 12% Off No Minimum Spend (Code VACAD12)",
+  "short_description": "Save an extra 12% on ChicMe dresses, jumpsuits, and co-ords with no minimum order using code VACAD12.",
+  "brand_id": "chicme",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "12% OFF · VACAD12",
+  "badge_text": "12% Off · VACAD12",
+  "numeric_discount_percent": 12,
+  "promo_code": "VACAD12",
+  "seo_title": "ChicMe: Extra 12% Off No Minimum Spend (Code VACAD12) | BeeDND",
+  "seo_description": "Save an extra 12% on ChicMe dresses, jumpsuits, and co-ords with no minimum order using code VACAD12.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for ChicMe.",
+    "Apply promo code VACAD12 at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://chicme.com/",
+  "affiliate_url": "https://rzekl.com/g/fbc9o2qr1b629f9736b6312b8f391a/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=chicme.com&sz=128",
+    "alt": "ChicMe: Extra 12% Off No Minimum Spend (Code VACAD12)"
+  },
+  "tags": [
+    "chicme",
+    "women",
+    "dresses",
+    "fashion"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "glasseslit-bogo-50-off-50off",
+  "slug": "glasseslit-bogo-50-off-50off",
+  "title": "Glasseslit: Buy 1 Get 2nd 50% Off (Frames + Lenses) with Code 50OFF",
+  "short_description": "Buy one pair of prescription glasses and get the second 50% off with code 50OFF, or save $10 with AD10.",
+  "brand_id": "glasseslit",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "50% OFF · 50OFF",
+  "badge_text": "BOGO 50% · 50OFF",
+  "numeric_discount_percent": 50,
+  "promo_code": "50OFF",
+  "seo_title": "Glasseslit: Buy 1 Get 2nd 50% Off (Frames + Lenses) with Code 50OFF | BeeDND",
+  "seo_description": "Buy one pair of prescription glasses and get the second 50% off with code 50OFF, or save $10 with AD10.",
+  "terms_and_conditions": [
+    "Verified Admitad official offer for Glasseslit.",
+    "Apply promo code 50OFF at checkout."
+  ],
+  "start_date": "2026-12-18T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://glasseslit.com/",
+  "affiliate_url": "https://codeaven.com/g/ym9397vfzt629f9736b6de0721ef8d/?i=3",
+  "last_verified_at": "2026-12-19T02:55:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=glasseslit.com&sz=128",
+    "alt": "Glasseslit: Buy 1 Get 2nd 50% Off (Frames + Lenses) with Code 50OFF"
+  },
+  "tags": [
+    "glasseslit",
+    "eyewear",
+    "glasses",
+    "prescription"
+  ]
+}
