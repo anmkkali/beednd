@@ -1,0 +1,49 @@
+{
+  "id": "airblue-pk-winter-fare-deals-2026",
+  "slug": "airblue-pk-winter-fare-deals-2026",
+  "title": "Airblue Pakistan Winter & Year-End Flight Fares (Domestic & UAE)",
+  "short_description": "Compare Airblue official winter flight fares across Karachi, Lahore, Islamabad, Dubai, Sharjah, and Saudi routes.",
+  "brand_id": "airblue",
+  "country": "PK",
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "VERIFIED FARES",
+  "badge_text": "Official Winter Fares",
+  "seo_title": "Airblue Pakistan Winter & Year-End Flight Fares (Domestic & UAE) | BeeDND",
+  "seo_description": "Compare Airblue official winter flight fares across Karachi, Lahore, Islamabad, Dubai, Sharjah, and Saudi routes.",
+  "terms_and_conditions": [
+    "Verified Dec 2026 offer for airblue.",
+    "Availability, eligible items, and regional delivery terms apply on the official store."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.airblue.com/",
+  "affiliate_url": "https://www.airblue.com/",
+  "last_verified_at": "2026-12-20T00:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=airblue.com&sz=128",
+    "alt": "Airblue Pakistan Winter & Year-End Flight Fares (Domestic & UAE)"
+  },
+  "tags": [
+    "airblue",
+    "flights",
+    "pakistan",
+    "travel"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lufthansa-de-winter-year-end-fares-2026",
+  "slug": "lufthansa-de-winter-year-end-fares-2026",
+  "title": "Lufthansa Germany & Europe: Winter & Year-End Flight Fares (2026/2027)",
+  "short_description": "Book Lufthansa winter & early-2027 European and transatlantic flight deals departing Frankfurt, Munich, and major hubs.",
+  "brand_id": "lufthansa",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich",
+    "Frankfurt"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "VERIFIED FARES",
+  "badge_text": "Winter Fares · DE",
+  "seo_title": "Lufthansa Germany & Europe: Winter & Year-End Flight Fares (2026/2027) | BeeDND",
+  "seo_description": "Book Lufthansa winter & early-2027 European and transatlantic flight deals departing Frankfurt, Munich, and major hubs.",
+  "terms_and_conditions": [
+    "Verified Dec 2026 offer for lufthansa.",
+    "Availability, eligible items, and regional delivery terms apply on the official store."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.lufthansa.com/de/en/homepage",
+  "affiliate_url": "https://www.lufthansa.com/de/en/homepage",
+  "last_verified_at": "2026-12-20T00:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=lufthansa.com&sz=128",
+    "alt": "Lufthansa Germany & Europe: Winter & Year-End Flight Fares (2026/2027)"
+  },
+  "tags": [
+    "lufthansa",
+    "flights",
+    "germany",
+    "travel"
+  ]
+}

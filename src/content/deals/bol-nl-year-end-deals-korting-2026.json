@@ -1,0 +1,50 @@
+{
+  "id": "bol-nl-year-end-deals-korting-2026",
+  "slug": "bol-nl-year-end-deals-korting-2026",
+  "title": "bol.com Netherlands: Year-End Korting on Tech, Home & Gifts (Dec 2026)",
+  "short_description": "Save on electronics, LEGO, kitchen appliances, and winter essentials during bol.com NL Year-End deals.",
+  "brand_id": "bol-com",
+  "country": "NL",
+  "cities": [
+    "Amsterdam",
+    "Rotterdam",
+    "The Hague"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 45% OFF",
+  "badge_text": "Year-End Deals · NL",
+  "numeric_discount_percent": 45,
+  "seo_title": "bol.com Netherlands: Year-End Korting on Tech, Home & Gifts (Dec 2026) | BeeDND",
+  "seo_description": "Save on electronics, LEGO, kitchen appliances, and winter essentials during bol.com NL Year-End deals.",
+  "terms_and_conditions": [
+    "Verified Dec 2026 offer for bol-com.",
+    "Availability, eligible items, and regional delivery terms apply on the official store."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.bol.com/nl/nl/",
+  "affiliate_url": "https://www.bol.com/nl/nl/",
+  "last_verified_at": "2026-12-20T00:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bol.com&sz=128",
+    "alt": "bol.com Netherlands: Year-End Korting on Tech, Home & Gifts (Dec 2026)"
+  },
+  "tags": [
+    "bol",
+    "korting",
+    "electronics",
+    "netherlands"
+  ]
+}

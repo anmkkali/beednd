@@ -1,0 +1,49 @@
+{
+  "id": "carrefour-ke-today-supermarket-offers-dec-2026",
+  "slug": "carrefour-ke-today-supermarket-offers-dec-2026",
+  "title": "Carrefour Kenya Offers Today: Festive Grocery & Electronics Deals",
+  "short_description": "Browse Carrefour Kenya daily catalogue offers across Nairobi & Mombasa on groceries, TVs, appliances, and MyCLUB rewards.",
+  "brand_id": "carrefour-ke",
+  "country": "KE",
+  "cities": [
+    "Nairobi",
+    "Mombasa"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Daily Catalogue · KE",
+  "numeric_discount_percent": 40,
+  "seo_title": "Carrefour Kenya Offers Today: Festive Grocery & Electronics Deals | BeeDND",
+  "seo_description": "Browse Carrefour Kenya daily catalogue offers across Nairobi & Mombasa on groceries, TVs, appliances, and MyCLUB rewards.",
+  "terms_and_conditions": [
+    "Verified Dec 2026 offer for carrefour-ke.",
+    "Availability, eligible items, and regional delivery terms apply on the official store."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.carrefour.ke/",
+  "affiliate_url": "https://www.carrefour.ke/",
+  "last_verified_at": "2026-12-20T00:35:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.ke&sz=128",
+    "alt": "Carrefour Kenya Offers Today: Festive Grocery & Electronics Deals"
+  },
+  "tags": [
+    "carrefour",
+    "kenya",
+    "groceries",
+    "daily-deals"
+  ]
+}
