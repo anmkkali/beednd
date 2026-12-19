@@ -1,7 +1,7 @@
 {
   "id": "priceoye-live-offer",
   "slug": "priceoye-live-offer",
-  "title": "PriceOye: Up to 49% Off Sale",
+  "title": "PriceOye: Up to 66% Off Sale",
   "short_description": "Verified active offer from PriceOye. Click through to the official PriceOye page to view current markdowns and eligibility.",
   "brand_id": "priceoye",
   "country": "PK",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 49% OFF",
-  "badge_text": "Up to 49% Off",
-  "numeric_discount_percent": 49,
+  "discount_value": "UP TO 66% OFF",
+  "badge_text": "Up to 66% Off",
+  "numeric_discount_percent": 66,
   "terms_and_conditions": [
     "Verified from PriceOye's official offer page.",
     "Confirm final pricing, stock, and terms at checkout."
@@ -25,7 +25,7 @@
   "end_date": "2026-12-22T23:59:00Z",
   "source_url": "https://priceoye.pk/",
   "affiliate_url": "https://priceoye.pk/",
-  "last_verified_at": "2026-12-19T14:46:14Z",
+  "last_verified_at": "2026-12-19T18:56:40Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
