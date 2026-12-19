@@ -1,0 +1,40 @@
+{
+  "id": "monark-pk-winter-sale-50-off",
+  "slug": "monark-pk-winter-sale-50-off",
+  "title": "Monark Pakistan Winter Sale: Up to 50% Off Jackets, Sweaters & Menswear",
+  "short_description": "Save up to 50% on Monark men's winter jackets, puffer coats, sweaters, casual shirts & chinos online at monark.com.pk and in outlets across Pakistan.",
+  "brand_id": "monark",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": ["online", "in-store"],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "seo_title": "Monark Winter Sale Pakistan (Up to 50% Off Jackets & Menswear) | BeeDND",
+  "seo_description": "Verified Monark Pakistan sale: up to 50% off men's winter jackets, knitwear, casual shirts, and chinos online at monark.com.pk and in stores.",
+  "terms_and_conditions": [
+    "Verified live on monark.com.pk (up to 50% off select menswear & winter stock).",
+    "Valid online across Pakistan and at participating Monark retail outlets while stock lasts.",
+    "No promo code required — markdowns apply directly on product pages."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://monark.com.pk/",
+  "affiliate_url": "https://monark.com.pk/",
+  "last_verified_at": "2026-12-20T03:36:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=monark.com.pk&sz=128",
+    "alt": "Monark Pakistan Winter Sale Up to 50% Off"
+  },
+  "tags": ["monark", "men", "winter", "jackets", "shirts", "pakistan"]
+}
