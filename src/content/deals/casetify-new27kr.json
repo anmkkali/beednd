@@ -1,0 +1,43 @@
+{
+  "id": "casetify-new27kr",
+  "slug": "casetify-new27kr",
+  "title": "Casetify: Buy 2 get 20% off / Buy 4 get 27% off - KR (Code NEW27KR)",
+  "short_description": "Buy 2 get 20% off / Buy 4 get 27% off - KR — verified Admitad offer using promo code NEW27KR.",
+  "brand_id": "casetify",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "27% · NEW27KR",
+  "badge_text": "27% · NEW27KR",
+  "numeric_discount_percent": 27,
+  "promo_code": "NEW27KR",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code NEW27KR at checkout."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": "2027-01-05T18:59:00.000Z",
+  "source_url": "https://casetify.com/",
+  "affiliate_url": "https://bywiola.com/g/6anpl0akjt629f9736b62f7a77e67e/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=casetify.com&sz=128",
+    "alt": "Buy 2 get 20% off / Buy 4 get 27% off - KR"
+  },
+  "tags": [
+    "casetify",
+    "admitad-verified"
+  ]
+}

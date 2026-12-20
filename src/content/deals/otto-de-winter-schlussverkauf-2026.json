@@ -1,0 +1,49 @@
+{
+  "id": "otto-de-winter-schlussverkauf-2026",
+  "slug": "otto-de-winter-schlussverkauf-2026",
+  "title": "OTTO Germany Winter & New Year Sale: Up to 50% Off Fashion, Home & Tech",
+  "short_description": "OTTO Germany Winter & New Year Sale: Up to 50% Off Fashion, Home & Tech — verified active seasonal offer on otto.de.",
+  "brand_id": "otto-de",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Hamburg",
+    "Munich"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · DE",
+  "numeric_discount_percent": 50,
+  "seo_title": "OTTO Germany Winter & New Year Sale: Up to 50% Off Fashion, Home & Tech | BeeDND",
+  "seo_description": "Save up to 50% during OTTO Germany Winter & New Year Sale: Up to 50% Off Fashion, Home & Tech — verified directly on otto.de via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on otto.de.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.otto.de/",
+  "affiliate_url": "https://www.otto.de/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=otto.de&sz=128",
+    "alt": "OTTO Germany Winter & New Year Sale: Up to 50% Off Fashion, Home & Tech"
+  },
+  "tags": [
+    "otto",
+    "winter-sale",
+    "germany"
+  ]
+}

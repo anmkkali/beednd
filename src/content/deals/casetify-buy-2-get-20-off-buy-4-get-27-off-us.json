@@ -1,0 +1,42 @@
+{
+  "id": "casetify-buy-2-get-20-off-buy-4-get-27-off-us",
+  "slug": "casetify-buy-2-get-20-off-buy-4-get-27-off-us",
+  "title": "Casetify: Buy 2 get 20% off / Buy 4 get 27% off - US",
+  "short_description": "Buy 2 get 20% off / Buy 4 get 27% off - US — verified Admitad offer.",
+  "brand_id": "casetify",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "27%",
+  "badge_text": "27%",
+  "numeric_discount_percent": 27,
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Discount applies automatically on qualifying items."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": "2027-01-05T18:59:00.000Z",
+  "source_url": "https://casetify.com/",
+  "affiliate_url": "https://bywiola.com/g/b6jdo4n0t9629f9736b62f7a77e67e/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=casetify.com&sz=128",
+    "alt": "Buy 2 get 20% off / Buy 4 get 27% off - US"
+  },
+  "tags": [
+    "casetify",
+    "admitad-verified"
+  ]
+}

@@ -30,6 +30,12 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Sync live Admitad coupons & offers
+        env:
+          ADMITAD_CLIENT_ID: ${{ secrets.ADMITAD_CLIENT_ID }}
+          ADMITAD_BASE64_HEADER: ${{ secrets.ADMITAD_BASE64_HEADER }}
+        run: node scripts/auto_sync_admitad.mjs
+
       - name: Install dependencies & build check
         run: |
           npm ci

@@ -1,0 +1,50 @@
+{
+  "id": "currys-uk-boxing-day-tech-sale-2026",
+  "slug": "currys-uk-boxing-day-tech-sale-2026",
+  "title": "Currys UK Boxing Day & January Tech Sale: Up to 40% Off TVs & Appliances",
+  "short_description": "Currys UK Boxing Day & January Tech Sale: Up to 40% Off TVs & Appliances — verified active seasonal offer on currys.co.uk.",
+  "brand_id": "currys",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Birmingham",
+    "Glasgow"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off · Currys",
+  "numeric_discount_percent": 40,
+  "seo_title": "Currys UK Boxing Day & January Tech Sale: Up to 40% Off TVs & Appliances | BeeDND",
+  "seo_description": "Save up to 40% during Currys UK Boxing Day & January Tech Sale: Up to 40% Off TVs & Appliances — verified directly on currys.co.uk via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on currys.co.uk.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.currys.co.uk/sale.html",
+  "affiliate_url": "https://www.currys.co.uk/sale.html",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=currys.co.uk&sz=128",
+    "alt": "Currys UK Boxing Day & January Tech Sale: Up to 40% Off TVs & Appliances"
+  },
+  "tags": [
+    "currys",
+    "boxing-day",
+    "electronics",
+    "uk"
+  ]
+}

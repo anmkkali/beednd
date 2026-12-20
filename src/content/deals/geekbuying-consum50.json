@@ -1,0 +1,43 @@
+{
+  "id": "geekbuying-consum50",
+  "slug": "geekbuying-consum50",
+  "title": "Geekbuying: 8% off for 3D Printers & Laser Engravers category, max save $50 (Code CONSUM50)",
+  "short_description": "8% off for 3D Printers & Laser Engravers category, max save $50 — verified Admitad offer using promo code CONSUM50.",
+  "brand_id": "geekbuying",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "8% · CONSUM50",
+  "badge_text": "8% · CONSUM50",
+  "numeric_discount_percent": 8,
+  "promo_code": "CONSUM50",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code CONSUM50 at checkout."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": "2027-05-31T18:59:00.000Z",
+  "source_url": "https://geekbuying.com/",
+  "affiliate_url": "https://bywiola.com/g/ma0mencsg0629f9736b60267b86f6e/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=geekbuying.com&sz=128",
+    "alt": "8% off for 3D Printers & Laser Engravers category, max save $50"
+  },
+  "tags": [
+    "geekbuying",
+    "admitad-verified"
+  ]
+}

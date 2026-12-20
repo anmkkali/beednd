@@ -1,0 +1,43 @@
+{
+  "id": "geekbuying-gkbmay26",
+  "slug": "geekbuying-gkbmay26",
+  "title": "Geekbuying: 5% off code, max save $20 (Code GKBMAY26)",
+  "short_description": "5% off code, max save $20 — verified Admitad offer using promo code GKBMAY26.",
+  "brand_id": "geekbuying",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "5% · GKBMAY26",
+  "badge_text": "5% · GKBMAY26",
+  "numeric_discount_percent": 5,
+  "promo_code": "GKBMAY26",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code GKBMAY26 at checkout."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": "2027-05-31T18:59:00.000Z",
+  "source_url": "https://geekbuying.com/",
+  "affiliate_url": "https://bywiola.com/g/5fr2uw5kk2629f9736b60267b86f6e/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=geekbuying.com&sz=128",
+    "alt": "5% off code, max save $20"
+  },
+  "tags": [
+    "geekbuying",
+    "admitad-verified"
+  ]
+}

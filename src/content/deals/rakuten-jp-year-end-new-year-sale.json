@@ -1,0 +1,48 @@
+{
+  "id": "rakuten-jp-year-end-new-year-sale",
+  "slug": "rakuten-jp-year-end-new-year-sale",
+  "title": "Rakuten Japan Year-End & Hatsumode New Year Sale: Up to 50% Off + Points",
+  "short_description": "Rakuten Japan Year-End & Hatsumode New Year Sale: Up to 50% Off + Points — verified active seasonal offer on rakuten.co.jp.",
+  "brand_id": "rakuten-jp",
+  "country": "JP",
+  "cities": [
+    "Tokyo",
+    "Osaka"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · JP",
+  "numeric_discount_percent": 50,
+  "seo_title": "Rakuten Japan Year-End & Hatsumode New Year Sale: Up to 50% Off + Points | BeeDND",
+  "seo_description": "Save up to 50% during Rakuten Japan Year-End & Hatsumode New Year Sale: Up to 50% Off + Points — verified directly on rakuten.co.jp via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on rakuten.co.jp.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.rakuten.co.jp/",
+  "affiliate_url": "https://www.rakuten.co.jp/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=rakuten.co.jp&sz=128",
+    "alt": "Rakuten Japan Year-End & Hatsumode New Year Sale: Up to 50% Off + Points"
+  },
+  "tags": [
+    "rakuten",
+    "new-year-sale",
+    "japan"
+  ]
+}

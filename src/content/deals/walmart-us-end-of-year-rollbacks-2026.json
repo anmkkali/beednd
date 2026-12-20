@@ -1,0 +1,50 @@
+{
+  "id": "walmart-us-end-of-year-rollbacks-2026",
+  "slug": "walmart-us-end-of-year-rollbacks-2026",
+  "title": "Walmart US End-of-Year Rollbacks & Holiday Clearance: Up to 55% Off",
+  "short_description": "Walmart US End-of-Year Rollbacks & Holiday Clearance: Up to 55% Off — verified active seasonal offer on walmart.com.",
+  "brand_id": "walmart",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Dallas",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 55% OFF",
+  "badge_text": "Up to 55% Off · Rollbacks",
+  "numeric_discount_percent": 55,
+  "seo_title": "Walmart US End-of-Year Rollbacks & Holiday Clearance: Up to 55% Off | BeeDND",
+  "seo_description": "Save up to 55% during Walmart US End-of-Year Rollbacks & Holiday Clearance: Up to 55% Off — verified directly on walmart.com via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on walmart.com.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.walmart.com/shop/deals",
+  "affiliate_url": "https://www.walmart.com/shop/deals",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=walmart.com&sz=128",
+    "alt": "Walmart US End-of-Year Rollbacks & Holiday Clearance: Up to 55% Off"
+  },
+  "tags": [
+    "walmart",
+    "christmas-sale",
+    "new-year-sale",
+    "usa"
+  ]
+}

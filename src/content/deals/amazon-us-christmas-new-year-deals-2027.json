@@ -1,0 +1,50 @@
+{
+  "id": "amazon-us-christmas-new-year-deals-2027",
+  "slug": "amazon-us-christmas-new-year-deals-2027",
+  "title": "Amazon US Christmas & New Year 2027 Deals: Up to 50% Off Tech & Home",
+  "short_description": "Amazon US Christmas & New Year 2027 Deals: Up to 50% Off Tech & Home — verified active seasonal offer on amazon.com.",
+  "brand_id": "amazon-us",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · US",
+  "numeric_discount_percent": 50,
+  "seo_title": "Amazon US Christmas & New Year 2027 Deals: Up to 50% Off Tech & Home | BeeDND",
+  "seo_description": "Save up to 50% during Amazon US Christmas & New Year 2027 Deals: Up to 50% Off Tech & Home — verified directly on amazon.com via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on amazon.com.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.amazon.com/gp/goldbox",
+  "affiliate_url": "https://www.amazon.com/gp/goldbox",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=amazon.com&sz=128",
+    "alt": "Amazon US Christmas & New Year 2027 Deals: Up to 50% Off Tech & Home"
+  },
+  "tags": [
+    "amazon",
+    "christmas-sale",
+    "new-year-sale",
+    "usa"
+  ]
+}

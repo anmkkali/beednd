@@ -1,0 +1,42 @@
+{
+  "id": "geekbuying-26blacks3",
+  "slug": "geekbuying-26blacks3",
+  "title": "Geekbuying: 30€ OFF for order over 350€ (Code 26BLACKS3)",
+  "short_description": "30€ OFF for order over 350€ — verified Admitad offer using promo code 26BLACKS3.",
+  "brand_id": "geekbuying",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "30 € · 26BLACKS3",
+  "badge_text": "30 € · 26BLACKS3",
+  "promo_code": "26BLACKS3",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code 26BLACKS3 at checkout."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": "2027-01-31T18:59:00.000Z",
+  "source_url": "https://geekbuying.com/",
+  "affiliate_url": "https://bywiola.com/g/srpcny6h70629f9736b60267b86f6e/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=geekbuying.com&sz=128",
+    "alt": "30€ OFF for order over 350€"
+  },
+  "tags": [
+    "geekbuying",
+    "admitad-verified"
+  ]
+}

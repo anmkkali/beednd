@@ -1,0 +1,50 @@
+{
+  "id": "amazon-in-winter-new-year-deals-2027",
+  "slug": "amazon-in-winter-new-year-deals-2027",
+  "title": "Amazon India Winter & New Year 2027 Deals: Up to 65% Off Tech & Appliances",
+  "short_description": "Amazon India Winter & New Year 2027 Deals: Up to 65% Off Tech & Appliances — verified active seasonal offer on amazon.in.",
+  "brand_id": "amazon-in",
+  "country": "IN",
+  "cities": [
+    "Mumbai",
+    "New Delhi",
+    "Bengaluru"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 65% OFF",
+  "badge_text": "Up to 65% Off · IN",
+  "numeric_discount_percent": 65,
+  "seo_title": "Amazon India Winter & New Year 2027 Deals: Up to 65% Off Tech & Appliances | BeeDND",
+  "seo_description": "Save up to 65% during Amazon India Winter & New Year 2027 Deals: Up to 65% Off Tech & Appliances — verified directly on amazon.in via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on amazon.in.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.amazon.in/",
+  "affiliate_url": "https://www.amazon.in/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+    "alt": "Amazon India Winter & New Year 2027 Deals: Up to 65% Off Tech & Appliances"
+  },
+  "tags": [
+    "amazon-in",
+    "new-year-sale",
+    "electronics",
+    "india"
+  ]
+}

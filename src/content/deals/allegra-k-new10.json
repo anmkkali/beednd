@@ -1,0 +1,43 @@
+{
+  "id": "allegra-k-new10",
+  "slug": "allegra-k-new10",
+  "title": "Allegra K: 10%OFF EVERYTHING for Valentine's sale (Code NEW10)",
+  "short_description": "10%OFF EVERYTHING for Valentine's sale — verified Admitad offer using promo code NEW10.",
+  "brand_id": "allegra-k",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "10% · NEW10",
+  "badge_text": "10% · NEW10",
+  "numeric_discount_percent": 10,
+  "promo_code": "NEW10",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code NEW10 at checkout."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": null,
+  "source_url": "https://allegra-k.com/",
+  "affiliate_url": "https://dorinebeaumont.com/g/m4rxedjwh1629f9736b6cdeebe7d54/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=allegra-k.com&sz=128",
+    "alt": "10%OFF EVERYTHING for Valentine's sale"
+  },
+  "tags": [
+    "allegra-k",
+    "admitad-verified"
+  ]
+}

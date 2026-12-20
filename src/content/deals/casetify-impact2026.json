@@ -1,0 +1,43 @@
+{
+  "id": "casetify-impact2026",
+  "slug": "casetify-impact2026",
+  "title": "Casetify: 15% off when purchasing 2 items (Code IMPACT2026)",
+  "short_description": "15% off when purchasing 2 items — verified Admitad offer using promo code IMPACT2026.",
+  "brand_id": "casetify",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "15% · IMPACT2026",
+  "badge_text": "15% · IMPACT2026",
+  "numeric_discount_percent": 15,
+  "promo_code": "IMPACT2026",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code IMPACT2026 at checkout."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": "2026-12-31T18:59:00.000Z",
+  "source_url": "https://casetify.com/",
+  "affiliate_url": "https://bywiola.com/g/5efa1clmml629f9736b62f7a77e67e/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=casetify.com&sz=128",
+    "alt": "15% off when purchasing 2 items"
+  },
+  "tags": [
+    "casetify",
+    "admitad-verified"
+  ]
+}

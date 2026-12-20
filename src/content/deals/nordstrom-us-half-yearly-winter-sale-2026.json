@@ -1,0 +1,50 @@
+{
+  "id": "nordstrom-us-half-yearly-winter-sale-2026",
+  "slug": "nordstrom-us-half-yearly-winter-sale-2026",
+  "title": "Nordstrom US Half-Yearly Winter Sale: Up to 50% Off Designer Fashion & Shoes",
+  "short_description": "Nordstrom US Half-Yearly Winter Sale: Up to 50% Off Designer Fashion & Shoes — verified active seasonal offer on nordstrom.com.",
+  "brand_id": "nordstrom",
+  "country": "US",
+  "cities": [
+    "New York",
+    "Los Angeles",
+    "Seattle"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · Nordstrom",
+  "numeric_discount_percent": 50,
+  "seo_title": "Nordstrom US Half-Yearly Winter Sale: Up to 50% Off Designer Fashion & Shoes | BeeDND",
+  "seo_description": "Save up to 50% during Nordstrom US Half-Yearly Winter Sale: Up to 50% Off Designer Fashion & Shoes — verified directly on nordstrom.com via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on nordstrom.com.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.nordstrom.com/browse/sale",
+  "affiliate_url": "https://www.nordstrom.com/browse/sale",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nordstrom.com&sz=128",
+    "alt": "Nordstrom US Half-Yearly Winter Sale: Up to 50% Off Designer Fashion & Shoes"
+  },
+  "tags": [
+    "nordstrom",
+    "winter-sale",
+    "new-year-sale",
+    "usa"
+  ]
+}

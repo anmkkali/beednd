@@ -1,0 +1,42 @@
+{
+  "id": "aliexpress-30-discount-for-first-order-in-poland",
+  "slug": "aliexpress-30-discount-for-first-order-in-poland",
+  "title": "Aliexpress: 30% discount for First Order in Poland",
+  "short_description": "30% discount for First Order in Poland — verified Admitad offer.",
+  "brand_id": "aliexpress",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "30%",
+  "badge_text": "30%",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Discount applies automatically on qualifying items."
+  ],
+  "start_date": "2026-12-20T20:00:27.303Z",
+  "end_date": null,
+  "source_url": "https://aliexpress.com/",
+  "affiliate_url": "https://rzekl.com/g/792f6wdh5w629f9736b616525dc3e8/?i=3",
+  "last_verified_at": "2026-12-20T20:00:27.303Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aliexpress.com&sz=128",
+    "alt": "30% discount for First Order in Poland"
+  },
+  "tags": [
+    "aliexpress",
+    "admitad-verified"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "zalando-de-winter-new-year-sale-2026",
+  "slug": "zalando-de-winter-new-year-sale-2026",
+  "title": "Zalando Germany Winter & New Year Sale: Up to 60% Off Fashion & Sneakers",
+  "short_description": "Zalando Germany Winter & New Year Sale: Up to 60% Off Fashion & Sneakers — verified active seasonal offer on zalando.de.",
+  "brand_id": "zalando-de",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich",
+    "Hamburg"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off · DE",
+  "numeric_discount_percent": 60,
+  "seo_title": "Zalando Germany Winter & New Year Sale: Up to 60% Off Fashion & Sneakers | BeeDND",
+  "seo_description": "Save up to 60% during Zalando Germany Winter & New Year Sale: Up to 60% Off Fashion & Sneakers — verified directly on zalando.de via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on zalando.de.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.zalando.de/",
+  "affiliate_url": "https://www.zalando.de/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=zalando.de&sz=128",
+    "alt": "Zalando Germany Winter & New Year Sale: Up to 60% Off Fashion & Sneakers"
+  },
+  "tags": [
+    "zalando",
+    "winter-sale",
+    "new-year-sale",
+    "germany"
+  ]
+}

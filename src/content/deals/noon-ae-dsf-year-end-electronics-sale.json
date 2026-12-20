@@ -1,0 +1,49 @@
+{
+  "id": "noon-ae-dsf-year-end-electronics-sale",
+  "slug": "noon-ae-dsf-year-end-electronics-sale",
+  "title": "noon UAE DSF & Year-End Sale: Up to 60% Off Mobiles, Perfumes & Home",
+  "short_description": "noon UAE DSF & Year-End Sale: Up to 60% Off Mobiles, Perfumes & Home — verified active seasonal offer on noon.com.",
+  "brand_id": "noon",
+  "country": "AE",
+  "cities": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off · noon",
+  "numeric_discount_percent": 60,
+  "seo_title": "noon UAE DSF & Year-End Sale: Up to 60% Off Mobiles, Perfumes & Home | BeeDND",
+  "seo_description": "Save up to 60% during noon UAE DSF & Year-End Sale: Up to 60% Off Mobiles, Perfumes & Home — verified directly on noon.com via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on noon.com.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.noon.com/uae-en/",
+  "affiliate_url": "https://www.noon.com/uae-en/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=noon.com&sz=128",
+    "alt": "noon UAE DSF & Year-End Sale: Up to 60% Off Mobiles, Perfumes & Home"
+  },
+  "tags": [
+    "noon",
+    "dsf",
+    "new-year-sale",
+    "uae"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mediamarkt-de-weihnachten-neujahr-sale",
+  "slug": "mediamarkt-de-weihnachten-neujahr-sale",
+  "title": "MediaMarkt Germany Christmas & New Year Tech Sale: Up to 45% Off",
+  "short_description": "MediaMarkt Germany Christmas & New Year Tech Sale: Up to 45% Off — verified active seasonal offer on mediamarkt.de.",
+  "brand_id": "mediamarkt-de",
+  "country": "DE",
+  "cities": [
+    "Berlin",
+    "Munich",
+    "Frankfurt"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 45% OFF",
+  "badge_text": "Up to 45% Off · DE",
+  "numeric_discount_percent": 45,
+  "seo_title": "MediaMarkt Germany Christmas & New Year Tech Sale: Up to 45% Off | BeeDND",
+  "seo_description": "Save up to 45% during MediaMarkt Germany Christmas & New Year Tech Sale: Up to 45% Off — verified directly on mediamarkt.de via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on mediamarkt.de.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.mediamarkt.de/",
+  "affiliate_url": "https://www.mediamarkt.de/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=mediamarkt.de&sz=128",
+    "alt": "MediaMarkt Germany Christmas & New Year Tech Sale: Up to 45% Off"
+  },
+  "tags": [
+    "mediamarkt",
+    "christmas-sale",
+    "electronics",
+    "germany"
+  ]
+}

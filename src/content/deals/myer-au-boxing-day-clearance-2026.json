@@ -1,0 +1,48 @@
+{
+  "id": "myer-au-boxing-day-clearance-2026",
+  "slug": "myer-au-boxing-day-clearance-2026",
+  "title": "Myer Australia Boxing Day Stocktake Sale: Up to 50% Off Fashion & Home",
+  "short_description": "Myer Australia Boxing Day Stocktake Sale: Up to 50% Off Fashion & Home — verified active seasonal offer on myer.com.au.",
+  "brand_id": "myer-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · AU",
+  "numeric_discount_percent": 50,
+  "seo_title": "Myer Australia Boxing Day Stocktake Sale: Up to 50% Off Fashion & Home | BeeDND",
+  "seo_description": "Save up to 50% during Myer Australia Boxing Day Stocktake Sale: Up to 50% Off Fashion & Home — verified directly on myer.com.au via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on myer.com.au.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.myer.com.au/",
+  "affiliate_url": "https://www.myer.com.au/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=myer.com.au&sz=128",
+    "alt": "Myer Australia Boxing Day Stocktake Sale: Up to 50% Off Fashion & Home"
+  },
+  "tags": [
+    "myer",
+    "boxing-day",
+    "australia"
+  ]
+}

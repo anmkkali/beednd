@@ -1,0 +1,49 @@
+{
+  "id": "the-iconic-au-boxing-day-sale-2026",
+  "slug": "the-iconic-au-boxing-day-sale-2026",
+  "title": "THE ICONIC Australia Boxing Day & New Year Sale: Up to 60% Off",
+  "short_description": "THE ICONIC Australia Boxing Day & New Year Sale: Up to 60% Off — verified active seasonal offer on theiconic.com.au.",
+  "brand_id": "the-iconic-au",
+  "country": "AU",
+  "cities": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off · AU",
+  "numeric_discount_percent": 60,
+  "seo_title": "THE ICONIC Australia Boxing Day & New Year Sale: Up to 60% Off | BeeDND",
+  "seo_description": "Save up to 60% during THE ICONIC Australia Boxing Day & New Year Sale: Up to 60% Off — verified directly on theiconic.com.au via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on theiconic.com.au.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.theiconic.com.au/",
+  "affiliate_url": "https://www.theiconic.com.au/",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=theiconic.com.au&sz=128",
+    "alt": "THE ICONIC Australia Boxing Day & New Year Sale: Up to 60% Off"
+  },
+  "tags": [
+    "the-iconic",
+    "boxing-day",
+    "australia"
+  ]
+}

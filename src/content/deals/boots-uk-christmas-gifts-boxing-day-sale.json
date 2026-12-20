@@ -1,0 +1,50 @@
+{
+  "id": "boots-uk-christmas-gifts-boxing-day-sale",
+  "slug": "boots-uk-christmas-gifts-boxing-day-sale",
+  "title": "Boots UK Christmas & Boxing Day Sale: Up to 50% Off Fragrances & No7 Sets",
+  "short_description": "Boots UK Christmas & Boxing Day Sale: Up to 50% Off Fragrances & No7 Sets — verified active seasonal offer on boots.com.",
+  "brand_id": "boots-uk",
+  "country": "GB",
+  "cities": [
+    "London",
+    "Manchester",
+    "Leeds"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · Boots",
+  "numeric_discount_percent": 50,
+  "seo_title": "Boots UK Christmas & Boxing Day Sale: Up to 50% Off Fragrances & No7 Sets | BeeDND",
+  "seo_description": "Save up to 50% during Boots UK Christmas & Boxing Day Sale: Up to 50% Off Fragrances & No7 Sets — verified directly on boots.com via BeeDND.",
+  "terms_and_conditions": [
+    "Verified seasonal sale on boots.com.",
+    "Valid on participating items while holiday & New Year stock lasts."
+  ],
+  "start_date": "2026-12-20T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://www.boots.com/christmas/gift-sets",
+  "affiliate_url": "https://www.boots.com/christmas/gift-sets",
+  "last_verified_at": "2026-12-21T01:05:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=boots.com&sz=128",
+    "alt": "Boots UK Christmas & Boxing Day Sale: Up to 50% Off Fragrances & No7 Sets"
+  },
+  "tags": [
+    "boots",
+    "boxing-day",
+    "christmas-sale",
+    "uk"
+  ]
+}
