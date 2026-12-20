@@ -72,8 +72,25 @@ async function submitIndexNow() {
   }
 }
 
+async function pingGoogleWebSub() {
+  try {
+    const res = await fetch('https://pubsubhubbub.appspot.com/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        'hub.mode': 'publish',
+        'hub.url': 'https://beednd.com/rss.xml',
+      }),
+    });
+    console.log(`Google WebSub (PubSubHubbub) ping (rss.xml): HTTP ${res.status}`);
+  } catch (e) {
+    console.warn('Google WebSub ping failed:', e?.message || e);
+  }
+}
+
 async function main() {
   await submitIndexNow();
+  await pingGoogleWebSub();
 
   const sa = loadServiceAccount();
   if (!sa) {

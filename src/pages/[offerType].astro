@@ -60,11 +60,24 @@ export async function getStaticPaths() {
     },
   ];
 
+  const capPerCountry = (items: typeof allDeals, maxPerCountry = 18) => {
+    const counts = new Map<string, number>();
+    const out: typeof allDeals = [];
+    for (const d of items) {
+      const c = d.data.country || 'GLOBAL';
+      const n = counts.get(c) || 0;
+      if (n >= maxPerCountry) continue;
+      counts.set(c, n + 1);
+      out.push(d);
+    }
+    return out;
+  };
+
   return defs.map((def) => ({
     params: { offerType: def.slug },
     props: {
       def,
-      deals: allDeals.filter(def.filter),
+      deals: capPerCountry(allDeals.filter(def.filter)),
       brandMap,
     },
   }));
