@@ -1,7 +1,7 @@
 {
   "id": "insignia-live-offer",
   "slug": "insignia-live-offer",
-  "title": "Insignia: Up to 50% Off on Footwear",
+  "title": "Insignia: Flat 30% Off on Footwear",
   "short_description": "Save flat 50% off on footwear & shoes at Insignia (BLESSED FRIDAY) online in Pakistan through 2026-12-14.",
   "brand_id": "insignia",
   "country": "PK",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "FLAT 30% OFF",
+  "badge_text": "Flat 30% Off",
+  "numeric_discount_percent": 30,
   "terms_and_conditions": [
     "Applies to eligible footwear & shoes on Insignia's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Insignia with no separate code required."
@@ -25,7 +25,7 @@
   "end_date": "2026-12-24T23:59:00Z",
   "source_url": "https://insignia.com.pk/",
   "affiliate_url": "https://insignia.com.pk/",
-  "last_verified_at": "2026-12-21T04:06:18Z",
+  "last_verified_at": "2026-12-21T13:41:13Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
