@@ -5,15 +5,22 @@
   "short_description": "48-Hour Flash Sale LIVE: Save up to 80% on Audionic Airbuds 550, 425, 595, 850, Bluetooth speakers with wireless mic, and power banks across Pakistan.",
   "brand_id": "audionic",
   "country": "PK",
-  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Rawalpindi"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
   "deal_type": "store-sale",
-  "channels": ["online"],
+  "channels": [
+    "online"
+  ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 80% OFF · 48H",
-  "badge_text": "Up to 80% Off · 48h",
+  "discount_value": "UP TO 80% OFF \u00b7 48H",
+  "badge_text": "Up to 80% Off \u00b7 48h",
   "numeric_discount_percent": 80,
   "seo_title": "Audionic Blessed Friday Sale 2026: Up to 80% Off Airbuds & Speakers (48 Hours) | BeeDND",
   "seo_description": "Audionic's 48-hour Blessed Friday Sale is live in Pakistan with up to 80% off Airbuds 550, 425, 595, 850, Bluetooth speakers, and power banks.",
@@ -27,7 +34,7 @@
   "source_url": "https://audionic.co/",
   "affiliate_url": "https://audionic.co/",
   "last_verified_at": "2026-12-19T03:08:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -36,5 +43,13 @@
     "src": "https://www.google.com/s2/favicons?domain=audionic.co&sz=128",
     "alt": "Audionic Blessed Friday Sale Up to 80% Off"
   },
-  "tags": ["audionic", "blessed-friday", "airbuds", "earbuds", "bluetooth-speakers", "power-bank", "pakistan"]
+  "tags": [
+    "audionic",
+    "blessed-friday",
+    "airbuds",
+    "earbuds",
+    "bluetooth-speakers",
+    "power-bank",
+    "pakistan"
+  ]
 }
