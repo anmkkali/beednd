@@ -1,7 +1,7 @@
 {
   "id": "peter-england-live-offer",
   "slug": "peter-england-live-offer",
-  "title": "Peter England: Flat 10% Off on Winter Wear",
+  "title": "Peter England: Flat 40% Off on Winter Wear",
   "short_description": "Save flat 10% off on fashion & apparel at Peter England (Flat 10% off) online in India through 2026-12-14.",
   "brand_id": "peter-england",
   "country": "IN",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 10% OFF",
-  "badge_text": "Flat 10% Off",
-  "numeric_discount_percent": 10,
+  "discount_value": "FLAT 40% OFF",
+  "badge_text": "Flat 40% Off",
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Peter England's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Peter England with no separate code required."
@@ -25,7 +25,7 @@
   "end_date": "2026-12-25T23:59:00Z",
   "source_url": "https://peterengland.abfrl.in/",
   "affiliate_url": "https://peterengland.abfrl.in/",
-  "last_verified_at": "2026-12-22T04:37:03Z",
+  "last_verified_at": "2026-12-22T13:04:38Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
