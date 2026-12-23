@@ -2,7 +2,7 @@
   "id": "ideogram-dec-2026-offer",
   "slug": "ideogram-dec-2026-offer",
   "title": "Ideogram: Up to 33% off annual billing",
-  "short_description": "Free $0 with 30 credits per week when signing in with Google Apple or Microsoft (email-only gets 0). Plus $20/mo or $15/mo billed annually 2400 credits; Pro $60/mo or $42/mo billed annually 7500 credits; Team $30/user/mo or $20/user/mo billed annually. No promo code exists.",
+  "short_description": "Save up to 33% on annual billing (Plus $15/mo, Pro $42/mo, Team $20/user/mo billed annually). Note: New Ideogram accounts without a creator badge start with 0 free credits; 30 weekly credits apply only to eligible accounts created before Nov 26, 2026.",
   "brand_id": "ideogram",
   "country": "GLOBAL",
   "cities": [],
@@ -17,14 +17,15 @@
   "discount_value": "UP TO 33% OFF",
   "badge_text": "Up To 33% Off",
   "terms_and_conditions": [
-    "Verified from Ideogram's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Updated Dec 24, 2026 per Ideogram Partnerships.",
+    "New accounts without a creator badge start with 0 free credits; 30 weekly credits apply only to eligible accounts created before Nov 26, 2026.",
+    "Annual billing savings up to 33% apply on Ideogram Plus, Pro, and Team plans."
   ],
   "start_date": "2026-12-04T00:00:00Z",
   "end_date": null,
-  "source_url": "https://aideals.app/deals/ideogram",
-  "affiliate_url": "https://aideals.app/deals/ideogram",
-  "last_verified_at": "2026-12-04T00:00:00Z",
+  "source_url": "https://ideogram.ai/pricing",
+  "affiliate_url": "https://ideogram.ai/pricing",
+  "last_verified_at": "2026-12-24T00:00:00Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -40,6 +41,6 @@
     "ideogram-pricing"
   ],
   "seo_title": "Ideogram UP TO 33% OFF (Dec 2026) & Sale",
-  "seo_description": "Free $0 with 30 credits per week when signing in with Google Apple or Microsoft (email-only gets 0). Plus $20/mo or Verified Dec 4, 2026 on BeeDND.",
+  "seo_description": "Save up to 33% on Ideogram annual billing (Plus, Pro, Team). Updated Dec 24, 2026: new accounts without a creator badge start with 0 free credits.",
   "numeric_discount_percent": 33
 }
