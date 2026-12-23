@@ -1,7 +1,7 @@
 {
   "id": "ethnic-by-outfitters-ethnc-live-offer",
   "slug": "ethnic-by-outfitters-ethnc-live-offer",
-  "title": "Ethnic by Outfitters (ETHNC): Flat 30% Off Sale",
+  "title": "Ethnic by Outfitters (ETHNC): Flat 40% Off Sale",
   "short_description": "Save flat 30% off on fashion & apparel at Ethnic by Outfitters (ETHNC) (FLAT 30% OFF) online in Pakistan through 2026-12-14.",
   "brand_id": "ethnic-by-outfitters-ethnc",
   "country": "PK",
@@ -14,9 +14,9 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 30% OFF",
-  "badge_text": "Flat 30% Off",
-  "numeric_discount_percent": 30,
+  "discount_value": "FLAT 40% OFF",
+  "badge_text": "Flat 40% Off",
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Ethnic by Outfitters (ETHNC)'s official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Ethnic by Outfitters (ETHNC) with no separate code required."
@@ -25,7 +25,7 @@
   "end_date": "2026-12-26T23:59:00Z",
   "source_url": "https://pk.ethnc.com/",
   "affiliate_url": "https://pk.ethnc.com/",
-  "last_verified_at": "2026-12-23T00:51:07Z",
+  "last_verified_at": "2026-12-23T09:17:41Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
