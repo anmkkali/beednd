@@ -47,6 +47,23 @@ interface Props {
 const { deal, brandName = deal.brand_id, brandLogo, showExpandableDetails = false } = Astro.props;
 const offerHref = showExpandableDetails ? `/go/${deal.slug}/` : `/brands/${deal.brand_id}/#offer-${deal.slug}`;
 const offerTargetProps = showExpandableDetails ? { target: '_blank', rel: 'nofollow sponsored noopener' } : {};
+
+function stripDuplicateCode(text: string, code?: string): string {
+  if (!text || !code) return text;
+  const escaped = code.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return text
+    .replace(new RegExp(`\\s*\\(\\s*(?:Code\\s*:?\\s*)?${escaped}\\s*\\)`, 'gi'), '')
+    .replace(new RegExp(`\\s*[·\\-–—|]\\s*(?:Code\\s*:?\\s*)?${escaped}\\b`, 'gi'), '')
+    .replace(new RegExp(`\\bCode\\s*:?\\s*${escaped}\\b`, 'gi'), '')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/[\s·\-–—]+$/g, '')
+    .trim();
+}
+
+const cleanTitle = stripDuplicateCode(deal.title, deal.promo_code);
+const rawBadge = deal.badge_text || deal.discount_value;
+const cleanBadge = stripDuplicateCode(rawBadge, deal.promo_code) || deal.discount_value || 'Live Offer';
+const cleanDesc = stripDuplicateCode(deal.short_description, deal.promo_code);
 const activeDeals = await getCachedActiveDeals();
 const brandDealCount = activeDeals.filter((d) => d.data.brand_id === deal.brand_id).length;
 const allBanks = deal.bank_details ? await getCachedBanks() : [];
@@ -102,18 +119,18 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
         {deal.is_coming_soon ? (
           <span data-i18n="coming_soon">Discount Coming Soon</span>
         ) : (
-          deal.badge_text || deal.discount_value
+          cleanBadge
         )}
       </span>
     </div>
 
     <!-- Title -->
     <h3 class="text-[14.5px] font-semibold leading-snug text-ink">
-      <a href={offerHref} {...offerTargetProps} class="underline-offset-2 hover:underline line-clamp-2">{deal.title}</a>
+      <a href={offerHref} {...offerTargetProps} class="underline-offset-2 hover:underline line-clamp-2">{cleanTitle}</a>
     </h3>
 
     <!-- Description (compact) -->
-    <p class="line-clamp-2 text-[12px] leading-relaxed text-ink-muted">{deal.short_description}</p>
+    <p class="line-clamp-2 text-[12px] leading-relaxed text-ink-muted">{cleanDesc}</p>
 
     <!-- Mobile eyebrows row below description: channel, validity pill, trending -->
     <div class="flex flex-wrap items-center gap-1.5 text-[10.5px] text-ink-muted">
@@ -249,10 +266,10 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
       <!-- Title -->
       <h3 class="text-[18px] font-semibold leading-snug text-ink">
-        <a href={offerHref} {...offerTargetProps} class="underline-offset-2 hover:underline">{deal.title}</a>
+        <a href={offerHref} {...offerTargetProps} class="underline-offset-2 hover:underline">{cleanTitle}</a>
       </h3>
 
-      <p class="mt-1 line-clamp-2 max-w-3xl text-[13.5px] leading-relaxed text-ink-muted">{deal.short_description}</p>
+      <p class="mt-1 line-clamp-2 max-w-3xl text-[13.5px] leading-relaxed text-ink-muted">{cleanDesc}</p>
 
       <!-- Location/bank chips (only rendered if present) -->
       {(deal.bank_details || (deal.cities && deal.cities.length > 0)) && (
@@ -289,7 +306,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
           {deal.is_coming_soon ? (
             <span data-i18n="coming_soon">Discount Coming Soon</span>
           ) : (
-            deal.badge_text || deal.discount_value
+            cleanBadge
           )}
         </span>
       </div>
