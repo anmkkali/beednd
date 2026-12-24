@@ -195,7 +195,7 @@ const isAffiliateBrand = isAffiliateUrl(brand.website_url) || deals.some((d) => 
 
   <div id="brand-deals" class="scroll-mt-24 border-t editorial-rule">
     {deals.length > 0 ? (
-      deals.map((deal) => <DealBannerCard deal={deal.data} brandName={brand.name} brandLogo={brand.logo_url} />)
+      deals.map((deal) => <DealBannerCard deal={deal.data} brandName={brand.name} brandLogo={brand.logo_url} showExpandableDetails={true} />)
     ) : (
       <div class="border-b editorial-rule py-12 text-center text-[15px] text-ink-muted">
         No active offers listed for {brand.name} yet. Use "Notify me" and we will email you when one appears.
@@ -212,7 +212,7 @@ const isAffiliateBrand = isAffiliateUrl(brand.website_url) || deals.some((d) => 
       </div>
       <div id="expired-brand-deals" class="border-t editorial-rule opacity-75">
         {expiredDeals.map((deal) => (
-          <DealBannerCard deal={deal.data} brandName={brand.name} brandLogo={brand.logo_url} />
+          <DealBannerCard deal={deal.data} brandName={brand.name} brandLogo={brand.logo_url} showExpandableDetails={true} />
         ))}
       </div>
     </section>

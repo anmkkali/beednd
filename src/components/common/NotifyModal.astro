@@ -365,7 +365,7 @@ const categoryTags = [
         }`;
         const label = CAT_LABELS[b.category] || b.category;
         const liveHtml = b.liveDeal
-          ? `<a href="/deals/${b.liveDeal.slug}/" target="_blank" rel="noopener noreferrer" data-live-deal-link class="inline-flex items-center gap-1 rounded bg-[#f8be24] px-1.5 py-0.5 text-[10.5px] font-bold text-[#141413] hover:opacity-90" title="Live discount available — opens in new tab">Live: ${b.liveDeal.badge} &nearr;</a>`
+          ? `<a href="/brands/${b.id}/#offer-${b.liveDeal.slug}" target="_blank" rel="noopener noreferrer" data-live-deal-link class="inline-flex items-center gap-1 rounded bg-[#f8be24] px-1.5 py-0.5 text-[10.5px] font-bold text-[#141413] hover:opacity-90" title="Live discount available — opens in new tab">Live: ${b.liveDeal.badge} &nearr;</a>`
           : '';
         btn.innerHTML = `<span class="truncate pr-2">${isSelected ? '&#10003; ' : ''}${b.name}</span><span class="flex shrink-0 items-center gap-1.5">${liveHtml}<span class="text-[11px] text-ink-muted">${label}</span></span>`;
         fragment.appendChild(btn);

@@ -23,6 +23,8 @@ interface Props {
     cities?: string[];
     tags?: string[];
     channels?: string[];
+    terms_and_conditions?: string[];
+    how_to_use?: string[];
     start_date: string;
     end_date?: string | null;
     last_verified_at: string;
@@ -39,9 +41,12 @@ interface Props {
   };
   brandName?: string;
   brandLogo?: string;
+  showExpandableDetails?: boolean;
 }
 
-const { deal, brandName = deal.brand_id, brandLogo } = Astro.props;
+const { deal, brandName = deal.brand_id, brandLogo, showExpandableDetails = false } = Astro.props;
+const offerHref = showExpandableDetails ? `/go/${deal.slug}/` : `/brands/${deal.brand_id}/#offer-${deal.slug}`;
+const offerTargetProps = showExpandableDetails ? { target: '_blank', rel: 'nofollow sponsored noopener' } : {};
 const activeDeals = await getCachedActiveDeals();
 const brandDealCount = activeDeals.filter((d) => d.data.brand_id === deal.brand_id).length;
 const allBanks = deal.bank_details ? await getCachedBanks() : [];
@@ -64,10 +69,12 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 ---
 
 <article
+  id={showExpandableDetails ? `offer-${deal.slug}` : undefined}
   data-page-item
-  class="group cursor-pointer border-b editorial-rule px-2 py-3 transition-colors hover:bg-base-900/45 active:bg-base-900/65 sm:px-4 sm:py-3.5"
+  class="group cursor-pointer border-b editorial-rule px-2 py-3 transition-colors hover:bg-base-900/45 active:bg-base-900/65 sm:px-4 sm:py-3.5 scroll-mt-24"
   data-deal-id={deal.id}
-  data-deal-href={`/deals/${deal.slug}/`}
+  data-deal-slug={deal.slug}
+  data-deal-href={offerHref}
   data-market={deal.country || 'GLOBAL'}
   data-kind={kind}
   data-category={deal.category}
@@ -96,7 +103,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
     <!-- Title -->
     <h3 class="text-[14.5px] font-semibold leading-snug text-ink">
-      <a href={`/deals/${deal.slug}/`} class="underline-offset-2 hover:underline line-clamp-2">{deal.title}</a>
+      <a href={offerHref} {...offerTargetProps} class="underline-offset-2 hover:underline line-clamp-2">{deal.title}</a>
     </h3>
 
     <!-- Description (compact) -->
@@ -162,8 +169,8 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
             {deal.promo_code}
           </button>
         )}
-        <a href={`/deals/${deal.slug}/`} class="btn-primary inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-1 text-[11.5px] font-semibold">
-          <span data-i18n="view_offer">View offer</span>
+        <a href={offerHref} {...offerTargetProps} class="btn-primary inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-1 text-[11.5px] font-semibold">
+          <span data-i18n={showExpandableDetails ? 'get_deal' : 'view_offer'}>{showExpandableDetails ? 'Get deal' : 'View offer'}</span>
           <Icon name="arrow" class="h-2.5 w-2.5" />
         </a>
       </div>
@@ -236,7 +243,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 
       <!-- Title -->
       <h3 class="text-[18px] font-semibold leading-snug text-ink">
-        <a href={`/deals/${deal.slug}/`} class="underline-offset-2 hover:underline">{deal.title}</a>
+        <a href={offerHref} {...offerTargetProps} class="underline-offset-2 hover:underline">{deal.title}</a>
       </h3>
 
       <p class="mt-1 line-clamp-2 max-w-3xl text-[13.5px] leading-relaxed text-ink-muted">{deal.short_description}</p>
@@ -286,13 +293,66 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
             {deal.promo_code}
           </button>
         )}
-        <a href={`/deals/${deal.slug}/`} class="btn-primary inline-flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 text-[12px] font-semibold">
-          <span data-i18n="view_offer">View offer</span>
+        <a href={offerHref} {...offerTargetProps} class="btn-primary inline-flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 text-[12px] font-semibold">
+          <span data-i18n={showExpandableDetails ? 'get_deal' : 'view_offer'}>{showExpandableDetails ? 'Get deal' : 'View offer'}</span>
           <Icon name="arrow" class="h-3 w-3" />
         </a>
       </div>
     </div>
   </div>
+
+  {showExpandableDetails && (
+    <details class="offer-details-panel mt-3 border-t editorial-rule pt-2.5" data-offer-details={deal.slug}>
+      <summary class="inline-flex cursor-pointer select-none items-center gap-1.5 text-[12.5px] font-semibold text-ink hover:underline">
+        <span>Offer details, terms &amp; how to use</span>
+        <span class="text-[10px] text-ink-muted">&#9662;</span>
+      </summary>
+      <div class="mt-3 grid gap-4 border editorial-rule bg-base-900/45 p-3.5 text-[13px] leading-relaxed text-ink-muted sm:grid-cols-2 sm:p-4">
+        <div>
+          <p class="mb-1.5 text-[11.5px] font-semibold uppercase tracking-[0.12em] text-ink">How to Redeem</p>
+          <ol class="list-decimal space-y-1 pl-4">
+            {(deal.how_to_use && deal.how_to_use.length > 0
+              ? deal.how_to_use
+              : [
+                  `Click "Get deal" to open ${brandName}'s official offer page.`,
+                  deal.promo_code
+                    ? `Copy and paste promo code ${deal.promo_code} at checkout.`
+                    : 'Eligible savings apply automatically on qualifying items at checkout.',
+                  'Verify the final discounted total before completing your order.',
+                ]
+            ).map((step) => (
+              <li>{step}</li>
+            ))}
+          </ol>
+        </div>
+        <div class="space-y-2">
+          <p class="text-[11.5px] font-semibold uppercase tracking-[0.12em] text-ink">Terms &amp; Eligibility</p>
+          {deal.applies_to && (
+            <p><strong class="text-ink">Valid on:</strong> {deal.applies_to}</p>
+          )}
+          <ul class="list-disc space-y-1 pl-4">
+            {(deal.terms_and_conditions && deal.terms_and_conditions.length > 0
+              ? deal.terms_and_conditions
+              : ['Valid on official store orders while active.', 'Standard brand exclusions and regional eligibility apply.']
+            ).map((term) => (
+              <li>{term}</li>
+            ))}
+          </ul>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            {deal.promo_code && (
+              <button type="button" class="copy-code-btn btn-outline px-2.5 py-1 text-[11.5px] font-mono font-semibold" data-code={deal.promo_code}>
+                Copy {deal.promo_code}
+              </button>
+            )}
+            <a href={`/go/${deal.slug}/`} target="_blank" rel="nofollow sponsored noopener" class="btn-primary inline-flex items-center gap-1.5 px-3 py-1 text-[12px] font-semibold">
+              Continue to {brandName}
+              <Icon name="arrow" class="h-3 w-3" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </details>
+  )}
 </article>
 
 <script>
@@ -370,7 +430,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
       if (window.getSelection()?.toString()) return;
       const card = target.closest<HTMLElement>('[data-deal-href]');
       if (!card) return;
-      const primaryLink = card.querySelector<HTMLAnchorElement>('a[href^="/deals/"]');
+      const primaryLink = card.querySelector<HTMLAnchorElement>('a[href^="/brands/"], a[href^="/go/"]');
       if (primaryLink) {
         primaryLink.click();
       } else if (card.dataset.dealHref) {
@@ -379,5 +439,21 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
     });
   }
 
-  document.addEventListener('astro:page-load', initDealCards);
+  function highlightAnchoredOffer() {
+    const hash = window.location.hash || '';
+    if (!hash.startsWith('#offer-')) return;
+    const slug = hash.slice('#offer-'.length);
+    const targetCard = document.getElementById(`offer-${slug}`);
+    if (!targetCard) return;
+    const details = targetCard.querySelector<HTMLDetailsElement>(`details[data-offer-details="${slug}"]`);
+    if (details) details.open = true;
+    targetCard.classList.add('bg-base-900/70', 'ring-1', 'ring-inset', 'ring-[rgb(var(--ink)/0.35)]');
+    setTimeout(() => targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+  }
+
+  document.addEventListener('astro:page-load', () => {
+    initDealCards();
+    highlightAnchoredOffer();
+  });
+  window.addEventListener('hashchange', highlightAnchoredOffer);
 </script>

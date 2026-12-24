@@ -46,6 +46,7 @@ export const GET: APIRoute = async () => {
         citiesLabel,
         getEnrichedTerms(deal, brandName),
         brand?.logo_url || '',
+        brand?.slug || deal.data.brand_id,
       ];
     }),
     b: brands.map((brand) => [

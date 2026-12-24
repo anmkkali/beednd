@@ -212,8 +212,8 @@ const fashionSynonyms =
     if (dealsList) {
       dealsList.innerHTML = matchedDeals
         .map(
-          ([slug, title, brandName, , badge, citiesLabel, , logoUrl]) =>
-            `<a href="/deals/${esc(slug)}/" class="flex items-center justify-between gap-3 px-3 py-3 hover:bg-base-900 transition-colors">` +
+          ([slug, title, brandName, , badge, citiesLabel, , logoUrl, brandSlug]) =>
+            `<a href="/brands/${esc(brandSlug || '')}/#offer-${esc(slug)}" class="flex items-center justify-between gap-3 px-3 py-3 hover:bg-base-900 transition-colors">` +
             `<div class="flex items-center gap-3 min-w-0">${brandAvatar(brandName, logoUrl)}<div class="min-w-0">` +
             `<div class="flex items-center gap-2"><span class="text-[11.5px] font-bold uppercase tracking-wider text-ink-muted">${esc(brandName)}</span>` +
             (citiesLabel ? `<span class="hidden items-center gap-1 text-[11px] text-ink-muted sm:inline-flex">${esc(citiesLabel)}</span>` : '') +

@@ -42,7 +42,7 @@ export const GET: APIRoute = async () => {
     ...coreHubs,
     ...activeDeals.map((d) => ({
       title: d.data.title,
-      link: `${SITE}/deals/${d.data.slug}/`,
+      link: `${SITE}/brands/${d.data.brand_id}/#offer-${d.data.slug}`,
       description: d.data.short_description,
       pubDate: new Date(d.data.last_verified_at || nowMs).toUTCString(),
     })),

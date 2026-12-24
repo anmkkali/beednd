@@ -138,7 +138,7 @@ const latest = activeSorted
           <ul class="max-h-[60vh] overflow-y-auto overscroll-contain">
             {latest.map((deal) => (
               <li data-notif-item data-market={deal.data.country} data-ts={Date.parse(deal.data.last_verified_at)}>
-                <a href={`/deals/${deal.data.slug}/`} data-astro-prefetch class="block border-b editorial-rule px-4 py-3 transition-colors hover:bg-base-900">
+                <a href={`/brands/${deal.data.brand_id}/#offer-${deal.data.slug}`} data-astro-prefetch class="block border-b editorial-rule px-4 py-3 transition-colors hover:bg-base-900">
                   <span class="block text-[12px] font-semibold uppercase tracking-[0.08em] text-ink-muted">{brandNames.get(deal.data.brand_id) || deal.data.brand_id}</span>
                   <span class="mt-0.5 block text-[14px] leading-snug text-ink">{deal.data.title}</span>
                   <span class="mt-1 inline-block text-[12.5px] font-semibold text-ink">{deal.data.badge_text || deal.data.discount_value}</span>

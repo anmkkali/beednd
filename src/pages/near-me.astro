@@ -686,7 +686,7 @@ const quickCities = [
                     <div class="flex flex-wrap items-center gap-1">${badgeHtml}</div>
                     <div class="ml-auto flex items-center gap-1.5 shrink-0">
                       <a href="/brands/${esc(it.bs)}/" class="border editorial-rule px-2 py-0.5 text-[11px] font-medium text-ink-muted hover:border-ink hover:text-ink">All Offers</a>
-                      <a href="/deals/${esc(it.s)}/" class="border border-[#141413] bg-[#141413] px-2.5 py-0.5 text-[11.5px] font-semibold text-[#f8be24] transition-opacity hover:opacity-90">View Deal &rarr;</a>
+                      <a href="/brands/${esc(it.bs)}/#offer-${esc(it.s)}" class="border border-[#141413] bg-[#141413] px-2.5 py-0.5 text-[11.5px] font-semibold text-[#f8be24] transition-opacity hover:opacity-90">View Deal &rarr;</a>
                     </div>
                   </div>
                 </div>
@@ -706,7 +706,7 @@ const quickCities = [
         pinList.forEach(({ it, dist }) => {
           const marker = L.marker([it.lat, it.lng], { icon: it.ic ? cardIcon : storeIcon });
           const popupHtml = `
-            <a href="/deals/${esc(it.s)}/" style="display:flex;align-items:center;gap:10px;min-width:210px;text-decoration:none;color:#141413;font-family:system-ui,sans-serif;">
+            <a href="/brands/${esc(it.bs)}/#offer-${esc(it.s)}" style="display:flex;align-items:center;gap:10px;min-width:210px;text-decoration:none;color:#141413;font-family:system-ui,sans-serif;">
               <img src="${esc(it.l)}" alt="${esc(it.bn)}" style="width:36px;height:36px;object-fit:contain;border:1px solid #e5e2da;background:#fbfaf6;padding:3px;flex-shrink:0;" onerror="this.style.display='none'" />
               <div style="min-width:0;flex:1;">
                 <div style="font-weight:700;font-size:13px;line-height:1.2;">${esc(it.bn)}</div>
