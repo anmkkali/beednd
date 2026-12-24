@@ -163,6 +163,6 @@ export default defineConfig({
   build: {
     format: 'directory',
     // Small CSS is inlined so the first paint does not wait for a stylesheet request
-    inlineStylesheets: 'always',
+    inlineStylesheets: 'auto',
   },
 });

@@ -35,7 +35,7 @@ const perCountryKind = new Map<string, number>();
 const addHomeDeal = (d: (typeof allDeals)[number]) => {
   if (pickedIds.has(d.id)) return false;
   const c = d.data.country || 'GLOBAL';
-  const maxTotal = c === 'GLOBAL' ? 20 : 28;
+  const maxTotal = c === 'GLOBAL' ? 2 : 1;
   const total = perCountryTotal.get(c) || 0;
   if (total >= maxTotal) return false;
   pickedIds.add(d.id);
@@ -48,7 +48,7 @@ for (const d of allDeals) {
   const c = d.data.country || 'GLOBAL';
   const kind = d.data.bank_details || d.data.deal_type === 'bank-card' ? 'bank' : dealKind(d.data);
   const key = `${c}:${kind}`;
-  const kindLimit = kind === 'store-sale' ? 10 : 6;
+  const kindLimit = 1;
   const count = perCountryKind.get(key) || 0;
   if (count < kindLimit && addHomeDeal(d)) {
     perCountryKind.set(key, count + 1);
@@ -66,11 +66,11 @@ const perCountryBrandCount = new Map<string, number>();
 const localBrands = allBrands.filter((b) => {
   if (b.data.country === 'GLOBAL' || !withDeals.has(b.data.id)) return false;
   const n = perCountryBrandCount.get(b.data.country) || 0;
-  if (n >= 8) return false;
+  if (n >= 2) return false;
   perCountryBrandCount.set(b.data.country, n + 1);
   return true;
 });
-const globalBrands = allBrands.filter((b) => b.data.country === 'GLOBAL' && withDeals.has(b.data.id)).slice(0, 8);
+const globalBrands = allBrands.filter((b) => b.data.country === 'GLOBAL' && withDeals.has(b.data.id)).slice(0, 4);
 const homeBrands = [...localBrands, ...globalBrands];
 
 const brandHighlight = new Map<string, string>();

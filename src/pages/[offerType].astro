@@ -60,7 +60,7 @@ export async function getStaticPaths() {
     },
   ];
 
-  const capPerCountry = (items: typeof allDeals, maxPerCountry = 18) => {
+  const capPerCountry = (items: typeof allDeals, maxPerCountry = 2) => {
     const counts = new Map<string, number>();
     const out: typeof allDeals = [];
     for (const d of items) {
