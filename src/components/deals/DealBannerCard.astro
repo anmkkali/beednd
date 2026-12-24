@@ -74,6 +74,7 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
   class="group cursor-pointer border-b editorial-rule px-2 py-3 transition-colors hover:bg-base-900/45 active:bg-base-900/65 sm:px-4 sm:py-3.5 scroll-mt-24"
   data-deal-id={deal.id}
   data-deal-slug={deal.slug}
+  data-expand-card={showExpandableDetails ? 'true' : undefined}
   data-deal-href={offerHref}
   data-market={deal.country || 'GLOBAL'}
   data-kind={kind}
@@ -302,12 +303,18 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
   </div>
 
   {showExpandableDetails && (
-    <details class="offer-details-panel mt-3 border-t editorial-rule pt-2.5" data-offer-details={deal.slug}>
-      <summary class="inline-flex cursor-pointer select-none items-center gap-1.5 text-[12.5px] font-semibold text-ink hover:underline">
+    <details class="group/panel offer-details-panel mt-3 border-t editorial-rule pt-2.5" data-offer-details={deal.slug}>
+      <summary class="flex w-full cursor-pointer list-none items-center justify-between gap-3 rounded py-1 text-[12.5px] font-semibold text-ink transition-colors hover:text-ink focus:outline-none">
         <span>Offer details, terms &amp; how to use</span>
-        <span class="text-[10px] text-ink-muted">&#9662;</span>
+        <span class="inline-flex shrink-0 items-center gap-1.5 rounded-full border editorial-rule bg-base-900/70 px-2.5 py-0.5 text-[11px] font-semibold text-ink">
+          <span class="group-open/panel:hidden">Show</span>
+          <span class="hidden group-open/panel:inline">Hide</span>
+          <svg class="h-3.5 w-3.5 transition-transform duration-200 group-open/panel:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </span>
       </summary>
-      <div class="mt-3 grid gap-4 border editorial-rule bg-base-900/45 p-3.5 text-[13px] leading-relaxed text-ink-muted sm:grid-cols-2 sm:p-4">
+      <div class="mt-2.5 grid gap-4 border editorial-rule bg-base-900/45 p-3.5 text-[13px] leading-relaxed text-ink-muted sm:grid-cols-2 sm:p-4">
         <div>
           <p class="mb-1.5 text-[11.5px] font-semibold uppercase tracking-[0.12em] text-ink">How to Redeem</p>
           <ol class="list-decimal space-y-1 pl-4">
@@ -338,17 +345,13 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
               <li>{term}</li>
             ))}
           </ul>
-          <div class="flex flex-wrap items-center gap-2 pt-1">
-            {deal.promo_code && (
+          {deal.promo_code && (
+            <div class="pt-1">
               <button type="button" class="copy-code-btn btn-outline px-2.5 py-1 text-[11.5px] font-mono font-semibold" data-code={deal.promo_code}>
-                Copy {deal.promo_code}
+                Copy code: {deal.promo_code}
               </button>
-            )}
-            <a href={`/go/${deal.slug}/`} target="_blank" rel="nofollow sponsored noopener" class="btn-primary inline-flex items-center gap-1.5 px-3 py-1 text-[12px] font-semibold">
-              Continue to {brandName}
-              <Icon name="arrow" class="h-3 w-3" />
-            </a>
-          </div>
+            </div>
+          )}
         </div>
       </div>
     </details>
@@ -430,6 +433,11 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
       if (window.getSelection()?.toString()) return;
       const card = target.closest<HTMLElement>('[data-deal-href]');
       if (!card) return;
+      if (card.dataset.expandCard === 'true') {
+        const panel = card.querySelector<HTMLDetailsElement>('details.offer-details-panel');
+        if (panel) panel.open = !panel.open;
+        return;
+      }
       const primaryLink = card.querySelector<HTMLAnchorElement>('a[href^="/brands/"], a[href^="/go/"]');
       if (primaryLink) {
         primaryLink.click();
