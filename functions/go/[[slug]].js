@@ -9,7 +9,8 @@ function escHtml(str) {
 }
 
 export async function onRequestGet({ params, request }) {
-  const rawSlug = String(params.slug || '').replace(/\/+$/, '').toLowerCase();
+  const slugPart = Array.isArray(params.slug) ? params.slug[0] : params.slug;
+  const rawSlug = String(slugPart || '').replace(/\/+$/, '').toLowerCase();
   const targetUrl = DEAL_TO_AFFILIATE[rawSlug];
 
   if (!targetUrl) {
