@@ -193,7 +193,7 @@ const isAffiliateBrand = isAffiliateUrl(brand.website_url) || deals.some((d) => 
     </div>
   </div>
 
-  <div id="brand-deals" class="scroll-mt-24 border-t editorial-rule">
+  <div id="brand-deals" class="scroll-mt-24">
     {deals.length > 0 ? (
       deals.map((deal) => <DealBannerCard deal={deal.data} brandName={brand.name} brandLogo={brand.logo_url} showExpandableDetails={true} />)
     ) : (
@@ -210,7 +210,7 @@ const isAffiliateBrand = isAffiliateUrl(brand.website_url) || deals.some((d) => 
         <h2 id="expired-offers-heading" class="text-2xl text-ink-muted">Past / Expired Offers</h2>
         <span class="editorial-pill px-2.5 py-0.5 text-[11px] font-mono text-ink-muted">{expiredDeals.length}</span>
       </div>
-      <div id="expired-brand-deals" class="border-t editorial-rule opacity-75">
+      <div id="expired-brand-deals" class="opacity-75">
         {expiredDeals.map((deal) => (
           <DealBannerCard deal={deal.data} brandName={brand.name} brandLogo={brand.logo_url} showExpandableDetails={true} />
         ))}

@@ -71,7 +71,12 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
 <article
   id={showExpandableDetails ? `offer-${deal.slug}` : undefined}
   data-page-item
-  class="group cursor-pointer border-b editorial-rule px-2 py-3 transition-colors hover:bg-base-900/45 active:bg-base-900/65 sm:px-4 sm:py-3.5 scroll-mt-24"
+  class:list={[
+    'group cursor-pointer transition-colors sm:px-4 sm:py-3.5 scroll-mt-24',
+    showExpandableDetails
+      ? 'mb-3 border editorial-rule bg-base-950 px-3 py-3 hover:border-[rgb(var(--ink)/0.38)]'
+      : 'border-b editorial-rule px-2 py-3 hover:bg-base-900/45 active:bg-base-900/65',
+  ]}
   data-deal-id={deal.id}
   data-deal-slug={deal.slug}
   data-expand-card={showExpandableDetails ? 'true' : undefined}
@@ -303,10 +308,10 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
   </div>
 
   {showExpandableDetails && (
-    <details class="group/panel offer-details-panel mt-3 border-t editorial-rule pt-2.5" data-offer-details={deal.slug}>
-      <summary class="flex w-full cursor-pointer list-none items-center justify-between gap-3 rounded py-1 text-[12.5px] font-semibold text-ink transition-colors hover:text-ink focus:outline-none">
+    <details class="group/panel offer-details-panel mt-3 pt-1" data-offer-details={deal.slug}>
+      <summary class="flex w-full cursor-pointer list-none items-center justify-between gap-3 rounded bg-base-900/45 px-3 py-1.5 text-[12.5px] font-semibold text-ink transition-colors hover:bg-base-900/75 focus:outline-none">
         <span>Offer details, terms &amp; how to use</span>
-        <span class="inline-flex shrink-0 items-center gap-1.5 rounded-full border editorial-rule bg-base-900/70 px-2.5 py-0.5 text-[11px] font-semibold text-ink">
+        <span class="inline-flex shrink-0 items-center gap-1.5 text-[11px] font-semibold text-ink-muted">
           <span class="group-open/panel:hidden">Show</span>
           <span class="hidden group-open/panel:inline">Hide</span>
           <svg class="h-3.5 w-3.5 transition-transform duration-200 group-open/panel:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -455,7 +460,6 @@ const expiry = expiryLabel(deal.end_date, !!deal.limited_time);
     if (!targetCard) return;
     const details = targetCard.querySelector<HTMLDetailsElement>(`details[data-offer-details="${slug}"]`);
     if (details) details.open = true;
-    targetCard.classList.add('bg-base-900/70', 'ring-1', 'ring-inset', 'ring-[rgb(var(--ink)/0.35)]');
     setTimeout(() => targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
   }
 
