@@ -1,0 +1,67 @@
+{
+  "id": "rewayat-hbl-40-off-dec-2026",
+  "slug": "rewayat-hbl-40-off-dec-2026",
+  "title": "Rewayat 40% Off with HBL Cards (Dec 25–31, 2026)",
+  "short_description": "Celebrate New Year & Rewayat's 14th Anniversary with 40% off your bill across all Rewayat branches in Rawalpindi & Islamabad when paying with HBL Cards.",
+  "brand_id": "rewayat",
+  "country": "PK",
+  "cities": [
+    "Islamabad",
+    "Rawalpindi"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": [
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "40% OFF",
+  "badge_text": "40% Off · HBL",
+  "numeric_discount_percent": 40,
+  "bank_details": {
+    "bank_id": "hbl",
+    "bank_name": "HBL",
+    "eligible_cards": [
+      "HBL Visa Platinum",
+      "HBL Visa Gold",
+      "HBL Visa Classic",
+      "HBL Debit & Credit Cards"
+    ],
+    "card_tier": "Platinum / Gold / Classic",
+    "cashback_percent": 40
+  },
+  "terms_and_conditions": [
+    "Valid from 25th to 31st December 2026.",
+    "Available at all Rewayat branches in Islamabad and Rawalpindi.",
+    "Standard HBL discount cap and Terms & Conditions apply."
+  ],
+  "how_to_use": [
+    "Dine at any Rewayat branch in Islamabad or Rawalpindi between Dec 25 and Dec 31, 2026.",
+    "Request your bill and pay using an eligible HBL Debit or Credit Card.",
+    "Enjoy 40% off your bill up to the applicable HBL card discount cap."
+  ],
+  "start_date": "2026-12-25T00:00:00Z",
+  "end_date": "2026-12-31T23:59:00Z",
+  "source_url": "https://www.facebook.com/Rewayat.isb/posts/welcome-the-new-year-and-celebrate-rewayats-14th-anniversary-with-your-favourite/1605916671560873/",
+  "affiliate_url": "https://www.facebook.com/Rewayat.isb/posts/welcome-the-new-year-and-celebrate-rewayats-14th-anniversary-with-your-favourite/1605916671560873/",
+  "last_verified_at": "2026-12-26T00:00:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hbl.com&sz=128",
+    "alt": "Rewayat 40% Off with HBL Cards"
+  },
+  "tags": [
+    "rewayat",
+    "hbl",
+    "islamabad",
+    "rawalpindi",
+    "bank deal",
+    "dining"
+  ]
+}
