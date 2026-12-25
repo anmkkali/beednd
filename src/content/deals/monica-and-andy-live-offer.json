@@ -1,7 +1,7 @@
 {
   "id": "monica-and-andy-live-offer",
   "slug": "monica-and-andy-live-offer",
-  "title": "Monica + Andy: Up to 50% Off Sale",
+  "title": "Monica + Andy: Up to 20% Off Sale",
   "short_description": "Seasonal markdowns up to 50% off kids clothing & seasonal styles at Monica + Andy. Valid on selected lines online and at participating US stores.",
   "brand_id": "monica-and-andy",
   "country": "US",
@@ -17,9 +17,9 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Valid on selected kids clothing & seasonal styles at Monica + Andy.",
     "Confirm eligible sizes, styles, and delivery thresholds on the official store."
@@ -28,7 +28,7 @@
   "end_date": "2026-12-28T23:59:00Z",
   "source_url": "https://monicaandandy.com/collections/sale",
   "affiliate_url": "https://monicaandandy.com/collections/sale",
-  "last_verified_at": "2026-12-25T12:45:00Z",
+  "last_verified_at": "2026-12-25T20:18:16Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
