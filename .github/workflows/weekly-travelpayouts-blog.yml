@@ -1,0 +1,44 @@
+name: Weekly Travelpayouts SEO/GEO/AEO Blog
+
+on:
+  schedule:
+    # Runs once a week every Monday at 10:00 UTC
+    - cron: '0 10 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-travelpayouts-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Generate weekly Travelpayouts SEO/GEO/AEO guide
+        run: node scripts/weekly_travelpayouts_blog.mjs
+
+      - name: Install dependencies & verify build
+        run: |
+          npm ci
+          ASTRO_TELEMETRY_DISABLED=1 npm run build
+
+      - name: Commit and push weekly Travelpayouts blog
+        run: |
+          git config user.name "BeeDND Travel Desk Bot"
+          git config user.email "bot@beednd.com"
+          git add src/content/blog
+          if git diff --staged --quiet; then
+            echo "No new Travelpayouts blog in this weekly cycle."
+          else
+            git commit -m "chore(travel-blog): publish weekly Travelpayouts SEO/GEO/AEO guide"
+            git pull --rebase --autostash origin main
+            git push
+          fi
