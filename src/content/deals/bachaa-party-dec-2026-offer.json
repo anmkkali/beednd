@@ -1,36 +1,40 @@
 {
   "id": "bachaa-party-dec-2026-offer",
   "slug": "bachaa-party-dec-2026-offer",
-  "title": "Bachaa Party: Up to 50% off",
-  "short_description": "Winter sale up to 50% off kids wear; Fall/Winter 26 pieces marked, many at 25% off on 26 Nov 2026; prices checked 2 Dec 2026",
+  "title": "Bachaa Party: Winter & Year-End Sale Up to 50% Off (Online & In-Store)",
+  "short_description": "Flat & up to 50% off across Bachaa Party kids' winter wear, jackets, footwear, baby essentials, and toys online and across Pakistan stores.",
   "brand_id": "bachaa-party",
   "country": "PK",
   "cities": [
     "Lahore",
     "Karachi",
-    "Islamabad"
+    "Islamabad",
+    "Rawalpindi",
+    "Faisalabad",
+    "Multan"
   ],
   "areas": [],
   "branch_info": [],
   "category": "kids-baby",
-  "deal_type": "online",
+  "deal_type": "store-sale",
   "channels": [
-    "online"
+    "online",
+    "in-store"
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Bachaa Party's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Verified live on bachaaparty.com and nationwide retail outlets (Dec 25, 2026).",
+    "Up to 50% off applies on selected winter apparel, footwear, and toys while stock lasts."
   ],
   "start_date": "2026-12-04T00:00:00Z",
-  "end_date": null,
-  "source_url": "https://www.brandtijara.com/brands/bachaa-party",
-  "affiliate_url": "https://www.brandtijara.com/brands/bachaa-party",
-  "last_verified_at": "2026-12-04T00:00:00Z",
+  "end_date": "2027-01-15T23:59:00Z",
+  "source_url": "https://bachaaparty.com/",
+  "affiliate_url": "https://bachaaparty.com/",
+  "last_verified_at": "2026-12-25T18:40:00Z",
   "status": "active",
-  "is_trending": false,
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",

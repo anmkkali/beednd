@@ -1,0 +1,44 @@
+{
+  "id": "ubl-dominos-pakistan-50-off",
+  "slug": "ubl-dominos-pakistan-50-off",
+  "title": "UBL Cards Dining Offer: Up to 50% Off at Domino's & 230+ Restaurants",
+  "short_description": "Unlock up to 50% off across 230+ partner restaurants and pizza outlets in Pakistan with UBL Visa Infinite, Signature & Platinum Cards.",
+  "brand_id": "dominos-pakistan",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi", "Faisalabad", "Multan"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": ["in-store", "online"],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · UBL",
+  "numeric_discount_percent": 50,
+  "bank_details": {
+    "bank_id": "ubl",
+    "bank_name": "UBL",
+    "eligible_cards": ["UBL Visa Infinite", "UBL Mastercard Signature", "UBL Platinum"],
+    "card_tier": "Infinite / Signature / Platinum",
+    "cashback_percent": 50
+  },
+  "terms_and_conditions": [
+    "Discount percentage varies by UBL card tier and participating restaurant.",
+    "Standard per-bill rupee cap applies."
+  ],
+  "start_date": "2026-12-25T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://www.ubldigital.com/cards/discounts",
+  "affiliate_url": "https://www.ubldigital.com/cards/discounts",
+  "last_verified_at": "2026-12-25T18:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ubldigital.com&sz=128",
+    "alt": "UBL Cards Dining Discount"
+  },
+  "tags": ["ubl", "dominos-pakistan", "pk", "bank deal", "dining"]
+}

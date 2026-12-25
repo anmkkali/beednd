@@ -1,0 +1,44 @@
+{
+  "id": "meezan-kababjees-50-off",
+  "slug": "meezan-kababjees-50-off",
+  "title": "Meezan Bank Cards Dining Offer: Up to 50% Off at Kababjees & 170+ Restaurants",
+  "short_description": "Get up to 50% off on dining with Meezan Bank Visa Infinite, Mastercard World, and Platinum Debit Cards across Karachi, Lahore & Islamabad.",
+  "brand_id": "kababjees",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi", "Hyderabad"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": ["in-store"],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off · Meezan",
+  "numeric_discount_percent": 50,
+  "bank_details": {
+    "bank_id": "meezan",
+    "bank_name": "Meezan Bank",
+    "eligible_cards": ["Meezan Visa Infinite", "Meezan Mastercard World", "Meezan Platinum Debit"],
+    "card_tier": "Infinite / World / Platinum",
+    "cashback_percent": 50
+  },
+  "terms_and_conditions": [
+    "Valid on eligible Meezan Bank Shariah-compliant Debit Cards at participating restaurants.",
+    "Check Meezan Mobile App for branch-specific daily caps and timings."
+  ],
+  "start_date": "2026-12-25T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://www.meezanbank.com/cards-discounts/",
+  "affiliate_url": "https://www.meezanbank.com/cards-discounts/",
+  "last_verified_at": "2026-12-25T18:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=meezanbank.com&sz=128",
+    "alt": "Meezan Bank Dining Discount"
+  },
+  "tags": ["meezan", "kababjees", "pk", "bank deal", "dining"]
+}

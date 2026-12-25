@@ -1,0 +1,44 @@
+{
+  "id": "mcb-kfc-pakistan-40-off",
+  "slug": "mcb-kfc-pakistan-40-off",
+  "title": "MCB Bank Cards Dining Deals: Up to 40%–60% Off Across Pakistan",
+  "short_description": "Save up to 40%–60% at participating restaurants and fast-food chains across Pakistan using MCB Platinum & Signature Credit/Debit Cards.",
+  "brand_id": "kfc-pakistan",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi", "Faisalabad"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": ["in-store"],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off · MCB",
+  "numeric_discount_percent": 60,
+  "bank_details": {
+    "bank_id": "mcb",
+    "bank_name": "MCB Bank",
+    "eligible_cards": ["MCB Visa Signature", "MCB Visa Platinum", "MCB Gold"],
+    "card_tier": "Signature / Platinum",
+    "cashback_percent": 40
+  },
+  "terms_and_conditions": [
+    "Valid on dine-in orders paid via eligible MCB Credit or Debit Cards.",
+    "Max discount cap and participating outlets depend on card tier."
+  ],
+  "start_date": "2026-12-25T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://www.mcb.com.pk/personal/cards/deals-and-discounts",
+  "affiliate_url": "https://www.mcb.com.pk/personal/cards/deals-and-discounts",
+  "last_verified_at": "2026-12-25T18:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=mcb.com.pk&sz=128",
+    "alt": "MCB Bank Dining Discount"
+  },
+  "tags": ["mcb", "kfc-pakistan", "pk", "bank deal", "dining"]
+}

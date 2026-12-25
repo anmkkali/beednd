@@ -1,0 +1,44 @@
+{
+  "id": "hbl-barbq-tonight-40-off",
+  "slug": "hbl-barbq-tonight-40-off",
+  "title": "HBL Cards at Bar.B.Q Tonight & Dining Partners: Up to 40% Off",
+  "short_description": "Save up to 40% on dine-in bills at Bar.B.Q Tonight and 280+ HBL partner restaurants across Pakistan with HBL Credit & Debit Cards.",
+  "brand_id": "barbq-tonight",
+  "country": "PK",
+  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "channels": ["in-store"],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off · HBL",
+  "numeric_discount_percent": 40,
+  "bank_details": {
+    "bank_id": "hbl",
+    "bank_name": "HBL",
+    "eligible_cards": ["HBL Visa Infinite", "HBL World Elite", "HBL Platinum", "HBL Gold Debit"],
+    "card_tier": "Platinum / Infinite / Gold",
+    "cashback_percent": 40
+  },
+  "terms_and_conditions": [
+    "Valid on dine-in orders paid with eligible HBL Credit or Debit Cards.",
+    "Per-transaction discount cap and branch participation apply per HBL Mobile app."
+  ],
+  "start_date": "2026-12-25T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://www.hbl.com/personal/cards/hbl-deals-and-discounts",
+  "affiliate_url": "https://www.hbl.com/personal/cards/hbl-deals-and-discounts",
+  "last_verified_at": "2026-12-25T18:40:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hbl.com&sz=128",
+    "alt": "HBL Cards Dining Discount"
+  },
+  "tags": ["hbl", "barbq-tonight", "pk", "bank deal", "dining"]
+}
