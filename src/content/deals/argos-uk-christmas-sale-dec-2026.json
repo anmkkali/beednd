@@ -1,11 +1,16 @@
 {
   "id": "argos-uk-christmas-sale-dec-2026",
   "slug": "argos-uk-christmas-sale-dec-2026",
-  "title": "Argos UK: Christmas Sale — Up to 50% Off Tech, Toys & Home Appliances",
+  "title": "Argos UK: Christmas Sale \u2014 Up to 50% Off Tech, Toys & Home Appliances",
   "short_description": "Save up to 50% in the Argos UK Christmas Sale on air fryers, audio gear, LEGO & toys, and homeware with Click & Collect across the UK.",
   "brand_id": "argos",
   "country": "GB",
-  "cities": ["London", "Manchester", "Birmingham", "Leeds"],
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Leeds"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
@@ -22,16 +27,27 @@
   "source_url": "https://www.argos.co.uk/events/deals",
   "affiliate_url": "https://www.argos.co.uk/events/deals",
   "last_verified_at": "2026-12-15T18:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_featured": true,
   "is_sponsored": false,
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
-  "channels": ["online", "in-store"],
+  "channels": [
+    "online",
+    "in-store"
+  ],
   "offer_kind": "discount",
   "badge_text": "Up to 50% Off",
-  "applies_to": "Christmas Sale · UK",
-  "image": { "src": "https://www.google.com/s2/favicons?domain=argos.co.uk&sz=128", "alt": "Argos UK Christmas Sale" },
-  "tags": ["argos", "christmas sale uk", "tech", "home appliances"]
+  "applies_to": "Christmas Sale \u00b7 UK",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=argos.co.uk&sz=128",
+    "alt": "Argos UK Christmas Sale"
+  },
+  "tags": [
+    "argos",
+    "christmas sale uk",
+    "tech",
+    "home appliances"
+  ]
 }

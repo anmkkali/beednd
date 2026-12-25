@@ -2,10 +2,15 @@
   "id": "boots-uk-christmas-gift-sale-dec-2026",
   "slug": "boots-uk-christmas-gift-sale-dec-2026",
   "title": "Boots UK: Up to 50% Off Christmas Gift Sets, Fragrance & Skincare",
-  "short_description": "Save up to 50% on Boots UK Star Gifts, skincare sets, and fragrances leading up to Christmas Eve—stackable with Boots Advantage Card points.",
+  "short_description": "Save up to 50% on Boots UK Star Gifts, skincare sets, and fragrances leading up to Christmas Eve\u2014stackable with Boots Advantage Card points.",
   "brand_id": "boots",
   "country": "GB",
-  "cities": ["London", "Manchester", "Birmingham", "Edinburgh"],
+  "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Edinburgh"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "beauty-wellness",
@@ -22,16 +27,27 @@
   "source_url": "https://www.boots.com/christmas/best-christmas-gifts",
   "affiliate_url": "https://www.boots.com/christmas/best-christmas-gifts",
   "last_verified_at": "2026-12-15T18:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_featured": false,
   "is_sponsored": false,
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
-  "channels": ["online", "in-store"],
+  "channels": [
+    "online",
+    "in-store"
+  ],
   "offer_kind": "discount",
   "badge_text": "Up to 50% Off",
-  "applies_to": "Star Gifts & Beauty · UK",
-  "image": { "src": "https://www.google.com/s2/favicons?domain=boots.com&sz=128", "alt": "Boots UK Christmas Gifts" },
-  "tags": ["boots", "beauty uk", "christmas gifts", "skincare"]
+  "applies_to": "Star Gifts & Beauty \u00b7 UK",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=boots.com&sz=128",
+    "alt": "Boots UK Christmas Gifts"
+  },
+  "tags": [
+    "boots",
+    "beauty uk",
+    "christmas gifts",
+    "skincare"
+  ]
 }

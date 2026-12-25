@@ -1,17 +1,21 @@
 {
   "id": "myntra-eors-year-end-sale-dec-2026",
   "slug": "myntra-eors-year-end-sale-dec-2026",
-  "title": "Myntra India: End of Reason & Year-End Sale — 50% to 80% Off Fashion",
-  "short_description": "Save 50%–80% on ethnic wear, winter jackets, sneakers & beauty during Myntra's December End of Reason & Year-End Sale across India.",
+  "title": "Myntra India: End of Reason & Year-End Sale \u2014 50% to 80% Off Fashion",
+  "short_description": "Save 50%\u201380% on ethnic wear, winter jackets, sneakers & beauty during Myntra's December End of Reason & Year-End Sale across India.",
   "brand_id": "myntra",
   "country": "IN",
-  "cities": ["Mumbai", "Delhi", "Bengaluru"],
+  "cities": [
+    "Mumbai",
+    "Delhi",
+    "Bengaluru"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
   "deal_type": "store-sale",
   "discount_type": "percentage",
-  "discount_value": "50%–80% OFF",
+  "discount_value": "50%\u201380% OFF",
   "numeric_discount_percent": 80,
   "terms_and_conditions": [
     "Valid on participating fashion, footwear, and beauty brands during Myntra EORS / Year-End Sale.",
@@ -22,16 +26,27 @@
   "source_url": "https://www.myntra.com/",
   "affiliate_url": "https://www.myntra.com/",
   "last_verified_at": "2026-12-15T18:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_featured": true,
   "is_sponsored": false,
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
-  "channels": ["online"],
+  "channels": [
+    "online"
+  ],
   "offer_kind": "discount",
-  "badge_text": "50%–80% Off",
-  "applies_to": "EORS & Year-End Sale · India",
-  "image": { "src": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128", "alt": "Myntra Year-End Sale" },
-  "tags": ["myntra", "eors", "india fashion", "winter", "ethnic"]
+  "badge_text": "50%\u201380% Off",
+  "applies_to": "EORS & Year-End Sale \u00b7 India",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+    "alt": "Myntra Year-End Sale"
+  },
+  "tags": [
+    "myntra",
+    "eors",
+    "india fashion",
+    "winter",
+    "ethnic"
+  ]
 }

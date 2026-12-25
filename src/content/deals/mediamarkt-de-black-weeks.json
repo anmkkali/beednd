@@ -2,7 +2,7 @@
   "id": "mediamarkt-de-black-weeks",
   "slug": "mediamarkt-de-black-weeks",
   "title": "MediaMarkt Germany: December Tech Deals Up to 45% Off",
-  "short_description": "MediaMarkt Germany December deals with major price cuts on smartphones, audio gear, 4K TVs, gaming consoles and home appliances — online and in-store.",
+  "short_description": "MediaMarkt Germany December deals with major price cuts on smartphones, audio gear, 4K TVs, gaming consoles and home appliances \u2014 online and in-store.",
   "brand_id": "mediamarkt-de",
   "country": "DE",
   "cities": [
@@ -32,7 +32,7 @@
   "source_url": "https://www.mediamarkt.de/",
   "affiliate_url": "https://www.mediamarkt.de/",
   "last_verified_at": "2026-12-01T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
