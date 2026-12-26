@@ -2,7 +2,7 @@
   "id": "sephora-uae-beauty-sale",
   "slug": "sephora-uae-beauty-sale",
   "title": "Sephora White Friday & Holiday Beauty Sale: Up to 30% Off + Free Gifts",
-  "short_description": "Explore Sephora Middle East’s December holiday gift sets, seasonal beauty markdowns, and complimentary gift-with-purchase perks across UAE.",
+  "short_description": "Explore Sephora Middle East\u2019s December holiday gift sets, seasonal beauty markdowns, and complimentary gift-with-purchase perks across UAE.",
   "brand_id": "sephora-uae",
   "country": "AE",
   "cities": [
@@ -30,7 +30,7 @@
   "source_url": "https://www.sephora.ae/en/home/",
   "affiliate_url": "https://www.sephora.ae/en/home/",
   "last_verified_at": "2026-12-03T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -45,6 +45,6 @@
     "makeup",
     "fragrance"
   ],
-  "seo_title": "Sephora White Friday & December Beauty Sale (2026) — Up to 30% Off UAE",
+  "seo_title": "Sephora White Friday & December Beauty Sale (2026) \u2014 Up to 30% Off UAE",
   "seo_description": "Shop Sephora UAE White Friday & holiday beauty gift sets up to 30% off plus complimentary gifts in Dubai & Abu Dhabi. Verified Dec 2026 offers on BeeDND."
 }

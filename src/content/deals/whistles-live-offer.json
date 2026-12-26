@@ -1,7 +1,7 @@
 {
   "id": "whistles-live-offer",
   "slug": "whistles-live-offer",
-  "title": "Whistles: Flat 60% Off on Winter Wear",
+  "title": "Whistles: Flat 50% Off on Winter Wear",
   "short_description": "Save flat 50% off on fashion & apparel at Whistles (up to 50% off) online in the UK through 2026-12-14.",
   "brand_id": "whistles",
   "country": "GB",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 60% OFF",
-  "badge_text": "Flat 60% Off",
-  "numeric_discount_percent": 60,
+  "discount_value": "FLAT 50% OFF",
+  "badge_text": "Flat 50% Off",
+  "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Whistles's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Whistles with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-28T23:59:00Z",
+  "end_date": "2026-12-29T23:59:00Z",
   "source_url": "https://www.whistles.com/sale/50-off/",
   "affiliate_url": "https://www.whistles.com/sale/50-off/",
-  "last_verified_at": "2026-12-25T20:18:16Z",
+  "last_verified_at": "2026-12-26T00:43:10Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
