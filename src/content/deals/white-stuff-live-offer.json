@@ -1,7 +1,7 @@
 {
   "id": "white-stuff-live-offer",
   "slug": "white-stuff-live-offer",
-  "title": "White Stuff: Up to 50% Off on Winter Wear",
+  "title": "White Stuff: Up to 60% Off on Winter Wear",
   "short_description": "Save up to 50% off on fashion & apparel at White Stuff (Up to 50% Off) online in the UK through 2026-12-14.",
   "brand_id": "white-stuff",
   "country": "GB",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
-  "numeric_discount_percent": 50,
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
+  "numeric_discount_percent": 60,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on White Stuff's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at White Stuff with no separate code required."
   ],
   "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2027-01-01T23:59:00Z",
+  "end_date": "2027-01-02T23:59:00Z",
   "source_url": "https://www.whitestuff.com/sale",
   "affiliate_url": "https://www.whitestuff.com/sale",
-  "last_verified_at": "2026-12-29T21:38:34Z",
+  "last_verified_at": "2026-12-30T03:55:08Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

@@ -1,0 +1,44 @@
+{
+  "id": "fairprice-sg-live-offer",
+  "slug": "fairprice-sg-live-offer",
+  "title": "NTUC FairPrice: Up to 50% Off Sale",
+  "short_description": "Verified active promotion detected on NTUC FairPrice's official store (50% OFF). Confirm exclusions at checkout.",
+  "brand_id": "fairprice-sg",
+  "country": "SG",
+  "cities": [
+    "Singapore"
+  ],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Auto-verified from NTUC FairPrice official sale page.",
+    "Confirm final discount and exclusions on the official store."
+  ],
+  "start_date": "2026-12-30T03:55:08Z",
+  "end_date": "2027-01-02T23:59:00Z",
+  "source_url": "https://www.fairprice.com.sg/",
+  "affiliate_url": "https://www.fairprice.com.sg/",
+  "last_verified_at": "2026-12-30T03:55:08Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=fairprice.com.sg&sz=128",
+    "alt": "NTUC FairPrice"
+  },
+  "tags": [
+    "all-items"
+  ]
+}
