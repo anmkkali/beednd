@@ -1,7 +1,7 @@
 {
   "id": "selfridges-live-offer",
   "slug": "selfridges-live-offer",
-  "title": "Selfridges: Flat 60% Off on Footwear",
+  "title": "Selfridges: Up to 60% Off on Footwear",
   "short_description": "Save up to 50% off on fashion & apparel at Selfridges (up to 30% off) online in the UK through 2026-12-14.",
   "brand_id": "selfridges",
   "country": "GB",
@@ -14,8 +14,8 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 60% OFF",
-  "badge_text": "Flat 60% Off",
+  "discount_value": "UP TO 60% OFF",
+  "badge_text": "Up to 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Selfridges's official storefront (online) through 2026-12-14.",
@@ -25,7 +25,7 @@
   "end_date": "2027-01-03T23:59:00Z",
   "source_url": "https://www.selfridges.com/GB/en/",
   "affiliate_url": "https://www.selfridges.com/GB/en/",
-  "last_verified_at": "2026-12-31T09:56:12Z",
+  "last_verified_at": "2026-12-31T19:09:54Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

@@ -1,8 +1,8 @@
 {
   "id": "geekbuying-26nov1",
   "slug": "geekbuying-26nov1",
-  "title": "Geekbuying: 6% OFF, Max Save €​10 (Code 26NOV1)",
-  "short_description": "6% OFF, Max Save €​10 — verified Admitad offer using promo code 26NOV1.",
+  "title": "Geekbuying: 6% OFF, Max Save \u20ac\u200b10 (Code 26NOV1)",
+  "short_description": "6% OFF, Max Save \u20ac\u200b10 \u2014 verified Admitad offer using promo code 26NOV1.",
   "brand_id": "geekbuying",
   "country": "GLOBAL",
   "cities": [],
@@ -14,8 +14,8 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "6% · 26NOV1",
-  "badge_text": "6% · 26NOV1",
+  "discount_value": "6% \u00b7 26NOV1",
+  "badge_text": "6% \u00b7 26NOV1",
   "numeric_discount_percent": 6,
   "promo_code": "26NOV1",
   "terms_and_conditions": [
@@ -27,14 +27,14 @@
   "source_url": "https://geekbuying.com/",
   "affiliate_url": "https://bywiola.com/g/2ewjswzrca629f9736b60267b86f6e/?i=3",
   "last_verified_at": "2026-12-20T20:00:27.303Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=geekbuying.com&sz=128",
-    "alt": "6% OFF, Max Save €​10"
+    "alt": "6% OFF, Max Save \u20ac\u200b10"
   },
   "tags": [
     "geekbuying",
