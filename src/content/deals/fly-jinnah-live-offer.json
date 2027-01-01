@@ -1,7 +1,7 @@
 {
   "id": "fly-jinnah-live-offer",
   "slug": "fly-jinnah-live-offer",
-  "title": "Fly Jinnah New Year Sale 2027: Up To 10% Off Travel & Hotel Deals",
+  "title": "Fly Jinnah New Year Sale 2027: Up to 10% Off Sale",
   "short_description": "Shop Fly Jinnah New Year 2027 & January clearance deals in Pakistan on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "fly-jinnah",
   "country": "PK",
@@ -15,17 +15,17 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 10% OFF",
-  "badge_text": "Up To 10% Off",
+  "badge_text": "Up to 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected travel & hotel deals items on Fly Jinnah official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.flyjinnah.com/",
   "affiliate_url": "https://www.flyjinnah.com/",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -38,6 +38,6 @@
   "tags": [
     "all-items"
   ],
-  "seo_title": "Fly Jinnah New Year Sale 2027 — Up To 10% Off (Pakistan)",
+  "seo_title": "Fly Jinnah New Year Sale 2027 \u2014 Up To 10% Off (Pakistan)",
   "seo_description": "Verified Fly Jinnah New Year 2027 & January deals in Pakistan. Save on travel & hotel deals via BeeDND."
 }

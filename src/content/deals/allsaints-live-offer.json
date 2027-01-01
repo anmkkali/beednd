@@ -1,7 +1,7 @@
 {
   "id": "allsaints-live-offer",
   "slug": "allsaints-live-offer",
-  "title": "AllSaints New Year Sale 2027: Up To 20% Off Fashion & Winter Wear",
+  "title": "AllSaints New Year Sale 2027: Up to 20% Off on Winter Wear",
   "short_description": "Shop AllSaints New Year 2027 & January clearance deals in UK on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "allsaints",
   "country": "GB",
@@ -15,17 +15,17 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up To 20% Off",
+  "badge_text": "Up to 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected fashion & winter wear items on AllSaints official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.allsaints.com/sale.html",
   "affiliate_url": "https://www.allsaints.com/sale.html",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -39,6 +39,6 @@
     "men",
     "women"
   ],
-  "seo_title": "AllSaints New Year Sale 2027 — Up To 20% Off (UK)",
+  "seo_title": "AllSaints New Year Sale 2027 \u2014 Up To 20% Off (UK)",
   "seo_description": "Verified AllSaints New Year 2027 & January deals in UK. Save on fashion & winter wear via BeeDND."
 }

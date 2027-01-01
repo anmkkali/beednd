@@ -1,7 +1,7 @@
 {
   "id": "skechers-live-offer",
   "slug": "skechers-live-offer",
-  "title": "Skechers: Up to 15% Off Sale",
+  "title": "Skechers: Up to 20% Off Sale",
   "short_description": "Save up to 20% off on footwear & shoes at Skechers (New Year 2027) online in the US through 2026-12-14.",
   "brand_id": "skechers",
   "country": "US",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 15% OFF",
-  "badge_text": "Up to 15% Off",
-  "numeric_discount_percent": 15,
+  "discount_value": "UP TO 20% OFF",
+  "badge_text": "Up to 20% Off",
+  "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Applies to eligible footwear & shoes on Skechers's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Skechers with no separate code required."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.skechers.com/sale/",
   "affiliate_url": "https://www.skechers.com/sale/",
-  "last_verified_at": "2027-01-01T09:50:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

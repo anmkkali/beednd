@@ -1,7 +1,7 @@
 {
   "id": "pearl-continental-hotels-live-offer",
   "slug": "pearl-continental-hotels-live-offer",
-  "title": "Pearl-Continental Hotels New Year Sale 2027: Up To 20% Off Travel & Hotel Deals",
+  "title": "Pearl-Continental Hotels New Year Sale 2027: Up to 25% Off Sale",
   "short_description": "Shop Pearl-Continental Hotels New Year 2027 & January clearance deals in Pakistan on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "pearl-continental-hotels",
   "country": "PK",
@@ -22,18 +22,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up To 20% Off",
-  "numeric_discount_percent": 20,
+  "discount_value": "UP TO 25% OFF",
+  "badge_text": "Up to 25% Off",
+  "numeric_discount_percent": 25,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected travel & hotel deals items on Pearl-Continental Hotels official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.pchotels.com/",
   "affiliate_url": "https://www.pchotels.com/",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -51,6 +51,6 @@
     "staycation",
     "pakistan"
   ],
-  "seo_title": "Pearl-Continental Hotels New Year Sale 2027 — Up To 20% Off (Pakistan)",
+  "seo_title": "Pearl-Continental Hotels New Year Sale 2027 \u2014 Up To 20% Off (Pakistan)",
   "seo_description": "Verified Pearl-Continental Hotels New Year 2027 & January deals in Pakistan. Save on travel & hotel deals via BeeDND."
 }

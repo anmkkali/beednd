@@ -1,7 +1,7 @@
 {
   "id": "wyndham-hotels-resorts-live-offer",
   "slug": "wyndham-hotels-resorts-live-offer",
-  "title": "Wyndham Hotels & Resorts New Year Sale 2027: Up To 15% Off Travel & Hotel Deals",
+  "title": "Wyndham Hotels & Resorts New Year Sale 2027: Flat 10% Off Sale",
   "short_description": "Shop Wyndham Hotels & Resorts New Year 2027 & January clearance deals in USA on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "wyndham-hotels-resorts",
   "country": "US",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 15% OFF",
-  "badge_text": "Up To 15% Off",
-  "numeric_discount_percent": 15,
+  "discount_value": "FLAT 10% OFF",
+  "badge_text": "Flat 10% Off",
+  "numeric_discount_percent": 10,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected travel & hotel deals items on Wyndham Hotels & Resorts official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.wyndhamhotels.com/hotel-deals",
   "affiliate_url": "https://www.wyndhamhotels.com/hotel-deals",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -40,6 +40,6 @@
     "us",
     "member-rate"
   ],
-  "seo_title": "Wyndham Hotels & Resorts New Year Sale 2027 — Up To 15% Off (USA)",
+  "seo_title": "Wyndham Hotels & Resorts New Year Sale 2027 \u2014 Up To 15% Off (USA)",
   "seo_description": "Verified Wyndham Hotels & Resorts New Year 2027 & January deals in USA. Save on travel & hotel deals via BeeDND."
 }

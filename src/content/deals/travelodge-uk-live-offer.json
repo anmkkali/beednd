@@ -1,7 +1,7 @@
 {
   "id": "travelodge-uk-live-offer",
   "slug": "travelodge-uk-live-offer",
-  "title": "Travelodge UK New Year Sale 2027: Up To 30% Off Travel & Hotel Deals",
+  "title": "Travelodge UK New Year Sale 2027: Up to 30% Off Sale",
   "short_description": "Shop Travelodge UK New Year 2027 & January clearance deals in UK on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "travelodge-uk",
   "country": "GB",
@@ -15,17 +15,17 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up To 30% Off",
+  "badge_text": "Up to 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected travel & hotel deals items on Travelodge UK official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.travelodge.co.uk/hotel-deals",
   "affiliate_url": "https://www.travelodge.co.uk/hotel-deals",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -40,6 +40,6 @@
     "uk",
     "saver-rates"
   ],
-  "seo_title": "Travelodge UK New Year Sale 2027 — Up To 30% Off (UK)",
+  "seo_title": "Travelodge UK New Year Sale 2027 \u2014 Up To 30% Off (UK)",
   "seo_description": "Verified Travelodge UK New Year 2027 & January deals in UK. Save on travel & hotel deals via BeeDND."
 }

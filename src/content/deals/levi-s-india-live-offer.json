@@ -1,7 +1,7 @@
 {
   "id": "levi-s-india-live-offer",
   "slug": "levi-s-india-live-offer",
-  "title": "Levi's India: Up to 60% Off on Trousers & Denim",
+  "title": "Levi's India: Up to 65% Off Sale",
   "short_description": "Save up to 60% off on fashion & apparel at Levi's India (Up to 60% Off) online and in-store in Mumbai, Delhi, Bengaluru (India) through 2026-12-03.",
   "brand_id": "levi-s-india",
   "country": "IN",
@@ -20,18 +20,18 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 60% OFF",
-  "badge_text": "Up to 60% Off",
-  "numeric_discount_percent": 60,
+  "discount_value": "UP TO 65% OFF",
+  "badge_text": "Up to 65% Off",
+  "numeric_discount_percent": 65,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Levi's India's official storefront (online and in-store) through 2026-12-03.",
     "Markdown applies directly on qualifying items at Levi's India with no separate code required."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://levi.in/collections/sale",
   "affiliate_url": "https://levi.in/collections/sale",
-  "last_verified_at": "2027-01-01T09:50:00Z",
+  "last_verified_at": "2027-01-01T10:24:50Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
