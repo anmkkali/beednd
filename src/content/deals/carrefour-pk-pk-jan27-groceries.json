@@ -1,0 +1,50 @@
+{
+  "id": "carrefour-pk-pk-jan27-groceries",
+  "slug": "carrefour-pk-pk-jan27-groceries",
+  "title": "Carrefour (Pakistan): Fresh Sixer chicken Rs444.50 was 509",
+  "short_description": "Carrefour in Pakistan: Fresh Sixer chicken Rs444.50 was 509. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "carrefour-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Fresh Sixer chicken Rs444.50 was 509 (Pakistan).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.carrefour.pk/mafpak/en/c/promo-Fresh-Sixer",
+  "affiliate_url": "https://www.carrefour.pk/mafpak/en/c/promo-Fresh-Sixer",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Carrefour Pakistan — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Carrefour in Pakistan: Fresh Sixer chicken Rs444.50 was 509. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carrefour.pk&sz=128",
+    "alt": "Carrefour Pakistan — LIVE OFFER"
+  },
+  "tags": [
+    "carrefour-pk",
+    "pk",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

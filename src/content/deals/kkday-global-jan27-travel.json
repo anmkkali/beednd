@@ -1,0 +1,52 @@
+{
+  "id": "kkday-global-jan27-travel",
+  "slug": "kkday-global-jan27-travel",
+  "title": "KKday (Global): 5% off first app order cap $12",
+  "short_description": "KKday in Global: 5% off first app order cap $12. Code: APP5OFF. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "kkday",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "5% OFF",
+  "numeric_discount_percent": 5,
+  "promo_code": "APP5OFF",
+  "terms_and_conditions": [
+    "5% off first app order cap $12 (Global).",
+    "Promo code listed: APP5OFF (full note: APP5OFF).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.kkday.com/en/coupons-n-best-deals",
+  "affiliate_url": "https://www.kkday.com/en/coupons-n-best-deals",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "5% OFF · APP5OFF",
+  "seo_title": "KKday Global — 5% OFF (Jan 2027) | BeeDND",
+  "seo_description": "KKday in Global: 5% off first app order cap $12. Code: APP5OFF. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=kkday.com&sz=128",
+    "alt": "KKday Global — 5% OFF"
+  },
+  "tags": [
+    "kkday",
+    "global",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

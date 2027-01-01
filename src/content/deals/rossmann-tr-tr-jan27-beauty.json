@@ -1,0 +1,51 @@
+{
+  "id": "rossmann-tr-tr-jan27-beauty",
+  "slug": "rossmann-tr-tr-jan27-beauty",
+  "title": "Rossmann (Turkey): Card makeup prices ~50% examples",
+  "short_description": "Rossmann in Turkey: Card makeup prices ~50% examples. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "rossmann-tr",
+  "country": "TR",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "50% OFF",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Card makeup prices ~50% examples (Turkey).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 3-4 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-04T23:59:59Z",
+  "source_url": "https://www.rossmann.com.tr/",
+  "affiliate_url": "https://www.rossmann.com.tr/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "50% OFF",
+  "seo_title": "Rossmann Turkey — 50% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Rossmann in Turkey: Card makeup prices ~50% examples. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=rossmann.com.tr&sz=128",
+    "alt": "Rossmann Turkey — 50% OFF"
+  },
+  "tags": [
+    "rossmann-tr",
+    "tr",
+    "beauty-wellness",
+    "jan-2027",
+    "verified-live"
+  ]
+}

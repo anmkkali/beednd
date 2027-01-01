@@ -1,0 +1,52 @@
+{
+  "id": "yesim-global-jan27-travel",
+  "slug": "yesim-global-jan27-travel",
+  "title": "Yesim (Global): 10% off first purchase",
+  "short_description": "Yesim in Global: 10% off first purchase. Code: YESIMSPECIAL10. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "yesim",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "numeric_discount_percent": 10,
+  "promo_code": "YESIMSPECIAL10",
+  "terms_and_conditions": [
+    "10% off first purchase (Global).",
+    "Promo code listed: YESIMSPECIAL10 (full note: YESIMSPECIAL10).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://yesim.app/",
+  "affiliate_url": "https://yesim.tpx.lt/M3kOUWKg",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "10% OFF · YESIMSPECIAL10",
+  "seo_title": "Yesim Global — 10% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Yesim in Global: 10% off first purchase. Code: YESIMSPECIAL10. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=yesim.app&sz=128",
+    "alt": "Yesim Global — 10% OFF"
+  },
+  "tags": [
+    "yesim",
+    "global",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

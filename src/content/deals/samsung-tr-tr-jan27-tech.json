@@ -1,0 +1,50 @@
+{
+  "id": "samsung-tr-tr-jan27-tech",
+  "slug": "samsung-tr-tr-jan27-tech",
+  "title": "Samsung (Turkey): Trade-in support up to 8000 TL Galaxy S26",
+  "short_description": "Samsung in Turkey: Trade-in support up to 8000 TL Galaxy S26. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "samsung-tr",
+  "country": "TR",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Trade-in support up to 8000 TL Galaxy S26 (Turkey).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 3 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-03T23:59:59Z",
+  "source_url": "https://www.samsung.com/tr/offer/tradein-offers/",
+  "affiliate_url": "https://www.samsung.com/tr/offer/tradein-offers/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Samsung Turkey — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Samsung in Turkey: Trade-in support up to 8000 TL Galaxy S26. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=samsung.com&sz=128",
+    "alt": "Samsung Turkey — LIVE OFFER"
+  },
+  "tags": [
+    "samsung-tr",
+    "tr",
+    "tech-electronics",
+    "jan-2027",
+    "verified-live"
+  ]
+}

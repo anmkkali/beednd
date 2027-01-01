@@ -1,0 +1,51 @@
+{
+  "id": "fragrancenet-us-jan27-beauty",
+  "slug": "fragrancenet-us-jan27-beauty",
+  "title": "FragranceNet (USA): 35% off texts signup, $25 off $100+ etc",
+  "short_description": "FragranceNet in USA: 35% off texts signup, $25 off $100+ etc. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "fragrancenet",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "35% OFF",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "35% off texts signup, $25 off $100+ etc (USA).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.fragrancenet.com/discount_coupon",
+  "affiliate_url": "https://www.fragrancenet.com/discount_coupon",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "35% OFF",
+  "seo_title": "FragranceNet USA — 35% OFF (Jan 2027) | BeeDND",
+  "seo_description": "FragranceNet in USA: 35% off texts signup, $25 off $100+ etc. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=fragrancenet.com&sz=128",
+    "alt": "FragranceNet USA — 35% OFF"
+  },
+  "tags": [
+    "fragrancenet",
+    "us",
+    "beauty-wellness",
+    "jan-2027",
+    "verified-live"
+  ]
+}

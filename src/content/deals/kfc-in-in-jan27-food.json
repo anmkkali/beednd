@@ -1,0 +1,51 @@
+{
+  "id": "kfc-in-in-jan27-food",
+  "slug": "kfc-in-in-jan27-food",
+  "title": "KFC (India): 50% OFF Delivery min Rs250",
+  "short_description": "KFC in India: 50% OFF Delivery min Rs250. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "kfc-in",
+  "country": "IN",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "50% OFF",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "50% OFF Delivery min Rs250 (India).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://online.kfc.co.in/offers",
+  "affiliate_url": "https://online.kfc.co.in/offers",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "50% OFF",
+  "seo_title": "KFC India — 50% OFF (Jan 2027) | BeeDND",
+  "seo_description": "KFC in India: 50% OFF Delivery min Rs250. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=online.kfc.co.in&sz=128",
+    "alt": "KFC India — 50% OFF"
+  },
+  "tags": [
+    "kfc-in",
+    "in",
+    "food-dining",
+    "jan-2027",
+    "verified-live"
+  ]
+}

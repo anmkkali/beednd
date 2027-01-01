@@ -1,0 +1,51 @@
+{
+  "id": "sastaticket-pk-pk-jan27-travel",
+  "slug": "sastaticket-pk-pk-jan27-travel",
+  "title": "Sastaticket (Pakistan): PKR500 off first app booking new user",
+  "short_description": "Sastaticket in Pakistan: PKR500 off first app booking new user. Code: WELCOME. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "sastaticket-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "promo_code": "WELCOME",
+  "terms_and_conditions": [
+    "PKR500 off first app booking new user (Pakistan).",
+    "Promo code listed: WELCOME (full note: WELCOME).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.sastaticket.pk/web-to-app",
+  "affiliate_url": "https://www.sastaticket.pk/web-to-app",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "LIVE OFFER · WELCOME",
+  "seo_title": "Sastaticket Pakistan — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Sastaticket in Pakistan: PKR500 off first app booking new user. Code: WELCOME. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=sastaticket.pk&sz=128",
+    "alt": "Sastaticket Pakistan — LIVE OFFER"
+  },
+  "tags": [
+    "sastaticket-pk",
+    "pk",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

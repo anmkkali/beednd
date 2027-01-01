@@ -1,0 +1,58 @@
+{
+  "id": "hbl-bank-pk-jan27-hbl-konnect-islamic",
+  "slug": "hbl-bank-pk-jan27-hbl-konnect-islamic",
+  "title": "HBL Konnect Islamic (Pakistan): Up to 20% brand outlets, Dunkin/Hardees 15%, Pizza Hut 10%",
+  "short_description": "HBL Konnect Islamic in Pakistan: Up to 20% brand outlets, Dunkin/Hardees 15%, Pizza Hut 10%. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "hbl-bank",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "hbl",
+    "eligible_cards": [
+      "HBL Konnect Islamic Card"
+    ]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 20% OFF",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Up to 20% brand outlets, Dunkin/Hardees 15%, Pizza Hut 10% (Pakistan).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.hbl.com/islamic/konnect/",
+  "affiliate_url": "https://www.hbl.com/islamic/konnect/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "UP TO 20% OFF",
+  "seo_title": "HBL Konnect Islamic Pakistan — UP TO 20% OFF (Jan 2027) | BeeDND",
+  "seo_description": "HBL Konnect Islamic in Pakistan: Up to 20% brand outlets, Dunkin/Hardees 15%, Pizza Hut 10%. Verified Jan 1, 2027 on BeeDND — check official page for live term…",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hbl.com&sz=128",
+    "alt": "HBL Konnect Islamic Pakistan — UP TO 20% OFF"
+  },
+  "tags": [
+    "hbl-bank",
+    "pk",
+    "food-dining",
+    "jan-2027",
+    "bank-card"
+  ]
+}

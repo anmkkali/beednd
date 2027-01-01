@@ -1,0 +1,51 @@
+{
+  "id": "myer-au-au-jan27-clothing",
+  "slug": "myer-au-au-jan27-clothing",
+  "title": "Myer (Australia): Stocktake 30-40% off listed brands",
+  "short_description": "Myer in Australia: Stocktake 30-40% off listed brands. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "myer-au",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "40% OFF",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Stocktake 30-40% off listed brands (Australia).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 26 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-26T23:59:59Z",
+  "source_url": "https://www.myer.com.au/content/latest-news/sts-featured-duration-offers",
+  "affiliate_url": "https://www.myer.com.au/content/latest-news/sts-featured-duration-offers",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "40% OFF",
+  "seo_title": "Myer Australia — 40% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Myer in Australia: Stocktake 30-40% off listed brands. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=myer.com.au&sz=128",
+    "alt": "Myer Australia — 40% OFF"
+  },
+  "tags": [
+    "myer-au",
+    "au",
+    "clothing-fashion",
+    "jan-2027",
+    "verified-live"
+  ]
+}

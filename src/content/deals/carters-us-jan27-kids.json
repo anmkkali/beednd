@@ -1,0 +1,51 @@
+{
+  "id": "carters-us-jan27-kids",
+  "slug": "carters-us-jan27-kids",
+  "title": "Carter's (USA): 50-70% off site/stores incl clearance",
+  "short_description": "Carter's in USA: 50-70% off site/stores incl clearance. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "carters",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "kids-baby",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "70% OFF",
+  "numeric_discount_percent": 70,
+  "terms_and_conditions": [
+    "50-70% off site/stores incl clearance (USA).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 4 Jan 2027 verify.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-04T23:59:59Z",
+  "source_url": "https://www.carters.com/c/clearance/f/dis/70-off-or-more/ni",
+  "affiliate_url": "https://www.carters.com/c/clearance/f/dis/70-off-or-more/ni",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "70% OFF",
+  "seo_title": "Carter's USA — 70% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Carter's in USA: 50-70% off site/stores incl clearance. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=carters.com&sz=128",
+    "alt": "Carter's USA — 70% OFF"
+  },
+  "tags": [
+    "carters",
+    "us",
+    "kids-baby",
+    "jan-2027",
+    "verified-live"
+  ]
+}

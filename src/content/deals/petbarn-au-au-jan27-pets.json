@@ -1,0 +1,51 @@
+{
+  "id": "petbarn-au-au-jan27-pets",
+  "slug": "petbarn-au-au-jan27-pets",
+  "title": "Petbarn (Australia): 50% off selected Freshco litter/pads",
+  "short_description": "Petbarn in Australia: 50% off selected Freshco litter/pads. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "petbarn-au",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "50% OFF",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "50% off selected Freshco litter/pads (Australia).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 25 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-25T23:59:59Z",
+  "source_url": "https://www.petbarn.com.au/promotional-terms-conditions",
+  "affiliate_url": "https://www.petbarn.com.au/promotional-terms-conditions",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "50% OFF",
+  "seo_title": "Petbarn Australia — 50% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Petbarn in Australia: 50% off selected Freshco litter/pads. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=petbarn.com.au&sz=128",
+    "alt": "Petbarn Australia — 50% OFF"
+  },
+  "tags": [
+    "petbarn-au",
+    "au",
+    "pets",
+    "jan-2027",
+    "verified-live"
+  ]
+}

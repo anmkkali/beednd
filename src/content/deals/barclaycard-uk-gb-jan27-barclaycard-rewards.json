@@ -1,0 +1,58 @@
+{
+  "id": "barclaycard-uk-gb-jan27-barclaycard-rewards",
+  "slug": "barclaycard-uk-gb-jan27-barclaycard-rewards",
+  "title": "Barclaycard Rewards (UK): 0.25% cashback eligible",
+  "short_description": "Barclaycard Rewards in UK: 0.25% cashback eligible. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "barclaycard-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "barclays",
+    "eligible_cards": [
+      "Barclaycard Rewards Credit Card"
+    ]
+  },
+  "discount_type": "percentage",
+  "discount_value": "25% OFF",
+  "numeric_discount_percent": 25,
+  "terms_and_conditions": [
+    "0.25% cashback eligible (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.barclays.co.uk/credit-cards/reward-cards/barclays-rewards/",
+  "affiliate_url": "https://www.barclays.co.uk/credit-cards/reward-cards/barclays-rewards/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "25% OFF",
+  "seo_title": "Barclaycard Rewards UK — 25% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Barclaycard Rewards in UK: 0.25% cashback eligible. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=barclays.co.uk&sz=128",
+    "alt": "Barclaycard Rewards UK — 25% OFF"
+  },
+  "tags": [
+    "barclaycard-uk",
+    "gb",
+    "groceries-essentials",
+    "jan-2027",
+    "bank-card"
+  ]
+}

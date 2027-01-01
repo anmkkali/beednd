@@ -1,0 +1,57 @@
+{
+  "id": "hsbc-uk-gb-jan27-hsbc-rewards",
+  "slug": "hsbc-uk-gb-jan27-hsbc-rewards",
+  "title": "HSBC Rewards (UK): Points per £5, 2500 points £25 welcome",
+  "short_description": "HSBC Rewards in UK: Points per £5, 2500 points £25 welcome. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "hsbc-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "hsbc-uk",
+    "eligible_cards": [
+      "HSBC Rewards Credit Card"
+    ]
+  },
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Points per £5, 2500 points £25 welcome (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.hsbc.co.uk/credit-cards/products/rewards-offer/",
+  "affiliate_url": "https://www.hsbc.co.uk/credit-cards/products/rewards-offer/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "HSBC Rewards UK — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "HSBC Rewards in UK: Points per £5, 2500 points £25 welcome. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=hsbc.co.uk&sz=128",
+    "alt": "HSBC Rewards UK — LIVE OFFER"
+  },
+  "tags": [
+    "hsbc-uk",
+    "gb",
+    "groceries-essentials",
+    "jan-2027",
+    "bank-card"
+  ]
+}

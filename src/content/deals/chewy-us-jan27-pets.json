@@ -1,0 +1,52 @@
+{
+  "id": "chewy-us-jan27-pets",
+  "slug": "chewy-us-jan27-pets",
+  "title": "Chewy (USA): 40% selected Today's Deals, new $49+ get $25 gift card",
+  "short_description": "Chewy in USA: 40% selected Today's Deals, new $49+ get $25 gift card. Code: EOSS40. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "chewy",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "40% OFF",
+  "numeric_discount_percent": 40,
+  "promo_code": "EOSS40",
+  "terms_and_conditions": [
+    "40% selected Today's Deals, new $49+ get $25 gift card (USA).",
+    "Promo code listed: EOSS40 (full note: EOSS40).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.chewy.com/deals/todays-deals-2723",
+  "affiliate_url": "https://www.chewy.com/deals/todays-deals-2723",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "40% OFF · EOSS40",
+  "seo_title": "Chewy USA — 40% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Chewy in USA: 40% selected Today's Deals, new $49+ get $25 gift card. Code: EOSS40. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=chewy.com&sz=128",
+    "alt": "Chewy USA — 40% OFF"
+  },
+  "tags": [
+    "chewy",
+    "us",
+    "pets",
+    "jan-2027",
+    "verified-live"
+  ]
+}

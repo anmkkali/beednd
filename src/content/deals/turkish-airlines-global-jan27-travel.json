@@ -1,0 +1,51 @@
+{
+  "id": "turkish-airlines-global-jan27-travel",
+  "slug": "turkish-airlines-global-jan27-travel",
+  "title": "Turkish Airlines Holidays (Turkey/Global): EUR125 off EUR1200+",
+  "short_description": "Turkish Airlines Holidays in Turkey/Global: EUR125 off EUR1200+. Code: DEC125. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "turkish-airlines",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "promo_code": "DEC125",
+  "terms_and_conditions": [
+    "EUR125 off EUR1200+ (Turkey/Global).",
+    "Promo code listed: DEC125 (full note: DEC125).",
+    "Listed expiry: 5 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-05T23:59:59Z",
+  "source_url": "https://holidays.turkishairlines.com/en-FI/merch/ENDOFYEARDEALS",
+  "affiliate_url": "https://holidays.turkishairlines.com/en-FI/merch/ENDOFYEARDEALS",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "LIVE OFFER · DEC125",
+  "seo_title": "Turkish Airlines Holidays Turkey/Global — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Turkish Airlines Holidays in Turkey/Global: EUR125 off EUR1200+. Code: DEC125. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=holidays.turkishairlines.com&sz=128",
+    "alt": "Turkish Airlines Holidays Turkey/Global — LIVE OFFER"
+  },
+  "tags": [
+    "turkish-airlines",
+    "global",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

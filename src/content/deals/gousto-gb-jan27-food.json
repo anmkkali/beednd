@@ -1,0 +1,51 @@
+{
+  "id": "gousto-gb-jan27-food",
+  "slug": "gousto-gb-jan27-food",
+  "title": "Gousto (UK): 60% off first box + 20% first two months new customers",
+  "short_description": "Gousto in UK: 60% off first box + 20% first two months new customers. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "gousto",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "60% OFF",
+  "numeric_discount_percent": 60,
+  "terms_and_conditions": [
+    "60% off first box + 20% first two months new customers (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://cook.gousto.co.uk/food-box/",
+  "affiliate_url": "https://cook.gousto.co.uk/food-box/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "60% OFF",
+  "seo_title": "Gousto UK — 60% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Gousto in UK: 60% off first box + 20% first two months new customers. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=cook.gousto.co.uk&sz=128",
+    "alt": "Gousto UK — 60% OFF"
+  },
+  "tags": [
+    "gousto",
+    "gb",
+    "food-dining",
+    "jan-2027",
+    "verified-live"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "dawaai-pk-pk-jan27-health",
+  "slug": "dawaai-pk-pk-jan27-health",
+  "title": "Dawaai (Pakistan): Up to 15% off every item cart",
+  "short_description": "Dawaai in Pakistan: Up to 15% off every item cart. Code: DawaaiDiscount. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "dawaai-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "numeric_discount_percent": 15,
+  "promo_code": "DawaaiDiscount",
+  "terms_and_conditions": [
+    "Up to 15% off every item cart (Pakistan).",
+    "Promo code listed: DawaaiDiscount (full note: DawaaiDiscount).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://dawaai.pk/",
+  "affiliate_url": "https://dawaai.pk/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "UP TO 15% OFF · DawaaiDiscount",
+  "seo_title": "Dawaai Pakistan — UP TO 15% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Dawaai in Pakistan: Up to 15% off every item cart. Code: DawaaiDiscount. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dawaai.pk&sz=128",
+    "alt": "Dawaai Pakistan — UP TO 15% OFF"
+  },
+  "tags": [
+    "dawaai-pk",
+    "pk",
+    "health-labs",
+    "jan-2027",
+    "verified-live"
+  ]
+}

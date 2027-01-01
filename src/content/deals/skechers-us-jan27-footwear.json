@@ -1,0 +1,51 @@
+{
+  "id": "skechers-us-jan27-footwear",
+  "slug": "skechers-us-jan27-footwear",
+  "title": "Skechers (USA): Up to 40% OFF Sale + Members extra 10%",
+  "short_description": "Skechers in USA: Up to 40% OFF Sale + Members extra 10%. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "skechers",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "UP TO 40% OFF",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Up to 40% OFF Sale + Members extra 10% (USA).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.skechers.com/sale/",
+  "affiliate_url": "https://www.skechers.com/sale/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "UP TO 40% OFF",
+  "seo_title": "Skechers USA — UP TO 40% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Skechers in USA: Up to 40% OFF Sale + Members extra 10%. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=skechers.com&sz=128",
+    "alt": "Skechers USA — UP TO 40% OFF"
+  },
+  "tags": [
+    "skechers",
+    "us",
+    "footwear",
+    "jan-2027",
+    "verified-live"
+  ]
+}

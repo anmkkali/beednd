@@ -1,0 +1,51 @@
+{
+  "id": "tesco-uk-gb-jan27-groceries",
+  "slug": "tesco-uk-gb-jan27-groceries",
+  "title": "Tesco (UK): Clubcard Plus 10% off two shops/month",
+  "short_description": "Tesco in UK: Clubcard Plus 10% off two shops/month. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "tesco-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "numeric_discount_percent": 10,
+  "terms_and_conditions": [
+    "Clubcard Plus 10% off two shops/month (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.tesco.com/Clubcard/Clubcard-Plus",
+  "affiliate_url": "https://www.tesco.com/Clubcard/Clubcard-Plus",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "10% OFF",
+  "seo_title": "Tesco UK — 10% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Tesco in UK: Clubcard Plus 10% off two shops/month. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=tesco.com&sz=128",
+    "alt": "Tesco UK — 10% OFF"
+  },
+  "tags": [
+    "tesco-uk",
+    "gb",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

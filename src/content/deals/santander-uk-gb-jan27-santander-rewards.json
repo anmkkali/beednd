@@ -1,0 +1,58 @@
+{
+  "id": "santander-uk-gb-jan27-santander-rewards",
+  "slug": "santander-uk-gb-jan27-santander-rewards",
+  "title": "Santander Rewards (UK): 3% year1 travel/eating, £60 Airbnb £300+ opening",
+  "short_description": "Santander Rewards in UK: 3% year1 travel/eating, £60 Airbnb £300+ opening. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "santander-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "santander-uk",
+    "eligible_cards": [
+      "Santander Rewards Credit Card"
+    ]
+  },
+  "discount_type": "percentage",
+  "discount_value": "3% OFF",
+  "numeric_discount_percent": 3,
+  "terms_and_conditions": [
+    "3% year1 travel/eating, £60 Airbnb £300+ opening (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.santander.co.uk/personal/credit-cards/santander-rewards-credit-card",
+  "affiliate_url": "https://www.santander.co.uk/personal/credit-cards/santander-rewards-credit-card",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "3% OFF",
+  "seo_title": "Santander Rewards UK — 3% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Santander Rewards in UK: 3% year1 travel/eating, £60 Airbnb £300+ opening. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=santander.co.uk&sz=128",
+    "alt": "Santander Rewards UK — 3% OFF"
+  },
+  "tags": [
+    "santander-uk",
+    "gb",
+    "travel-lifestyle",
+    "jan-2027",
+    "bank-card"
+  ]
+}

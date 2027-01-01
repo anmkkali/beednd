@@ -1,0 +1,50 @@
+{
+  "id": "samsung-uk-gb-jan27-tech",
+  "slug": "samsung-uk-gb-jan27-tech",
+  "title": "Samsung (UK): Student trade-in £20-730",
+  "short_description": "Samsung in UK: Student trade-in £20-730. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "samsung-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Student trade-in £20-730 (UK).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: Buy by 5 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-05T23:59:59Z",
+  "source_url": "https://www.samsung.com/uk/multistore/uk_student/offers/",
+  "affiliate_url": "https://www.samsung.com/uk/multistore/uk_student/offers/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Samsung UK — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Samsung in UK: Student trade-in £20-730. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=samsung.com&sz=128",
+    "alt": "Samsung UK — LIVE OFFER"
+  },
+  "tags": [
+    "samsung-uk",
+    "gb",
+    "tech-electronics",
+    "jan-2027",
+    "verified-live"
+  ]
+}

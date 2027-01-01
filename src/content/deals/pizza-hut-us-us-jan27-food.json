@@ -1,0 +1,51 @@
+{
+  "id": "pizza-hut-us-us-jan27-food",
+  "slug": "pizza-hut-us-us-jan27-food",
+  "title": "Pizza Hut (USA): Wings Wednesday second wings FREE",
+  "short_description": "Pizza Hut in USA: Wings Wednesday second wings FREE. Code: BOGOWINGS. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "pizza-hut-us",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "promo-code",
+  "discount_type": "freebie",
+  "discount_value": "FREE OFFER",
+  "promo_code": "BOGOWINGS",
+  "terms_and_conditions": [
+    "Wings Wednesday second wings FREE (USA).",
+    "Promo code listed: BOGOWINGS (full note: BOGOWINGS).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.pizzahut.com/c/content/daily-deals-hut-hookup",
+  "affiliate_url": "https://www.pizzahut.com/c/content/daily-deals-hut-hookup",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "free",
+  "badge_text": "FREE OFFER · BOGOWINGS",
+  "seo_title": "Pizza Hut USA — FREE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Pizza Hut in USA: Wings Wednesday second wings FREE. Code: BOGOWINGS. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=pizzahut.com&sz=128",
+    "alt": "Pizza Hut USA — FREE OFFER"
+  },
+  "tags": [
+    "pizza-hut-us",
+    "us",
+    "food-dining",
+    "jan-2027",
+    "verified-live"
+  ]
+}

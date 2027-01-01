@@ -1,0 +1,50 @@
+{
+  "id": "sainsburys-uk-gb-jan27-groceries",
+  "slug": "sainsburys-uk-gb-jan27-groceries",
+  "title": "Sainsbury's (UK): Nectar Prices examples £1.50 was £2.30",
+  "short_description": "Sainsbury's in UK: Nectar Prices examples £1.50 was £2.30. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "sainsburys-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Nectar Prices examples £1.50 was £2.30 (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices",
+  "affiliate_url": "https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Sainsbury's UK — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Sainsbury's in UK: Nectar Prices examples £1.50 was £2.30. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=sainsburys.co.uk&sz=128",
+    "alt": "Sainsbury's UK — LIVE OFFER"
+  },
+  "tags": [
+    "sainsburys-uk",
+    "gb",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

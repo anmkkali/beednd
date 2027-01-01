@@ -1,0 +1,51 @@
+{
+  "id": "american-eagle-us-jan27-clothing",
+  "slug": "american-eagle-us-jan27-clothing",
+  "title": "American Eagle (USA): 30-40% off everything incl jeans",
+  "short_description": "American Eagle in USA: 30-40% off everything incl jeans. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "american-eagle",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "40% OFF",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "30-40% off everything incl jeans (USA).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.ae.com/intl/en/c/cat3130022",
+  "affiliate_url": "https://www.ae.com/intl/en/c/cat3130022",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "40% OFF",
+  "seo_title": "American Eagle USA — 40% OFF (Jan 2027) | BeeDND",
+  "seo_description": "American Eagle in USA: 30-40% off everything incl jeans. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=ae.com&sz=128",
+    "alt": "American Eagle USA — 40% OFF"
+  },
+  "tags": [
+    "american-eagle",
+    "us",
+    "clothing-fashion",
+    "jan-2027",
+    "verified-live"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "bank-alfalah-pk-jan27-bank-alfalah-mastercard",
+  "slug": "bank-alfalah-pk-jan27-bank-alfalah-mastercard",
+  "title": "Bank Alfalah Mastercard (Pakistan): Rs200 off foodpanda Rs1200+ x2/mo, first Rs350 off Rs1000+",
+  "short_description": "Bank Alfalah Mastercard in Pakistan: Rs200 off foodpanda Rs1200+ x2/mo, first Rs350 off Rs1000+. Code: MC200. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "bank-alfalah",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "alfalah",
+    "eligible_cards": [
+      "Bank Alfalah Mastercard"
+    ]
+  },
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "promo_code": "MC200",
+  "terms_and_conditions": [
+    "Rs200 off foodpanda Rs1200+ x2/mo, first Rs350 off Rs1000+ (Pakistan).",
+    "Promo code listed: MC200 (full note: MC200 / MC350).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.bankalfalah.com/personal-banking/cards/mastercard-offers/",
+  "affiliate_url": "https://www.bankalfalah.com/personal-banking/cards/mastercard-offers/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "LIVE OFFER · MC200",
+  "seo_title": "Bank Alfalah Mastercard Pakistan — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Bank Alfalah Mastercard in Pakistan: Rs200 off foodpanda Rs1200+ x2/mo, first Rs350 off Rs1000+. Code: MC200. Verified Jan 1, 2027 on BeeDND — check official p…",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=bankalfalah.com&sz=128",
+    "alt": "Bank Alfalah Mastercard Pakistan — LIVE OFFER"
+  },
+  "tags": [
+    "bank-alfalah",
+    "pk",
+    "food-dining",
+    "jan-2027",
+    "bank-card"
+  ]
+}

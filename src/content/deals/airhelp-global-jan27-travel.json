@@ -1,0 +1,52 @@
+{
+  "id": "airhelp-global-jan27-travel",
+  "slug": "airhelp-global-jan27-travel",
+  "title": "AirHelp (Global/USA): 10% off AirHelp+ membership",
+  "short_description": "AirHelp in Global/USA: 10% off AirHelp+ membership. Code: PLUS10. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "airhelp",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "10% OFF",
+  "numeric_discount_percent": 10,
+  "promo_code": "PLUS10",
+  "terms_and_conditions": [
+    "10% off AirHelp+ membership (Global/USA).",
+    "Promo code listed: PLUS10 (full note: PLUS10).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.airhelp.com/en/airhelp-plus-strategic-optimise/",
+  "affiliate_url": "https://airhelp.tpx.lt/iHja42ga",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "10% OFF · PLUS10",
+  "seo_title": "AirHelp Global/USA — 10% OFF (Jan 2027) | BeeDND",
+  "seo_description": "AirHelp in Global/USA: 10% off AirHelp+ membership. Code: PLUS10. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=airhelp.com&sz=128",
+    "alt": "AirHelp Global/USA — 10% OFF"
+  },
+  "tags": [
+    "airhelp",
+    "global",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

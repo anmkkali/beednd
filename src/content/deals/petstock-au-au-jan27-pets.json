@@ -1,0 +1,51 @@
+{
+  "id": "petstock-au-au-jan27-pets",
+  "slug": "petstock-au-au-jan27-pets",
+  "title": "Petstock (Australia): Wild Bird Mix 20% OFF example",
+  "short_description": "Petstock in Australia: Wild Bird Mix 20% OFF example. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "petstock-au",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "pets",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "Wild Bird Mix 20% OFF example (Australia).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.petstock.com.au/products/petstock-wild-bird-mix",
+  "affiliate_url": "https://www.petstock.com.au/products/petstock-wild-bird-mix",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "20% OFF",
+  "seo_title": "Petstock Australia — 20% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Petstock in Australia: Wild Bird Mix 20% OFF example. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=petstock.com.au&sz=128",
+    "alt": "Petstock Australia — 20% OFF"
+  },
+  "tags": [
+    "petstock-au",
+    "au",
+    "pets",
+    "jan-2027",
+    "verified-live"
+  ]
+}

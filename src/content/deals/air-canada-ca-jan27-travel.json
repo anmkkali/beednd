@@ -1,0 +1,50 @@
+{
+  "id": "air-canada-ca-jan27-travel",
+  "slug": "air-canada-ca-jan27-travel",
+  "title": "Air Canada (Canada/UK): January Sale Economy/Business UK-Canada",
+  "short_description": "Air Canada in Canada/UK: January Sale Economy/Business UK-Canada. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "air-canada",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "January Sale Economy/Business UK-Canada (Canada/UK).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 2 Feb 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-02-02T23:59:59Z",
+  "source_url": "https://www.aircanada.com/",
+  "affiliate_url": "https://www.aircanada.com/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Air Canada Canada/UK — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Air Canada in Canada/UK: January Sale Economy/Business UK-Canada. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aircanada.com&sz=128",
+    "alt": "Air Canada Canada/UK — LIVE OFFER"
+  },
+  "tags": [
+    "air-canada",
+    "ca",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

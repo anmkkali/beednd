@@ -1,0 +1,51 @@
+{
+  "id": "aldo-ca-ca-jan27-footwear",
+  "slug": "aldo-ca-ca-jan27-footwear",
+  "title": "ALDO (Canada): Winter Sale Up to 50% off",
+  "short_description": "ALDO in Canada: Winter Sale Up to 50% off. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "aldo-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "footwear",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "UP TO 50% OFF",
+  "numeric_discount_percent": 50,
+  "terms_and_conditions": [
+    "Winter Sale Up to 50% off (Canada).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.aldoshoes.com/en-ca/collections/mens-footwear",
+  "affiliate_url": "https://www.aldoshoes.com/en-ca/collections/mens-footwear",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "UP TO 50% OFF",
+  "seo_title": "ALDO Canada — UP TO 50% OFF (Jan 2027) | BeeDND",
+  "seo_description": "ALDO in Canada: Winter Sale Up to 50% off. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aldoshoes.com&sz=128",
+    "alt": "ALDO Canada — UP TO 50% OFF"
+  },
+  "tags": [
+    "aldo-ca",
+    "ca",
+    "footwear",
+    "jan-2027",
+    "verified-live"
+  ]
+}

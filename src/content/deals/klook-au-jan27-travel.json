@@ -1,0 +1,51 @@
+{
+  "id": "klook-au-jan27-travel",
+  "slug": "klook-au-jan27-travel",
+  "title": "Klook (Australia/NZ): Ikon Pass max $350 AUD discount",
+  "short_description": "Klook in Australia/NZ: Ikon Pass max $350 AUD discount. Code: JALIKON20. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "klook",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "promo-code",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "promo_code": "JALIKON20",
+  "terms_and_conditions": [
+    "Ikon Pass max $350 AUD discount (Australia/NZ).",
+    "Promo code listed: JALIKON20 (full note: JALIKON20).",
+    "Listed expiry: 31 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:59Z",
+  "source_url": "https://www.klook.com/tetris/promo/jal-icon-pass/",
+  "affiliate_url": "https://klook.tpx.lt/ayyNCkfF",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "LIVE OFFER · JALIKON20",
+  "seo_title": "Klook Australia/NZ — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Klook in Australia/NZ: Ikon Pass max $350 AUD discount. Code: JALIKON20. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=klook.com&sz=128",
+    "alt": "Klook Australia/NZ — LIVE OFFER"
+  },
+  "tags": [
+    "klook",
+    "au",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

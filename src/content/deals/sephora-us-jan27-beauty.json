@@ -1,0 +1,52 @@
+{
+  "id": "sephora-us-jan27-beauty",
+  "slug": "sephora-us-jan27-beauty",
+  "title": "Sephora (USA): Extra 20% off sale Beauty Insider",
+  "short_description": "Sephora in USA: Extra 20% off sale Beauty Insider. Code: ENJOY20. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "sephora",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "EXTRA 20% OFF",
+  "numeric_discount_percent": 20,
+  "promo_code": "ENJOY20",
+  "terms_and_conditions": [
+    "Extra 20% off sale Beauty Insider (USA).",
+    "Promo code listed: ENJOY20 (full note: ENJOY20).",
+    "Listed expiry: 3 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-03T23:59:59Z",
+  "source_url": "https://www.sephora.com/sale",
+  "affiliate_url": "https://www.sephora.com/sale",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "EXTRA 20% OFF · ENJOY20",
+  "seo_title": "Sephora USA — EXTRA 20% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Sephora in USA: Extra 20% off sale Beauty Insider. Code: ENJOY20. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=sephora.com&sz=128",
+    "alt": "Sephora USA — EXTRA 20% OFF"
+  },
+  "tags": [
+    "sephora",
+    "us",
+    "beauty-wellness",
+    "jan-2027",
+    "verified-live"
+  ]
+}

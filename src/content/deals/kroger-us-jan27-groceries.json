@@ -1,0 +1,50 @@
+{
+  "id": "kroger-us-jan27-groceries",
+  "slug": "kroger-us-jan27-groceries",
+  "title": "Kroger (USA): Weekly Digital Deals clip coupons",
+  "short_description": "Kroger in USA: Weekly Digital Deals clip coupons. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "kroger",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Weekly Digital Deals clip coupons (USA).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 5 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-05T23:59:59Z",
+  "source_url": "https://www.kroger.com/pr/weekly-digital-deals",
+  "affiliate_url": "https://www.kroger.com/pr/weekly-digital-deals",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Kroger USA — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Kroger in USA: Weekly Digital Deals clip coupons. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=kroger.com&sz=128",
+    "alt": "Kroger USA — LIVE OFFER"
+  },
+  "tags": [
+    "kroger",
+    "us",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

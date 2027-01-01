@@ -1,0 +1,51 @@
+{
+  "id": "woolworths-au-au-jan27-groceries",
+  "slug": "woolworths-au-au-jan27-groceries",
+  "title": "Woolworths (Australia): Half price specials, 40% off lines",
+  "short_description": "Woolworths in Australia: Half price specials, 40% off lines. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "woolworths-au",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "40% OFF",
+  "numeric_discount_percent": 40,
+  "terms_and_conditions": [
+    "Half price specials, 40% off lines (Australia).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.woolworths.com.au/shop/browse/pantry",
+  "affiliate_url": "https://www.woolworths.com.au/shop/browse/pantry",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "40% OFF",
+  "seo_title": "Woolworths Australia — 40% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Woolworths in Australia: Half price specials, 40% off lines. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=woolworths.com.au&sz=128",
+    "alt": "Woolworths Australia — 40% OFF"
+  },
+  "tags": [
+    "woolworths-au",
+    "au",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

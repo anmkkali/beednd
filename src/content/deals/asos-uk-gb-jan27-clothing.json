@@ -1,0 +1,52 @@
+{
+  "id": "asos-uk-gb-jan27-clothing",
+  "slug": "asos-uk-gb-jan27-clothing",
+  "title": "ASOS (UK): Sale 60%+ band, extra with code selected",
+  "short_description": "ASOS in UK: Sale 60%+ band, extra with code selected. Code: DEAL. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "asos-uk",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "clothing-fashion",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "EXTRA 60% OFF",
+  "numeric_discount_percent": 60,
+  "promo_code": "DEAL",
+  "terms_and_conditions": [
+    "Sale 60%+ band, extra with code selected (UK).",
+    "Promo code listed: DEAL (full note: DEAL).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.asos.com/women/sale/tops/cat/?cid=4167",
+  "affiliate_url": "https://www.asos.com/women/sale/tops/cat/?cid=4167",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "EXTRA 60% OFF · DEAL",
+  "seo_title": "ASOS UK — EXTRA 60% OFF (Jan 2027) | BeeDND",
+  "seo_description": "ASOS in UK: Sale 60%+ band, extra with code selected. Code: DEAL. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=asos.com&sz=128",
+    "alt": "ASOS UK — EXTRA 60% OFF"
+  },
+  "tags": [
+    "asos-uk",
+    "gb",
+    "clothing-fashion",
+    "jan-2027",
+    "verified-live"
+  ]
+}

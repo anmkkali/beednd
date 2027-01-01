@@ -1,0 +1,50 @@
+{
+  "id": "loblaws-ca-ca-jan27-groceries",
+  "slug": "loblaws-ca-ca-jan27-groceries",
+  "title": "Loblaws (Canada): 2500 PC points Taco Bell Kit + KD",
+  "short_description": "Loblaws in Canada: 2500 PC points Taco Bell Kit + KD. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "loblaws-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "2500 PC points Taco Bell Kit + KD (Canada).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 13 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-13T23:59:59Z",
+  "source_url": "https://www.loblaws.ca/",
+  "affiliate_url": "https://www.loblaws.ca/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Loblaws Canada — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Loblaws in Canada: 2500 PC points Taco Bell Kit + KD. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=loblaws.ca&sz=128",
+    "alt": "Loblaws Canada — LIVE OFFER"
+  },
+  "tags": [
+    "loblaws-ca",
+    "ca",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

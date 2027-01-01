@@ -1,0 +1,58 @@
+{
+  "id": "citi-bank-us-jan27-citi-double-cash",
+  "slug": "citi-bank-us-jan27-citi-double-cash",
+  "title": "Citi Double Cash (USA): 2% cashback, extra travel 3%",
+  "short_description": "Citi Double Cash in USA: 2% cashback, extra travel 3%. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "citi-bank",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "citi",
+    "eligible_cards": [
+      "Citi Double Cash Card"
+    ]
+  },
+  "discount_type": "percentage",
+  "discount_value": "EXTRA 2% OFF",
+  "numeric_discount_percent": 2,
+  "terms_and_conditions": [
+    "2% cashback, extra travel 3% (USA).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.citi.com/",
+  "affiliate_url": "https://www.citi.com/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "EXTRA 2% OFF",
+  "seo_title": "Citi Double Cash USA — EXTRA 2% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Citi Double Cash in USA: 2% cashback, extra travel 3%. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=citi.com&sz=128",
+    "alt": "Citi Double Cash USA — EXTRA 2% OFF"
+  },
+  "tags": [
+    "citi-bank",
+    "us",
+    "travel-lifestyle",
+    "jan-2027",
+    "bank-card"
+  ]
+}

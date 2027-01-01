@@ -1,0 +1,58 @@
+{
+  "id": "bank-of-america-us-jan27-bank-of-america-customized",
+  "slug": "bank-of-america-us-jan27-bank-of-america-customized",
+  "title": "Bank of America Customized (USA): 3% choice, 2% grocery, 1% other, quarterly cap",
+  "short_description": "Bank of America Customized in USA: 3% choice, 2% grocery, 1% other, quarterly cap. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "bank-of-america",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "bofa",
+    "eligible_cards": [
+      "Bank of America Customized Cash Rewards"
+    ]
+  },
+  "discount_type": "percentage",
+  "discount_value": "3% OFF",
+  "numeric_discount_percent": 3,
+  "terms_and_conditions": [
+    "3% choice, 2% grocery, 1% other, quarterly cap (USA).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://promotions.bankofamerica.com/card/customizedcashrewards",
+  "affiliate_url": "https://promotions.bankofamerica.com/card/customizedcashrewards",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "3% OFF",
+  "seo_title": "Bank of America Customized USA — 3% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Bank of America Customized in USA: 3% choice, 2% grocery, 1% other, quarterly cap. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=promotions.bankofamerica.com&sz=128",
+    "alt": "Bank of America Customized USA — 3% OFF"
+  },
+  "tags": [
+    "bank-of-america",
+    "us",
+    "groceries-essentials",
+    "jan-2027",
+    "bank-card"
+  ]
+}

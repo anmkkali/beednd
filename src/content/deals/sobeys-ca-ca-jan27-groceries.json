@@ -1,0 +1,50 @@
+{
+  "id": "sobeys-ca-ca-jan27-groceries",
+  "slug": "sobeys-ca-ca-jan27-groceries",
+  "title": "Sobeys (Canada): Scene+ 1000 points = $10 groceries",
+  "short_description": "Sobeys in Canada: Scene+ 1000 points = $10 groceries. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "sobeys-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Scene+ 1000 points = $10 groceries (Canada).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.sobeys.com/sceneplus",
+  "affiliate_url": "https://www.sobeys.com/sceneplus",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Sobeys Canada — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Sobeys in Canada: Scene+ 1000 points = $10 groceries. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=sobeys.com&sz=128",
+    "alt": "Sobeys Canada — LIVE OFFER"
+  },
+  "tags": [
+    "sobeys-ca",
+    "ca",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

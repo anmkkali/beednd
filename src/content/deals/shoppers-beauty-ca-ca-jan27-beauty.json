@@ -1,0 +1,51 @@
+{
+  "id": "shoppers-beauty-ca-ca-jan27-beauty",
+  "slug": "shoppers-beauty-ca-ca-jan27-beauty",
+  "title": "Shoppers Drug Mart (Canada): $25 off $125+ online",
+  "short_description": "Shoppers Drug Mart in Canada: $25 off $125+ online. Code: SURPRISE25. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "shoppers-beauty-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "promo-code",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "promo_code": "SURPRISE25",
+  "terms_and_conditions": [
+    "$25 off $125+ online (Canada).",
+    "Promo code listed: SURPRISE25 (full note: SURPRISE25).",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.shoppersdrugmart.ca/",
+  "affiliate_url": "https://www.shoppersdrugmart.ca/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "LIVE OFFER · SURPRISE25",
+  "seo_title": "Shoppers Drug Mart Canada — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Shoppers Drug Mart in Canada: $25 off $125+ online. Code: SURPRISE25. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=shoppersdrugmart.ca&sz=128",
+    "alt": "Shoppers Drug Mart Canada — LIVE OFFER"
+  },
+  "tags": [
+    "shoppers-beauty-ca",
+    "ca",
+    "beauty-wellness",
+    "jan-2027",
+    "verified-live"
+  ]
+}

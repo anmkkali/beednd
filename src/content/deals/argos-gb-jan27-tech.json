@@ -1,0 +1,51 @@
+{
+  "id": "argos-gb-jan27-tech",
+  "slug": "argos-gb-jan27-tech",
+  "title": "Argos (UK): January Tech Sale selected Save 20% etc",
+  "short_description": "Argos in UK: January Tech Sale selected Save 20% etc. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "argos",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "store-sale",
+  "discount_type": "percentage",
+  "discount_value": "20% OFF",
+  "numeric_discount_percent": 20,
+  "terms_and_conditions": [
+    "January Tech Sale selected Save 20% etc (UK).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.argos.co.uk/sd/january-sale-offers-on-tech/",
+  "affiliate_url": "https://www.argos.co.uk/sd/january-sale-offers-on-tech/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "20% OFF",
+  "seo_title": "Argos UK — 20% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Argos in UK: January Tech Sale selected Save 20% etc. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=argos.co.uk&sz=128",
+    "alt": "Argos UK — 20% OFF"
+  },
+  "tags": [
+    "argos",
+    "gb",
+    "tech-electronics",
+    "jan-2027",
+    "verified-live"
+  ]
+}

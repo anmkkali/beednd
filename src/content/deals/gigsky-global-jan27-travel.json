@@ -1,0 +1,51 @@
+{
+  "id": "gigsky-global-jan27-travel",
+  "slug": "gigsky-global-jan27-travel",
+  "title": "GigSky (Global): Visa up to 30% off + free data auto",
+  "short_description": "GigSky in Global: Visa up to 30% off + free data auto. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "gigsky",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "discount_type": "percentage",
+  "discount_value": "UP TO 30% OFF",
+  "numeric_discount_percent": 30,
+  "terms_and_conditions": [
+    "Visa up to 30% off + free data auto (Global).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.gigsky.com/",
+  "affiliate_url": "https://www.gigsky.com/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "UP TO 30% OFF",
+  "seo_title": "GigSky Global — UP TO 30% OFF (Jan 2027) | BeeDND",
+  "seo_description": "GigSky in Global: Visa up to 30% off + free data auto. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=gigsky.com&sz=128",
+    "alt": "GigSky Global — UP TO 30% OFF"
+  },
+  "tags": [
+    "gigsky",
+    "global",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

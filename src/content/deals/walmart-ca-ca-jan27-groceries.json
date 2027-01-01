@@ -1,0 +1,50 @@
+{
+  "id": "walmart-ca-ca-jan27-groceries",
+  "slug": "walmart-ca-ca-jan27-groceries",
+  "title": "Walmart Canada (Canada): Rollback Becel $5.98 was $8.96",
+  "short_description": "Walmart Canada in Canada: Rollback Becel $5.98 was $8.96. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "walmart-ca",
+  "country": "CA",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "discount_type": "fixed_amount",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Rollback Becel $5.98 was $8.96 (Canada).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.walmart.ca/",
+  "affiliate_url": "https://www.walmart.ca/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Walmart Canada Canada — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Walmart Canada in Canada: Rollback Becel $5.98 was $8.96. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=walmart.ca&sz=128",
+    "alt": "Walmart Canada Canada — LIVE OFFER"
+  },
+  "tags": [
+    "walmart-ca",
+    "ca",
+    "groceries-essentials",
+    "jan-2027",
+    "verified-live"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "qantas-au-au-jan27-travel",
+  "slug": "qantas-au-au-jan27-travel",
+  "title": "Qantas Holidays (Australia): Summer Sale package discounts, % not stated",
+  "short_description": "Qantas Holidays in Australia: Summer Sale package discounts, % not stated. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "qantas-au",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "discount_type": "percentage",
+  "discount_value": "LIVE OFFER",
+  "terms_and_conditions": [
+    "Summer Sale package discounts, % not stated (Australia).",
+    "No promo code required — check official offer page.",
+    "Listed expiry: 8 Jan 2027.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-08T23:59:59Z",
+  "source_url": "https://www.qantas.com/holidays",
+  "affiliate_url": "https://www.qantas.com/holidays",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "LIVE OFFER",
+  "seo_title": "Qantas Holidays Australia — LIVE OFFER (Jan 2027) | BeeDND",
+  "seo_description": "Qantas Holidays in Australia: Summer Sale package discounts, % not stated. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=qantas.com&sz=128",
+    "alt": "Qantas Holidays Australia — LIVE OFFER"
+  },
+  "tags": [
+    "qantas-au",
+    "au",
+    "travel-lifestyle",
+    "jan-2027",
+    "verified-live"
+  ]
+}

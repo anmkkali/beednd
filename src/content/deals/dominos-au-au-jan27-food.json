@@ -1,0 +1,50 @@
+{
+  "id": "dominos-au-au-jan27-food",
+  "slug": "dominos-au-au-jan27-food",
+  "title": "Domino's (Australia): Buy1 Large get one from $1 Pick Up Saturdays",
+  "short_description": "Domino's in Australia: Buy1 Large get one from $1 Pick Up Saturdays. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "dominos-au",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "store-sale",
+  "discount_type": "bogo",
+  "discount_value": "BOGO / 2-FOR-1",
+  "terms_and_conditions": [
+    "Buy1 Large get one from $1 Pick Up Saturdays (Australia).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.dominos.com.au/offers/",
+  "affiliate_url": "https://www.dominos.com.au/offers/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "BOGO / 2-FOR-1",
+  "seo_title": "Domino's Australia — BOGO / 2-FOR-1 (Jan 2027) | BeeDND",
+  "seo_description": "Domino's in Australia: Buy1 Large get one from $1 Pick Up Saturdays. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dominos.com.au&sz=128",
+    "alt": "Domino's Australia — BOGO / 2-FOR-1"
+  },
+  "tags": [
+    "dominos-au",
+    "au",
+    "food-dining",
+    "jan-2027",
+    "verified-live"
+  ]
+}

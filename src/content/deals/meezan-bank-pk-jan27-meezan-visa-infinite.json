@@ -1,0 +1,58 @@
+{
+  "id": "meezan-bank-pk-jan27-meezan-visa-infinite",
+  "slug": "meezan-bank-pk-jan27-meezan-visa-infinite",
+  "title": "Meezan Visa Infinite (Pakistan): Avis/Budget up to 35% Standard, 30% Retail",
+  "short_description": "Meezan Visa Infinite in Pakistan: Avis/Budget up to 35% Standard, 30% Retail. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "meezan-bank",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "bank-card",
+  "bank_details": {
+    "bank_id": "meezan",
+    "eligible_cards": [
+      "Meezan Visa Infinite Debit"
+    ]
+  },
+  "discount_type": "percentage",
+  "discount_value": "UP TO 35% OFF",
+  "numeric_discount_percent": 35,
+  "terms_and_conditions": [
+    "Avis/Budget up to 35% Standard, 30% Retail (Pakistan).",
+    "No promo code required — check official offer page.",
+    "Ongoing / verify live status on official store page.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.meezanbank.com/visa-infinite-debit-card/",
+  "affiliate_url": "https://www.meezanbank.com/visa-infinite-debit-card/",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "channels": [
+    "online",
+    "in-store"
+  ],
+  "offer_kind": "discount",
+  "badge_text": "UP TO 35% OFF",
+  "seo_title": "Meezan Visa Infinite Pakistan — UP TO 35% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Meezan Visa Infinite in Pakistan: Avis/Budget up to 35% Standard, 30% Retail. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=meezanbank.com&sz=128",
+    "alt": "Meezan Visa Infinite Pakistan — UP TO 35% OFF"
+  },
+  "tags": [
+    "meezan-bank",
+    "pk",
+    "travel-lifestyle",
+    "jan-2027",
+    "bank-card"
+  ]
+}

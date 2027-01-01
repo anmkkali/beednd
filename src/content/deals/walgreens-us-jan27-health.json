@@ -1,0 +1,52 @@
+{
+  "id": "walgreens-us-jan27-health",
+  "slug": "walgreens-us-jan27-health",
+  "title": "Walgreens (USA): Extra 15% $35+ / 20% $45+ eligible excl Pharmacy",
+  "short_description": "Walgreens in USA: Extra 15% $35+ / 20% $45+ eligible excl Pharmacy. Code: CHEERS15. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "brand_id": "walgreens",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "health-labs",
+  "deal_type": "promo-code",
+  "discount_type": "percentage",
+  "discount_value": "EXTRA 15% OFF",
+  "numeric_discount_percent": 15,
+  "promo_code": "CHEERS15",
+  "terms_and_conditions": [
+    "Extra 15% $35+ / 20% $45+ eligible excl Pharmacy (USA).",
+    "Promo code listed: CHEERS15 (full note: CHEERS15 / CHEERS20).",
+    "Listed expiry: 2 Jan 2027 11:59pm CT.",
+    "Checked on Jan 1, 2027 via official source."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-03T05:59:59Z",
+  "source_url": "https://www.walgreens.com/promotion/offer-details",
+  "affiliate_url": "https://www.walgreens.com/promotion/offer-details",
+  "last_verified_at": "2027-01-01T10:15:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "channels": [
+    "online"
+  ],
+  "offer_kind": "promo",
+  "badge_text": "EXTRA 15% OFF · CHEERS15",
+  "seo_title": "Walgreens USA — EXTRA 15% OFF (Jan 2027) | BeeDND",
+  "seo_description": "Walgreens in USA: Extra 15% $35+ / 20% $45+ eligible excl Pharmacy. Code: CHEERS15. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=walgreens.com&sz=128",
+    "alt": "Walgreens USA — EXTRA 15% OFF"
+  },
+  "tags": [
+    "walgreens",
+    "us",
+    "health-labs",
+    "jan-2027",
+    "verified-live"
+  ]
+}
