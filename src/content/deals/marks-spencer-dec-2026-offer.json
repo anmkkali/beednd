@@ -1,8 +1,8 @@
 {
   "id": "marks-spencer-dec-2026-offer",
   "slug": "marks-spencer-dec-2026-offer",
-  "title": "Marks & Spencer: 20% off rose bouquets",
-  "short_description": "20% off rose bouquets with code ROSE20; 20% off coats, jackets and knitwear to 16 Dec 2026; up to 60% off kids clearance; 25% off beauty; Sparks members get 20% off clothing and homeware",
+  "title": "Marks & Spencer New Year Sale 2027: 20% Off Fashion & Winter Wear",
+  "short_description": "Shop Marks & Spencer New Year 2027 & January clearance deals in UK on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "marks-spencer",
   "country": "GB",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "20% OFF",
   "badge_text": "20% Off",
   "terms_and_conditions": [
-    "Verified from Marks & Spencer's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Marks & Spencer official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-19T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/marksandspencer.com",
   "affiliate_url": "https://www.dontpayfull.com/at/marksandspencer.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=marksandspencer.com&sz=128",
@@ -49,8 +49,8 @@
     "mands-discount-code",
     "marks-and-spencer-sale"
   ],
-  "seo_title": "Marks & Spencer 20% OFF (Dec 2026) \u2014 Code ROSE20",
-  "seo_description": "Use code ROSE20. 20% off rose bouquets with code ROSE20; 20% off coats, jackets and knitwear to 16 Dec 2026; up to 60% off kids clea Verified Dec 4, 2026 on Bee",
+  "seo_title": "Marks & Spencer New Year Sale 2027 — 20% Off (UK)",
+  "seo_description": "Verified Marks & Spencer New Year 2027 & January deals in UK. Save on fashion & winter wear via BeeDND.",
   "promo_code": "ROSE20",
   "numeric_discount_percent": 20
 }

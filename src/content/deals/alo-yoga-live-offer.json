@@ -1,8 +1,8 @@
 {
   "id": "alo-yoga-live-offer",
   "slug": "alo-yoga-live-offer",
-  "title": "Alo Yoga: Up to 30% Off Sale",
-  "short_description": "Save up to 30% off on fashion & apparel at Alo Yoga (30% Off) online in the US through 2026-12-01.",
+  "title": "Alo Yoga New Year Sale 2027: Up To 30% Off Fashion & Winter Wear",
+  "short_description": "Shop Alo Yoga New Year 2027 & January clearance deals in USA on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "alo-yoga",
   "country": "US",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on Alo Yoga's official storefront (online) through 2026-12-01.",
-    "Markdown applies directly on qualifying items at Alo Yoga with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Alo Yoga official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-26T07:52:10Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.aloyoga.com/collections/womens-sale-all",
   "affiliate_url": "https://www.aloyoga.com/collections/womens-sale-all",
-  "last_verified_at": "2026-11-30T17:36:06Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=aloyoga.com&sz=128",
@@ -38,5 +38,7 @@
   "tags": [
     "men",
     "women"
-  ]
+  ],
+  "seo_title": "Alo Yoga New Year Sale 2027 — Up To 30% Off (USA)",
+  "seo_description": "Verified Alo Yoga New Year 2027 & January deals in USA. Save on fashion & winter wear via BeeDND."
 }

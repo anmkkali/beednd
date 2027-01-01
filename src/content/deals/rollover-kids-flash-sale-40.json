@@ -1,8 +1,8 @@
 {
   "id": "rollover-kids-flash-sale-40",
   "slug": "rollover-kids-flash-sale-40",
-  "title": "Rollover Kids Company: Flash Sale Flat 40% Off Kids & Winter Wear",
-  "short_description": "Flat 40% off kids clothing, winter fleece co-ord sets, joggers, hoods, and little boys & girls collections (12M\u201314Y) at Rollover Kids Company.",
+  "title": "Rollover Kids Company New Year Sale 2027: Flat 40% Off Kids & Baby Essentials",
+  "short_description": "Shop Rollover Kids Company New Year 2027 & January clearance deals in Pakistan on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "rollover-kids",
   "country": "PK",
   "cities": [
@@ -22,18 +22,18 @@
   "badge_text": "Flat 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Verified from Rollover Kids Company official store (rollover.com.pk).",
-    "Valid on selected winter fleece, co-ord sets, and kidswear (sizes 12M\u201314Y)."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Rollover Kids Company official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-30T00:00:00Z",
-  "end_date": "2026-12-07T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://rollover.com.pk/",
   "affiliate_url": "https://rollover.com.pk/",
-  "last_verified_at": "2026-11-30T02:34:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=rollover.com.pk",
@@ -44,5 +44,7 @@
     "winter-sale",
     "pakistan",
     "flash-sale"
-  ]
+  ],
+  "seo_title": "Rollover Kids Company New Year Sale 2027 — Flat 40% Off (Pakistan)",
+  "seo_description": "Verified Rollover Kids Company New Year 2027 & January deals in Pakistan. Save on kids & baby essentials via BeeDND."
 }

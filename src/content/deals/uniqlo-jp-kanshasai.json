@@ -1,8 +1,8 @@
 {
   "id": "uniqlo-jp-kanshasai",
   "slug": "uniqlo-jp-kanshasai",
-  "title": "Uniqlo Japan: Kanshasai Anniversary Sale on HEATTECH & Down",
-  "short_description": "Steep late-November markdowns on HEATTECH innerwear, ultra-light down jackets, and winter fleece.",
+  "title": "Uniqlo Japan New Year 2027 Offers: Verified Fashion & Winter Wear Savings",
+  "short_description": "Shop Uniqlo Japan New Year 2027 & January clearance deals in Japan on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "uniqlo-jp",
   "country": "JP",
   "cities": [
@@ -19,22 +19,22 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "ANNIVERSARY SALE",
-  "badge_text": "Kanshasai Sale",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 35,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Uniqlo Japan official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-01T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.uniqlo.com/jp/ja/",
   "affiliate_url": "https://www.uniqlo.com/jp/ja/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=uniqlo.com&sz=128",
@@ -45,5 +45,7 @@
     "women",
     "kids",
     "winter"
-  ]
+  ],
+  "seo_title": "Uniqlo Japan New Year Sale 2027 — New Year 2027 (Japan)",
+  "seo_description": "Verified Uniqlo Japan New Year 2027 & January deals in Japan. Save on fashion & winter wear via BeeDND."
 }

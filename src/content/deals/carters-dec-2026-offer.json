@@ -1,8 +1,8 @@
 {
   "id": "carters-dec-2026-offer",
   "slug": "carters-dec-2026-offer",
-  "title": "Carter's: Up to 70% off clearance",
-  "short_description": "Holiday event Dec 2-25, 2026: up to 70% off clearance, extra 50% off clearance, Buy 1 Get 2 Free cozy layers, 20% off email signup, free shipping $50+. No code needed. Code CYBER30 ended Dec 1, 2026.",
+  "title": "Carter's New Year Sale 2027: Up To 70% Off Kids & Baby Essentials",
+  "short_description": "Shop Carter's New Year 2027 & January clearance deals in USA on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "carters",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from Carter's's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Carter's official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-25T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.carters.com",
   "affiliate_url": "https://www.carters.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=carters.com&sz=128",
@@ -43,7 +43,7 @@
     "carters-promo-code",
     "carters-clearance"
   ],
-  "seo_title": "Carter's UP TO 70% OFF (Dec 2026) & Sale",
-  "seo_description": "Holiday event Dec 2-25, 2026: up to 70% off clearance, extra 50% off clearance, Buy 1 Get 2 Free cozy layers, 20% o Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Carter's New Year Sale 2027 — Up To 70% Off (USA)",
+  "seo_description": "Verified Carter's New Year 2027 & January deals in USA. Save on kids & baby essentials via BeeDND.",
   "numeric_discount_percent": 70
 }

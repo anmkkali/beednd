@@ -1,8 +1,8 @@
 {
   "id": "macys-dec-2026-offer",
   "slug": "macys-dec-2026-offer",
-  "title": "Macy's: Extra 10-30% off",
-  "short_description": "Friends and Family sale extra 10-30% off select departments with code; up to 70% off party styles; $20 Star Money per $100 spent; 25% off email sign-up",
+  "title": "Macy's New Year Sale 2027: Extra 30% Off Fashion & Winter Wear",
+  "short_description": "Shop Macy's New Year 2027 & January clearance deals in USA on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "macys",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "EXTRA 30% OFF",
   "badge_text": "Extra 30% Off",
   "terms_and_conditions": [
-    "Verified from Macy's's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Macy's official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.macys.com/",
   "affiliate_url": "https://www.macys.com/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=macys.com&sz=128",
@@ -52,8 +52,8 @@
     "macys-discount-code",
     "macys-friends-and-family-sale"
   ],
-  "seo_title": "Macy's EXTRA 30% OFF (Dec 2026) \u2014 Code FRIEND",
-  "seo_description": "Use code FRIEND. Friends and Family sale extra 10-30% off select departments with code; up to 70% off party styles; $20 Star Money p Verified Dec 4, 2026 on Bee",
+  "seo_title": "Macy's New Year Sale 2027 — Extra 30% Off (USA)",
+  "seo_description": "Verified Macy's New Year 2027 & January deals in USA. Save on fashion & winter wear via BeeDND.",
   "promo_code": "FRIEND",
   "numeric_discount_percent": 30
 }

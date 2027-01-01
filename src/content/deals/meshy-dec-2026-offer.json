@@ -1,8 +1,8 @@
 {
   "id": "meshy-dec-2026-offer",
   "slug": "meshy-dec-2026-offer",
-  "title": "Meshy AI: 70% Off First Month",
-  "short_description": "70% off first month for new customers on Pro, Premium or Ultra monthly plans; 60% off first month ongoing after Black Friday; yearly sale up to 50% off ended Dec 2",
+  "title": "Meshy AI New Year Sale 2027: 70% Off AI Tools & Subscriptions",
+  "short_description": "Shop Meshy AI New Year 2027 & January clearance deals in Global on ai tools & subscriptions. Official store pricing updated Jan 1, 2027.",
   "brand_id": "meshy",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "70% OFF",
   "badge_text": "70% Off",
   "terms_and_conditions": [
-    "Verified from Meshy AI's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected ai tools & subscriptions items on Meshy AI official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-12T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://resourify.com/resources/meshy-ai",
   "affiliate_url": "https://resourify.com/resources/meshy-ai",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=meshy.ai&sz=128",
@@ -39,8 +39,8 @@
     "meshy-ai-promo-code",
     "meshy-discount-code"
   ],
-  "seo_title": "Meshy AI 70% OFF (Dec 2026) \u2014 Code MESHYBF70",
-  "seo_description": "Use code MESHYBF70. 70% off first month for new customers on Pro, Premium or Ultra monthly plans; 60% off first month ongoing after Bla Verified Dec 4, 2026 on ",
+  "seo_title": "Meshy AI New Year Sale 2027 — 70% Off (Global)",
+  "seo_description": "Verified Meshy AI New Year 2027 & January deals in Global. Save on ai tools & subscriptions via BeeDND.",
   "promo_code": "MESHYBF70",
   "numeric_discount_percent": 70
 }

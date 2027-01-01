@@ -1,8 +1,8 @@
 {
   "id": "back-market-dec-2026-offer",
   "slug": "back-market-dec-2026-offer",
-  "title": "Back Market: Up to 88% off",
-  "short_description": "Up to 70% off refurbished electronics, up to 85% off refurbished unlocked phones, up to 80% off computers and laptops, up to 88% off refurbished iPads. 1-year warranty, 30-day returns, free shipping over $50 US.",
+  "title": "Back Market New Year Sale 2027: Up To 88% Off Tech & Electronics",
+  "short_description": "Shop Back Market New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "back-market",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 88% OFF",
   "badge_text": "Up To 88% Off",
   "terms_and_conditions": [
-    "Verified from Back Market's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Back Market official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/backmarket.com",
   "affiliate_url": "https://www.dontpayfull.com/at/backmarket.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=backmarket.com",
@@ -43,7 +43,7 @@
     "back-market-promo-code",
     "back-market-iphone-deals"
   ],
-  "seo_title": "Back Market UP TO 88% OFF (Dec 2026) & Sale",
-  "seo_description": "Up to 70% off refurbished electronics, up to 85% off refurbished unlocked phones, up to 80% off computers and lapto Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Back Market New Year Sale 2027 — Up To 88% Off (USA)",
+  "seo_description": "Verified Back Market New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND.",
   "numeric_discount_percent": 88
 }

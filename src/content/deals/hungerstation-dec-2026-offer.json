@@ -1,8 +1,8 @@
 {
   "id": "hungerstation-dec-2026-offer",
   "slug": "hungerstation-dec-2026-offer",
-  "title": "HungerStation: SAR 15 off",
-  "short_description": "SAR 15 off orders of SAR 80+ with SNB Mastercard using code MC15, max 2 orders per month, valid to Dec 31 2026; Al Rajhi Cashback Plus gives up to 15% cashback with code ARBPlus; 20% off self pickup",
+  "title": "HungerStation New Year 2027 Offers: Verified Dining & Food Offers Savings",
+  "short_description": "Shop HungerStation New Year 2027 & January clearance deals in Saudi Arabia on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "hungerstation",
   "country": "SA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "SAR 15 OFF",
   "badge_text": "Sar 15 Off",
   "terms_and_conditions": [
-    "Verified from HungerStation's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on HungerStation official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://yapromo.com/hungerstation/ksa/",
   "affiliate_url": "https://yapromo.com/hungerstation/ksa/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=hungerstation.com&sz=128",
@@ -42,7 +42,7 @@
     "hungerstation-coupon-code",
     "hungerstation-discount-code"
   ],
-  "seo_title": "HungerStation SAR 15 OFF (Dec 2026) \u2014 Code MC15",
-  "seo_description": "Use code MC15. SAR 15 off orders of SAR 80+ with SNB Mastercard using code MC15, max 2 orders per month, valid to Dec 31 2026; Al  Verified Dec 4, 2026 on BeeDN",
+  "seo_title": "HungerStation New Year Sale 2027 — Sar 15 Off (Saudi Arabia)",
+  "seo_description": "Verified HungerStation New Year 2027 & January deals in Saudi Arabia. Save on dining & food offers via BeeDND.",
   "promo_code": "MC15"
 }

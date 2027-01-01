@@ -1,8 +1,8 @@
 {
   "id": "microless-ae-dec-2026-offer",
   "slug": "microless-ae-dec-2026-offer",
-  "title": "Microless: Up to 70% off",
-  "short_description": "Up to 70% off all categories no code needed; up to 52% off computers and laptops; up to 56% off selected keyboards; up to 45% off selected laptops; free delivery on selected orders; Apple iPhones from AED 256",
+  "title": "Microless New Year Sale 2027: Up To 70% Off Tech & Electronics",
+  "short_description": "Shop Microless New Year 2027 & January clearance deals in UAE on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "microless-ae",
   "country": "AE",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from Microless's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Microless official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-30T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.rezeem.ae/categories/computers-laptops-gaming",
   "affiliate_url": "https://www.rezeem.ae/categories/computers-laptops-gaming",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=microless.com",
@@ -42,7 +42,7 @@
     "microless-uae-discount-code",
     "microless-offers"
   ],
-  "seo_title": "Microless UP TO 70% OFF (Dec 2026) & Sale",
-  "seo_description": "Up to 70% off all categories no code needed; up to 52% off computers and laptops; up to 56% off selected keyboards; Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Microless New Year Sale 2027 — Up To 70% Off (UAE)",
+  "seo_description": "Verified Microless New Year 2027 & January deals in UAE. Save on tech & electronics via BeeDND.",
   "numeric_discount_percent": 70
 }

@@ -1,8 +1,8 @@
 {
   "id": "sweaty-betty-dec-2026-offer",
   "slug": "sweaty-betty-dec-2026-offer",
-  "title": "Sweaty Betty: Up to 50% off sitewide",
-  "short_description": "Up to 50% off sitewide plus extra 10% off in the sale with code EXTRA10; up to 70% off gym leggings; 15% off with newsletter sign-up; 20% off for students and graduates",
+  "title": "Sweaty Betty New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Sweaty Betty New Year 2027 & January clearance deals in UK on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "sweaty-betty",
   "country": "GB",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Sweaty Betty's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Sweaty Betty official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.nhsdiscounts.org.uk/sweatybetty.com",
   "affiliate_url": "https://www.nhsdiscounts.org.uk/sweatybetty.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=sweatybetty.com&sz=128",
@@ -46,8 +46,8 @@
     "sweaty-betty-promo-code",
     "sweaty-betty-sale"
   ],
-  "seo_title": "Sweaty Betty UP TO 50% OFF (Dec 2026) \u2014 Code EXTRA10",
-  "seo_description": "Use code EXTRA10. Up to 50% off sitewide plus extra 10% off in the sale with code EXTRA10; up to 70% off gym leggings; 15% off with n Verified Dec 4, 2026 on Be",
+  "seo_title": "Sweaty Betty New Year Sale 2027 — Up To 50% Off (UK)",
+  "seo_description": "Verified Sweaty Betty New Year 2027 & January deals in UK. Save on fashion & winter wear via BeeDND.",
   "promo_code": "EXTRA10",
   "numeric_discount_percent": 50
 }

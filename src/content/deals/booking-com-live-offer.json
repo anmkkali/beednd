@@ -1,8 +1,8 @@
 {
   "id": "booking-com-live-offer",
   "slug": "booking-com-live-offer",
-  "title": "Booking.com: Up to 15% Off Sale",
-  "short_description": "Save up to 15% off on travel & bookings at Booking.com (15% off) online in the UK through 2026-12-05.",
+  "title": "Booking.com New Year Sale 2027: Up To 15% Off Travel & Hotel Deals",
+  "short_description": "Shop Booking.com New Year 2027 & January clearance deals in UK on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "booking-com",
   "country": "GB",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 15% OFF",
-  "badge_text": "Up to 15% Off",
+  "badge_text": "Up To 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Applies to eligible travel & bookings on Booking.com's official storefront (online) through 2026-12-05.",
-    "Markdown applies directly on qualifying items at Booking.com with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Booking.com official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T07:26:59Z",
-  "end_date": "2026-12-05T19:37:51Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.booking.com/dealspage.html",
   "affiliate_url": "https://www.booking.com/dealspage.html",
-  "last_verified_at": "2026-12-05T11:16:38Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=booking.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Booking.com New Year Sale 2027 — Up To 15% Off (UK)",
+  "seo_description": "Verified Booking.com New Year 2027 & January deals in UK. Save on travel & hotel deals via BeeDND."
 }

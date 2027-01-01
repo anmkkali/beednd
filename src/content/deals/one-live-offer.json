@@ -1,8 +1,8 @@
 {
   "id": "one-live-offer",
   "slug": "one-live-offer",
-  "title": "ONE: Up to 25% Off Seasonal Sale",
-  "short_description": "Save up to 25% off on fashion & apparel at ONE (BLESSED FRIDAY) online in Pakistan through 2026-12-06.",
+  "title": "ONE New Year Sale 2027: Up To 25% Off Fashion & Winter Wear",
+  "short_description": "Shop ONE New Year 2027 & January clearance deals in Pakistan on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "one",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
+  "badge_text": "Up To 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on ONE's official storefront (online) through 2026-12-06.",
-    "Markdown applies directly on qualifying items at ONE with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on ONE official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-12-06T19:35:05Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://beoneshopone.com/",
   "affiliate_url": "https://beoneshopone.com/",
-  "last_verified_at": "2026-12-06T11:02:15Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=beoneshopone.com&sz=128",
@@ -43,5 +43,7 @@
     "western",
     "winter",
     "activewear"
-  ]
+  ],
+  "seo_title": "ONE New Year Sale 2027 — Up To 25% Off (Pakistan)",
+  "seo_description": "Verified ONE New Year 2027 & January deals in Pakistan. Save on fashion & winter wear via BeeDND."
 }

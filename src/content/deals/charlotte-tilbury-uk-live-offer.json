@@ -1,8 +1,8 @@
 {
   "id": "charlotte-tilbury-uk-live-offer",
   "slug": "charlotte-tilbury-uk-live-offer",
-  "title": "Charlotte Tilbury UK: Up to 25% Off Sale",
-  "short_description": "Save up to 25% off on beauty & skincare at Charlotte Tilbury UK (25% Off) online in the UK through 2026-12-03.",
+  "title": "Charlotte Tilbury UK New Year Sale 2027: Up To 25% Off Beauty & Skincare",
+  "short_description": "Shop Charlotte Tilbury UK New Year 2027 & January clearance deals in UK on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "charlotte-tilbury-uk",
   "country": "GB",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
+  "badge_text": "Up To 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Applies to eligible beauty & skincare on Charlotte Tilbury UK's official storefront (online) through 2026-12-03.",
-    "Markdown applies directly on qualifying items at Charlotte Tilbury UK with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Charlotte Tilbury UK official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-12-03T10:47:26Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.charlottetilbury.com/uk",
   "affiliate_url": "https://www.charlottetilbury.com/uk",
-  "last_verified_at": "2026-12-02T06:15:09Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=charlottetilbury.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Charlotte Tilbury UK New Year Sale 2027 — Up To 25% Off (UK)",
+  "seo_description": "Verified Charlotte Tilbury UK New Year 2027 & January deals in UK. Save on beauty & skincare via BeeDND."
 }

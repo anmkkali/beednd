@@ -1,8 +1,8 @@
 {
   "id": "jumia-ng-black-friday-60",
   "slug": "jumia-ng-black-friday-60",
-  "title": "Jumia Nigeria: Black Friday Up to 60% Off Tech & Home",
-  "short_description": "Month-long Black Friday deals up to 60% off Xiaomi, Oraimo, Nivea, and home appliances.",
+  "title": "Jumia Nigeria New Year Sale 2027: Up To 60% Off Tech & Electronics",
+  "short_description": "Shop Jumia Nigeria New Year 2027 & January clearance deals in Nigeria on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "jumia-ng",
   "country": "NG",
   "cities": [
@@ -18,21 +18,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 60% OFF",
-  "badge_text": "Up to 60% Off",
+  "badge_text": "Up To 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Jumia Nigeria official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.jumia.com.ng/",
   "affiliate_url": "https://www.jumia.com.ng/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=jumia.com.ng&sz=128",
@@ -42,5 +42,7 @@
     "mobiles",
     "appliances",
     "audio"
-  ]
+  ],
+  "seo_title": "Jumia Nigeria New Year Sale 2027 — Up To 60% Off (Nigeria)",
+  "seo_description": "Verified Jumia Nigeria New Year 2027 & January deals in Nigeria. Save on tech & electronics via BeeDND."
 }

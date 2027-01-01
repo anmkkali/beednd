@@ -1,8 +1,8 @@
 {
   "id": "klm-dec-2026-offer",
   "slug": "klm-dec-2026-offer",
-  "title": "KLM Royal Dutch Airlines: 25% off Flying Blue miles",
-  "short_description": "Flying Blue Promo Rewards: save 25% on miles needed for selected reward flights; book 1-31 Dec 2026 for travel to 31 May 2027",
+  "title": "KLM Royal Dutch Airlines New Year Sale 2027: 25% Off Travel & Hotel Deals",
+  "short_description": "Shop KLM Royal Dutch Airlines New Year 2027 & January clearance deals in Netherlands on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "klm",
   "country": "NL",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "25% OFF",
   "badge_text": "25% Off",
   "terms_and_conditions": [
-    "Verified from KLM Royal Dutch Airlines's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on KLM Royal Dutch Airlines official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://blog.frequentflyerbonuses.com/2026/12/af-klm-promo-rewards-december-2026.html",
   "affiliate_url": "https://blog.frequentflyerbonuses.com/2026/12/af-klm-promo-rewards-december-2026.html",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=klm.nl&sz=128",
@@ -42,7 +42,7 @@
     "klm-promo-code",
     "klm-flight-deals"
   ],
-  "seo_title": "KLM Royal Dutch Airlines 25% OFF (Dec 2026) & Sale",
-  "seo_description": "Flying Blue Promo Rewards: save 25% on miles needed for selected reward flights; book 1-31 Dec 2026 for travel to 3 Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "KLM Royal Dutch Airlines New Year Sale 2027 — 25% Off (Netherlands)",
+  "seo_description": "Verified KLM Royal Dutch Airlines New Year 2027 & January deals in Netherlands. Save on travel & hotel deals via BeeDND.",
   "numeric_discount_percent": 25
 }

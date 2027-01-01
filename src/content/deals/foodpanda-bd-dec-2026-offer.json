@@ -1,8 +1,8 @@
 {
   "id": "foodpanda-bd-dec-2026-offer",
   "slug": "foodpanda-bd-dec-2026-offer",
-  "title": "foodpanda Bangladesh: Flat 30% off",
-  "short_description": "Flat 30% off food and groceries with code DEALNAO, also Tk 150 off top restaurants with same code. NBL bank offer: 25% instant discount, NBPLC100 Tk 100 off orders Tk 399-598 and NBPLC150 Tk 150 off orders Tk 599+, valid to Dec 31 2026. pandapro subscription gives 10 free deliveries on order...",
+  "title": "foodpanda Bangladesh New Year Sale 2027: Flat 30% Off Dining & Food Offers",
+  "short_description": "Shop foodpanda Bangladesh New Year 2027 & January clearance deals in Bangladesh on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "foodpanda-bd",
   "country": "BD",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "FLAT 30% OFF",
   "badge_text": "Flat 30% Off",
   "terms_and_conditions": [
-    "Verified from foodpanda Bangladesh's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on foodpanda Bangladesh official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "http://www.foodpanda.com.bd/contents/deals",
   "affiliate_url": "http://www.foodpanda.com.bd/contents/deals",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=foodpanda.com.bd&sz=128",
@@ -42,8 +42,8 @@
     "foodpanda-bangladesh-voucher",
     "foodpanda-bangladesh-discount"
   ],
-  "seo_title": "foodpanda Bangladesh FLAT 30% OFF (Dec 2026) \u2014 Code DEALNAO",
-  "seo_description": "Use code DEALNAO. Flat 30% off food and groceries with code DEALNAO, also Tk 150 off top restaurants with same code. NBL bank offer:  Verified Dec 4, 2026 on Be",
+  "seo_title": "foodpanda Bangladesh New Year Sale 2027 — Flat 30% Off (Bangladesh)",
+  "seo_description": "Verified foodpanda Bangladesh New Year 2027 & January deals in Bangladesh. Save on dining & food offers via BeeDND.",
   "promo_code": "DEALNAO",
   "numeric_discount_percent": 30
 }

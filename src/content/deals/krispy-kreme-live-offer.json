@@ -1,8 +1,8 @@
 {
   "id": "krispy-kreme-live-offer",
   "slug": "krispy-kreme-live-offer",
-  "title": "Krispy Kreme: Seasonal Offers Sale",
-  "short_description": "Save seasonal sale on dining & food orders at Krispy Kreme (Cyber Monday) online and in-store in New York, Los Angeles, Chicago (the US) through 2026-12-02.",
+  "title": "Krispy Kreme New Year 2027 Offers: Verified Dining & Food Offers Savings",
+  "short_description": "Shop Krispy Kreme New Year 2027 & January clearance deals in USA on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "krispy-kreme",
   "country": "US",
   "cities": [
@@ -20,22 +20,22 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Applies to eligible dining & food orders on Krispy Kreme's official storefront (online and in-store) through 2026-12-02.",
-    "Markdown applies directly on qualifying items at Krispy Kreme with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Krispy Kreme official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-30T17:36:06Z",
-  "end_date": "2026-12-02T06:15:09Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.krispykreme.com/offers",
   "affiliate_url": "https://www.krispykreme.com/offers",
-  "last_verified_at": "2026-12-01T08:00:37Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=krispykreme.com&sz=128",
@@ -43,5 +43,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Krispy Kreme New Year Sale 2027 — New Year 2027 (USA)",
+  "seo_description": "Verified Krispy Kreme New Year 2027 & January deals in USA. Save on dining & food offers via BeeDND."
 }

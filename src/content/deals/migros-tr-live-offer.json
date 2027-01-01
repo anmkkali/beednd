@@ -1,8 +1,8 @@
 {
   "id": "migros-tr-live-offer",
   "slug": "migros-tr-live-offer",
-  "title": "Migros Sanal Market: Migroskop Weekly Grocery & Household Discounts",
-  "short_description": "Verified TR promotion at Migros Sanal Market \u2014 migroskop weekly grocery & household discounts. Confirm eligible items and checkout terms on the official store.",
+  "title": "Migros Sanal Market New Year Sale 2027: Up To 30% Off Groceries & Essentials",
+  "short_description": "Shop Migros Sanal Market New Year 2027 & January clearance deals in Turkey on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "migros-tr",
   "country": "TR",
   "cities": [
@@ -20,21 +20,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Valid on selected items at Migros Sanal Market (TR).",
-    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Migros Sanal Market official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-11-29T06:53:58Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.migros.com.tr/kampanyalar",
   "affiliate_url": "https://www.migros.com.tr/kampanyalar",
-  "last_verified_at": "2026-11-29T09:30:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=migros.com.tr&sz=128",
@@ -43,5 +43,7 @@
   "tags": [
     "groceries",
     "all-items"
-  ]
+  ],
+  "seo_title": "Migros Sanal Market New Year Sale 2027 — Up To 30% Off (Turkey)",
+  "seo_description": "Verified Migros Sanal Market New Year 2027 & January deals in Turkey. Save on groceries & essentials via BeeDND."
 }

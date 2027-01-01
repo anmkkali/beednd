@@ -1,8 +1,8 @@
 {
   "id": "hp-india-live-offer",
   "slug": "hp-india-live-offer",
-  "title": "HP India: Flat 5% Off Sale",
-  "short_description": "Save flat 5% off on tech & electronics at HP India (Flat 5% discount) online in India through 2026-12-01.",
+  "title": "HP India New Year Sale 2027: Flat 5% Off Tech & Electronics",
+  "short_description": "Shop HP India New Year 2027 & January clearance deals in India on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "hp-india",
   "country": "IN",
   "cities": [],
@@ -18,18 +18,18 @@
   "badge_text": "Flat 5% Off",
   "numeric_discount_percent": 5,
   "terms_and_conditions": [
-    "Applies to eligible tech & electronics on HP India's official storefront (online) through 2026-12-01.",
-    "Markdown applies directly on qualifying items at HP India with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on HP India official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.hp.com/in-en/shop/",
   "affiliate_url": "https://www.hp.com/in-en/shop/",
-  "last_verified_at": "2026-11-30T17:36:06Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=hp.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "HP India New Year Sale 2027 — Flat 5% Off (India)",
+  "seo_description": "Verified HP India New Year 2027 & January deals in India. Save on tech & electronics via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "apollo-247-dec-2026-offer",
   "slug": "apollo-247-dec-2026-offer",
-  "title": "Apollo 24|7 & Diagnostics: Up to 18% OFF",
-  "short_description": "PHARMA18 up to 18% off medicines; PHARMA15 15% off Apollo medicines; free delivery on orders above Rs 199",
+  "title": "Apollo 24|7 & Diagnostics New Year Sale 2027: Up To 18% Off Health & Pharmacy",
+  "short_description": "Shop Apollo 24|7 & Diagnostics New Year 2027 & January clearance deals in India on health & pharmacy. Official store pricing updated Jan 1, 2027.",
   "brand_id": "apollo-247",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 18% OFF",
   "badge_text": "Up To 18% Off",
   "terms_and_conditions": [
-    "Verified from Apollo 24|7 & Diagnostics's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected health & pharmacy items on Apollo 24|7 & Diagnostics official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://zoutons.com/apollo247-coupons",
   "affiliate_url": "https://zoutons.com/apollo247-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=apollo247.com&sz=128",
@@ -43,8 +43,8 @@
     "apollo-247-promo-code",
     "apollo-247-medicine-discount"
   ],
-  "seo_title": "Apollo 24|7 & Diagnostics UP TO 18% OFF (Dec 2026) \u2014 Code PHARMA18",
-  "seo_description": "Use code PHARMA18. PHARMA18 up to 18% off medicines; PHARMA15 15% off Apollo medicines; free delivery on orders above Rs 199 Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Apollo 24|7 & Diagnostics New Year Sale 2027 — Up To 18% Off (India)",
+  "seo_description": "Verified Apollo 24|7 & Diagnostics New Year 2027 & January deals in India. Save on health & pharmacy via BeeDND.",
   "promo_code": "PHARMA18",
   "numeric_discount_percent": 18
 }

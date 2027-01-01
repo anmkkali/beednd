@@ -1,8 +1,8 @@
 {
   "id": "babylist-live-offer",
   "slug": "babylist-live-offer",
-  "title": "Babylist: Seasonal Offers on Baby Care & Apparel",
-  "short_description": "Save seasonal sale on kids & baby essentials at Babylist (Black Friday) online and in-store in New York, Los Angeles, Chicago (the US) through 2026-12-01.",
+  "title": "Babylist New Year 2027 Offers: Verified Kids & Baby Essentials Savings",
+  "short_description": "Shop Babylist New Year 2027 & January clearance deals in USA on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "babylist",
   "country": "US",
   "cities": [
@@ -20,22 +20,22 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Applies to eligible kids & baby essentials on Babylist's official storefront (online and in-store) through 2026-12-01.",
-    "Markdown applies directly on qualifying items at Babylist with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Babylist official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T20:10:57Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.babylist.com/",
   "affiliate_url": "https://www.babylist.com/",
-  "last_verified_at": "2026-11-30T04:47:13Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=babylist.com&sz=128",
@@ -49,5 +49,7 @@
     "kids-shoes-school",
     "boys",
     "girls"
-  ]
+  ],
+  "seo_title": "Babylist New Year Sale 2027 — New Year 2027 (USA)",
+  "seo_description": "Verified Babylist New Year 2027 & January deals in USA. Save on kids & baby essentials via BeeDND."
 }

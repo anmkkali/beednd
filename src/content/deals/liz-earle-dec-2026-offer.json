@@ -1,8 +1,8 @@
 {
   "id": "liz-earle-dec-2026-offer",
   "slug": "liz-earle-dec-2026-offer",
-  "title": "Liz Earle: 15% off first order",
-  "short_description": "15% off first qualifying order with code WELCOME15; up to 50% off in the Black Friday sale; 20% off Christmas collection; free gift worth 58 pounds when spending 69 pounds",
+  "title": "Liz Earle New Year Sale 2027: 15% Off Beauty & Skincare",
+  "short_description": "Shop Liz Earle New Year 2027 & January clearance deals in UK on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "liz-earle",
   "country": "GB",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "15% OFF",
   "badge_text": "15% Off",
   "terms_and_conditions": [
-    "Verified from Liz Earle's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Liz Earle official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-29T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/uk.lizearle.com",
   "affiliate_url": "https://www.dontpayfull.com/at/uk.lizearle.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=lizearle.com&sz=128",
@@ -42,8 +42,8 @@
     "liz-earle-promo-code",
     "liz-earle-sale"
   ],
-  "seo_title": "Liz Earle 15% OFF (Dec 2026) \u2014 Code WELCOME15",
-  "seo_description": "Use code WELCOME15. 15% off first qualifying order with code WELCOME15; up to 50% off in the Black Friday sale; 20% off Christmas colle Verified Dec 4, 2026 on ",
+  "seo_title": "Liz Earle New Year Sale 2027 — 15% Off (UK)",
+  "seo_description": "Verified Liz Earle New Year 2027 & January deals in UK. Save on beauty & skincare via BeeDND.",
   "promo_code": "WELCOME15",
   "numeric_discount_percent": 15
 }

@@ -1,8 +1,8 @@
 {
   "id": "nirvana-botanics-live-offer",
   "slug": "nirvana-botanics-live-offer",
-  "title": "Nirvana Botanics: Flat 10% Off Sale",
-  "short_description": "Save flat 10% off on beauty & skincare at Nirvana Botanics (Flat 10% OFF) online in Pakistan through 2026-11-30.",
+  "title": "Nirvana Botanics New Year Sale 2027: Flat 10% Off Beauty & Skincare",
+  "short_description": "Shop Nirvana Botanics New Year 2027 & January clearance deals in Pakistan on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "nirvana-botanics",
   "country": "PK",
   "cities": [],
@@ -18,18 +18,18 @@
   "badge_text": "Flat 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Applies to eligible beauty & skincare on Nirvana Botanics's official storefront (online) through 2026-11-30.",
-    "Markdown applies directly on qualifying items at Nirvana Botanics with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Nirvana Botanics official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-11-30T17:36:06Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.nirvanabotanics.com/",
   "affiliate_url": "https://www.nirvanabotanics.com/",
-  "last_verified_at": "2026-11-30T04:47:13Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=nirvanabotanics.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Nirvana Botanics New Year Sale 2027 — Flat 10% Off (Pakistan)",
+  "seo_description": "Verified Nirvana Botanics New Year 2027 & January deals in Pakistan. Save on beauty & skincare via BeeDND."
 }

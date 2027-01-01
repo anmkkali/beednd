@@ -1,8 +1,8 @@
 {
   "id": "tata-cliq-cyber-drop-soon",
   "slug": "tata-cliq-cyber-drop-soon",
-  "title": "Tata CLiQ Luxury: Upcoming Cyber Week Sale",
-  "short_description": "Scheduled markdowns up to 50% off luxury labels plus instant bank card discounts.",
+  "title": "Tata CLiQ New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Tata CLiQ New Year 2027 & January clearance deals in India on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "tata-cliq",
   "country": "IN",
   "cities": [],
@@ -15,22 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
+  "badge_text": "Up To 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Tata CLiQ official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.tatacliq.com/deals",
   "affiliate_url": "https://www.tatacliq.com/deals",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=tatacliq.com&sz=128",
@@ -42,5 +41,7 @@
     "western",
     "formal",
     "accessories"
-  ]
+  ],
+  "seo_title": "Tata CLiQ New Year Sale 2027 — Up To 50% Off (India)",
+  "seo_description": "Verified Tata CLiQ New Year 2027 & January deals in India. Save on fashion & winter wear via BeeDND."
 }

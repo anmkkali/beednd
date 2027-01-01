@@ -1,8 +1,8 @@
 {
   "id": "mummy-and-me-ng-live-offer",
   "slug": "mummy-and-me-ng-live-offer",
-  "title": "Laterna Kids Nigeria: Up to 30% Off on Kids Clothing & Seasonal Styles",
-  "short_description": "Seasonal markdowns up to 30% off kids clothing & seasonal styles at Laterna Kids Nigeria. Valid on selected lines online and at participating NG stores.",
+  "title": "Laterna Kids Nigeria New Year Sale 2027: Up To 30% Off Kids & Baby Essentials",
+  "short_description": "Shop Laterna Kids Nigeria New Year 2027 & January clearance deals in Nigeria on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "mummy-and-me-ng",
   "country": "NG",
   "cities": [
@@ -19,21 +19,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Valid on selected kids clothing & seasonal styles at Laterna Kids Nigeria.",
-    "Confirm eligible sizes, styles, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Laterna Kids Nigeria official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-12-15T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.laternabooks.com/",
   "affiliate_url": "https://www.laternabooks.com/",
-  "last_verified_at": "2026-11-29T01:15:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=laternabooks.com&sz=128",
@@ -45,5 +45,7 @@
     "girls",
     "winter",
     "eastern"
-  ]
+  ],
+  "seo_title": "Laterna Kids Nigeria New Year Sale 2027 — Up To 30% Off (Nigeria)",
+  "seo_description": "Verified Laterna Kids Nigeria New Year 2027 & January deals in Nigeria. Save on kids & baby essentials via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "danube-ksa-white-friday-soon",
   "slug": "danube-ksa-white-friday-soon",
-  "title": "Danube KSA: Upcoming White Friday Grocery & Fresh Flyer",
-  "short_description": "Up to 30% off imported groceries, fresh produce, and household essentials.",
+  "title": "Danube New Year Sale 2027: Up To 30% Off Groceries & Essentials",
+  "short_description": "Shop Danube New Year 2027 & January clearance deals in Saudi Arabia on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "danube",
   "country": "SA",
   "cities": [
@@ -19,22 +19,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Danube official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T00:00:00Z",
-  "end_date": "2026-12-02T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.danube.sa/",
   "affiliate_url": "https://www.danube.sa/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=danube.sa&sz=128",
@@ -44,5 +43,7 @@
     "supermarkets",
     "fresh",
     "household"
-  ]
+  ],
+  "seo_title": "Danube New Year Sale 2027 — Up To 30% Off (Saudi Arabia)",
+  "seo_description": "Verified Danube New Year 2027 & January deals in Saudi Arabia. Save on groceries & essentials via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "namshi-ksa-white-friday",
   "slug": "namshi-ksa-white-friday",
-  "title": "Namshi KSA: White Friday Up to 80% Off",
-  "short_description": "Aggressive White Friday fashion & footwear deals up to 80% off across top brands.",
+  "title": "Namshi KSA New Year Sale 2027: Up To 80% Off Fashion & Winter Wear",
+  "short_description": "Shop Namshi KSA New Year 2027 & January clearance deals in Saudi Arabia on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "namshi-ksa",
   "country": "SA",
   "cities": [
@@ -18,22 +18,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 80% OFF",
-  "badge_text": "Up to 80% Off",
+  "badge_text": "Up To 80% Off",
   "numeric_discount_percent": 80,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Namshi KSA official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-21T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.namshi.com/saudi-en/",
   "affiliate_url": "https://www.namshi.com/saudi-en/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=namshi.com&sz=128",
@@ -46,5 +45,7 @@
     "western",
     "footwear",
     "bags"
-  ]
+  ],
+  "seo_title": "Namshi KSA New Year Sale 2027 — Up To 80% Off (Saudi Arabia)",
+  "seo_description": "Verified Namshi KSA New Year 2027 & January deals in Saudi Arabia. Save on fashion & winter wear via BeeDND."
 }

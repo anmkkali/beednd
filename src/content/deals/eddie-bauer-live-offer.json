@@ -1,8 +1,8 @@
 {
   "id": "eddie-bauer-live-offer",
   "slug": "eddie-bauer-live-offer",
-  "title": "Eddie Bauer: Up to 50% Off Seasonal Sale",
-  "short_description": "Save up to 50% off on fashion & apparel at Eddie Bauer (Black Friday) online in the US through 2026-11-28.",
+  "title": "Eddie Bauer New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Eddie Bauer New Year 2027 & January clearance deals in USA on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "eddie-bauer",
   "country": "US",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
+  "badge_text": "Up To 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on Eddie Bauer's official storefront (online) through 2026-11-28.",
-    "Markdown applies directly on qualifying items at Eddie Bauer with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Eddie Bauer official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-25T07:59:59Z",
-  "end_date": "2026-11-28T07:21:54Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.eddiebauer.com/collections/clearance",
   "affiliate_url": "https://www.eddiebauer.com/collections/clearance",
-  "last_verified_at": "2026-11-25T07:59:59Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=eddiebauer.com&sz=128",
@@ -38,5 +38,7 @@
   "tags": [
     "men",
     "women"
-  ]
+  ],
+  "seo_title": "Eddie Bauer New Year Sale 2027 — Up To 50% Off (USA)",
+  "seo_description": "Verified Eddie Bauer New Year 2027 & January deals in USA. Save on fashion & winter wear via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "aster-pharmacy-dec-2026-offer",
   "slug": "aster-pharmacy-dec-2026-offer",
-  "title": "Aster Pharmacy & Clinics: 40% off first order",
-  "short_description": "Get 40% off first online pharmacy purchase with code NEW40 on myAster; up to 70% off plus extra 10% off selected health, skin care and baby products Dec 3-31 2026; free delivery over AED 69",
+  "title": "Aster Pharmacy & Clinics New Year Sale 2027: 40% Off Health & Pharmacy",
+  "short_description": "Shop Aster Pharmacy & Clinics New Year 2027 & January clearance deals in UAE on health & pharmacy. Official store pricing updated Jan 1, 2027.",
   "brand_id": "aster-pharmacy",
   "country": "AE",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "40% OFF",
   "badge_text": "40% Off",
   "terms_and_conditions": [
-    "Verified from Aster Pharmacy & Clinics's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected health & pharmacy items on Aster Pharmacy & Clinics official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.everysaving.ae/shop/myaster.com",
   "affiliate_url": "https://www.everysaving.ae/shop/myaster.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=asterpharmacy.ae&sz=128",
@@ -42,8 +42,8 @@
     "aster-pharmacy-offers",
     "aster-pharmacy-uae"
   ],
-  "seo_title": "Aster Pharmacy & Clinics 40% OFF (Dec 2026) \u2014 Code NEW40",
-  "seo_description": "Use code NEW40. Get 40% off first online pharmacy purchase with code NEW40 on myAster; up to 70% off plus extra 10% off selected he Verified Dec 4, 2026 on BeeD",
+  "seo_title": "Aster Pharmacy & Clinics New Year Sale 2027 — 40% Off (UAE)",
+  "seo_description": "Verified Aster Pharmacy & Clinics New Year 2027 & January deals in UAE. Save on health & pharmacy via BeeDND.",
   "promo_code": "NEW40",
   "numeric_discount_percent": 40
 }

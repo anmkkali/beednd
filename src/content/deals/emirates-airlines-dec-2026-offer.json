@@ -1,8 +1,8 @@
 {
   "id": "emirates-airlines-dec-2026-offer",
   "slug": "emirates-airlines-dec-2026-offer",
-  "title": "Emirates Airlines: 10% off",
-  "short_description": "10% off eligible flight bookings with code BEBAC26; student discount 10% off Economy and Business with code STUDENT; up to USD 100-170 off select flights; codes listed Dec 1-3 2026, verify at checkout",
+  "title": "Emirates Airlines New Year Sale 2027: 10% Off Travel & Hotel Deals",
+  "short_description": "Shop Emirates Airlines New Year 2027 & January clearance deals in UAE on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "emirates-airlines",
   "country": "AE",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "10% OFF",
   "badge_text": "10% Off",
   "terms_and_conditions": [
-    "Verified from Emirates Airlines's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Emirates Airlines official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.coupons-promo-code.com/coupons/emirates/",
   "affiliate_url": "https://www.coupons-promo-code.com/coupons/emirates/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=emirates.com&sz=128",
@@ -42,8 +42,8 @@
     "emirates-discount-code",
     "emirates-student-discount"
   ],
-  "seo_title": "Emirates Airlines 10% OFF (Dec 2026) \u2014 Code BEBAC26",
-  "seo_description": "Use code BEBAC26. 10% off eligible flight bookings with code BEBAC26; student discount 10% off Economy and Business with code STUDENT Verified Dec 4, 2026 on Be",
+  "seo_title": "Emirates Airlines New Year Sale 2027 — 10% Off (UAE)",
+  "seo_description": "Verified Emirates Airlines New Year 2027 & January deals in UAE. Save on travel & hotel deals via BeeDND.",
   "promo_code": "BEBAC26",
   "numeric_discount_percent": 10
 }

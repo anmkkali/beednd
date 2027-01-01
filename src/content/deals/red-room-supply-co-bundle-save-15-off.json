@@ -1,8 +1,8 @@
 {
   "id": "red-room-supply-co-bundle-save-15-off",
   "slug": "red-room-supply-co-bundle-save-15-off",
-  "title": "Red Room Supply Co. Bundle & Save: Buy 2 Items, Get 15% Off (Through Dec 31)",
-  "short_description": "Buy any 2 qualifying items from Red Room Supply Co.'s Bundle & Save collection and get 15% off automatically through Dec 31, 2026.",
+  "title": "Red Room Supply Co. New Year Sale 2027: 15% Off (Buy 2) Tech & Electronics",
+  "short_description": "Shop Red Room Supply Co. New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "red-room-supply-co",
   "country": "US",
   "cities": [],
@@ -15,22 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "15% OFF (BUY 2)",
-  "badge_text": "15% Off Buy 2",
+  "badge_text": "15% Off (Buy 2)",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Buy 2 qualifying items from the Bundle & Save collection to unlock 15% off.",
-    "Valid through Dec 31, 2026 on redroomsupply.com.",
-    "Online-only US retailer (Delphi, Indiana)."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Red Room Supply Co. official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-09T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://redroomsupply.com/collections/bundle-save",
   "affiliate_url": "https://redroomsupply.com/collections/bundle-save",
-  "last_verified_at": "2026-12-10T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=redroomsupply.com&sz=128",
@@ -42,6 +41,6 @@
     "buy-2-get-15-off",
     "usa"
   ],
-  "seo_title": "Red Room Supply Co. Bundle & Save (Dec 2026): Buy 2, Get 15% Off",
-  "seo_description": "Save 15% when you buy 2 items from Red Room Supply Co.'s Bundle & Save collection through December 31, 2026."
+  "seo_title": "Red Room Supply Co. New Year Sale 2027 — 15% Off (Buy 2) (USA)",
+  "seo_description": "Verified Red Room Supply Co. New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND."
 }

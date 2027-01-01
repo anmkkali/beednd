@@ -1,8 +1,8 @@
 {
   "id": "mokobara-live-offer",
   "slug": "mokobara-live-offer",
-  "title": "Mokobara: Up to 60% Off Sale",
-  "short_description": "Save up to 60% off on fashion & apparel at Mokobara (BLACK FRIDAY) online in India through 2026-11-29.",
+  "title": "Mokobara New Year Sale 2027: Up To 60% Off Fashion & Winter Wear",
+  "short_description": "Shop Mokobara New Year 2027 & January clearance deals in India on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "mokobara",
   "country": "IN",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 60% OFF",
-  "badge_text": "Up to 60% Off",
+  "badge_text": "Up To 60% Off",
   "numeric_discount_percent": 60,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on Mokobara's official storefront (online) through 2026-11-29.",
-    "Markdown applies directly on qualifying items at Mokobara with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Mokobara official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-11-29T06:53:58Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://mokobara.com/collections/trolley-luggage-suitcases-bags",
   "affiliate_url": "https://mokobara.com/collections/trolley-luggage-suitcases-bags",
-  "last_verified_at": "2026-11-28T07:21:54Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=mokobara.com&sz=128",
@@ -38,5 +38,7 @@
   "tags": [
     "men",
     "women"
-  ]
+  ],
+  "seo_title": "Mokobara New Year Sale 2027 — Up To 60% Off (India)",
+  "seo_description": "Verified Mokobara New Year 2027 & January deals in India. Save on fashion & winter wear via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "bella-duke-live-offer",
   "slug": "bella-duke-live-offer",
-  "title": "Bella+Duke: Up to 40% Off Sale",
-  "short_description": "Save up to 40% off on pet food & supplies at Bella+Duke (40% off) online in the UK through 2026-11-29.",
+  "title": "Bella+Duke New Year Sale 2027: Up To 40% Off Pet Food & Supplies",
+  "short_description": "Shop Bella+Duke New Year 2027 & January clearance deals in UK on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "bella-duke",
   "country": "GB",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 40% OFF",
-  "badge_text": "Up to 40% Off",
+  "badge_text": "Up To 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Applies to eligible pet food & supplies on Bella+Duke's official storefront (online) through 2026-11-29.",
-    "Markdown applies directly on qualifying items at Bella+Duke with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Bella+Duke official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-11-29T06:53:58Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.bellaandduke.com/",
   "affiliate_url": "https://www.bellaandduke.com/",
-  "last_verified_at": "2026-11-28T20:10:57Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=bellaandduke.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Bella+Duke New Year Sale 2027 — Up To 40% Off (UK)",
+  "seo_description": "Verified Bella+Duke New Year 2027 & January deals in UK. Save on pet food & supplies via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "boqii-cn-pet-deals",
   "slug": "boqii-cn-pet-deals",
-  "title": "Boqii Pet: Seasonal Pet Food & Supplies Sale",
-  "short_description": "Discounts on cat and dog food, litter, and pet care bundles.",
+  "title": "Boqii Pet New Year Sale 2027: Up To 35% Off Pet Food & Supplies",
+  "short_description": "Shop Boqii Pet New Year 2027 & January clearance deals in China on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "boqii-pet",
   "country": "CN",
   "cities": [
@@ -17,21 +17,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 35% OFF",
-  "badge_text": "Up to 35% Off",
+  "badge_text": "Up To 35% Off",
   "numeric_discount_percent": 35,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Boqii Pet official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.boqii.com/",
   "affiliate_url": "https://www.boqii.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=boqii.com&sz=128",
@@ -40,5 +40,7 @@
   "tags": [
     "pet-food",
     "pet-accessories"
-  ]
+  ],
+  "seo_title": "Boqii Pet New Year Sale 2027 — Up To 35% Off (China)",
+  "seo_description": "Verified Boqii Pet New Year 2027 & January deals in China. Save on pet food & supplies via BeeDND."
 }

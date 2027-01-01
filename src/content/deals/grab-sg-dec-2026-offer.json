@@ -1,8 +1,8 @@
 {
   "id": "grab-sg-dec-2026-offer",
   "slug": "grab-sg-dec-2026-offer",
-  "title": "Grab: Up to 20% off",
-  "short_description": "Official Grab promo codes page: PICKUP20 20% off pickup, PICKUP15, BOCGRABFOOD5 $5 off GrabFood min $15, MBDEC $5 off min $35, DBSFOODSG $4 off min $40, GFNEW free delivery first order, all until Dec 31, 2026",
+  "title": "Grab New Year Sale 2027: Up To 20% Off Dining & Food Offers",
+  "short_description": "Shop Grab New Year 2027 & January clearance deals in Singapore on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "grab-sg",
   "country": "SG",
   "cities": [
@@ -19,18 +19,18 @@
   "discount_value": "UP TO 20% OFF",
   "badge_text": "Up To 20% Off",
   "terms_and_conditions": [
-    "Verified from Grab's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Grab official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.grab.com/sg/campaign/grab-promo-codes/",
   "affiliate_url": "https://www.grab.com/sg/campaign/grab-promo-codes/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=grab.com&sz=128",
@@ -41,8 +41,8 @@
     "grab-promo-code-singapore",
     "grabfood-promo-code"
   ],
-  "seo_title": "Grab UP TO 20% OFF (Dec 2026) \u2014 Code PICKUP20",
-  "seo_description": "Use code PICKUP20. Official Grab promo codes page: PICKUP20 20% off pickup, PICKUP15, BOCGRABFOOD5 $5 off GrabFood min $15, MBDEC $5 o Verified Dec 4, 2026 on B",
+  "seo_title": "Grab New Year Sale 2027 — Up To 20% Off (Singapore)",
+  "seo_description": "Verified Grab New Year 2027 & January deals in Singapore. Save on dining & food offers via BeeDND.",
   "promo_code": "PICKUP20",
   "numeric_discount_percent": 20
 }

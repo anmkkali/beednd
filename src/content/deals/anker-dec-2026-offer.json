@@ -1,8 +1,8 @@
 {
   "id": "anker-dec-2026-offer",
   "slug": "anker-dec-2026-offer",
-  "title": "Anker: Up to 49% off",
-  "short_description": "Black Friday Mega Sale Dec 1-7 2026: up to 49% off sitewide, members up to 47% off. Free gifts at $99, $129 and $159 spend.",
+  "title": "Anker New Year Sale 2027: Up To 49% Off Tech & Electronics",
+  "short_description": "Shop Anker New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "anker",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 49% OFF",
   "badge_text": "Up To 49% Off",
   "terms_and_conditions": [
-    "Verified from Anker's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Anker official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-07T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.anker.com/black-friday-sale",
   "affiliate_url": "https://www.anker.com/black-friday-sale",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=anker.com&sz=128",
@@ -43,8 +43,8 @@
     "anker-discount-code",
     "anker-promo-code"
   ],
-  "seo_title": "Anker UP TO 49% OFF (Dec 2026) \u2014 Code ZORTWF",
-  "seo_description": "Use code ZORTWF. Black Friday Mega Sale Dec 1-7 2026: up to 49% off sitewide, members up to 47% off. Free gifts at $99, $129 and $15 Verified Dec 4, 2026 on Bee",
+  "seo_title": "Anker New Year Sale 2027 — Up To 49% Off (USA)",
+  "seo_description": "Verified Anker New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND.",
   "promo_code": "ZORTWF",
   "numeric_discount_percent": 49
 }

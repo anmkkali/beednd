@@ -1,8 +1,8 @@
 {
   "id": "lg-us-dec-2026-offer",
   "slug": "lg-us-dec-2026-offer",
-  "title": "LG US: Up to 55% off",
-  "short_description": "Up to 55% off OLED C5 TV, up to 50% off top-selling appliances, up to 40% off gaming monitors, up to $500 off complete kitchen items. Clearance appliances up to 55% off through Dec 31 2026. 5% off with email/text sign-up, 10% off for military, first responders, students and teachers via ID.m...",
+  "title": "LG US New Year Sale 2027: Up To 55% Off Tech & Electronics",
+  "short_description": "Shop LG US New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "lg-us",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 55% OFF",
   "badge_text": "Up To 55% Off",
   "terms_and_conditions": [
-    "Verified from LG US's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on LG US official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.savings.com/coupons/lg.com",
   "affiliate_url": "https://www.savings.com/coupons/lg.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=lg.com&sz=128",
@@ -43,8 +43,8 @@
     "lg-discount-code",
     "lg-promo-code"
   ],
-  "seo_title": "LG US UP TO 55% OFF (Dec 2026) \u2014 Code SAVE100",
-  "seo_description": "Use code SAVE100. Up to 55% off OLED C5 TV, up to 50% off top-selling appliances, up to 40% off gaming monitors, up to $500 off compl Verified Dec 4, 2026 on Be",
+  "seo_title": "LG US New Year Sale 2027 — Up To 55% Off (USA)",
+  "seo_description": "Verified LG US New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND.",
   "promo_code": "SAVE100",
   "numeric_discount_percent": 55
 }

@@ -1,8 +1,8 @@
 {
   "id": "superstep-tr-live-offer",
   "slug": "superstep-tr-live-offer",
-  "title": "SuperStep: Up to 35% Off Nike, Adidas & Vans Sneakers",
-  "short_description": "Verified TR promotion at SuperStep \u2014 up to 35% off nike, adidas & vans sneakers. Confirm eligible items and checkout terms on the official store.",
+  "title": "SuperStep New Year Sale 2027: Up To 35% Off Footwear & Shoes",
+  "short_description": "Shop SuperStep New Year 2027 & January clearance deals in Turkey on footwear & shoes. Official store pricing updated Jan 1, 2027.",
   "brand_id": "superstep-tr",
   "country": "TR",
   "cities": [
@@ -20,21 +20,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 35% OFF",
-  "badge_text": "Up to 35% Off",
+  "badge_text": "Up To 35% Off",
   "numeric_discount_percent": 35,
   "terms_and_conditions": [
-    "Valid on selected items at SuperStep (TR).",
-    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected footwear & shoes items on SuperStep official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-12-02T06:15:09Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.superstep.com.tr/indirim/",
   "affiliate_url": "https://www.superstep.com.tr/indirim/",
-  "last_verified_at": "2026-12-01T08:00:37Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=superstep.com.tr&sz=128",
@@ -45,5 +45,7 @@
     "womens-footwear",
     "sports-athletic",
     "sneakers"
-  ]
+  ],
+  "seo_title": "SuperStep New Year Sale 2027 — Up To 35% Off (Turkey)",
+  "seo_description": "Verified SuperStep New Year 2027 & January deals in Turkey. Save on footwear & shoes via BeeDND."
 }

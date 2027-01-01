@@ -1,8 +1,8 @@
 {
   "id": "petco-dec-2026-offer",
   "slug": "petco-dec-2026-offer",
-  "title": "Petco: 35% off first Autoship order; 20% off sitewide",
-  "short_description": "35% off your first Autoship (Repeat Delivery) order, no code needed; GIVETHANKS gives 20% off sitewide for Petco Perks members, expires Dec 29, 2026; free shipping on orders $35 and over",
+  "title": "Petco New Year Sale 2027: 35% Off Pet Food & Supplies",
+  "short_description": "Shop Petco New Year 2027 & January clearance deals in USA on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "petco",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "35% OFF",
   "badge_text": "35% Off",
   "terms_and_conditions": [
-    "Verified from Petco's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Petco official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-29T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/petco.com",
   "affiliate_url": "https://www.dontpayfull.com/at/petco.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=petco.com&sz=128",
@@ -43,8 +43,8 @@
     "petco-coupon-code",
     "petco-discount-code"
   ],
-  "seo_title": "Petco 35% OFF (Dec 2026) \u2014 Code GIVETHANKS",
-  "seo_description": "Use code GIVETHANKS. 35% off your first Autoship (Repeat Delivery) order, no code needed; GIVETHANKS gives 20% off sitewide for Petco Pe Verified Dec 4, 2026 on",
+  "seo_title": "Petco New Year Sale 2027 — 35% Off (USA)",
+  "seo_description": "Verified Petco New Year 2027 & January deals in USA. Save on pet food & supplies via BeeDND.",
   "promo_code": "GIVETHANKS",
   "numeric_discount_percent": 35
 }

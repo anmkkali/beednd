@@ -1,8 +1,8 @@
 {
   "id": "kiwi-com-global-flight-deals-2026",
   "slug": "kiwi-com-global-flight-deals-2026",
-  "title": "Kiwi.com Global: Seasonal Cheap Flight Drops & Multi-City Nomad Deals",
-  "short_description": "Compare 750+ airlines on Kiwi.com for December & winter budget flights, self-transfer route savings, and Nomad multi-city trip deals.",
+  "title": "Kiwi.com New Year 2027 Offers: Verified Travel & Hotel Deals Savings",
+  "short_description": "Shop Kiwi.com New Year 2027 & January clearance deals in Global on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "kiwi-com",
   "country": "GLOBAL",
   "cities": [],
@@ -17,16 +17,16 @@
   "discount_value": "FLIGHT DEALS",
   "badge_text": "Flight Deals",
   "terms_and_conditions": [
-    "Live fare drops and virtual-interlining savings apply directly on kiwi.com search results.",
-    "Verified Dec 8, 2026."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Kiwi.com official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-08T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.kiwi.com/",
   "affiliate_url": "https://kiwi.tpx.lt/gP7AY9kQ",
-  "last_verified_at": "2026-12-13T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
@@ -40,6 +40,6 @@
     "airlines",
     "global"
   ],
-  "seo_title": "Kiwi.com Flight Deals & Cheap Multi-City Fares (Dec 2026)",
-  "seo_description": "Find December & winter cheap flight deals across 750+ airlines on Kiwi.com via BeeDND."
+  "seo_title": "Kiwi.com New Year Sale 2027 — Flight Deals (Global)",
+  "seo_description": "Verified Kiwi.com New Year 2027 & January deals in Global. Save on travel & hotel deals via BeeDND."
 }

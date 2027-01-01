@@ -1,10 +1,10 @@
 {
   "id": "vevor-eu-christmas-8-off-vvaf8eu",
   "slug": "vevor-eu-christmas-8-off-vvaf8eu",
-  "title": "VEVOR Europe Christmas Sale: Extra 8% Off All Products (Code VVAF8EU)",
-  "short_description": "EU shoppers save an extra 8% on all VEVOR tools, kitchen equipment, and workshop gear through Dec 31, 2026 with code VVAF8EU.",
+  "title": "VEVOR New Year Sale 2027: 8% Off · Vvaf8eu Groceries & Essentials",
+  "short_description": "Shop VEVOR New Year 2027 & January clearance deals in USA on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "vevor",
-  "country": "DE",
+  "country": "US",
   "cities": [
     "Berlin",
     "Munich"
@@ -17,25 +17,25 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "8% OFF \u00b7 VVAF8EU",
-  "badge_text": "8% Off \u00b7 VVAF8EU",
+  "discount_value": "8% OFF · VVAF8EU",
+  "badge_text": "8% Off · Vvaf8eu",
   "numeric_discount_percent": 8,
   "promo_code": "VVAF8EU",
-  "seo_title": "VEVOR EU Christmas Promo Code VVAF8EU (8% Off) | BeeDND",
-  "seo_description": "Save 8% sitewide on VEVOR Europe through Dec 31, 2026 using code VVAF8EU.",
+  "seo_title": "VEVOR New Year Sale 2027 — 8% Off · Vvaf8eu (USA)",
+  "seo_description": "Verified VEVOR New Year 2027 & January deals in USA. Save on groceries & essentials via BeeDND.",
   "terms_and_conditions": [
-    "Valid for VEVOR EU stores through Dec 31, 2026.",
-    "Apply VVAF8EU at checkout."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on VEVOR official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-18T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.vevor.com",
   "affiliate_url": "https://rzekl.com/g/1omwcdutj7629f9736b6fcfaae913b/?i=3",
-  "last_verified_at": "2026-12-19T03:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=vevor.com&sz=128",

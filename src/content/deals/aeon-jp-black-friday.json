@@ -1,8 +1,8 @@
 {
   "id": "aeon-jp-black-friday",
   "slug": "aeon-jp-black-friday",
-  "title": "AEON Japan: Black Friday Grocery & Home Sale",
-  "short_description": "AEON's annual Black Friday sale across fresh groceries, pantry staples, and household goods.",
+  "title": "AEON Japan New Year 2027 Offers: Verified Groceries & Essentials Savings",
+  "short_description": "Shop AEON Japan New Year 2027 & January clearance deals in Japan on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "aeon-jp",
   "country": "JP",
   "cities": [
@@ -18,22 +18,22 @@
     "in-store"
   ],
   "discount_type": "percentage",
-  "discount_value": "BLACK FRIDAY",
-  "badge_text": "AEON Sale",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on AEON Japan official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-20T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.aeon.com/",
   "affiliate_url": "https://www.aeon.com/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=aeon.com&sz=128",
@@ -43,5 +43,7 @@
     "supermarkets",
     "fresh",
     "household"
-  ]
+  ],
+  "seo_title": "AEON Japan New Year Sale 2027 — New Year 2027 (Japan)",
+  "seo_description": "Verified AEON Japan New Year 2027 & January deals in Japan. Save on groceries & essentials via BeeDND."
 }

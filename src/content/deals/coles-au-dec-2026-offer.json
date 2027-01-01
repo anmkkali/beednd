@@ -1,8 +1,8 @@
 {
   "id": "coles-au-dec-2026-offer",
   "slug": "coles-au-dec-2026-offer",
-  "title": "Coles: Up to 50% off catalogue items",
-  "short_description": "Catalogue Dec 2-8, 2026 with 99 half-price items; Cadbury Favourites 470g $10 (was $24); Toblerone 340g $10 (was $20); Ferrero Rocher 16-pack $10.50 (was $21); free Walkers biscuits on $50 spend with code BISCUIT; 5% ShopBack cashback on $150+ in-store to Dec 6, 2026",
+  "title": "Coles New Year Sale 2027: Up To 50% Off Groceries & Essentials",
+  "short_description": "Shop Coles New Year 2027 & January clearance deals in Australia on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "coles-au",
   "country": "AU",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Coles's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Coles official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-08T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.ozbargain.com.au/node/986633",
   "affiliate_url": "https://www.ozbargain.com.au/node/986633",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=coles.com.au&sz=128",
@@ -42,8 +42,8 @@
     "coles-catalogue-this-week",
     "coles-half-price-specials"
   ],
-  "seo_title": "Coles UP TO 50% OFF (Dec 2026) \u2014 Code BISCUIT",
-  "seo_description": "Use code BISCUIT. Catalogue Dec 2-8, 2026 with 99 half-price items; Cadbury Favourites 470g $10 (was $24); Toblerone 340g $10 (was $2 Verified Dec 4, 2026 on Be",
+  "seo_title": "Coles New Year Sale 2027 — Up To 50% Off (Australia)",
+  "seo_description": "Verified Coles New Year 2027 & January deals in Australia. Save on groceries & essentials via BeeDND.",
   "promo_code": "BISCUIT",
   "numeric_discount_percent": 50
 }

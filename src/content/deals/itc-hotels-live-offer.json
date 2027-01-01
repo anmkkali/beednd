@@ -1,8 +1,8 @@
 {
   "id": "itc-hotels-live-offer",
   "slug": "itc-hotels-live-offer",
-  "title": "ITC Hotels India: \"Season of Escape\" Winter Stays Up to 35% Off",
-  "short_description": "Save flat 15% off on travel & bookings at ITC Hotels (Flat 15%) online in India through 2026-12-31.",
+  "title": "ITC Hotels New Year Sale 2027: Flat 15% Off Travel & Hotel Deals",
+  "short_description": "Shop ITC Hotels New Year 2027 & January clearance deals in India on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "itc-hotels",
   "country": "IN",
   "cities": [],
@@ -18,18 +18,18 @@
   "badge_text": "Flat 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Applies to eligible travel & bookings on ITC Hotels's official storefront (online) through 2026-12-31.",
-    "Markdown applies directly on qualifying items at ITC Hotels with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on ITC Hotels official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.itchotels.com/in/en",
   "affiliate_url": "https://www.itchotels.com/in/en",
-  "last_verified_at": "2026-12-02T20:50:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=itchotels.com&sz=128",
@@ -39,5 +39,7 @@
     "hotels",
     "india",
     "luxury"
-  ]
+  ],
+  "seo_title": "ITC Hotels New Year Sale 2027 — Flat 15% Off (India)",
+  "seo_description": "Verified ITC Hotels New Year 2027 & January deals in India. Save on travel & hotel deals via BeeDND."
 }

@@ -1,0 +1,37 @@
+{
+  "id": "flynas-sa-new-year-2027-flight-deals",
+  "slug": "flynas-sa-new-year-2027-flight-deals",
+  "title": "flynas New Year 2027 Flight Offers: Domestic & International Fares",
+  "short_description": "Book discounted flynas New Year 2027 fares on domestic Saudi Arabia routes and international flights across GCC, Europe, and South Asia.",
+  "brand_id": "flynas",
+  "country": "SA",
+  "cities": ["Riyadh", "Jeddah", "Dammam"],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "online",
+  "channels": ["online"],
+  "discount_type": "percentage",
+  "discount_value": "NEW YEAR FARES",
+  "badge_text": "New Year 2027",
+  "numeric_discount_percent": 0,
+  "terms_and_conditions": [
+    "Fares vary by travel date, seat availability, and route on flynas.com.",
+    "Early booking delivers the lowest base fares during January 2027."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
+  "source_url": "https://www.flynas.com/",
+  "affiliate_url": "https://www.flynas.com/",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=flynas.com&sz=128",
+    "alt": "flynas"
+  },
+  "tags": ["flynas", "sa", "travel-lifestyle", "flights", "new-year-2027"]
+}

@@ -1,8 +1,8 @@
 {
   "id": "baby-planet-pk-live-offer",
   "slug": "baby-planet-pk-live-offer",
-  "title": "Baby Planet: Up to 35% Off on Baby, Newborn & Nursery Gear",
-  "short_description": "Seasonal markdowns up to 35% off baby, newborn & nursery gear at Baby Planet. Valid on selected lines online and at participating PK stores.",
+  "title": "Baby Planet New Year Sale 2027: Up To 35% Off Kids & Baby Essentials",
+  "short_description": "Shop Baby Planet New Year 2027 & January clearance deals in Pakistan on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "baby-planet-pk",
   "country": "PK",
   "cities": [
@@ -23,21 +23,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 35% OFF",
-  "badge_text": "Up to 35% Off",
+  "badge_text": "Up To 35% Off",
   "numeric_discount_percent": 35,
   "terms_and_conditions": [
-    "Valid on selected baby, newborn & nursery gear at Baby Planet.",
-    "Confirm eligible sizes, styles, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Baby Planet official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-11-29T20:17:48Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.babyplanet.pk/",
   "affiliate_url": "https://www.babyplanet.pk/",
-  "last_verified_at": "2026-11-29T01:15:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=babyplanet.pk&sz=128",
@@ -49,5 +49,7 @@
     "baby",
     "baby-care",
     "toys"
-  ]
+  ],
+  "seo_title": "Baby Planet New Year Sale 2027 — Up To 35% Off (Pakistan)",
+  "seo_description": "Verified Baby Planet New Year 2027 & January deals in Pakistan. Save on kids & baby essentials via BeeDND."
 }

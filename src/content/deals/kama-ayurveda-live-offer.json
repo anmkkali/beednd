@@ -1,8 +1,8 @@
 {
   "id": "kama-ayurveda-live-offer",
   "slug": "kama-ayurveda-live-offer",
-  "title": "Kama Ayurveda: Seasonal Offers Sale",
-  "short_description": "Save seasonal sale on beauty & skincare at Kama Ayurveda (Black Friday) online in India through 2026-11-30.",
+  "title": "Kama Ayurveda New Year 2027 Offers: Verified Beauty & Skincare Savings",
+  "short_description": "Shop Kama Ayurveda New Year 2027 & January clearance deals in India on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "kama-ayurveda",
   "country": "IN",
   "cities": [],
@@ -14,22 +14,22 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Applies to eligible beauty & skincare on Kama Ayurveda's official storefront (online) through 2026-11-30.",
-    "Markdown applies directly on qualifying items at Kama Ayurveda with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Kama Ayurveda official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-29T06:53:58Z",
-  "end_date": "2026-11-30T17:36:06Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.kamaayurveda.com/in",
   "affiliate_url": "https://www.kamaayurveda.com/in",
-  "last_verified_at": "2026-11-29T06:53:58Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=kamaayurveda.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Kama Ayurveda New Year Sale 2027 — New Year 2027 (India)",
+  "seo_description": "Verified Kama Ayurveda New Year 2027 & January deals in India. Save on beauty & skincare via BeeDND."
 }

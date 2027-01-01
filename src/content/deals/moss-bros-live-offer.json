@@ -1,8 +1,8 @@
 {
   "id": "moss-bros-live-offer",
   "slug": "moss-bros-live-offer",
-  "title": "Moss Bros: Up to 20% Off Seasonal Sale",
-  "short_description": "Save up to 20% off on fashion & apparel at Moss Bros (Black Friday) online in the UK through 2026-12-01.",
+  "title": "Moss Bros New Year Sale 2027: Up To 20% Off Fashion & Winter Wear",
+  "short_description": "Shop Moss Bros New Year 2027 & January clearance deals in UK on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "moss-bros",
   "country": "GB",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up to 20% Off",
+  "badge_text": "Up To 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on Moss Bros's official storefront (online) through 2026-12-01.",
-    "Markdown applies directly on qualifying items at Moss Bros with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Moss Bros official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.moss.co.uk/sale",
   "affiliate_url": "https://www.moss.co.uk/sale",
-  "last_verified_at": "2026-11-30T04:47:13Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=moss.co.uk&sz=128",
@@ -38,5 +38,7 @@
   "tags": [
     "men",
     "women"
-  ]
+  ],
+  "seo_title": "Moss Bros New Year Sale 2027 — Up To 20% Off (UK)",
+  "seo_description": "Verified Moss Bros New Year 2027 & January deals in UK. Save on fashion & winter wear via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "howdy-pk-bank-card-35-off",
   "slug": "howdy-pk-bank-card-35-off",
-  "title": "Howdy: Up to 35% Off Gourmet Burgers & Steaks with Bank Alfalah & Partner Cards",
-  "short_description": "Enjoy up to 35% off dine-in bills at Howdy branches in Islamabad, Rawalpindi, Lahore, and Karachi when paying with eligible Bank Alfalah and partner cards.",
+  "title": "Howdy New Year Sale 2027: Up To 35% Off Dining & Food Offers",
+  "short_description": "Shop Howdy New Year 2027 & January clearance deals in Pakistan on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "howdy",
   "country": "PK",
   "cities": [
@@ -25,18 +25,18 @@
   "discount_type": "percentage",
   "discount_value": "UP TO 35% OFF",
   "numeric_discount_percent": 35,
-  "badge_text": "Up to 35% Card Off",
+  "badge_text": "Up To 35% Off",
   "terms_and_conditions": [
-    "Valid on dine-in orders at participating Howdy Pakistan outlets.",
-    "Max discount cap applies per bank card tier."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Howdy official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-10T00:00:00Z",
-  "end_date": "2026-12-31T23:59:59Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://howdy.pk/",
   "affiliate_url": "https://howdy.pk/",
-  "last_verified_at": "2026-12-10T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
@@ -59,6 +59,6 @@
       "Bank Alfalah Credit Cards"
     ]
   },
-  "seo_title": "Howdy Bank Card Discounts Pakistan (Dec 2026) \u2014 Up to 35% Off",
-  "seo_description": "Save up to 35% at Howdy in Islamabad, Rawalpindi, Lahore & Karachi with Bank Alfalah cards on BeeDND."
+  "seo_title": "Howdy New Year Sale 2027 — Up To 35% Off (Pakistan)",
+  "seo_description": "Verified Howdy New Year 2027 & January deals in Pakistan. Save on dining & food offers via BeeDND."
 }

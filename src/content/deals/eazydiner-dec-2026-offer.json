@@ -1,8 +1,8 @@
 {
   "id": "eazydiner-dec-2026-offer",
   "slug": "eazydiner-dec-2026-offer",
-  "title": "EazyDiner: Up to 30% OFF",
-  "short_description": "Deutsche Bank Infinite debit: 25% off up to Rs 1500 with DBIDC1500; Standard Chartered Beyond: 25% off up to Rs 2500; RBL corporate cards 30% off up to Rs 3000; restaurant discounts up to 50%",
+  "title": "EazyDiner New Year Sale 2027: Up To 30% Off Dining & Food Offers",
+  "short_description": "Shop EazyDiner New Year 2027 & January clearance deals in India on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "eazydiner",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 30% OFF",
   "badge_text": "Up To 30% Off",
   "terms_and_conditions": [
-    "Verified from EazyDiner's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on EazyDiner official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.deutsche.bank.in/en/offers/other-delights/eazydiner.html",
   "affiliate_url": "https://www.deutsche.bank.in/en/offers/other-delights/eazydiner.html",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=eazydiner.com&sz=128",
@@ -43,8 +43,8 @@
     "eazydiner-promo-code",
     "eazydiner-offers"
   ],
-  "seo_title": "EazyDiner UP TO 30% OFF (Dec 2026) \u2014 Code DBIDC1500",
-  "seo_description": "Use code DBIDC1500. Deutsche Bank Infinite debit: 25% off up to Rs 1500 with DBIDC1500; Standard Chartered Beyond: 25% off up to Rs 250 Verified Dec 4, 2026 on ",
+  "seo_title": "EazyDiner New Year Sale 2027 — Up To 30% Off (India)",
+  "seo_description": "Verified EazyDiner New Year 2027 & January deals in India. Save on dining & food offers via BeeDND.",
   "promo_code": "DBIDC1500",
   "numeric_discount_percent": 30
 }

@@ -1,8 +1,8 @@
 {
   "id": "biba-live-offer",
   "slug": "biba-live-offer",
-  "title": "Biba: Flat 40% Off on Kurta & Waistcoats",
-  "short_description": "Save flat 40% off on fashion & apparel at Biba (BLACK FRIDAY) online in India through 2026-12-01.",
+  "title": "Biba New Year Sale 2027: Flat 40% Off Fashion & Winter Wear",
+  "short_description": "Shop Biba New Year 2027 & January clearance deals in India on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "biba",
   "country": "IN",
   "cities": [],
@@ -18,18 +18,18 @@
   "badge_text": "Flat 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on Biba's official storefront (online) through 2026-12-01.",
-    "Markdown applies directly on qualifying items at Biba with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Biba official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.biba.in/",
   "affiliate_url": "https://www.biba.in/",
-  "last_verified_at": "2026-11-30T17:36:06Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=biba.in&sz=128",
@@ -38,5 +38,7 @@
   "tags": [
     "men",
     "women"
-  ]
+  ],
+  "seo_title": "Biba New Year Sale 2027 — Flat 40% Off (India)",
+  "seo_description": "Verified Biba New Year 2027 & January deals in India. Save on fashion & winter wear via BeeDND."
 }

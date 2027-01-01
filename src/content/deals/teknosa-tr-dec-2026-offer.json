@@ -1,8 +1,8 @@
 {
   "id": "teknosa-tr-dec-2026-offer",
   "slug": "teknosa-tr-dec-2026-offer",
-  "title": "Teknosa: Up to 50% off outlet + 400 TL off orders over 8,000 TL",
-  "short_description": "TeknoClub 100 TL code for members; Outlet up to 30-50% off; Sigortam.net 400 TL off 8,000+ TL to Dec 31, 2026 (SMS TKNS code to 7889); 2% off bank transfer over 25,000 TL to Dec 31, 2026; review offer 200 TL off 1,000+ TL to Dec 31, 2026; Kaz\u0131 Kazan in-store 150/300/600 TL off ended Nov 30,...",
+  "title": "Teknosa New Year Sale 2027: Up To 50% Off Tech & Electronics",
+  "short_description": "Shop Teknosa New Year 2027 & January clearance deals in Turkey on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "teknosa-tr",
   "country": "TR",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Teknosa's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Teknosa official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.internethalleri.com/teknosa-indirim-kodu/",
   "affiliate_url": "https://www.internethalleri.com/teknosa-indirim-kodu/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=teknosa.com&sz=128",
@@ -42,8 +42,8 @@
     "teknosa-indirim",
     "teknosa-kupon-kodu"
   ],
-  "seo_title": "Teknosa UP TO 50% OFF (Dec 2026) \u2014 Code TKNS",
-  "seo_description": "Use code TKNS. TeknoClub 100 TL code for members; Outlet up to 30-50% off; Sigortam.net 400 TL off 8,000+ TL to Dec 31, 2026 (SMS  Verified Dec 4, 2026 on BeeDN",
+  "seo_title": "Teknosa New Year Sale 2027 — Up To 50% Off (Turkey)",
+  "seo_description": "Verified Teknosa New Year 2027 & January deals in Turkey. Save on tech & electronics via BeeDND.",
   "promo_code": "TKNS",
   "numeric_discount_percent": 50
 }

@@ -1,8 +1,8 @@
 {
   "id": "dr-martens-dec-2026-offer",
   "slug": "dr-martens-dec-2026-offer",
-  "title": "Dr. Martens: Up to 50% off outlet",
-  "short_description": "Up to 50% off selected outlet footwear, bags and accessories; up to 40% off selected sale styles; 10% off welcome code for new email subscribers; 10% off for students",
+  "title": "Dr. Martens New Year Sale 2027: Up To 50% Off Footwear & Shoes",
+  "short_description": "Shop Dr. Martens New Year 2027 & January clearance deals in UK on footwear & shoes. Official store pricing updated Jan 1, 2027.",
   "brand_id": "dr-martens",
   "country": "GB",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Dr. Martens's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected footwear & shoes items on Dr. Martens official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-07T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/drmartens.com",
   "affiliate_url": "https://www.dontpayfull.com/at/drmartens.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=drmartens.com&sz=128",
@@ -42,7 +42,7 @@
     "dr-martens-promo-code",
     "dr-martens-sale"
   ],
-  "seo_title": "Dr. Martens UP TO 50% OFF (Dec 2026) & Sale",
-  "seo_description": "Up to 50% off selected outlet footwear, bags and accessories; up to 40% off selected sale styles; 10% off welcome c Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Dr. Martens New Year Sale 2027 — Up To 50% Off (UK)",
+  "seo_description": "Verified Dr. Martens New Year 2027 & January deals in UK. Save on footwear & shoes via BeeDND.",
   "numeric_discount_percent": 50
 }

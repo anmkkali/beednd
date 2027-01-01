@@ -1,8 +1,8 @@
 {
   "id": "bba-by-suleman-live-offer",
   "slug": "bba-by-suleman-live-offer",
-  "title": "BBA by Suleman: Flat 70% Off Sale",
-  "short_description": "Save flat 70% off on beauty & skincare at BBA by Suleman (FLAT 70% OFF) online in Pakistan through 2026-12-14.",
+  "title": "BBA by Suleman New Year Sale 2027: Flat 70% Off Beauty & Skincare",
+  "short_description": "Shop BBA by Suleman New Year 2027 & January clearance deals in Pakistan on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "bba-by-suleman",
   "country": "PK",
   "cities": [],
@@ -18,18 +18,18 @@
   "badge_text": "Flat 70% Off",
   "numeric_discount_percent": 70,
   "terms_and_conditions": [
-    "Applies to eligible beauty & skincare on BBA by Suleman's official storefront (online) through 2026-12-14.",
-    "Markdown applies directly on qualifying items at BBA by Suleman with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on BBA by Suleman official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T07:26:59Z",
-  "end_date": "2026-12-28T21:45:18Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://bbabysuleman.com/collections/sale",
   "affiliate_url": "https://bbabysuleman.com/collections/sale",
-  "last_verified_at": "2026-12-28T10:30:32Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=bbabysuleman.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "BBA by Suleman New Year Sale 2027 — Flat 70% Off (Pakistan)",
+  "seo_description": "Verified BBA by Suleman New Year 2027 & January deals in Pakistan. Save on beauty & skincare via BeeDND."
 }

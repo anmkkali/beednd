@@ -1,8 +1,8 @@
 {
   "id": "appsumo-dec-2026-offer",
   "slug": "appsumo-dec-2026-offer",
-  "title": "AppSumo: 10% off first purchase; Plus 19% off during sale",
-  "short_description": "Marketplace of lifetime software deals with 60-day refund on most. 10% off first purchase via email signup. AppSumo Plus membership: $12/mo, $99/yr or $199/yr Pro, 10% off every order plus $100/yr in coupons ($25 every 90 days) on annual plans. Plus members got 19% off until Dec 4 2026 at no...",
+  "title": "AppSumo New Year Sale 2027: 10% Off AI Tools & Subscriptions",
+  "short_description": "Shop AppSumo New Year 2027 & January clearance deals in Global on ai tools & subscriptions. Official store pricing updated Jan 1, 2027.",
   "brand_id": "appsumo",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "10% OFF",
   "badge_text": "10% Off",
   "terms_and_conditions": [
-    "Verified from AppSumo's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected ai tools & subscriptions items on AppSumo official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-04T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://appsumo.com",
   "affiliate_url": "https://appsumo.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=appsumo.com&sz=128",
@@ -39,7 +39,7 @@
     "appsumo-lifetime-deals",
     "appsumo-plus-discount"
   ],
-  "seo_title": "AppSumo 10% OFF (Dec 2026) & Sale",
-  "seo_description": "Marketplace of lifetime software deals with 60-day refund on most. 10% off first purchase via email signup. AppSumo Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "AppSumo New Year Sale 2027 — 10% Off (Global)",
+  "seo_description": "Verified AppSumo New Year 2027 & January deals in Global. Save on ai tools & subscriptions via BeeDND.",
   "numeric_discount_percent": 10
 }

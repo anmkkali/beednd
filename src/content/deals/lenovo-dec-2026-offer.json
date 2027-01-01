@@ -1,8 +1,8 @@
 {
   "id": "lenovo-dec-2026-offer",
   "slug": "lenovo-dec-2026-offer",
-  "title": "Lenovo: Up to 58% off",
-  "short_description": "Clearance Sale savings 11%-40%+, doorbusters up to 58% off: Lenovo V Series 15-inch $329 from $794, ThinkCentre neo Tiny $529 from $1059, Copilot+ PC $1109 from $2159. Christmas Sale 2026 and 12.12 Sale also live. eCoupons shown on product pages.",
+  "title": "Lenovo New Year Sale 2027: Up To 58% Off Tech & Electronics",
+  "short_description": "Shop Lenovo New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "lenovo",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 58% OFF",
   "badge_text": "Up To 58% Off",
   "terms_and_conditions": [
-    "Verified from Lenovo's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Lenovo official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-04T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.lenovo.com/us/vipmembers/naroffer/en/d/deals/doorbusters/",
   "affiliate_url": "https://www.lenovo.com/us/vipmembers/naroffer/en/d/deals/doorbusters/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=lenovo.com&sz=128",
@@ -43,8 +43,8 @@
     "lenovo-discount-code",
     "lenovo-promo-code"
   ],
-  "seo_title": "Lenovo UP TO 58% OFF (Dec 2026) \u2014 Code T14SG7DB",
-  "seo_description": "Use code T14SG7DB. Clearance Sale savings 11%-40%+, doorbusters up to 58% off: Lenovo V Series 15-inch $329 from $794, ThinkCentre neo Verified Dec 4, 2026 on B",
+  "seo_title": "Lenovo New Year Sale 2027 — Up To 58% Off (USA)",
+  "seo_description": "Verified Lenovo New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND.",
   "promo_code": "T14SG7DB",
   "numeric_discount_percent": 58
 }

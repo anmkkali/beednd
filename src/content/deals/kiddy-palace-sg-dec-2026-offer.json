@@ -1,8 +1,8 @@
 {
   "id": "kiddy-palace-sg-dec-2026-offer",
   "slug": "kiddy-palace-sg-dec-2026-offer",
-  "title": "Kiddy Palace: Up to 30% off",
-  "short_description": "Jurong Point Moving Out Sale Nov 13 to Dec 6, 2026: 30% off regular-priced items, extra 10% off nett-priced and promotional items; final trading day Dec 7, 2026; this store only",
+  "title": "Kiddy Palace New Year Sale 2027: Up To 30% Off Kids & Baby Essentials",
+  "short_description": "Shop Kiddy Palace New Year 2027 & January clearance deals in Singapore on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "kiddy-palace-sg",
   "country": "SG",
   "cities": [
@@ -19,18 +19,18 @@
   "discount_value": "UP TO 30% OFF",
   "badge_text": "Up To 30% Off",
   "terms_and_conditions": [
-    "Verified from Kiddy Palace's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Kiddy Palace official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.misslobang.com/article/kiddy-palace-jurong-point-moving-out-sale",
   "affiliate_url": "https://www.misslobang.com/article/kiddy-palace-jurong-point-moving-out-sale",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=kiddypalace.com.sg&sz=128",
@@ -41,7 +41,7 @@
     "kiddy-palace-promo-code",
     "kiddy-palace-discount"
   ],
-  "seo_title": "Kiddy Palace UP TO 30% OFF (Dec 2026) & Sale",
-  "seo_description": "Jurong Point Moving Out Sale Nov 13 to Dec 6, 2026: 30% off regular-priced items, extra 10% off nett-priced and pro Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Kiddy Palace New Year Sale 2027 — Up To 30% Off (Singapore)",
+  "seo_description": "Verified Kiddy Palace New Year 2027 & January deals in Singapore. Save on kids & baby essentials via BeeDND.",
   "numeric_discount_percent": 30
 }

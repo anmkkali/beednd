@@ -1,8 +1,8 @@
 {
   "id": "wehkamp-nl-black-friday",
   "slug": "wehkamp-nl-black-friday",
-  "title": "Wehkamp Netherlands: December Winter Deals Up to 50% Off",
-  "short_description": "Wehkamp NL December winter deals with up to 50% off fashion, home living, electronics, and holiday gifts across the Netherlands.",
+  "title": "Wehkamp New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Wehkamp New Year 2027 & January clearance deals in Netherlands on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "wehkamp",
   "country": "NL",
   "cities": [
@@ -18,21 +18,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
+  "badge_text": "Up To 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Wehkamp official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-21T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.wehkamp.nl/",
   "affiliate_url": "https://www.wehkamp.nl/",
-  "last_verified_at": "2026-12-01T01:35:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=wehkamp.nl&sz=128",
@@ -46,5 +46,7 @@
     "western",
     "winter",
     "kids"
-  ]
+  ],
+  "seo_title": "Wehkamp New Year Sale 2027 — Up To 50% Off (Netherlands)",
+  "seo_description": "Verified Wehkamp New Year 2027 & January deals in Netherlands. Save on fashion & winter wear via BeeDND."
 }

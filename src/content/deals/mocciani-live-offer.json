@@ -1,8 +1,8 @@
 {
   "id": "mocciani-live-offer",
   "slug": "mocciani-live-offer",
-  "title": "Mocciani: Up to 30% Off Seasonal Sale",
-  "short_description": "Save up to 30% off on footwear & shoes at Mocciani (flat 30%) online in Pakistan through 2026-11-27.",
+  "title": "Mocciani New Year Sale 2027: Up To 30% Off Footwear & Shoes",
+  "short_description": "Shop Mocciani New Year 2027 & January clearance deals in Pakistan on footwear & shoes. Official store pricing updated Jan 1, 2027.",
   "brand_id": "mocciani",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Applies to eligible footwear & shoes on Mocciani's official storefront (online) through 2026-11-27.",
-    "Markdown applies directly on qualifying items at Mocciani with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected footwear & shoes items on Mocciani official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-11-27T21:06:17Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://mocciani.com.pk/",
   "affiliate_url": "https://mocciani.com.pk/",
-  "last_verified_at": "2026-11-27T19:48:38Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=mocciani.com.pk&sz=128",
@@ -45,5 +45,7 @@
     "heels",
     "flats",
     "running"
-  ]
+  ],
+  "seo_title": "Mocciani New Year Sale 2027 — Up To 30% Off (Pakistan)",
+  "seo_description": "Verified Mocciani New Year 2027 & January deals in Pakistan. Save on footwear & shoes via BeeDND."
 }

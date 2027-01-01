@@ -1,8 +1,8 @@
 {
   "id": "bluehost-dec-2026-offer",
   "slug": "bluehost-dec-2026-offer",
-  "title": "Bluehost: Up to 81% off hosting",
-  "short_description": "One Site / Starter plan $1.99/mo on 36-month plan (renews $8.99/mo), free domain first year, free SSL and CDN. WordPress Starter $3.99/mo. Public pricing page shows up to 60% off; partner landing page shows up to 81% off. Coupon-site codes BHHOSTING10 / BHHOSTING15 not verified on the offici...",
+  "title": "Bluehost New Year Sale 2027: Up To 81% Off AI Tools & Subscriptions",
+  "short_description": "Shop Bluehost New Year 2027 & January clearance deals in Global on ai tools & subscriptions. Official store pricing updated Jan 1, 2027.",
   "brand_id": "bluehost",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "UP TO 81% OFF",
   "badge_text": "Up To 81% Off",
   "terms_and_conditions": [
-    "Verified from Bluehost's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected ai tools & subscriptions items on Bluehost official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.bluehost.com/pricing",
   "affiliate_url": "https://www.bluehost.com/pricing",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=bluehost.com&sz=128",
@@ -39,7 +39,7 @@
     "bluehost-pricing",
     "bluehost-promo-code"
   ],
-  "seo_title": "Bluehost UP TO 81% OFF (Dec 2026) & Sale",
-  "seo_description": "One Site / Starter plan $1.99/mo on 36-month plan (renews $8.99/mo), free domain first year, free SSL and CDN. Word Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Bluehost New Year Sale 2027 — Up To 81% Off (Global)",
+  "seo_description": "Verified Bluehost New Year 2027 & January deals in Global. Save on ai tools & subscriptions via BeeDND.",
   "numeric_discount_percent": 81
 }

@@ -1,8 +1,8 @@
 {
   "id": "viovet-live-offer",
   "slug": "viovet-live-offer",
-  "title": "VioVet: Seasonal Sale & Offers",
-  "short_description": "Save seasonal sale on pet food & supplies at VioVet (Black Friday) online in the UK through 2026-12-02.",
+  "title": "VioVet New Year 2027 Offers: Verified Pet Food & Supplies Savings",
+  "short_description": "Shop VioVet New Year 2027 & January clearance deals in UK on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "viovet",
   "country": "GB",
   "cities": [],
@@ -14,22 +14,22 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Applies to eligible pet food & supplies on VioVet's official storefront (online) through 2026-12-02.",
-    "Markdown applies directly on qualifying items at VioVet with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on VioVet official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-02T06:15:09Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.viovet.co.uk/flp/special-offers",
   "affiliate_url": "https://www.viovet.co.uk/flp/special-offers",
-  "last_verified_at": "2026-12-01T08:00:37Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=viovet.co.uk&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "VioVet New Year Sale 2027 — New Year 2027 (UK)",
+  "seo_description": "Verified VioVet New Year 2027 & January deals in UK. Save on pet food & supplies via BeeDND."
 }

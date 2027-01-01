@@ -1,8 +1,8 @@
 {
   "id": "hudsons-bay-ca-live-offer",
   "slug": "hudsons-bay-ca-live-offer",
-  "title": "Hudson's Bay: Up to 50% Off Bay Days & Seasonal Clearance",
-  "short_description": "Verified CA promotion at Hudson's Bay \u2014 up to 50% off bay days & seasonal clearance. Confirm eligible items and checkout terms on the official store.",
+  "title": "Hudson's Bay New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Hudson's Bay New Year 2027 & January clearance deals in Canada on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "hudsons-bay-ca",
   "country": "CA",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
+  "badge_text": "Up To 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Valid on selected items at Hudson's Bay (CA).",
-    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Hudson's Bay official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-12-20T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.thebay.com/c/sale",
   "affiliate_url": "https://www.thebay.com/c/sale",
-  "last_verified_at": "2026-11-29T09:30:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=thebay.com&sz=128",
@@ -43,5 +43,7 @@
     "western",
     "winter",
     "bags"
-  ]
+  ],
+  "seo_title": "Hudson's Bay New Year Sale 2027 — Up To 50% Off (Canada)",
+  "seo_description": "Verified Hudson's Bay New Year 2027 & January deals in Canada. Save on fashion & winter wear via BeeDND."
 }

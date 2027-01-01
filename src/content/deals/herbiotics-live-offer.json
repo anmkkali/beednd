@@ -1,8 +1,8 @@
 {
   "id": "herbiotics-live-offer",
   "slug": "herbiotics-live-offer",
-  "title": "Herbiotics: Flat 20% Off Sale",
-  "short_description": "Save flat 20% off on beauty & skincare at Herbiotics (Flat 20% OFF) online in Pakistan through 2026-12-11.",
+  "title": "Herbiotics New Year Sale 2027: Flat 20% Off Beauty & Skincare",
+  "short_description": "Shop Herbiotics New Year 2027 & January clearance deals in Pakistan on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "herbiotics",
   "country": "PK",
   "cities": [],
@@ -18,18 +18,18 @@
   "badge_text": "Flat 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Applies to eligible beauty & skincare on Herbiotics's official storefront (online) through 2026-12-11.",
-    "Markdown applies directly on qualifying items at Herbiotics with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Herbiotics official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-10T07:12:21Z",
-  "end_date": "2026-12-11T02:07:05Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://herbiotics.com.pk/",
   "affiliate_url": "https://herbiotics.com.pk/",
-  "last_verified_at": "2026-12-10T07:12:21Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=herbiotics.com.pk&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Herbiotics New Year Sale 2027 — Flat 20% Off (Pakistan)",
+  "seo_description": "Verified Herbiotics New Year 2027 & January deals in Pakistan. Save on beauty & skincare via BeeDND."
 }

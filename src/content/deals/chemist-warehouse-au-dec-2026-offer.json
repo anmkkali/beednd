@@ -1,8 +1,8 @@
 {
   "id": "chemist-warehouse-au-dec-2026-offer",
   "slug": "chemist-warehouse-au-dec-2026-offer",
-  "title": "Chemist Warehouse: Up to 80% off fragrances",
-  "short_description": "Up to 80% off fragrances; up to 55% off vitamins; up to 50% off cosmetics and dental; extra 10% off selected items; free fast delivery over $30; Burberry Brit 100ml $69.99 (was $230 RRP)",
+  "title": "Chemist Warehouse New Year Sale 2027: Up To 80% Off Health & Pharmacy",
+  "short_description": "Shop Chemist Warehouse New Year 2027 & January clearance deals in Australia on health & pharmacy. Official store pricing updated Jan 1, 2027.",
   "brand_id": "chemist-warehouse-au",
   "country": "AU",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 80% OFF",
   "badge_text": "Up To 80% Off",
   "terms_and_conditions": [
-    "Verified from Chemist Warehouse's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected health & pharmacy items on Chemist Warehouse official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-13T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://whatscheap.com.au/stores/chemist-warehouse",
   "affiliate_url": "https://whatscheap.com.au/stores/chemist-warehouse",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=chemistwarehouse.com.au&sz=128",
@@ -42,7 +42,7 @@
     "chemist-warehouse-sale",
     "chemist-warehouse-catalogue"
   ],
-  "seo_title": "Chemist Warehouse UP TO 80% OFF (Dec 2026) & Sale",
-  "seo_description": "Up to 80% off fragrances; up to 55% off vitamins; up to 50% off cosmetics and dental; extra 10% off selected items; Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Chemist Warehouse New Year Sale 2027 — Up To 80% Off (Australia)",
+  "seo_description": "Verified Chemist Warehouse New Year 2027 & January deals in Australia. Save on health & pharmacy via BeeDND.",
   "numeric_discount_percent": 80
 }

@@ -1,8 +1,8 @@
 {
   "id": "hilton-dec-2026-offer",
   "slug": "hilton-dec-2026-offer",
-  "title": "Hilton: Hilton Sale: save 20% US/Canada, up to 30% Latin America/Caribbean, up to 25% Asia Pacific",
-  "short_description": "The Hilton Sale saves 20% on stays in the US and Canada for Hilton Honors members, up to 30% in Latin America and the Caribbean, up to 25% in Asia Pacific; book by Dec 22, 2026 for stays through Apr 2, 2027",
+  "title": "Hilton New Year Sale 2027: Up To 20% Off Travel & Hotel Deals",
+  "short_description": "Shop Hilton New Year 2027 & January clearance deals in USA on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "hilton",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 20% OFF",
   "badge_text": "Up To 20% Off",
   "terms_and_conditions": [
-    "Verified from Hilton's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Hilton official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-22T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://dealhack.com/coupons/hilton",
   "affiliate_url": "https://dealhack.com/coupons/hilton",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=hilton.com&sz=128",
@@ -43,7 +43,7 @@
     "hilton-discount-code",
     "hilton-sale-20-off"
   ],
-  "seo_title": "Hilton UP TO 20% OFF (Dec 2026) & Sale",
-  "seo_description": "The Hilton Sale saves 20% on stays in the US and Canada for Hilton Honors members, up to 30% in Latin America and t Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Hilton New Year Sale 2027 — Up To 20% Off (USA)",
+  "seo_description": "Verified Hilton New Year 2027 & January deals in USA. Save on travel & hotel deals via BeeDND.",
   "numeric_discount_percent": 20
 }

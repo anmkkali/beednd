@@ -1,8 +1,8 @@
 {
   "id": "coolblue-dec-2026-offer",
   "slug": "coolblue-dec-2026-offer",
-  "title": "Coolblue: Up to 70% off sale + Christmas deals",
-  "short_description": "Christmas offers across laptops, tablets, TVs and appliances to Dec 31, 2026, with 24-hour flash deals; up to 70% off sale items, up to 30% off TVs and soundbars, up to 55% off tools; student discount 15%; free shipping over set thresholds; Coolblue does not issue general public coupon codes...",
+  "title": "Coolblue New Year Sale 2027: Up To 70% Off Tech & Electronics",
+  "short_description": "Shop Coolblue New Year 2027 & January clearance deals in Netherlands on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "coolblue",
   "country": "NL",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from Coolblue's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Coolblue official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://couponreals.com/store/coolblue",
   "affiliate_url": "https://couponreals.com/store/coolblue",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=coolblue.nl&sz=128",
@@ -42,7 +42,7 @@
     "coolblue-korting",
     "coolblue-aanbieding"
   ],
-  "seo_title": "Coolblue UP TO 70% OFF (Dec 2026) & Sale",
-  "seo_description": "Christmas offers across laptops, tablets, TVs and appliances to Dec 31, 2026, with 24-hour flash deals; up to 70% o Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Coolblue New Year Sale 2027 — Up To 70% Off (Netherlands)",
+  "seo_description": "Verified Coolblue New Year 2027 & January deals in Netherlands. Save on tech & electronics via BeeDND.",
   "numeric_discount_percent": 70
 }

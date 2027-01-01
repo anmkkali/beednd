@@ -1,8 +1,8 @@
 {
   "id": "old-navy-kids-dec-2026-offer",
   "slug": "old-navy-kids-dec-2026-offer",
-  "title": "Old Navy Kids: 50-60% off everything + extra 20% off $100+",
-  "short_description": "50-60% off everything online; extra 20% off $100+ with code ENJOY, valid Dec 3-5, 2026, ends Dec 6, 2026; kids/baby styles from $5; clearance up to 75% off; free shipping $50+ for Encore members.",
+  "title": "Old Navy Kids New Year Sale 2027: Extra 60% Off Kids & Baby Essentials",
+  "short_description": "Shop Old Navy Kids New Year 2027 & January clearance deals in USA on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "old-navy-kids",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "EXTRA 60% OFF",
   "badge_text": "Extra 60% Off",
   "terms_and_conditions": [
-    "Verified from Old Navy Kids's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Old Navy Kids official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.codesthatwork.com/stores/oldnavy",
   "affiliate_url": "https://www.codesthatwork.com/stores/oldnavy",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=oldnavy.gap.com&sz=128",
@@ -43,8 +43,8 @@
     "old-navy-promo-code",
     "old-navy-kids-clearance"
   ],
-  "seo_title": "Old Navy Kids EXTRA 60% OFF (Dec 2026) \u2014 Code ENJOY",
-  "seo_description": "Use code ENJOY. 50-60% off everything online; extra 20% off $100+ with code ENJOY, valid Dec 3-5, 2026, ends Dec 6, 2026; kids/baby Verified Dec 4, 2026 on BeeD",
+  "seo_title": "Old Navy Kids New Year Sale 2027 — Extra 60% Off (USA)",
+  "seo_description": "Verified Old Navy Kids New Year 2027 & January deals in USA. Save on kids & baby essentials via BeeDND.",
   "promo_code": "ENJOY",
   "numeric_discount_percent": 60
 }

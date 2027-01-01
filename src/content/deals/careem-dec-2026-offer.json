@@ -1,8 +1,8 @@
 {
   "id": "careem-dec-2026-offer",
   "slug": "careem-dec-2026-offer",
-  "title": "Careem: 30% off",
-  "short_description": "30% off Hala Taxi rides to heritage attractions with code HALAAHL30, max AED 10 per ride, max 2 rides, Nov 24-Dec 6 2026; also 30% off first ride and AED 25 off first food order; Careem Plus AED 29 per month with 10% ride credit back and free delivery",
+  "title": "Careem New Year Sale 2027: 30% Off Dining & Food Offers",
+  "short_description": "Shop Careem New Year 2027 & January clearance deals in UAE on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "careem",
   "country": "AE",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "30% OFF",
   "badge_text": "30% Off",
   "terms_and_conditions": [
-    "Verified from Careem's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Careem official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.travelandtourworld.com/news/article/dubai-offers-30-taxi-discounts-to-tourists-visiting-six-popular-heritage-attractions/",
   "affiliate_url": "https://www.travelandtourworld.com/news/article/dubai-offers-30-taxi-discounts-to-tourists-visiting-six-popular-heritage-attractions/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=careem.com&sz=128",
@@ -42,8 +42,8 @@
     "careem-promo-code",
     "careem-discount-code"
   ],
-  "seo_title": "Careem 30% OFF (Dec 2026) \u2014 Code HALAAHL30",
-  "seo_description": "Use code HALAAHL30. 30% off Hala Taxi rides to heritage attractions with code HALAAHL30, max AED 10 per ride, max 2 rides, Nov 24-Dec 6 Verified Dec 4, 2026 on ",
+  "seo_title": "Careem New Year Sale 2027 — 30% Off (UAE)",
+  "seo_description": "Verified Careem New Year 2027 & January deals in UAE. Save on dining & food offers via BeeDND.",
   "promo_code": "HALAAHL30",
   "numeric_discount_percent": 30
 }

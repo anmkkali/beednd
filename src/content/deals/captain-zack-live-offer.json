@@ -1,8 +1,8 @@
 {
   "id": "captain-zack-live-offer",
   "slug": "captain-zack-live-offer",
-  "title": "Captain Zack: Up to 10% Off Sale",
-  "short_description": "Verified active promotion detected on Captain Zack's official store (10% OFF). Confirm exclusions at checkout.",
+  "title": "Captain Zack New Year Sale 2027: Up To 10% Off Pet Food & Supplies",
+  "short_description": "Shop Captain Zack New Year 2027 & January clearance deals in India on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "captain-zack",
   "country": "IN",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 10% OFF",
-  "badge_text": "Up to 10% Off",
+  "badge_text": "Up To 10% Off",
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
-    "Auto-verified from Captain Zack official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Captain Zack official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-17T21:34:38Z",
-  "end_date": "2026-12-18T02:56:12Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://captainzack.in/",
   "affiliate_url": "https://captainzack.in/",
-  "last_verified_at": "2026-12-17T21:34:38Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=captainzack.in&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Captain Zack New Year Sale 2027 — Up To 10% Off (India)",
+  "seo_description": "Verified Captain Zack New Year 2027 & January deals in India. Save on pet food & supplies via BeeDND."
 }

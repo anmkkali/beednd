@@ -1,8 +1,8 @@
 {
   "id": "loblaws-ca-live-offer",
   "slug": "loblaws-ca-live-offer",
-  "title": "Loblaws: Weekly Flyer Specials & PC Optimum Groceries",
-  "short_description": "Verified CA promotion at Loblaws \u2014 weekly flyer specials & pc optimum groceries. Confirm eligible items and checkout terms on the official store.",
+  "title": "Loblaws New Year Sale 2027: Up To 30% Off Groceries & Essentials",
+  "short_description": "Shop Loblaws New Year 2027 & January clearance deals in Canada on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "loblaws-ca",
   "country": "CA",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Valid on selected items at Loblaws (CA).",
-    "Confirm final discount, exclusions, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Loblaws official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.loblaws.ca/deals",
   "affiliate_url": "https://www.loblaws.ca/deals",
-  "last_verified_at": "2026-11-29T09:30:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=loblaws.ca&sz=128",
@@ -38,5 +38,7 @@
   "tags": [
     "groceries",
     "all-items"
-  ]
+  ],
+  "seo_title": "Loblaws New Year Sale 2027 — Up To 30% Off (Canada)",
+  "seo_description": "Verified Loblaws New Year 2027 & January deals in Canada. Save on groceries & essentials via BeeDND."
 }

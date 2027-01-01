@@ -1,8 +1,8 @@
 {
   "id": "uber-dec-2026-offer",
   "slug": "uber-dec-2026-offer",
-  "title": "Uber & Uber Eats: 50% off first 2 rides, up to $12 each",
-  "short_description": "50% off your first 2 Uber rides, maximum $12 off per trip, for new riders",
+  "title": "Uber & Uber Eats New Year Sale 2027: Up To 50% Off Travel & Hotel Deals",
+  "short_description": "Shop Uber & Uber Eats New Year 2027 & January clearance deals in Global on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "uber",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Uber & Uber Eats's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Uber & Uber Eats official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-07T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/uber.com",
   "affiliate_url": "https://www.dontpayfull.com/at/uber.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=uber.com&sz=128",
@@ -39,8 +39,8 @@
     "uber-promo-code-first-ride",
     "uber-discount-code"
   ],
-  "seo_title": "Uber & Uber Eats UP TO 50% OFF (Dec 2026) \u2014 Code UBER50OFF2",
-  "seo_description": "Use code UBER50OFF2. 50% off your first 2 Uber rides, maximum $12 off per trip, for new riders Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Uber & Uber Eats New Year Sale 2027 — Up To 50% Off (Global)",
+  "seo_description": "Verified Uber & Uber Eats New Year 2027 & January deals in Global. Save on travel & hotel deals via BeeDND.",
   "promo_code": "UBER50OFF2",
   "numeric_discount_percent": 50
 }

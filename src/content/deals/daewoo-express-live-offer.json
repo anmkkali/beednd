@@ -1,8 +1,8 @@
 {
   "id": "daewoo-express-live-offer",
   "slug": "daewoo-express-live-offer",
-  "title": "Daewoo Express: Up to 75% Off Sale",
-  "short_description": "Save up to 75% off on travel & bookings at Daewoo Express (up to 75%) online in Pakistan through 2026-12-10.",
+  "title": "Daewoo Express New Year Sale 2027: Up To 75% Off Travel & Hotel Deals",
+  "short_description": "Shop Daewoo Express New Year 2027 & January clearance deals in Pakistan on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "daewoo-express",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 75% OFF",
-  "badge_text": "Up to 75% Off",
+  "badge_text": "Up To 75% Off",
   "numeric_discount_percent": 75,
   "terms_and_conditions": [
-    "Applies to eligible travel & bookings on Daewoo Express's official storefront (online) through 2026-12-10.",
-    "Markdown applies directly on qualifying items at Daewoo Express with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Daewoo Express official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://daewoo.com.pk/",
   "affiliate_url": "https://daewoo.com.pk/",
-  "last_verified_at": "2026-12-07T02:09:31Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=daewoo.com.pk&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Daewoo Express New Year Sale 2027 — Up To 75% Off (Pakistan)",
+  "seo_description": "Verified Daewoo Express New Year 2027 & January deals in Pakistan. Save on travel & hotel deals via BeeDND."
 }

@@ -1,8 +1,8 @@
 {
   "id": "ultrahuman-live-offer",
   "slug": "ultrahuman-live-offer",
-  "title": "Ultrahuman Ring AIR: Zero Subscription + Launch Offers",
-  "short_description": "Verified active offer from Ultrahuman. Click through to the official Ultrahuman page to view current markdowns and eligibility.",
+  "title": "Ultrahuman New Year Sale 2027: Up To 15% Off Beauty & Skincare",
+  "short_description": "Shop Ultrahuman New Year 2027 & January clearance deals in Global on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "ultrahuman",
   "country": "GLOBAL",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 15% OFF",
-  "badge_text": "Up to 15% Off",
+  "badge_text": "Up To 15% Off",
   "numeric_discount_percent": 15,
   "terms_and_conditions": [
-    "Verified from Ultrahuman's official offer page.",
-    "Confirm final pricing, stock, and terms at checkout."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Ultrahuman official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-29T23:07:15Z",
-  "end_date": "2026-11-30T04:47:13Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.ultrahuman.com/ring/",
   "affiliate_url": "https://www.ultrahuman.com/ring/",
-  "last_verified_at": "2026-11-29T23:07:15Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=ultrahuman.com",
@@ -39,5 +39,7 @@
     "health-tech",
     "smart-ring",
     "wearables"
-  ]
+  ],
+  "seo_title": "Ultrahuman New Year Sale 2027 — Up To 15% Off (Global)",
+  "seo_description": "Verified Ultrahuman New Year 2027 & January deals in Global. Save on beauty & skincare via BeeDND."
 }

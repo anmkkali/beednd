@@ -1,8 +1,8 @@
 {
   "id": "pet-lovers-centre-dec-2026-offer",
   "slug": "pet-lovers-centre-dec-2026-offer",
-  "title": "Pet Lovers Centre: 10% Off First Order",
-  "short_description": "10% off first order for new customers; 20% off select pet toys and accessories; DBS/POSB cardmembers 3% off regular-priced items min S$15 to Dec 31, 2026",
+  "title": "Pet Lovers Centre New Year Sale 2027: 10% Off Pet Food & Supplies",
+  "short_description": "Shop Pet Lovers Centre New Year 2027 & January clearance deals in Singapore on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "pet-lovers-centre",
   "country": "SG",
   "cities": [
@@ -19,18 +19,18 @@
   "discount_value": "10% OFF",
   "badge_text": "10% Off",
   "terms_and_conditions": [
-    "Verified from Pet Lovers Centre's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Pet Lovers Centre official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.picodi.com/sg/pet-lovers-centre",
   "affiliate_url": "https://www.picodi.com/sg/pet-lovers-centre",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=petloverscentre.com&sz=128",
@@ -41,7 +41,7 @@
     "pet-lovers-centre-discount",
     "pet-lovers-centre-singapore-promotion"
   ],
-  "seo_title": "Pet Lovers Centre 10% OFF (Dec 2026) & Sale",
-  "seo_description": "10% off first order for new customers; 20% off select pet toys and accessories; DBS/POSB cardmembers 3% off regular Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Pet Lovers Centre New Year Sale 2027 — 10% Off (Singapore)",
+  "seo_description": "Verified Pet Lovers Centre New Year 2027 & January deals in Singapore. Save on pet food & supplies via BeeDND.",
   "numeric_discount_percent": 10
 }

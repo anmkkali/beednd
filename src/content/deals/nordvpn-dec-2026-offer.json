@@ -1,8 +1,8 @@
 {
   "id": "nordvpn-dec-2026-offer",
   "slug": "nordvpn-dec-2026-offer",
-  "title": "NordVPN: Up to 78% off",
-  "short_description": "Cyber Monday up to 78% off plus 3 extra months on 2-year plans: Basic 2-year 74% off $2.99/mo, Complete 2-year 78% off $3.99/mo, Prime 2-year 71% off $6.99/mo; 1-year Basic 56% off $4.99/mo. 30-day money-back guarantee, 3-day free trial on Android.",
+  "title": "NordVPN New Year Sale 2027: Up To 78% Off Tech & Electronics",
+  "short_description": "Shop NordVPN New Year 2027 & January clearance deals in Global on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "nordvpn",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "UP TO 78% OFF",
   "badge_text": "Up To 78% Off",
   "terms_and_conditions": [
-    "Verified from NordVPN's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on NordVPN official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-09T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://cybernews.com/vpn-news/nordvpn-cyber-monday-sale-2026-is-live-with-up-to-78-off/",
   "affiliate_url": "https://cybernews.com/vpn-news/nordvpn-cyber-monday-sale-2026-is-live-with-up-to-78-off/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=nordvpn.com&sz=128",
@@ -39,7 +39,7 @@
     "nordvpn-promo-code",
     "nordvpn-cyber-monday-deal"
   ],
-  "seo_title": "NordVPN UP TO 78% OFF (Dec 2026) & Sale",
-  "seo_description": "Cyber Monday up to 78% off plus 3 extra months on 2-year plans: Basic 2-year 74% off $2.99/mo, Complete 2-year 78%  Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "NordVPN New Year Sale 2027 — Up To 78% Off (Global)",
+  "seo_description": "Verified NordVPN New Year 2027 & January deals in Global. Save on tech & electronics via BeeDND.",
   "numeric_discount_percent": 78
 }

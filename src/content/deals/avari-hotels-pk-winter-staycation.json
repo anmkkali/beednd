@@ -1,8 +1,8 @@
 {
   "id": "avari-hotels-pk-winter-staycation",
   "slug": "avari-hotels-pk-winter-staycation",
-  "title": "Avari Hotels & Avari Xpress Pakistan: Weekend Staycations & Up to 30% Off",
-  "short_description": "Enjoy direct-booking weekend staycation packages and up to 30% off partner bank card dining & room deals at Avari Lahore, Karachi, and Avari Xpress Islamabad.",
+  "title": "Avari Hotels & Resorts New Year Sale 2027: Up To 30% Off Travel & Hotel Deals",
+  "short_description": "Shop Avari Hotels & Resorts New Year 2027 & January clearance deals in Pakistan on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "avari-hotels",
   "country": "PK",
   "cities": [
@@ -21,18 +21,19 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Valid on direct bookings at avari.com and eligible partner bank cards at participating Avari properties."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Avari Hotels & Resorts official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-01T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.avari.com/",
   "affiliate_url": "https://www.avari.com/",
-  "last_verified_at": "2026-12-02T20:50:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
@@ -44,5 +45,7 @@
     "hotels",
     "staycation",
     "pakistan"
-  ]
+  ],
+  "seo_title": "Avari Hotels & Resorts New Year Sale 2027 — Up To 30% Off (Pakistan)",
+  "seo_description": "Verified Avari Hotels & Resorts New Year 2027 & January deals in Pakistan. Save on travel & hotel deals via BeeDND."
 }

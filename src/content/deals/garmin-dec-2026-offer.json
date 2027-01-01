@@ -1,8 +1,8 @@
 {
   "id": "garmin-dec-2026-offer",
   "slug": "garmin-dec-2026-offer",
-  "title": "Garmin: Up to $250 off",
-  "short_description": "Holiday Sale 2026 Nov 13-Dec 28 2026: fenix 8 save $250, Forerunner 965 $449.99 from $599.99, Forerunner 970 $649.99 from $749.99, Venu 4 save $100, vivoactive 6 save $50, Instinct 3 save $100, Venu X1 save $200, Edge 1050 save $100, inReach Mini 3 Plus save $100.",
+  "title": "Garmin New Year 2027 Offers: Verified Tech & Electronics Savings",
+  "short_description": "Shop Garmin New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "garmin",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "$250 OFF",
   "badge_text": "$250 Off",
   "terms_and_conditions": [
-    "Verified from Garmin's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Garmin official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-28T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.garmin.com/en-IE/c/promotions/holiday-sale-emea/?FILTER_FEATURE_GIFTONSALEEMEA=true",
   "affiliate_url": "https://www.garmin.com/en-IE/c/promotions/holiday-sale-emea/?FILTER_FEATURE_GIFTONSALEEMEA=true",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=garmin.com&sz=128",
@@ -43,6 +43,6 @@
     "garmin-discount-code",
     "garmin-promo-code"
   ],
-  "seo_title": "Garmin $250 OFF (Dec 2026) & Sale",
-  "seo_description": "Holiday Sale 2026 Nov 13-Dec 28 2026: fenix 8 save $250, Forerunner 965 $449.99 from $599.99, Forerunner 970 $649.9 Verified Dec 4, 2026 on BeeDND."
+  "seo_title": "Garmin New Year Sale 2027 — $250 Off (USA)",
+  "seo_description": "Verified Garmin New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND."
 }

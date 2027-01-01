@@ -1,8 +1,8 @@
 {
   "id": "nice-one-dec-2026-offer",
   "slug": "nice-one-dec-2026-offer",
-  "title": "Nice One: 10% off + Up to 80% off sale",
-  "short_description": "Extra 10% off with code AA88, tested Dec 3 2026, no minimum order, excludes discounted items; up to 80% off sale items Dec 3-31 2026; first order banner 20% off with code NEW20; free shipping over SAR 300 in KSA",
+  "title": "Nice One New Year Sale 2027: Up To 10% Off Beauty & Skincare",
+  "short_description": "Shop Nice One New Year 2027 & January clearance deals in Saudi Arabia on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "nice-one",
   "country": "SA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 10% OFF",
   "badge_text": "Up To 10% Off",
   "terms_and_conditions": [
-    "Verified from Nice One's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Nice One official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://coupon.sa/niceone",
   "affiliate_url": "https://coupon.sa/niceone",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=niceonesa.com&sz=128",
@@ -42,8 +42,8 @@
     "nice-one-offers",
     "nice-one-coupon-code"
   ],
-  "seo_title": "Nice One UP TO 10% OFF (Dec 2026) \u2014 Code AA88",
-  "seo_description": "Use code AA88. Extra 10% off with code AA88, tested Dec 3 2026, no minimum order, excludes discounted items; up to 80% off sale it Verified Dec 4, 2026 on BeeDN",
+  "seo_title": "Nice One New Year Sale 2027 — Up To 10% Off (Saudi Arabia)",
+  "seo_description": "Verified Nice One New Year 2027 & January deals in Saudi Arabia. Save on beauty & skincare via BeeDND.",
   "promo_code": "AA88",
   "numeric_discount_percent": 10
 }

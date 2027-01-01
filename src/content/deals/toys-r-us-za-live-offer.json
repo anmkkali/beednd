@@ -1,8 +1,8 @@
 {
   "id": "toys-r-us-za-live-offer",
   "slug": "toys-r-us-za-live-offer",
-  "title": "Toys R Us ZA: Up to 25% Off on Toys, Games & Learning Kits",
-  "short_description": "Seasonal markdowns up to 25% off toys, games & learning kits at Toys R Us ZA. Valid on selected lines online and at participating ZA stores.",
+  "title": "Toys R Us ZA New Year Sale 2027: Up To 25% Off Kids & Baby Essentials",
+  "short_description": "Shop Toys R Us ZA New Year 2027 & January clearance deals in South Africa on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "toys-r-us-za",
   "country": "ZA",
   "cities": [
@@ -20,21 +20,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
+  "badge_text": "Up To 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Valid on selected toys, games & learning kits at Toys R Us ZA.",
-    "Confirm eligible sizes, styles, and delivery thresholds on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on Toys R Us ZA official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-11-29T06:53:58Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.toysrus.co.za/",
   "affiliate_url": "https://www.toysrus.co.za/",
-  "last_verified_at": "2026-11-29T01:15:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=toysrus.co.za&sz=128",
@@ -44,5 +44,7 @@
     "baby-newborn",
     "toys",
     "kids-shoes-school"
-  ]
+  ],
+  "seo_title": "Toys R Us ZA New Year Sale 2027 — Up To 25% Off (South Africa)",
+  "seo_description": "Verified Toys R Us ZA New Year 2027 & January deals in South Africa. Save on kids & baby essentials via BeeDND."
 }

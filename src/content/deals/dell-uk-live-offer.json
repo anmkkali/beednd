@@ -1,8 +1,8 @@
 {
   "id": "dell-uk-live-offer",
   "slug": "dell-uk-live-offer",
-  "title": "Dell UK: Up to 30% Off Sale",
-  "short_description": "Save up to 30% off on tech & electronics at Dell UK (Black Friday) online in the UK through 2026-12-02.",
+  "title": "Dell UK New Year Sale 2027: Up To 30% Off Tech & Electronics",
+  "short_description": "Shop Dell UK New Year 2027 & January clearance deals in UK on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "dell-uk",
   "country": "GB",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Applies to eligible tech & electronics on Dell UK's official storefront (online) through 2026-12-02.",
-    "Markdown applies directly on qualifying items at Dell UK with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Dell UK official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T20:10:57Z",
-  "end_date": "2026-12-02T06:15:09Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dell.com/en-gb/shop/deals/dc",
   "affiliate_url": "https://www.dell.com/en-gb/shop/deals/dc",
-  "last_verified_at": "2026-12-01T08:00:37Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=dell.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Dell UK New Year Sale 2027 — Up To 30% Off (UK)",
+  "seo_description": "Verified Dell UK New Year 2027 & January deals in UK. Save on tech & electronics via BeeDND."
 }

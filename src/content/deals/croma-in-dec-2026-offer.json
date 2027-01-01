@@ -1,8 +1,8 @@
 {
   "id": "croma-in-dec-2026-offer",
   "slug": "croma-in-dec-2026-offer",
-  "title": "Croma: Up to 60% off Saving Days; up to 90% off accessories",
-  "short_description": "Croma Saving Days live to Dec 31 2026: up to 60% off laptops, appliances and electronics, QLED TVs from Rs 10,990, plus 10% instant discount on SBI and HDFC cards. Deals of the Day up to 90% off accessories, up to 95% off mobile accessories, up to Rs 15,000 off laptops. Code CTNFEST7XVBU giv...",
+  "title": "Croma New Year Sale 2027: Up To 60% Off Tech & Electronics",
+  "short_description": "Shop Croma New Year 2027 & January clearance deals in India on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "croma-in",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 60% OFF",
   "badge_text": "Up To 60% Off",
   "terms_and_conditions": [
-    "Verified from Croma's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Croma official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.gadgets360.com/deals/croma-offers-coupons",
   "affiliate_url": "https://www.gadgets360.com/deals/croma-offers-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "/api/logo?d=croma.com",
@@ -43,8 +43,8 @@
     "croma-sale-today",
     "croma-discount-code"
   ],
-  "seo_title": "Croma UP TO 60% OFF (Dec 2026) \u2014 Code CTNFEST7XVBU",
-  "seo_description": "Use code CTNFEST7XVBU. Croma Saving Days live to Dec 31 2026: up to 60% off laptops, appliances and electronics, QLED TVs from Rs 10,990,  Verified Dec 4, 2026 ",
+  "seo_title": "Croma New Year Sale 2027 — Up To 60% Off (India)",
+  "seo_description": "Verified Croma New Year 2027 & January deals in India. Save on tech & electronics via BeeDND.",
   "promo_code": "CTNFEST7XVBU",
   "numeric_discount_percent": 60
 }

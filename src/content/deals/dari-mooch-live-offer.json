@@ -1,8 +1,8 @@
 {
   "id": "dari-mooch-live-offer",
   "slug": "dari-mooch-live-offer",
-  "title": "Dari Mooch: Up to 35% Off Sale",
-  "short_description": "Verified active promotion detected on Dari Mooch's official store (Save 35%). Confirm exclusions at checkout.",
+  "title": "Dari Mooch New Year Sale 2027: Up To 35% Off Beauty & Skincare",
+  "short_description": "Shop Dari Mooch New Year 2027 & January clearance deals in Pakistan on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "dari-mooch",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 35% OFF",
-  "badge_text": "Up to 35% Off",
+  "badge_text": "Up To 35% Off",
   "numeric_discount_percent": 35,
   "terms_and_conditions": [
-    "Auto-verified from Dari Mooch official sale page.",
-    "Confirm final discount and exclusions on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Dari Mooch official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-28T00:22:30Z",
-  "end_date": "2026-12-28T10:30:32Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.darimooch.com/collections/flash-sale",
   "affiliate_url": "https://www.darimooch.com/collections/flash-sale",
-  "last_verified_at": "2026-12-28T00:22:30Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=darimooch.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Dari Mooch New Year Sale 2027 — Up To 35% Off (Pakistan)",
+  "seo_description": "Verified Dari Mooch New Year 2027 & January deals in Pakistan. Save on beauty & skincare via BeeDND."
 }

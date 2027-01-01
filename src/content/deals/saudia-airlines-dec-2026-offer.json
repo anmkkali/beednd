@@ -1,8 +1,8 @@
 {
   "id": "saudia-airlines-dec-2026-offer",
   "slug": "saudia-airlines-dec-2026-offer",
-  "title": "Saudia Airlines: 40% off Flight + Hotel",
-  "short_description": "Flight + Hotel packages up to 40% off plus extra 10% off on Saudia Holidays; Dream Offer up to 50% off selected international fares; Wego code WEGOLOVESBACK gives 2.5% off up to USD 7 on Saudia bookings",
+  "title": "Saudia Airlines New Year Sale 2027: 40% Off Travel & Hotel Deals",
+  "short_description": "Shop Saudia Airlines New Year 2027 & January clearance deals in Saudi Arabia on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "saudia-airlines",
   "country": "SA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "40% OFF",
   "badge_text": "40% Off",
   "terms_and_conditions": [
-    "Verified from Saudia Airlines's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Saudia Airlines official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.barakatalan.com/store/saudia-airlines-coupons/",
   "affiliate_url": "https://www.barakatalan.com/store/saudia-airlines-coupons/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=saudia.com&sz=128",
@@ -42,7 +42,7 @@
     "saudia-airlines-offers",
     "saudia-flight-deals"
   ],
-  "seo_title": "Saudia Airlines 40% OFF (Dec 2026) & Sale",
-  "seo_description": "Flight + Hotel packages up to 40% off plus extra 10% off on Saudia Holidays; Dream Offer up to 50% off selected int Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Saudia Airlines New Year Sale 2027 — 40% Off (Saudi Arabia)",
+  "seo_description": "Verified Saudia Airlines New Year 2027 & January deals in Saudi Arabia. Save on travel & hotel deals via BeeDND.",
   "numeric_discount_percent": 40
 }

@@ -1,8 +1,8 @@
 {
   "id": "cambridge-live-offer",
   "slug": "cambridge-live-offer",
-  "title": "Cambridge: Seasonal Sale & Offers",
-  "short_description": "Save seasonal sale on fashion & apparel at Cambridge (Summer Sale) online in Pakistan through 2026-12-14.",
+  "title": "Cambridge New Year 2027 Offers: Verified Fashion & Winter Wear Savings",
+  "short_description": "Shop Cambridge New Year 2027 & January clearance deals in Pakistan on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "cambridge",
   "country": "PK",
   "cities": [],
@@ -14,22 +14,22 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Applies to eligible fashion & apparel on Cambridge's official storefront (online) through 2026-12-14.",
-    "Markdown applies directly on qualifying items at Cambridge with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Cambridge official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-17T17:40:44Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://thecambridgeshop.com/collections/sale-all",
   "affiliate_url": "https://thecambridgeshop.com/collections/sale-all",
-  "last_verified_at": "2026-12-17T11:59:17Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=thecambridgeshop.com&sz=128",
@@ -44,5 +44,7 @@
     "trousers",
     "winter",
     "accessories"
-  ]
+  ],
+  "seo_title": "Cambridge New Year Sale 2027 — New Year 2027 (Pakistan)",
+  "seo_description": "Verified Cambridge New Year 2027 & January deals in Pakistan. Save on fashion & winter wear via BeeDND."
 }

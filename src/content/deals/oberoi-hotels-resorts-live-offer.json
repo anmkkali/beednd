@@ -1,8 +1,8 @@
 {
   "id": "oberoi-hotels-resorts-live-offer",
   "slug": "oberoi-hotels-resorts-live-offer",
-  "title": "Oberoi Hotels & Resorts: Seasonal Sale & Offers",
-  "short_description": "Save seasonal sale on travel & bookings at Oberoi Hotels & Resorts (Promo Code) online in India through 2026-12-31.",
+  "title": "Oberoi Hotels & Resorts New Year 2027 Offers: Verified Travel & Hotel Deals Savings",
+  "short_description": "Shop Oberoi Hotels & Resorts New Year 2027 & January clearance deals in India on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "oberoi-hotels-resorts",
   "country": "IN",
   "cities": [],
@@ -14,22 +14,22 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "SEASONAL SALE",
-  "badge_text": "Sale Live",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Applies to eligible travel & bookings on Oberoi Hotels & Resorts's official storefront (online) through 2026-12-31.",
-    "Markdown applies directly on qualifying items at Oberoi Hotels & Resorts with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Oberoi Hotels & Resorts official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.oberoihotels.com/",
   "affiliate_url": "https://www.oberoihotels.com/",
-  "last_verified_at": "2026-12-02T20:50:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=oberoihotels.com&sz=128",
@@ -39,5 +39,7 @@
     "hotels",
     "india",
     "luxury"
-  ]
+  ],
+  "seo_title": "Oberoi Hotels & Resorts New Year Sale 2027 — New Year 2027 (India)",
+  "seo_description": "Verified Oberoi Hotels & Resorts New Year 2027 & January deals in India. Save on travel & hotel deals via BeeDND."
 }

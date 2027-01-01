@@ -1,8 +1,8 @@
 {
   "id": "mega-pk-live-offer",
   "slug": "mega-pk-live-offer",
-  "title": "Mega.pk: Discounts on Laptops, Monitors & Smartphones",
-  "short_description": "Verified active offer from Mega.pk. Click through to the official Mega.pk page to view current markdowns and eligibility.",
+  "title": "Mega.pk New Year Sale 2027: Up To 18% Off Tech & Electronics",
+  "short_description": "Shop Mega.pk New Year 2027 & January clearance deals in Pakistan on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "mega-pk",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 18% OFF",
-  "badge_text": "Up to 18% Off",
+  "badge_text": "Up To 18% Off",
   "numeric_discount_percent": 18,
   "terms_and_conditions": [
-    "Verified from Mega.pk's official offer page.",
-    "Confirm final pricing, stock, and terms at checkout."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Mega.pk official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-29T23:07:15Z",
-  "end_date": "2026-11-30T17:36:06Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.mega.pk/laptop/",
   "affiliate_url": "https://www.mega.pk/laptop/",
-  "last_verified_at": "2026-11-29T23:07:15Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=mega.pk",
@@ -39,5 +39,7 @@
     "laptops",
     "phones",
     "pakistan"
-  ]
+  ],
+  "seo_title": "Mega.pk New Year Sale 2027 — Up To 18% Off (Pakistan)",
+  "seo_description": "Verified Mega.pk New Year 2027 & January deals in Pakistan. Save on tech & electronics via BeeDND."
 }

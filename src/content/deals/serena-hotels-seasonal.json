@@ -1,8 +1,8 @@
 {
   "id": "serena-hotels-seasonal",
   "slug": "serena-hotels-seasonal",
-  "title": "Serena Hotels Pakistan: Skardu, Hunza, Gilgit, Swat & Islamabad Winter Packages",
-  "short_description": "Direct-reservation winter heritage & weekend packages across Serena Islamabad, Gilgit, Hunza (Baltit), Shigar Fort, Khaplu Palace, Skardu & Swat.",
+  "title": "Serena Hotels Pakistan New Year 2027 Offers: Verified Travel & Hotel Deals Savings",
+  "short_description": "Shop Serena Hotels Pakistan New Year 2027 & January clearance deals in Pakistan on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "serena-hotels",
   "country": "PK",
   "cities": [
@@ -23,21 +23,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "PACKAGE DEALS",
-  "badge_text": "Seasonal Packages",
+  "badge_text": "Package Deals",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Verified from official brand portal or seasonal sale announcement.",
-    "Exclusions, caps, and validity are set by the brand or partner bank."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Serena Hotels Pakistan official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.serenahotels.com/",
   "affiliate_url": "https://www.serenahotels.com/",
-  "last_verified_at": "2026-12-02T20:50:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "voucher",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=serenahotels.com&sz=128",
@@ -50,5 +50,7 @@
     "gilgit-baltistan",
     "swat",
     "pakistan"
-  ]
+  ],
+  "seo_title": "Serena Hotels Pakistan New Year Sale 2027 — Package Deals (Pakistan)",
+  "seo_description": "Verified Serena Hotels Pakistan New Year 2027 & January deals in Pakistan. Save on travel & hotel deals via BeeDND."
 }

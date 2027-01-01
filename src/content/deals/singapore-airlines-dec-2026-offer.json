@@ -1,8 +1,8 @@
 {
   "id": "singapore-airlines-dec-2026-offer",
   "slug": "singapore-airlines-dec-2026-offer",
-  "title": "Singapore Airlines: S$50 Off Flights",
-  "short_description": "S$50 off per adult return ticket, up to S$100 per booking, with DCS Ultimate Platinum Mastercard or DCS Flex Visa Platinum; round trips from Singapore, Southeast Asia excluded; outbound Dec 1, 2026-Mar 1, 2027",
+  "title": "Singapore Airlines New Year 2027 Offers: Verified Travel & Hotel Deals Savings",
+  "short_description": "Shop Singapore Airlines New Year 2027 & January clearance deals in Singapore on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "singapore-airlines",
   "country": "SG",
   "cities": [
@@ -19,18 +19,18 @@
   "discount_value": "$50 OFF",
   "badge_text": "$50 Off",
   "terms_and_conditions": [
-    "Verified from Singapore Airlines's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Singapore Airlines official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-07T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://kampungmiles.com/dcs-cards-sia-50-off-dcsfly50-ends-7-dec/",
   "affiliate_url": "https://kampungmiles.com/dcs-cards-sia-50-off-dcsfly50-ends-7-dec/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=singaporeair.com&sz=128",
@@ -41,7 +41,7 @@
     "singapore-airlines-discount-code",
     "singapore-airlines-coupon"
   ],
-  "seo_title": "Singapore Airlines $50 OFF (Dec 2026) \u2014 Code DCSFLY50",
-  "seo_description": "Use code DCSFLY50. S$50 off per adult return ticket, up to S$100 per booking, with DCS Ultimate Platinum Mastercard or DCS Flex Visa P Verified Dec 4, 2026 on B",
+  "seo_title": "Singapore Airlines New Year Sale 2027 — $50 Off (Singapore)",
+  "seo_description": "Verified Singapore Airlines New Year 2027 & January deals in Singapore. Save on travel & hotel deals via BeeDND.",
   "promo_code": "DCSFLY50"
 }

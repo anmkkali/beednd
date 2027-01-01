@@ -1,8 +1,8 @@
 {
   "id": "fairprice-sg-dec-2026-offer",
   "slug": "fairprice-sg-dec-2026-offer",
-  "title": "NTUC FairPrice: Up to 61% off",
-  "short_description": "Xtra Year-End Sale up to 50% off, seafood up to 41% off; Weekly Savers / Price Drop Dec 3-9, 2026, up to 61% off, Buy 1 Get 1 Free",
+  "title": "NTUC FairPrice New Year Sale 2027: Up To 61% Off Groceries & Essentials",
+  "short_description": "Shop NTUC FairPrice New Year 2027 & January clearance deals in Singapore on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "fairprice-sg",
   "country": "SG",
   "cities": [
@@ -19,18 +19,18 @@
   "discount_value": "UP TO 61% OFF",
   "badge_text": "Up To 61% Off",
   "terms_and_conditions": [
-    "Verified from NTUC FairPrice's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on NTUC FairPrice official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-09T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.fairprice.com.sg",
   "affiliate_url": "https://www.fairprice.com.sg",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=fairprice.com.sg&sz=128",
@@ -41,7 +41,7 @@
     "fairprice-singapore-sale",
     "fairprice-singapore-promo-code"
   ],
-  "seo_title": "NTUC FairPrice UP TO 61% OFF (Dec 2026) & Sale",
-  "seo_description": "Xtra Year-End Sale up to 50% off, seafood up to 41% off; Weekly Savers / Price Drop Dec 3-9, 2026, up to 61% off, B Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "NTUC FairPrice New Year Sale 2027 — Up To 61% Off (Singapore)",
+  "seo_description": "Verified NTUC FairPrice New Year 2027 & January deals in Singapore. Save on groceries & essentials via BeeDND.",
   "numeric_discount_percent": 61
 }

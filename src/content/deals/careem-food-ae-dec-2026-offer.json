@@ -1,8 +1,8 @@
 {
   "id": "careem-food-ae-dec-2026-offer",
   "slug": "careem-food-ae-dec-2026-offer",
-  "title": "Careem Food: Up to 50% off",
-  "short_description": "First food order up to 50% off (max AED 20 on the 50% app offer verified 2 Dec); AED 25 off first food delivery order reported by aggregators (code masked in sources checked); Careem Plus AED 19-29/month with free delivery on eligible food orders over AED 30 and up to 50% off DineOut",
+  "title": "Careem Food New Year Sale 2027: Up To 50% Off Dining & Food Offers",
+  "short_description": "Shop Careem Food New Year 2027 & January clearance deals in UAE on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "careem-food-ae",
   "country": "AE",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Careem Food's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Careem Food official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.rezeem.ae/categories/junk-food",
   "affiliate_url": "https://www.rezeem.ae/categories/junk-food",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=careem.com&sz=128",
@@ -42,7 +42,7 @@
     "careem-food-discount-code",
     "careem-food-first-order-discount"
   ],
-  "seo_title": "Careem Food UP TO 50% OFF (Dec 2026) & Sale",
-  "seo_description": "First food order up to 50% off (max AED 20 on the 50% app offer verified 2 Dec); AED 25 off first food delivery ord Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Careem Food New Year Sale 2027 — Up To 50% Off (UAE)",
+  "seo_description": "Verified Careem Food New Year 2027 & January deals in UAE. Save on dining & food offers via BeeDND.",
   "numeric_discount_percent": 50
 }

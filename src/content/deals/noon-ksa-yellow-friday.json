@@ -1,8 +1,8 @@
 {
   "id": "noon-ksa-yellow-friday",
   "slug": "noon-ksa-yellow-friday",
-  "title": "Noon Saudi Arabia December Winter & Year-End Sale: Up to 70% Off",
-  "short_description": "Shop Noon.com Saudi Arabia December year-end deals up to 70% off smartphones, fragrances, winter fashion, and home essentials across KSA.",
+  "title": "Noon KSA New Year Sale 2027: Up To 70% Off Tech & Electronics",
+  "short_description": "Shop Noon KSA New Year 2027 & January clearance deals in Saudi Arabia on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "noon-ksa",
   "country": "SA",
   "cities": [
@@ -18,22 +18,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 70% OFF",
-  "badge_text": "Up to 70% Off",
+  "badge_text": "Up To 70% Off",
   "numeric_discount_percent": 70,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Noon KSA official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-21T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.noon.com/saudi-en/",
   "affiliate_url": "https://www.noon.com/saudi-en/",
-  "last_verified_at": "2026-12-02T05:50:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=noon.com&sz=128",
@@ -45,5 +44,7 @@
     "computers",
     "appliances",
     "audio"
-  ]
+  ],
+  "seo_title": "Noon KSA New Year Sale 2027 — Up To 70% Off (Saudi Arabia)",
+  "seo_description": "Verified Noon KSA New Year 2027 & January deals in Saudi Arabia. Save on tech & electronics via BeeDND."
 }

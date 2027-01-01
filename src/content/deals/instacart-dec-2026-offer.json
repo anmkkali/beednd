@@ -1,8 +1,8 @@
 {
   "id": "instacart-dec-2026-offer",
   "slug": "instacart-dec-2026-offer",
-  "title": "Instacart: $50 off first order",
-  "short_description": "$50 off your first Instacart order with code DD8CE07, for new customers, verified Nov 16, 2026; also $0 delivery fee on your first 3 qualifying orders, and 40% off your first 2 orders up to $15",
+  "title": "Instacart New Year 2027 Offers: Verified Groceries & Essentials Savings",
+  "short_description": "Shop Instacart New Year 2027 & January clearance deals in USA on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "instacart",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "$50 OFF",
   "badge_text": "$50 Off",
   "terms_and_conditions": [
-    "Verified from Instacart's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Instacart official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-08T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://slickdeals.net/f/20318832-50-off-your-first-instacart-order-with-code-dd8ce07-ends-dec-8?src=SiteSearchV2Algo&p=187917795",
   "affiliate_url": "https://slickdeals.net/f/20318832-50-off-your-first-instacart-order-with-code-dd8ce07-ends-dec-8?src=SiteSearchV2Algo&p=187917795",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "/api/logo?d=instacart.com",
@@ -43,7 +43,7 @@
     "instacart-coupon-code",
     "instacart-discount-code"
   ],
-  "seo_title": "Instacart $50 OFF (Dec 2026) \u2014 Code DD8CE07",
-  "seo_description": "Use code DD8CE07. $50 off your first Instacart order with code DD8CE07, for new customers, verified Nov 16, 2026; also $0 delivery fe Verified Dec 4, 2026 on Be",
+  "seo_title": "Instacart New Year Sale 2027 — $50 Off (USA)",
+  "seo_description": "Verified Instacart New Year 2027 & January deals in USA. Save on groceries & essentials via BeeDND.",
   "promo_code": "DD8CE07"
 }

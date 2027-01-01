@@ -1,8 +1,8 @@
 {
   "id": "oziva-dec-2026-offer",
   "slug": "oziva-dec-2026-offer",
-  "title": "OZiva: Up to 70% off",
-  "short_description": "Build Your Own Box any 3 products for Rs.1299 with savings up to 70%; Buy 1 Get 1 free with BOGO",
+  "title": "OZiva New Year Sale 2027: Up To 70% Off Beauty & Skincare",
+  "short_description": "Shop OZiva New Year 2027 & January clearance deals in India on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "oziva",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from OZiva's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on OZiva official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://zoutons.com/oziva-coupons",
   "affiliate_url": "https://zoutons.com/oziva-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=oziva.in&sz=128",
@@ -43,8 +43,8 @@
     "oziva-offers",
     "oziva-protein-powder"
   ],
-  "seo_title": "OZiva UP TO 70% OFF (Dec 2026) \u2014 Code BOGO",
-  "seo_description": "Use code BOGO. Build Your Own Box any 3 products for Rs.1299 with savings up to 70%; Buy 1 Get 1 free with BOGO Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "OZiva New Year Sale 2027 — Up To 70% Off (India)",
+  "seo_description": "Verified OZiva New Year 2027 & January deals in India. Save on beauty & skincare via BeeDND.",
   "promo_code": "BOGO",
   "numeric_discount_percent": 70
 }

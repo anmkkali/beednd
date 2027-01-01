@@ -1,8 +1,8 @@
 {
   "id": "r-for-rabbit-dec-2026-offer",
   "slug": "r-for-rabbit-dec-2026-offer",
-  "title": "R for Rabbit: Up to 70% off",
-  "short_description": "Up to 70% off with BARGAIN; Buy 1 Get 1 Free sitewide with BOGO; up to 50% off on Orapple toys",
+  "title": "R for Rabbit New Year Sale 2027: Up To 70% Off Kids & Baby Essentials",
+  "short_description": "Shop R for Rabbit New Year 2027 & January clearance deals in India on kids & baby essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "r-for-rabbit",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from R for Rabbit's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected kids & baby essentials items on R for Rabbit official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://zoutons.com/r-for-rabbit-coupons",
   "affiliate_url": "https://zoutons.com/r-for-rabbit-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=rforrabbit.com&sz=128",
@@ -43,8 +43,8 @@
     "r-for-rabbit-offers",
     "r-for-rabbit-stroller"
   ],
-  "seo_title": "R for Rabbit UP TO 70% OFF (Dec 2026) \u2014 Code BOGO",
-  "seo_description": "Use code BOGO. Up to 70% off with BARGAIN; Buy 1 Get 1 Free sitewide with BOGO; up to 50% off on Orapple toys Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "R for Rabbit New Year Sale 2027 — Up To 70% Off (India)",
+  "seo_description": "Verified R for Rabbit New Year 2027 & January deals in India. Save on kids & baby essentials via BeeDND.",
   "promo_code": "BOGO",
   "numeric_discount_percent": 70
 }

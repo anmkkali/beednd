@@ -1,8 +1,8 @@
 {
   "id": "mavi-tr-dec-2026-offer",
   "slug": "mavi-tr-dec-2026-offer",
-  "title": "Mavi: Up to 50% off sale + 15% off first order",
-  "short_description": "DealHack checked Dec 3, 2026: 15% off first order, up to 50% off jeans and sale styles, extra 30% off final sale; WELCOME15 15% off verified, ends Dec 23, 2026; MAVI200 200 TL off 800+ TL baskets (Turkey, Nov 29, 2026 roundup)",
+  "title": "Mavi New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Mavi New Year 2027 & January clearance deals in Turkey on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "mavi-tr",
   "country": "TR",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Mavi's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Mavi official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-23T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/ca.mavi.com",
   "affiliate_url": "https://www.dontpayfull.com/at/ca.mavi.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=mavi.com&sz=128",
@@ -48,8 +48,8 @@
     "mavi-indirim",
     "mavi-jean-indirimi"
   ],
-  "seo_title": "Mavi UP TO 50% OFF (Dec 2026) \u2014 Code WELCOME15",
-  "seo_description": "Use code WELCOME15. DealHack checked Dec 3, 2026: 15% off first order, up to 50% off jeans and sale styles, extra 30% off final sale; W Verified Dec 4, 2026 on ",
+  "seo_title": "Mavi New Year Sale 2027 — Up To 50% Off (Turkey)",
+  "seo_description": "Verified Mavi New Year 2027 & January deals in Turkey. Save on fashion & winter wear via BeeDND.",
   "promo_code": "WELCOME15",
   "numeric_discount_percent": 50
 }

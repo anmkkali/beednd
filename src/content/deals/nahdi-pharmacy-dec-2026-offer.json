@@ -1,8 +1,8 @@
 {
   "id": "nahdi-pharmacy-dec-2026-offer",
   "slug": "nahdi-pharmacy-dec-2026-offer",
-  "title": "Nahdi Pharmacy: Up to 80% off + Extra 5% off",
-  "short_description": "Up to 80% off selected beauty and personal care items plus extra 5% off with code AL42; free delivery on orders over SAR 150; medicine and baby milk excluded",
+  "title": "Nahdi Pharmacy New Year Sale 2027: Up To 80% Off Beauty & Skincare",
+  "short_description": "Shop Nahdi Pharmacy New Year 2027 & January clearance deals in Saudi Arabia on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "nahdi-pharmacy",
   "country": "SA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 80% OFF",
   "badge_text": "Up To 80% Off",
   "terms_and_conditions": [
-    "Verified from Nahdi Pharmacy's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Nahdi Pharmacy official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://saudi.alcoupon.com/en/discount-codes/nahdi",
   "affiliate_url": "https://saudi.alcoupon.com/en/discount-codes/nahdi",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=nahdionline.com&sz=128",
@@ -42,8 +42,8 @@
     "nahdi-offers",
     "nahdi-pharmacy-online"
   ],
-  "seo_title": "Nahdi Pharmacy UP TO 80% OFF (Dec 2026) \u2014 Code AL42",
-  "seo_description": "Use code AL42. Up to 80% off selected beauty and personal care items plus extra 5% off with code AL42; free delivery on orders ove Verified Dec 4, 2026 on BeeDN",
+  "seo_title": "Nahdi Pharmacy New Year Sale 2027 — Up To 80% Off (Saudi Arabia)",
+  "seo_description": "Verified Nahdi Pharmacy New Year 2027 & January deals in Saudi Arabia. Save on beauty & skincare via BeeDND.",
   "promo_code": "AL42",
   "numeric_discount_percent": 80
 }

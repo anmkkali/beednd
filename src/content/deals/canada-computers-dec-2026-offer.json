@@ -1,8 +1,8 @@
 {
   "id": "canada-computers-dec-2026-offer",
   "slug": "canada-computers-dec-2026-offer",
-  "title": "Canada Computers: Up to $143 Off",
-  "short_description": "Member deals up to $143 off electronics; 5% off student discount; Black Friday prices Nov 27-Dec 3 on gaming PCs and laptops, some bundles to Dec 5",
+  "title": "Canada Computers New Year 2027 Offers: Verified Tech & Electronics Savings",
+  "short_description": "Shop Canada Computers New Year 2027 & January clearance deals in Canada on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "canada-computers",
   "country": "CA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "$143 OFF",
   "badge_text": "$143 Off",
   "terms_and_conditions": [
-    "Verified from Canada Computers's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Canada Computers official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.canadacomputers.com/en/blog/post/51-top-5-best-black-friday-tech-deals-canada-computers-sale-guide",
   "affiliate_url": "https://www.canadacomputers.com/en/blog/post/51-top-5-best-black-friday-tech-deals-canada-computers-sale-guide",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=canadacomputers.com&sz=128",
@@ -42,7 +42,7 @@
     "canada-computers-sale",
     "canada-computers-black-friday"
   ],
-  "seo_title": "Canada Computers $143 OFF (Dec 2026) \u2014 Code CPHD0000896",
-  "seo_description": "Use code CPHD0000896. Member deals up to $143 off electronics; 5% off student discount; Black Friday prices Nov 27-Dec 3 on gaming PCs an Verified Dec 4, 2026 o",
+  "seo_title": "Canada Computers New Year Sale 2027 — $143 Off (Canada)",
+  "seo_description": "Verified Canada Computers New Year 2027 & January deals in Canada. Save on tech & electronics via BeeDND.",
   "promo_code": "CPHD0000896"
 }

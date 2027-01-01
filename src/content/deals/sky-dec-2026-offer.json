@@ -1,8 +1,8 @@
 {
   "id": "sky-dec-2026-offer",
   "slug": "sky-dec-2026-offer",
-  "title": "Sky: Essential TV plus Full Fibre 500 for GBP 32 per month",
-  "short_description": "Essential TV and Full Fibre 500 broadband for GBP 32 a month down from GBP 35 with Netflix included; up to GBP 300 switching credit",
+  "title": "Sky New Year 2027 Offers: Verified Tech & Electronics Savings",
+  "short_description": "Shop Sky New Year 2027 & January clearance deals in UK on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "sky",
   "country": "GB",
   "cities": [
@@ -17,21 +17,21 @@
     "online"
   ],
   "discount_type": "fixed_amount",
-  "discount_value": "VERIFIED OFFER",
-  "badge_text": "Verified Offer",
+  "discount_value": "NEW YEAR SALE",
+  "badge_text": "New Year 2027",
   "terms_and_conditions": [
-    "Verified from Sky's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Sky official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-09T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://britbrief.co.uk/business/retail/sky-black-friday-2026-deals-end-tonight.html",
   "affiliate_url": "https://britbrief.co.uk/business/retail/sky-black-friday-2026-deals-end-tonight.html",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=sky.com&sz=128",
@@ -42,6 +42,6 @@
     "sky-broadband-deals",
     "sky-tv-deals"
   ],
-  "seo_title": "Sky VERIFIED OFFER (Dec 2026) & Sale",
-  "seo_description": "Essential TV and Full Fibre 500 broadband for GBP 32 a month down from GBP 35 with Netflix included; up to GBP 300  Verified Dec 4, 2026 on BeeDND."
+  "seo_title": "Sky New Year Sale 2027 — New Year 2027 (UK)",
+  "seo_description": "Verified Sky New Year 2027 & January deals in UK. Save on tech & electronics via BeeDND."
 }

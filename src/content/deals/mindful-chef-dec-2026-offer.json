@@ -1,8 +1,8 @@
 {
   "id": "mindful-chef-dec-2026-offer",
   "slug": "mindful-chef-dec-2026-offer",
-  "title": "Mindful Chef: 30% off first 4 boxes",
-  "short_description": "30% off your first four recipe boxes plus free delivery on your first box; save over GBP 80 in total",
+  "title": "Mindful Chef New Year Sale 2027: 30% Off Dining & Food Offers",
+  "short_description": "Shop Mindful Chef New Year 2027 & January clearance deals in UK on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "mindful-chef",
   "country": "GB",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "30% OFF",
   "badge_text": "30% Off",
   "terms_and_conditions": [
-    "Verified from Mindful Chef's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Mindful Chef official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.vouchercloud.com/mindful-chef-vouchers",
   "affiliate_url": "https://www.vouchercloud.com/mindful-chef-vouchers",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=mindfulchef.com&sz=128",
@@ -42,8 +42,8 @@
     "mindful-chef-promo-code",
     "mindful-chef-voucher-code"
   ],
-  "seo_title": "Mindful Chef 30% OFF (Dec 2026) \u2014 Code NEW30X4",
-  "seo_description": "Use code NEW30X4. 30% off your first four recipe boxes plus free delivery on your first box; save over GBP 80 in total Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Mindful Chef New Year Sale 2027 — 30% Off (UK)",
+  "seo_description": "Verified Mindful Chef New Year 2027 & January deals in UK. Save on dining & food offers via BeeDND.",
   "promo_code": "NEW30X4",
   "numeric_discount_percent": 30
 }

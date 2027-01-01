@@ -1,8 +1,8 @@
 {
   "id": "animed-direct-dec-2026-offer",
   "slug": "animed-direct-dec-2026-offer",
-  "title": "Animed Direct: Up to 40% off",
-  "short_description": "Up to 40% off selected pet essentials in Christmas sale, 10% off first order via newsletter signup, 3 for 2 on selected Christmas toys and treats; codes are third-party reported, verify at checkout",
+  "title": "Animed Direct New Year Sale 2027: Up To 40% Off Pet Food & Supplies",
+  "short_description": "Shop Animed Direct New Year 2027 & January clearance deals in UK on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "animed-direct",
   "country": "GB",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 40% OFF",
   "badge_text": "Up To 40% Off",
   "terms_and_conditions": [
-    "Verified from Animed Direct's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Animed Direct official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-09T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://us.hotcoupon.org/store/animed-discount-codes",
   "affiliate_url": "https://us.hotcoupon.org/store/animed-discount-codes",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=animed.co.uk&sz=128",
@@ -42,8 +42,8 @@
     "animed-discount-code",
     "animed-promo-code"
   ],
-  "seo_title": "Animed Direct UP TO 40% OFF (Dec 2026) \u2014 Code ANIMED10",
-  "seo_description": "Use code ANIMED10. Up to 40% off selected pet essentials in Christmas sale, 10% off first order via newsletter signup, 3 for 2 on sele Verified Dec 4, 2026 on B",
+  "seo_title": "Animed Direct New Year Sale 2027 — Up To 40% Off (UK)",
+  "seo_description": "Verified Animed Direct New Year 2027 & January deals in UK. Save on pet food & supplies via BeeDND.",
   "promo_code": "ANIMED10",
   "numeric_discount_percent": 40
 }

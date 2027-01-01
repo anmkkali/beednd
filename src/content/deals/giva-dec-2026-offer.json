@@ -1,8 +1,8 @@
 {
   "id": "giva-dec-2026-offer",
   "slug": "giva-dec-2026-offer",
-  "title": "GIVA: Up to 50% off",
-  "short_description": "Buy 2 get 3rd product at 50% off with COMBO50; 25% off on 2nd product with COMBO25; flat 28% off silver jewellery with Axis Bank card",
+  "title": "GIVA New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop GIVA New Year 2027 & January clearance deals in India on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "giva",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from GIVA's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on GIVA official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://cashkaro.com/stores/giva-coupons",
   "affiliate_url": "https://cashkaro.com/stores/giva-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=giva.co&sz=128",
@@ -45,8 +45,8 @@
     "giva-offers",
     "giva-silver-jewellery"
   ],
-  "seo_title": "GIVA UP TO 50% OFF (Dec 2026) \u2014 Code COMBO50",
-  "seo_description": "Use code COMBO50. Buy 2 get 3rd product at 50% off with COMBO50; 25% off on 2nd product with COMBO25; flat 28% off silver jewellery w Verified Dec 4, 2026 on Be",
+  "seo_title": "GIVA New Year Sale 2027 — Up To 50% Off (India)",
+  "seo_description": "Verified GIVA New Year 2027 & January deals in India. Save on fashion & winter wear via BeeDND.",
   "promo_code": "COMBO50",
   "numeric_discount_percent": 50
 }

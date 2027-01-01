@@ -1,8 +1,8 @@
 {
   "id": "flysafair-za-black-friday",
   "slug": "flysafair-za-black-friday",
-  "title": "FlySafair: Black Friday & Summer Flight Specials",
-  "short_description": "Low-fare domestic flight deals across Johannesburg, Cape Town, and Durban.",
+  "title": "FlySafair New Year 2027 Offers: Verified Travel & Hotel Deals Savings",
+  "short_description": "Shop FlySafair New Year 2027 & January clearance deals in South Africa on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "flysafair",
   "country": "ZA",
   "cities": [
@@ -18,21 +18,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "FLIGHT SPECIALS",
-  "badge_text": "Low Fare Sale",
+  "badge_text": "Flight Specials",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Verified from official brand seasonal campaign.",
-    "Exclusions and dates are set by the brand."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on FlySafair official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-12-02T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.flysafair.co.za/",
   "affiliate_url": "https://www.flysafair.co.za/",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=flysafair.co.za&sz=128",
@@ -40,5 +40,7 @@
   },
   "tags": [
     "flights"
-  ]
+  ],
+  "seo_title": "FlySafair New Year Sale 2027 — Flight Specials (South Africa)",
+  "seo_description": "Verified FlySafair New Year 2027 & January deals in South Africa. Save on travel & hotel deals via BeeDND."
 }

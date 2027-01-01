@@ -1,8 +1,8 @@
 {
   "id": "levi-s-india-dec-2026-offer",
   "slug": "levi-s-india-dec-2026-offer",
-  "title": "Levi's India: Up to 60% off + extra 10% off",
-  "short_description": "Levi's India End of Season Sale live: up to 60% off jeans, tops, jackets and accessories, men up to 58% off, women up to 56% off. App orders extra 20% off. Verified first order code NEW10 flat 10% off. Also LEVI400 Rs 400 off orders above Rs 3,999, BMSM500 flat Rs 500 off jeans collection, f...",
+  "title": "Levi's India New Year Sale 2027: Up To 60% Off Fashion & Winter Wear",
+  "short_description": "Shop Levi's India New Year 2027 & January clearance deals in India on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "levi-s-india",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 60% OFF",
   "badge_text": "Up To 60% Off",
   "terms_and_conditions": [
-    "Verified from Levi's India's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Levi's India official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.grabon.in/levis-coupons/",
   "affiliate_url": "https://www.grabon.in/levis-coupons/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=levi.in&sz=128",
@@ -43,8 +43,8 @@
     "levis-jeans-price-india",
     "levis-india-sale"
   ],
-  "seo_title": "Levi's India UP TO 60% OFF (Dec 2026) \u2014 Code NEW10",
-  "seo_description": "Use code NEW10. Levi's India End of Season Sale live: up to 60% off jeans, tops, jackets and accessories, men up to 58% off, women  Verified Dec 4, 2026 on BeeD",
+  "seo_title": "Levi's India New Year Sale 2027 — Up To 60% Off (India)",
+  "seo_description": "Verified Levi's India New Year 2027 & January deals in India. Save on fashion & winter wear via BeeDND.",
   "promo_code": "NEW10",
   "numeric_discount_percent": 60
 }

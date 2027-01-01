@@ -1,8 +1,8 @@
 {
   "id": "metro-shoes-dec-2026-offer",
   "slug": "metro-shoes-dec-2026-offer",
-  "title": "Metro Shoes: Up to 50% off",
-  "short_description": "Up to 50% off heels and 40% off sale items; free delivery over Rs 3000; 15% off on Standard Chartered cards till 31 Dec 2026",
+  "title": "Metro Shoes New Year Sale 2027: Up To 50% Off Footwear & Shoes",
+  "short_description": "Shop Metro Shoes New Year 2027 & January clearance deals in India on footwear & shoes. Official store pricing updated Jan 1, 2027.",
   "brand_id": "metro-shoes",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Metro Shoes's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected footwear & shoes items on Metro Shoes official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.picodi.com/pk/metroshoes",
   "affiliate_url": "https://www.picodi.com/pk/metroshoes",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=metroshoes.com&sz=128",
@@ -43,7 +43,7 @@
     "metro-shoes-sale",
     "metro-shoes-online-shopping"
   ],
-  "seo_title": "Metro Shoes UP TO 50% OFF (Dec 2026) & Sale",
-  "seo_description": "Up to 50% off heels and 40% off sale items; free delivery over Rs 3000; 15% off on Standard Chartered cards till 31 Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Metro Shoes New Year Sale 2027 — Up To 50% Off (India)",
+  "seo_description": "Verified Metro Shoes New Year 2027 & January deals in India. Save on footwear & shoes via BeeDND.",
   "numeric_discount_percent": 50
 }

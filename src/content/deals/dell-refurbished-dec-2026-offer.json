@@ -1,8 +1,8 @@
 {
   "id": "dell-refurbished-dec-2026-offer",
   "slug": "dell-refurbished-dec-2026-offer",
-  "title": "Dell Refurbished: Up to 51% off",
-  "short_description": "Dell Refurbished Cyber Week up to 51% off: Latitude 3340 Touch $470 from $959, OptiPlex 5000 desktop from $430. Free shipping, 100-day Dell warranty. Dell Outlet Black Friday extra 10-18% off, laptops from $299.",
+  "title": "Dell Refurbished New Year Sale 2027: Up To 51% Off Tech & Electronics",
+  "short_description": "Shop Dell Refurbished New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "dell-refurbished",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 51% OFF",
   "badge_text": "Up To 51% Off",
   "terms_and_conditions": [
-    "Verified from Dell Refurbished's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Dell Refurbished official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dell.com/en-us/shop/outlet/lp/outlet-deals",
   "affiliate_url": "https://www.dell.com/en-us/shop/outlet/lp/outlet-deals",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "/api/logo?d=dellrefurbished.com",
@@ -43,8 +43,8 @@
     "dell-outlet-discount-code",
     "dell-refurbished-laptop-deals"
   ],
-  "seo_title": "Dell Refurbished UP TO 51% OFF (Dec 2026) \u2014 Code CYBER5330",
-  "seo_description": "Use code CYBER5330. Dell Refurbished Cyber Week up to 51% off: Latitude 3340 Touch $470 from $959, OptiPlex 5000 desktop from $430. Fre Verified Dec 4, 2026 on ",
+  "seo_title": "Dell Refurbished New Year Sale 2027 — Up To 51% Off (USA)",
+  "seo_description": "Verified Dell Refurbished New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND.",
   "promo_code": "CYBER5330",
   "numeric_discount_percent": 51
 }

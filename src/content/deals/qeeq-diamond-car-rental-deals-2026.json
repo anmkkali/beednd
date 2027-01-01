@@ -1,8 +1,8 @@
 {
   "id": "qeeq-diamond-car-rental-deals-2026",
   "slug": "qeeq-diamond-car-rental-deals-2026",
-  "title": "QEEQ: Up to 25% Off Car Rentals + Diamond Membership 3-Day Free Trial (2026)",
-  "short_description": "Save 20%\u201325% on prepaid car rentals worldwide with QEEQ Diamond Membership, free Price Drop Protector, and 3-day free trial access.",
+  "title": "QEEQ New Year Sale 2027: Up To 25% Off Travel & Hotel Deals",
+  "short_description": "Shop QEEQ New Year 2027 & January clearance deals in Global on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "qeeq",
   "country": "GLOBAL",
   "cities": [],
@@ -15,20 +15,19 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
+  "badge_text": "Up To 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Diamond Membership offers a 3-day free trial and 20%\u201325% discounts on eligible prepaid car rentals.",
-    "Free Price Drop Protector automatically rebooks lower rates where eligible.",
-    "Verified Dec 2026 via QEEQ official partner program."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on QEEQ official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-09T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.qeeq.com/",
   "affiliate_url": "https://qeeq.tpx.lt/6dmhCsO4",
-  "last_verified_at": "2026-12-13T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
@@ -42,6 +41,6 @@
     "free-trial",
     "travel"
   ],
-  "seo_title": "QEEQ Coupon Code & Diamond Membership Deals (Dec 2026) \u2014 Up to 25% Off",
-  "seo_description": "Save up to 25% on prepaid car rentals with QEEQ Diamond Membership, try the 3-day free trial, and get Price Drop Protection worldwide."
+  "seo_title": "QEEQ New Year Sale 2027 — Up To 25% Off (Global)",
+  "seo_description": "Verified QEEQ New Year 2027 & January deals in Global. Save on travel & hotel deals via BeeDND."
 }

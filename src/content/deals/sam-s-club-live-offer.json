@@ -1,8 +1,8 @@
 {
   "id": "sam-s-club-live-offer",
   "slug": "sam-s-club-live-offer",
-  "title": "Sam's Club: Up to 25% Off Seasonal Sale",
-  "short_description": "Save up to 25% off on groceries & daily essentials at Sam's Club (Black Friday) online in the US through 2026-11-28.",
+  "title": "Sam's Club New Year Sale 2027: Up To 25% Off Groceries & Essentials",
+  "short_description": "Shop Sam's Club New Year 2027 & January clearance deals in USA on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "sam-s-club",
   "country": "US",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
+  "badge_text": "Up To 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Applies to eligible groceries & daily essentials on Sam's Club's official storefront (online) through 2026-11-28.",
-    "Markdown applies directly on qualifying items at Sam's Club with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Sam's Club official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-25T07:59:59Z",
-  "end_date": "2026-11-28T07:21:54Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.samsclub.com/",
   "affiliate_url": "https://www.samsclub.com/",
-  "last_verified_at": "2026-11-25T07:59:59Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=samsclub.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Sam's Club New Year Sale 2027 — Up To 25% Off (USA)",
+  "seo_description": "Verified Sam's Club New Year 2027 & January deals in USA. Save on groceries & essentials via BeeDND."
 }

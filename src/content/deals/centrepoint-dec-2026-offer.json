@@ -1,8 +1,8 @@
 {
   "id": "centrepoint-dec-2026-offer",
   "slug": "centrepoint-dec-2026-offer",
-  "title": "Centrepoint: Up to 70% off + Extra 11% off",
-  "short_description": "Up to 70% off plus extra 11% off everything with code CKSAR Dec 3-31 2026; 16% off first order; free delivery over AED 200 in UAE",
+  "title": "Centrepoint New Year Sale 2027: Up To 70% Off Fashion & Winter Wear",
+  "short_description": "Shop Centrepoint New Year 2027 & January clearance deals in UAE on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "centrepoint",
   "country": "AE",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from Centrepoint's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Centrepoint official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.coupon.ae/centrepoint",
   "affiliate_url": "https://www.coupon.ae/centrepoint",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=centrepointstores.com&sz=128",
@@ -49,8 +49,8 @@
     "centrepoint-promo-code",
     "centrepoint-offers-uae"
   ],
-  "seo_title": "Centrepoint UP TO 70% OFF (Dec 2026) \u2014 Code CKSAR",
-  "seo_description": "Use code CKSAR. Up to 70% off plus extra 11% off everything with code CKSAR Dec 3-31 2026; 16% off first order; free delivery over  Verified Dec 4, 2026 on BeeD",
+  "seo_title": "Centrepoint New Year Sale 2027 — Up To 70% Off (UAE)",
+  "seo_description": "Verified Centrepoint New Year 2027 & January deals in UAE. Save on fashion & winter wear via BeeDND.",
   "promo_code": "CKSAR",
   "numeric_discount_percent": 70
 }

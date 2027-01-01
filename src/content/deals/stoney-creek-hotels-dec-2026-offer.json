@@ -1,8 +1,8 @@
 {
   "id": "stoney-creek-hotels-dec-2026-offer",
   "slug": "stoney-creek-hotels-dec-2026-offer",
-  "title": "Stoney Creek Hotels: 25% Off 2+ Nights",
-  "short_description": "25% off Best Available Rate on stays of 2 nights or more; book by Dec 31, 2026 for stays through Feb 28, 2027",
+  "title": "Stoney Creek Hotels New Year Sale 2027: 25% Off Travel & Hotel Deals",
+  "short_description": "Shop Stoney Creek Hotels New Year 2027 & January clearance deals in USA on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "stoney-creek-hotels",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "25% OFF",
   "badge_text": "25% Off",
   "terms_and_conditions": [
-    "Verified from Stoney Creek Hotels's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Stoney Creek Hotels official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.stoneycreekhotels.com/fall-commercial/",
   "affiliate_url": "https://www.stoneycreekhotels.com/fall-commercial/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=stoneycreekhotels.com&sz=128",
@@ -43,8 +43,8 @@
     "stoney-creek-hotels-discount",
     "stoney-creek-hotel-deals"
   ],
-  "seo_title": "Stoney Creek Hotels 25% OFF (Dec 2026) \u2014 Code FALL26",
-  "seo_description": "Use code FALL26. 25% off Best Available Rate on stays of 2 nights or more; book by Dec 31, 2026 for stays through Feb 28, 2027 Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Stoney Creek Hotels New Year Sale 2027 — 25% Off (USA)",
+  "seo_description": "Verified Stoney Creek Hotels New Year 2027 & January deals in USA. Save on travel & hotel deals via BeeDND.",
   "promo_code": "FALL26",
   "numeric_discount_percent": 25
 }

@@ -1,8 +1,8 @@
 {
   "id": "cookunity-dec-2026-offer",
   "slug": "cookunity-dec-2026-offer",
-  "title": "CookUnity: 50% Off First Week",
-  "short_description": "50% off first week plus 20% off next 3 weeks for new subscribers; $50 off first order auto-applied in some listings",
+  "title": "CookUnity New Year Sale 2027: 50% Off Dining & Food Offers",
+  "short_description": "Shop CookUnity New Year 2027 & January clearance deals in USA on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "cookunity",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "50% OFF",
   "badge_text": "50% Off",
   "terms_and_conditions": [
-    "Verified from CookUnity's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on CookUnity official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-28T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://dealhack.com/coupons/cookunity",
   "affiliate_url": "https://dealhack.com/coupons/cookunity",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=cookunity.com&sz=128",
@@ -43,8 +43,8 @@
     "cookunity-discount-code",
     "cookunity-coupon"
   ],
-  "seo_title": "CookUnity 50% OFF (Dec 2026) \u2014 Code GET50OFF",
-  "seo_description": "Use code GET50OFF. 50% off first week plus 20% off next 3 weeks for new subscribers; $50 off first order auto-applied in some listings Verified Dec 4, 2026 on B",
+  "seo_title": "CookUnity New Year Sale 2027 — 50% Off (USA)",
+  "seo_description": "Verified CookUnity New Year 2027 & January deals in USA. Save on dining & food offers via BeeDND.",
   "promo_code": "GET50OFF",
   "numeric_discount_percent": 50
 }

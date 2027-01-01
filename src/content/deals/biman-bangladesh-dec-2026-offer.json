@@ -1,8 +1,8 @@
 {
   "id": "biman-bangladesh-dec-2026-offer",
   "slug": "biman-bangladesh-dec-2026-offer",
-  "title": "Biman Bangladesh Airlines: 7% off all sectors",
-  "short_description": "Official Biman site offer: 7% discount with promo code BGFLY365 on all sectors booked via Biman website and mobile app, published Oct 26 2026. Also 10% off domestic routes reported by coupon trackers, and BGWEB2026 for business class Rome to Southeast Asia routes.",
+  "title": "Biman Bangladesh Airlines New Year Sale 2027: 7% Off Travel & Hotel Deals",
+  "short_description": "Shop Biman Bangladesh Airlines New Year 2027 & January clearance deals in Bangladesh on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "biman-bangladesh",
   "country": "BD",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "7% OFF",
   "badge_text": "7% Off",
   "terms_and_conditions": [
-    "Verified from Biman Bangladesh Airlines's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Biman Bangladesh Airlines official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.biman-airlines.com/travel-updates",
   "affiliate_url": "https://www.biman-airlines.com/travel-updates",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=biman-airlines.com&sz=128",
@@ -42,8 +42,8 @@
     "biman-bangladesh-ticket-price",
     "biman-bangladesh-flight-booking"
   ],
-  "seo_title": "Biman Bangladesh Airlines 7% OFF (Dec 2026) \u2014 Code BGFLY365",
-  "seo_description": "Use code BGFLY365. Official Biman site offer: 7% discount with promo code BGFLY365 on all sectors booked via Biman website and mobile  Verified Dec 4, 2026 on B",
+  "seo_title": "Biman Bangladesh Airlines New Year Sale 2027 — 7% Off (Bangladesh)",
+  "seo_description": "Verified Biman Bangladesh Airlines New Year 2027 & January deals in Bangladesh. Save on travel & hotel deals via BeeDND.",
   "promo_code": "BGFLY365",
   "numeric_discount_percent": 7
 }

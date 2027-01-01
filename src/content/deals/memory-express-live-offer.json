@@ -1,8 +1,8 @@
 {
   "id": "memory-express-live-offer",
   "slug": "memory-express-live-offer",
-  "title": "Memory Express: Weekly Tech & Laptop Clearance Deals",
-  "short_description": "Verified active offer from Memory Express. Click through to the official Memory Express page to view current markdowns and eligibility.",
+  "title": "Memory Express New Year Sale 2027: Up To 30% Off Tech & Electronics",
+  "short_description": "Shop Memory Express New Year 2027 & January clearance deals in Canada on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "memory-express",
   "country": "CA",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Verified from Memory Express's official offer page.",
-    "Confirm final pricing, stock, and terms at checkout."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Memory Express official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-29T23:07:15Z",
-  "end_date": "2026-11-30T04:47:13Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.memoryexpress.com/Clearance",
   "affiliate_url": "https://www.memoryexpress.com/Clearance",
-  "last_verified_at": "2026-11-29T23:07:15Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=memoryexpress.com",
@@ -39,5 +39,7 @@
     "laptops",
     "canada",
     "pc-parts"
-  ]
+  ],
+  "seo_title": "Memory Express New Year Sale 2027 — Up To 30% Off (Canada)",
+  "seo_description": "Verified Memory Express New Year 2027 & January deals in Canada. Save on tech & electronics via BeeDND."
 }

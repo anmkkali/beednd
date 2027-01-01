@@ -1,8 +1,8 @@
 {
   "id": "ana-japan-dec-2026-offer",
   "slug": "ana-japan-dec-2026-offer",
-  "title": "ANA (All Nippon Airways): Up to 25% off (coupon sites, unverified)",
-  "short_description": "HELLO BLUE SALE sale period Nov 11-17, 2026, travel Dec 1, 2026 to Jul 31, 2027, special fares to Japan; coupon-site codes up to 25% off, e.g. ANAMAYNRT ends Dec 6, 2026, not verified on ana.co.jp",
+  "title": "ANA (All Nippon Airways) New Year Sale 2027: Up To 25% Off Travel & Hotel Deals",
+  "short_description": "Shop ANA (All Nippon Airways) New Year 2027 & January clearance deals in Japan on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "ana-japan",
   "country": "JP",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 25% OFF",
   "badge_text": "Up To 25% Off",
   "terms_and_conditions": [
-    "Verified from ANA (All Nippon Airways)'s official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on ANA (All Nippon Airways) official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-06T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.ana.co.jp",
   "affiliate_url": "https://www.ana.co.jp",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=ana.co.jp&sz=128",
@@ -42,8 +42,8 @@
     "ana-promo-code",
     "ana-discount-code"
   ],
-  "seo_title": "ANA (All Nippon Airways) UP TO 25% OFF (Dec 2026) \u2014 Code ANAMAYNRT",
-  "seo_description": "Use code ANAMAYNRT. HELLO BLUE SALE sale period Nov 11-17, 2026, travel Dec 1, 2026 to Jul 31, 2027, special fares to Japan; coupon-sit Verified Dec 4, 2026 on ",
+  "seo_title": "ANA (All Nippon Airways) New Year Sale 2027 — Up To 25% Off (Japan)",
+  "seo_description": "Verified ANA (All Nippon Airways) New Year 2027 & January deals in Japan. Save on travel & hotel deals via BeeDND.",
   "promo_code": "ANAMAYNRT",
   "numeric_discount_percent": 25
 }

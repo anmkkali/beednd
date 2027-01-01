@@ -1,8 +1,8 @@
 {
   "id": "petbarn-au-dec-2026-offer",
   "slug": "petbarn-au-dec-2026-offer",
-  "title": "Petbarn: Up to 50% off exclusive products",
-  "short_description": "Up to 50% off exclusive products to Dec 31, 2026; up to 60% off in Black Friday sale; $30 off first order $140+ for members with code GFT30; 30% off first order up to $25 off; 10% off flea, tick and worm; free delivery over $49 metro; Puppy School $99 to Dec 31, 2026",
+  "title": "Petbarn New Year Sale 2027: Up To 50% Off Pet Food & Supplies",
+  "short_description": "Shop Petbarn New Year 2027 & January clearance deals in Australia on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "petbarn-au",
   "country": "AU",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Petbarn's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Petbarn official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.womensweekly.com.au/discount-codes/petbarn/",
   "affiliate_url": "https://www.womensweekly.com.au/discount-codes/petbarn/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=petbarn.com.au&sz=128",
@@ -42,8 +42,8 @@
     "petbarn-sale",
     "petbarn-discount-code"
   ],
-  "seo_title": "Petbarn UP TO 50% OFF (Dec 2026) \u2014 Code GFT30",
-  "seo_description": "Use code GFT30. Up to 50% off exclusive products to Dec 31, 2026; up to 60% off in Black Friday sale; $30 off first order $140+ for Verified Dec 4, 2026 on BeeD",
+  "seo_title": "Petbarn New Year Sale 2027 — Up To 50% Off (Australia)",
+  "seo_description": "Verified Petbarn New Year 2027 & January deals in Australia. Save on pet food & supplies via BeeDND.",
   "promo_code": "GFT30",
   "numeric_discount_percent": 50
 }

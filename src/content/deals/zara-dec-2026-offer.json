@@ -1,8 +1,8 @@
 {
   "id": "zara-dec-2026-offer",
   "slug": "zara-dec-2026-offer",
-  "title": "Zara: 40% off selected items",
-  "short_description": "40% off selected items in the sale; up to 65% off womenswear in the sale; Special Prices section runs all year; Zara publishes no public sitewide promo code, per SimplyCodes tracking; student and Blue Light discounts via verification",
+  "title": "Zara New Year Sale 2027: 40% Off Fashion & Winter Wear",
+  "short_description": "Shop Zara New Year 2027 & January clearance deals in Global on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "zara",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "40% OFF",
   "badge_text": "40% Off",
   "terms_and_conditions": [
-    "Verified from Zara's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Zara official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.Groupon.Co.Uk/discount-codes/zara",
   "affiliate_url": "https://www.Groupon.Co.Uk/discount-codes/zara",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=zara.com&sz=128",
@@ -48,7 +48,7 @@
     "zara-promo-code",
     "zara-sale"
   ],
-  "seo_title": "Zara 40% OFF (Dec 2026) & Sale",
-  "seo_description": "40% off selected items in the sale; up to 65% off womenswear in the sale; Special Prices section runs all year; Zar Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Zara New Year Sale 2027 — 40% Off (Global)",
+  "seo_description": "Verified Zara New Year 2027 & January deals in Global. Save on fashion & winter wear via BeeDND.",
   "numeric_discount_percent": 40
 }

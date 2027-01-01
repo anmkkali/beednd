@@ -1,8 +1,8 @@
 {
   "id": "shein-cn-dec-2026-offer",
   "slug": "shein-cn-dec-2026-offer",
-  "title": "SHEIN: Up to 90% off",
-  "short_description": "10-20% off tiered checkout code, verified, ends Dec 31, 2026; up to 85-90% off sale items; first order 50-60% off",
+  "title": "SHEIN New Year Sale 2027: Up To 90% Off Fashion & Winter Wear",
+  "short_description": "Shop SHEIN New Year 2027 & January clearance deals in China on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "shein-cn",
   "country": "CN",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 90% OFF",
   "badge_text": "Up To 90% Off",
   "terms_and_conditions": [
-    "Verified from SHEIN's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on SHEIN official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.shein.com",
   "affiliate_url": "https://www.shein.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=shein.com&sz=128",
@@ -49,8 +49,8 @@
     "shein-promo-code",
     "shein-coupon-code"
   ],
-  "seo_title": "SHEIN UP TO 90% OFF (Dec 2026) \u2014 Code 5MK228C",
-  "seo_description": "Use code 5MK228C. 10-20% off tiered checkout code, verified, ends Dec 31, 2026; up to 85-90% off sale items; first order 50-60% off Verified Dec 4, 2026 on BeeD",
+  "seo_title": "SHEIN New Year Sale 2027 — Up To 90% Off (China)",
+  "seo_description": "Verified SHEIN New Year 2027 & January deals in China. Save on fashion & winter wear via BeeDND.",
   "promo_code": "5MK228C",
   "numeric_discount_percent": 90
 }

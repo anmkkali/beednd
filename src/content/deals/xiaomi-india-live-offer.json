@@ -1,8 +1,8 @@
 {
   "id": "xiaomi-india-live-offer",
   "slug": "xiaomi-india-live-offer",
-  "title": "Xiaomi India: Up to 50% Off Sale",
-  "short_description": "Save up to 50% off on tech & electronics at Xiaomi India (BLACK FRIDAY) online in India through 2026-12-01.",
+  "title": "Xiaomi India New Year Sale 2027: Up To 50% Off Tech & Electronics",
+  "short_description": "Shop Xiaomi India New Year 2027 & January clearance deals in India on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "xiaomi-india",
   "country": "IN",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
+  "badge_text": "Up To 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Applies to eligible tech & electronics on Xiaomi India's official storefront (online) through 2026-12-01.",
-    "Markdown applies directly on qualifying items at Xiaomi India with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Xiaomi India official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T07:21:54Z",
-  "end_date": "2026-12-01T08:00:37Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.mi.com/in/",
   "affiliate_url": "https://www.mi.com/in/",
-  "last_verified_at": "2026-11-30T17:36:06Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=mi.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Xiaomi India New Year Sale 2027 — Up To 50% Off (India)",
+  "seo_description": "Verified Xiaomi India New Year 2027 & January deals in India. Save on tech & electronics via BeeDND."
 }

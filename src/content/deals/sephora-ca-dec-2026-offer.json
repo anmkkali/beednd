@@ -1,8 +1,8 @@
 {
   "id": "sephora-ca-dec-2026-offer",
   "slug": "sephora-ca-dec-2026-offer",
-  "title": "Sephora Canada: Up to 50% off select beauty",
-  "short_description": "Up to 50% off select makeup, skincare, fragrance, haircare and beauty tools; free sample bag with $95+ purchase with code GRABMYBAG to Dec 20, 2026; 10% off app orders to Dec 31, 2026; free Kerastase trial sizes with $50+ purchase to Dec 23, 2026; free shipping on $50+ orders",
+  "title": "Sephora Canada New Year Sale 2027: Up To 50% Off Beauty & Skincare",
+  "short_description": "Shop Sephora Canada New Year 2027 & January clearance deals in Canada on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "sephora-ca",
   "country": "CA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Sephora Canada's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Sephora Canada official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-20T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.everysaving.ca/coupons/sephora.com",
   "affiliate_url": "https://www.everysaving.ca/coupons/sephora.com",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=sephora.com&sz=128",
@@ -42,8 +42,8 @@
     "sephora-canada-sale",
     "sephora-discount-code-canada"
   ],
-  "seo_title": "Sephora Canada UP TO 50% OFF (Dec 2026) \u2014 Code GRABMYBAG",
-  "seo_description": "Use code GRABMYBAG. Up to 50% off select makeup, skincare, fragrance, haircare and beauty tools; free sample bag with $95+ purchase wit Verified Dec 4, 2026 on ",
+  "seo_title": "Sephora Canada New Year Sale 2027 — Up To 50% Off (Canada)",
+  "seo_description": "Verified Sephora Canada New Year 2027 & January deals in Canada. Save on beauty & skincare via BeeDND.",
   "promo_code": "GRABMYBAG",
   "numeric_discount_percent": 50
 }

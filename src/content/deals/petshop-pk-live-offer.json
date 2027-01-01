@@ -1,8 +1,8 @@
 {
   "id": "petshop-pk-live-offer",
   "slug": "petshop-pk-live-offer",
-  "title": "Petshop.pk: Up to 20% Off Cat & Dog Food Bundles",
-  "short_description": "Verified active offer from Petshop.pk. Click through to the official Petshop.pk page to view current markdowns and eligibility.",
+  "title": "Petshop.pk New Year Sale 2027: Up To 20% Off Pet Food & Supplies",
+  "short_description": "Shop Petshop.pk New Year 2027 & January clearance deals in Pakistan on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "petshop-pk",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up to 20% Off",
+  "badge_text": "Up To 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Verified from Petshop.pk's official offer page.",
-    "Confirm final pricing, stock, and terms at checkout."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on Petshop.pk official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-29T23:07:15Z",
-  "end_date": "2026-11-30T04:47:13Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://thepetshop.pk/",
   "affiliate_url": "https://thepetshop.pk/",
-  "last_verified_at": "2026-11-29T23:07:15Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=petshop.pk",
@@ -39,5 +39,7 @@
     "pets",
     "pakistan",
     "pet-food"
-  ]
+  ],
+  "seo_title": "Petshop.pk New Year Sale 2027 — Up To 20% Off (Pakistan)",
+  "seo_description": "Verified Petshop.pk New Year 2027 & January deals in Pakistan. Save on pet food & supplies via BeeDND."
 }

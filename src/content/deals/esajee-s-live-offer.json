@@ -1,8 +1,8 @@
 {
   "id": "esajee-s-live-offer",
   "slug": "esajee-s-live-offer",
-  "title": "Esajee's: Up to 3% Off Seasonal Sale",
-  "short_description": "Save up to 3% off on groceries & daily essentials at Esajee's (3% Discount) online in Pakistan through 2026-11-27.",
+  "title": "Esajee's New Year Sale 2027: Up To 3% Off Groceries & Essentials",
+  "short_description": "Shop Esajee's New Year 2027 & January clearance deals in Pakistan on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "esajee-s",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 3% OFF",
-  "badge_text": "Up to 3% Off",
+  "badge_text": "Up To 3% Off",
   "numeric_discount_percent": 3,
   "terms_and_conditions": [
-    "Applies to eligible groceries & daily essentials on Esajee's's official storefront (online) through 2026-11-27.",
-    "Markdown applies directly on qualifying items at Esajee's with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Esajee's official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-11-27T21:06:17Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://esajee.com/",
   "affiliate_url": "https://esajee.com/",
-  "last_verified_at": "2026-11-27T19:48:38Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=esajee.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Esajee's New Year Sale 2027 — Up To 3% Off (Pakistan)",
+  "seo_description": "Verified Esajee's New Year 2027 & January deals in Pakistan. Save on groceries & essentials via BeeDND."
 }

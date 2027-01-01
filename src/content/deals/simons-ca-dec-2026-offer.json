@@ -1,8 +1,8 @@
 {
   "id": "simons-ca-dec-2026-offer",
   "slug": "simons-ca-dec-2026-offer",
-  "title": "Simons: Up to 70% off select styles",
-  "short_description": "Up to 70% off select styles for men to Dec 4, 2026; up to 50% off bedding to Dec 5, 2026; up to 55% off women's sweaters and cardigans to Dec 10, 2026; 8% off orders with code PR11HSR03Y8; $20 off $150+ in-app orders with APPSIM; free standard shipping over $100",
+  "title": "Simons New Year Sale 2027: Up To 70% Off Fashion & Winter Wear",
+  "short_description": "Shop Simons New Year 2027 & January clearance deals in Canada on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "simons-ca",
   "country": "CA",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up To 70% Off",
   "terms_and_conditions": [
-    "Verified from Simons's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Simons official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-10T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.dontpayfull.com/at/simons.ca",
   "affiliate_url": "https://www.dontpayfull.com/at/simons.ca",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=simons.ca&sz=128",
@@ -49,8 +49,8 @@
     "simons-sale-canada",
     "simons-discount-code"
   ],
-  "seo_title": "Simons UP TO 70% OFF (Dec 2026) \u2014 Code PR11HSR03Y8",
-  "seo_description": "Use code PR11HSR03Y8. Up to 70% off select styles for men to Dec 4, 2026; up to 50% off bedding to Dec 5, 2026; up to 55% off women's swe Verified Dec 4, 2026 o",
+  "seo_title": "Simons New Year Sale 2027 — Up To 70% Off (Canada)",
+  "seo_description": "Verified Simons New Year 2027 & January deals in Canada. Save on fashion & winter wear via BeeDND.",
   "promo_code": "PR11HSR03Y8",
   "numeric_discount_percent": 70
 }

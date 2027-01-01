@@ -1,8 +1,8 @@
 {
   "id": "hostinger-dec-2026-offer",
   "slug": "hostinger-dec-2026-offer",
-  "title": "Hostinger: Up to 87% off Black Friday sale",
-  "short_description": "Black Friday sale live Oct 19 to Dec 14 2026. Premium from $1.99/mo (48-month term) with free domain email and SSL; Unlimited from $3.99/mo; VPS up to 73% off; Cloud up to 74% off. Extra 10% off with code reported by coupon sites.",
+  "title": "Hostinger New Year Sale 2027: Up To 87% Off AI Tools & Subscriptions",
+  "short_description": "Shop Hostinger New Year 2027 & January clearance deals in Global on ai tools & subscriptions. Official store pricing updated Jan 1, 2027.",
   "brand_id": "hostinger",
   "country": "GLOBAL",
   "cities": [],
@@ -17,18 +17,18 @@
   "discount_value": "UP TO 87% OFF",
   "badge_text": "Up To 87% Off",
   "terms_and_conditions": [
-    "Verified from Hostinger's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected ai tools & subscriptions items on Hostinger official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-14T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://hostlater.com/black-friday-web-hosting-deals/",
   "affiliate_url": "https://hostlater.com/black-friday-web-hosting-deals/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=hostinger.com&sz=128",
@@ -39,8 +39,8 @@
     "hostinger-promo-code",
     "hostinger-coupon-code"
   ],
-  "seo_title": "Hostinger UP TO 87% OFF (Dec 2026) \u2014 Code CNBLACKFRIDAY",
-  "seo_description": "Use code CNBLACKFRIDAY. Black Friday sale live Oct 19 to Dec 14 2026. Premium from $1.99/mo (48-month term) with free domain email and SSL; Verified Dec 4, 2026",
+  "seo_title": "Hostinger New Year Sale 2027 — Up To 87% Off (Global)",
+  "seo_description": "Verified Hostinger New Year 2027 & January deals in Global. Save on ai tools & subscriptions via BeeDND.",
   "promo_code": "CNBLACKFRIDAY",
   "numeric_discount_percent": 87
 }

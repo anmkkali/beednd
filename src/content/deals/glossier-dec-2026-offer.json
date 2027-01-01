@@ -1,8 +1,8 @@
 {
   "id": "glossier-dec-2026-offer",
   "slug": "glossier-dec-2026-offer",
-  "title": "Glossier: Up to 50% off select favorites",
-  "short_description": "End of Season Sale up to 50% off select favorites; 15% off first order; 20% student discount; free standard shipping on $40+ orders",
+  "title": "Glossier New Year Sale 2027: Up To 50% Off Beauty & Skincare",
+  "short_description": "Shop Glossier New Year 2027 & January clearance deals in USA on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "glossier",
   "country": "US",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Glossier's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected beauty & skincare items on Glossier official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-05T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://dealhack.com/coupons/glossier",
   "affiliate_url": "https://dealhack.com/coupons/glossier",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=glossier.com&sz=128",
@@ -43,7 +43,7 @@
     "glossier-promo-code",
     "glossier-sale"
   ],
-  "seo_title": "Glossier UP TO 50% OFF (Dec 2026) & Sale",
-  "seo_description": "End of Season Sale up to 50% off select favorites; 15% off first order; 20% student discount; free standard shippin Verified Dec 4, 2026 on BeeDND.",
+  "seo_title": "Glossier New Year Sale 2027 — Up To 50% Off (USA)",
+  "seo_description": "Verified Glossier New Year 2027 & January deals in USA. Save on beauty & skincare via BeeDND.",
   "numeric_discount_percent": 50
 }

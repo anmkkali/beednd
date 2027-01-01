@@ -1,8 +1,8 @@
 {
   "id": "the-farmer-s-dog-live-offer",
   "slug": "the-farmer-s-dog-live-offer",
-  "title": "The Farmer's Dog: Up to 50% Off Sale",
-  "short_description": "Save up to 50% off on pet food & supplies at The Farmer's Dog (50% off) online in the US through 2026-12-03.",
+  "title": "The Farmer's Dog New Year Sale 2027: Up To 50% Off Pet Food & Supplies",
+  "short_description": "Shop The Farmer's Dog New Year 2027 & January clearance deals in USA on pet food & supplies. Official store pricing updated Jan 1, 2027.",
   "brand_id": "the-farmer-s-dog",
   "country": "US",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 50% OFF",
-  "badge_text": "Up to 50% Off",
+  "badge_text": "Up To 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Applies to eligible pet food & supplies on The Farmer's Dog's official storefront (online) through 2026-12-03.",
-    "Markdown applies directly on qualifying items at The Farmer's Dog with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected pet food & supplies items on The Farmer's Dog official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T20:58:53Z",
-  "end_date": "2026-12-03T10:47:26Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.thefarmersdog.com/",
   "affiliate_url": "https://www.thefarmersdog.com/",
-  "last_verified_at": "2026-11-30T17:36:06Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=thefarmersdog.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "The Farmer's Dog New Year Sale 2027 — Up To 50% Off (USA)",
+  "seo_description": "Verified The Farmer's Dog New Year 2027 & January deals in USA. Save on pet food & supplies via BeeDND."
 }

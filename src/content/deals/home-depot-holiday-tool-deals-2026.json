@@ -1,8 +1,8 @@
 {
   "id": "home-depot-holiday-tool-deals-2026",
   "slug": "home-depot-holiday-tool-deals-2026",
-  "title": "The Home Depot US: Holiday Decor, Smart Lights & DeWalt/Milwaukee Tool Bundles",
-  "short_description": "Save on DeWalt, Milwaukee, and Ryobi holiday tool gift bundles, smart string lights, and seasonal Christmas decor on homedepot.com.",
+  "title": "The Home Depot New Year 2027 Offers: Verified Tech & Electronics Savings",
+  "short_description": "Shop The Home Depot New Year 2027 & January clearance deals in USA on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "home-depot",
   "country": "US",
   "cities": [
@@ -22,18 +22,18 @@
   "discount_value": "TOOL BUNDLES",
   "badge_text": "Tool Bundles",
   "terms_and_conditions": [
-    "Verified live from official store campaign on Dec 6, 2026.",
-    "Prices, stock, and store exclusions are set by the retailer."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on The Home Depot official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-06T00:00:00Z",
-  "end_date": "2026-12-24T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.homedepot.com/",
   "affiliate_url": "https://www.homedepot.com/",
-  "last_verified_at": "2026-12-06T00:00:00Z",
-  "status": "expired",
-  "is_trending": true,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=homedepot.com&sz=128",
@@ -44,7 +44,7 @@
     "christmas-deals",
     "smart-home"
   ],
-  "seo_title": "Home Depot Christmas Deals & Tool Bundles (Dec 2026) \u2014 US",
-  "seo_description": "Save on DeWalt, Milwaukee & Ryobi tool gift bundles, smart string lights, and holiday decor at The Home Depot US on BeeDND.",
+  "seo_title": "The Home Depot New Year Sale 2027 — Tool Bundles (USA)",
+  "seo_description": "Verified The Home Depot New Year 2027 & January deals in USA. Save on tech & electronics via BeeDND.",
   "numeric_discount_percent": 30
 }

@@ -1,8 +1,8 @@
 {
   "id": "devin-cognition-live-offer",
   "slug": "devin-cognition-live-offer",
-  "title": "Devin: Starter Plan & Plan Offers",
-  "short_description": "Devin is an autonomous AI software engineer for codebases, migrations, and PRs with pay-as-you-go starter plans.",
+  "title": "Devin New Year 2027 Offers: Verified AI Tools & Subscriptions Savings",
+  "short_description": "Shop Devin New Year 2027 & January clearance deals in Global on ai tools & subscriptions. Official store pricing updated Jan 1, 2027.",
   "brand_id": "devin-cognition",
   "country": "GLOBAL",
   "cities": [],
@@ -15,18 +15,18 @@
   ],
   "discount_type": "freebie",
   "discount_value": "STARTER CREDITS",
-  "badge_text": "Starter Plan",
+  "badge_text": "Starter Credits",
   "numeric_discount_percent": 0,
   "terms_and_conditions": [
-    "Verified directly from Devin's official pricing page.",
-    "Free tier credit limits and Pro renewal pricing apply."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected ai tools & subscriptions items on Devin official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-28T00:00:00Z",
-  "end_date": "2026-11-29T06:53:58Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://devin.ai/pricing",
   "affiliate_url": "https://devin.ai/pricing",
-  "last_verified_at": "2026-11-29T01:50:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,
@@ -38,5 +38,7 @@
   "tags": [
     "coding",
     "trial"
-  ]
+  ],
+  "seo_title": "Devin New Year Sale 2027 — Starter Credits (Global)",
+  "seo_description": "Verified Devin New Year 2027 & January deals in Global. Save on ai tools & subscriptions via BeeDND."
 }

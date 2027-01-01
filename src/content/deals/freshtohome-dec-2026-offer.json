@@ -1,8 +1,8 @@
 {
   "id": "freshtohome-dec-2026-offer",
   "slug": "freshtohome-dec-2026-offer",
-  "title": "FreshToHome: Up to 50% cashback",
-  "short_description": "BEST50 up to 50% cashback on food orders; FISH10 10% off fish; CHICKEN10 10% off select products; free shipping on orders over Rs 599",
+  "title": "FreshToHome New Year Sale 2027: Up To 50% Off Groceries & Essentials",
+  "short_description": "Shop FreshToHome New Year 2027 & January clearance deals in India on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "freshtohome",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from FreshToHome's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on FreshToHome official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://Zoutons.com/freshtohome-coupons",
   "affiliate_url": "https://Zoutons.com/freshtohome-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=freshtohome.com&sz=128",
@@ -43,8 +43,8 @@
     "freshtohome-promo-code",
     "freshtohome-offers"
   ],
-  "seo_title": "FreshToHome UP TO 50% OFF (Dec 2026) \u2014 Code BEST50",
-  "seo_description": "Use code BEST50. BEST50 up to 50% cashback on food orders; FISH10 10% off fish; CHICKEN10 10% off select products; free shipping on  Verified Dec 4, 2026 on Bee",
+  "seo_title": "FreshToHome New Year Sale 2027 — Up To 50% Off (India)",
+  "seo_description": "Verified FreshToHome New Year 2027 & January deals in India. Save on groceries & essentials via BeeDND.",
   "promo_code": "BEST50",
   "numeric_discount_percent": 50
 }

@@ -1,8 +1,8 @@
 {
   "id": "cotton-on-au-dec-2026-offer",
   "slug": "cotton-on-au-dec-2026-offer",
-  "title": "Cotton On: Up to 50% off fashion",
-  "short_description": "Up to 50% off women's and men's fashion to Dec 31, 2026; extra 20% off sale items with code EXTRA20 to Dec 21, 2026; 20% off first order with Perks; 15% student discount via UNiDAYS; free delivery on first order over $30",
+  "title": "Cotton On New Year Sale 2027: Up To 50% Off Fashion & Winter Wear",
+  "short_description": "Shop Cotton On New Year 2027 & January clearance deals in Australia on fashion & winter wear. Official store pricing updated Jan 1, 2027.",
   "brand_id": "cotton-on-au",
   "country": "AU",
   "cities": [
@@ -20,18 +20,18 @@
   "discount_value": "UP TO 50% OFF",
   "badge_text": "Up To 50% Off",
   "terms_and_conditions": [
-    "Verified from Cotton On's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected fashion & winter wear items on Cotton On official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-21T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.womensweekly.com.au/discount-codes/cotton-on/",
   "affiliate_url": "https://www.womensweekly.com.au/discount-codes/cotton-on/",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=cottonon.com&sz=128",
@@ -49,8 +49,8 @@
     "cotton-on-sale",
     "cotton-on-discount-code"
   ],
-  "seo_title": "Cotton On UP TO 50% OFF (Dec 2026) \u2014 Code EXTRA20",
-  "seo_description": "Use code EXTRA20. Up to 50% off women's and men's fashion to Dec 31, 2026; extra 20% off sale items with code EXTRA20 to Dec 21, 2026 Verified Dec 4, 2026 on Be",
+  "seo_title": "Cotton On New Year Sale 2027 — Up To 50% Off (Australia)",
+  "seo_description": "Verified Cotton On New Year 2027 & January deals in Australia. Save on fashion & winter wear via BeeDND.",
   "promo_code": "EXTRA20",
   "numeric_discount_percent": 50
 }

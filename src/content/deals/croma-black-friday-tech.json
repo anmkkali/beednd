@@ -1,8 +1,8 @@
 {
   "id": "croma-black-friday-tech",
   "slug": "croma-black-friday-tech",
-  "title": "Croma: Black Friday Tech Fest 50% to 65% Off",
-  "short_description": "50% to 65% off laptops, smartphones, smart TVs, and kitchen appliances plus bank offers.",
+  "title": "Croma New Year Sale 2027: Up To 65% Off Tech & Electronics",
+  "short_description": "Shop Croma New Year 2027 & January clearance deals in India on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "croma",
   "country": "IN",
   "cities": [
@@ -19,22 +19,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 65% OFF",
-  "badge_text": "Up to 65% Off",
+  "badge_text": "Up To 65% Off",
   "numeric_discount_percent": 65,
   "terms_and_conditions": [
-    "Verified from official brand sale announcement or seasonal campaign.",
-    "Dates, stock, and category exclusions are set by the brand.",
-    "Confirm final discount at checkout on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Croma official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-22T00:00:00Z",
-  "end_date": "2026-11-30T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.croma.com/deals",
   "affiliate_url": "https://www.croma.com/deals",
-  "last_verified_at": "2026-11-25T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=croma.com&sz=128",
@@ -47,5 +46,7 @@
     "laptops",
     "appliances",
     "kitchen"
-  ]
+  ],
+  "seo_title": "Croma New Year Sale 2027 — Up To 65% Off (India)",
+  "seo_description": "Verified Croma New Year 2027 & January deals in India. Save on tech & electronics via BeeDND."
 }

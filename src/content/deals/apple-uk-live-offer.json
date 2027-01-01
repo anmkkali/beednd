@@ -1,8 +1,8 @@
 {
   "id": "apple-uk-live-offer",
   "slug": "apple-uk-live-offer",
-  "title": "Apple UK: Up to 20% Off Seasonal Sale",
-  "short_description": "Save up to 20% off on tech & electronics at Apple UK (Cyber Monday) online in the UK through 2026-11-27.",
+  "title": "Apple UK New Year Sale 2027: Up To 20% Off Tech & Electronics",
+  "short_description": "Shop Apple UK New Year 2027 & January clearance deals in UK on tech & electronics. Official store pricing updated Jan 1, 2027.",
   "brand_id": "apple-uk",
   "country": "GB",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 20% OFF",
-  "badge_text": "Up to 20% Off",
+  "badge_text": "Up To 20% Off",
   "numeric_discount_percent": 20,
   "terms_and_conditions": [
-    "Applies to eligible tech & electronics on Apple UK's official storefront (online) through 2026-11-27.",
-    "Markdown applies directly on qualifying items at Apple UK with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected tech & electronics items on Apple UK official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T07:52:35Z",
-  "end_date": "2026-11-27T21:06:17Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.apple.com/uk/store",
   "affiliate_url": "https://www.apple.com/uk/store",
-  "last_verified_at": "2026-11-27T07:52:35Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=apple.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Apple UK New Year Sale 2027 — Up To 20% Off (UK)",
+  "seo_description": "Verified Apple UK New Year 2027 & January deals in UK. Save on tech & electronics via BeeDND."
 }

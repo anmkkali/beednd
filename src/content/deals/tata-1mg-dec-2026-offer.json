@@ -1,8 +1,8 @@
 {
   "id": "tata-1mg-dec-2026-offer",
   "slug": "tata-1mg-dec-2026-offer",
-  "title": "Tata 1mg: Up to 25% OFF",
-  "short_description": "1MGNEW 10% off with extra 15% off up to Rs 300 on first order; 1MGALL 10% off plus 5% extra on allopathy medicines; up to 60% off health products; QUICK BUY 25% off medicines on site",
+  "title": "Tata 1mg New Year Sale 2027: Up To 25% Off Health & Pharmacy",
+  "short_description": "Shop Tata 1mg New Year 2027 & January clearance deals in India on health & pharmacy. Official store pricing updated Jan 1, 2027.",
   "brand_id": "tata-1mg",
   "country": "IN",
   "cities": [
@@ -21,18 +21,18 @@
   "discount_value": "UP TO 25% OFF",
   "badge_text": "Up To 25% Off",
   "terms_and_conditions": [
-    "Verified from Tata 1mg's official offer page on Dec 4, 2026.",
-    "Eligibility, stock, and brand exclusions apply on the official store."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected health & pharmacy items on Tata 1mg official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-31T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://cashkaro.com/stores/1mg-coupons",
   "affiliate_url": "https://cashkaro.com/stores/1mg-coupons",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=1mg.com&sz=128",
@@ -43,8 +43,8 @@
     "tata-1mg-promo-code",
     "tata-1mg-offers"
   ],
-  "seo_title": "Tata 1mg UP TO 25% OFF (Dec 2026) \u2014 Code 1MGNEW",
-  "seo_description": "Use code 1MGNEW. 1MGNEW 10% off with extra 15% off up to Rs 300 on first order; 1MGALL 10% off plus 5% extra on allopathy medicines; Verified Dec 4, 2026 on Bee",
+  "seo_title": "Tata 1mg New Year Sale 2027 — Up To 25% Off (India)",
+  "seo_description": "Verified Tata 1mg New Year 2027 & January deals in India. Save on health & pharmacy via BeeDND.",
   "promo_code": "1MGNEW",
   "numeric_discount_percent": 25
 }

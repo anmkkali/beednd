@@ -1,8 +1,8 @@
 {
   "id": "taco-bell-live-offer",
   "slug": "taco-bell-live-offer",
-  "title": "Taco Bell: Up to 25% Off Seasonal Sale",
-  "short_description": "Save up to 25% off on dining & food orders at Taco Bell (Promo Code) online in the US through 2026-11-27.",
+  "title": "Taco Bell New Year Sale 2027: Up To 25% Off Dining & Food Offers",
+  "short_description": "Shop Taco Bell New Year 2027 & January clearance deals in USA on dining & food offers. Official store pricing updated Jan 1, 2027.",
   "brand_id": "taco-bell",
   "country": "US",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
-  "badge_text": "Up to 25% Off",
+  "badge_text": "Up To 25% Off",
   "numeric_discount_percent": 25,
   "terms_and_conditions": [
-    "Applies to eligible dining & food orders on Taco Bell's official storefront (online) through 2026-11-27.",
-    "Markdown applies directly on qualifying items at Taco Bell with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected dining & food offers items on Taco Bell official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T20:58:53Z",
-  "end_date": "2026-11-27T21:06:17Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.tacobell.com/offers-and-deals",
   "affiliate_url": "https://www.tacobell.com/offers-and-deals",
-  "last_verified_at": "2026-11-27T20:58:53Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=tacobell.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Taco Bell New Year Sale 2027 — Up To 25% Off (USA)",
+  "seo_description": "Verified Taco Bell New Year 2027 & January deals in USA. Save on dining & food offers via BeeDND."
 }

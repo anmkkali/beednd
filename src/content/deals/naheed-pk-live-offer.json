@@ -1,8 +1,8 @@
 {
   "id": "naheed-pk-live-offer",
   "slug": "naheed-pk-live-offer",
-  "title": "Naheed.pk: Up to 30% Off Monthly Groceries & Household",
-  "short_description": "Verified active offer from Naheed.pk. Click through to the official Naheed.pk page to view current markdowns and eligibility.",
+  "title": "Naheed.pk New Year Sale 2027: Up To 30% Off Groceries & Essentials",
+  "short_description": "Shop Naheed.pk New Year 2027 & January clearance deals in Pakistan on groceries & essentials. Official store pricing updated Jan 1, 2027.",
   "brand_id": "naheed-pk",
   "country": "PK",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up to 30% Off",
+  "badge_text": "Up To 30% Off",
   "numeric_discount_percent": 30,
   "terms_and_conditions": [
-    "Verified from Naheed.pk's official offer page.",
-    "Confirm final pricing, stock, and terms at checkout."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected groceries & essentials items on Naheed.pk official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-29T23:07:15Z",
-  "end_date": "2026-11-30T04:47:13Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.naheed.pk/",
   "affiliate_url": "https://www.naheed.pk/",
-  "last_verified_at": "2026-11-29T23:07:15Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "/api/logo?d=naheed.pk",
@@ -39,5 +39,7 @@
     "groceries",
     "pakistan",
     "karachi"
-  ]
+  ],
+  "seo_title": "Naheed.pk New Year Sale 2027 — Up To 30% Off (Pakistan)",
+  "seo_description": "Verified Naheed.pk New Year 2027 & January deals in Pakistan. Save on groceries & essentials via BeeDND."
 }

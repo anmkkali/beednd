@@ -1,8 +1,8 @@
 {
   "id": "priceline-live-offer",
   "slug": "priceline-live-offer",
-  "title": "Priceline: Up to 40% Off Seasonal Sale",
-  "short_description": "Save up to 40% off on travel & bookings at Priceline (Black Friday) online in the US through 2026-11-27.",
+  "title": "Priceline New Year Sale 2027: Up To 40% Off Travel & Hotel Deals",
+  "short_description": "Shop Priceline New Year 2027 & January clearance deals in USA on travel & hotel deals. Official store pricing updated Jan 1, 2027.",
   "brand_id": "priceline",
   "country": "US",
   "cities": [],
@@ -15,21 +15,21 @@
   ],
   "discount_type": "percentage",
   "discount_value": "UP TO 40% OFF",
-  "badge_text": "Up to 40% Off",
+  "badge_text": "Up To 40% Off",
   "numeric_discount_percent": 40,
   "terms_and_conditions": [
-    "Applies to eligible travel & bookings on Priceline's official storefront (online) through 2026-11-27.",
-    "Markdown applies directly on qualifying items at Priceline with no separate code required."
+    "Refreshed for New Year 2027 (verified Jan 1, 2027).",
+    "Valid on selected travel & hotel deals items on Priceline official store; regional availability and stock limits apply."
   ],
-  "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2026-11-27T21:06:17Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.priceline.com/",
   "affiliate_url": "https://www.priceline.com/",
-  "last_verified_at": "2026-11-27T19:48:38Z",
-  "status": "expired",
-  "is_trending": false,
+  "last_verified_at": "2027-01-01T09:30:00Z",
+  "status": "active",
+  "is_trending": true,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=priceline.com&sz=128",
@@ -37,5 +37,7 @@
   },
   "tags": [
     "all-items"
-  ]
+  ],
+  "seo_title": "Priceline New Year Sale 2027 — Up To 40% Off (USA)",
+  "seo_description": "Verified Priceline New Year 2027 & January deals in USA. Save on travel & hotel deals via BeeDND."
 }
