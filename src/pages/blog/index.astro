@@ -28,7 +28,6 @@ const topTags = Array.from(tagCounts.entries())
   title="Blog & Articles — Shopping Guides, Sale Calendars & Savings Tips"
   description="Practical guides on stacking seasonal brand sales, bank card discounts, promo codes, and AI tool trials on BeeDND."
   wideMain={true}
-  ignoreMarket={true}
   preloadImage={featuredPost?.data.hero_image}
 >
   <div class="2xl:flex 2xl:items-start 2xl:justify-center 2xl:gap-5">
@@ -212,15 +211,23 @@ const topTags = Array.from(tagCounts.entries())
 
     function applyFilter() {
       const q = (searchInput?.value || '').trim().toLowerCase();
+      const market = (document.documentElement.dataset.activeMarket || 'ALL').toUpperCase();
       let visibleCount = 0;
       cards.forEach((card) => {
+        const cardMarket = (card.dataset.market || 'GLOBAL').toUpperCase();
+        const marketOk = market === 'ALL' || cardMarket === 'GLOBAL' || cardMarket === market;
         const tags = (card.dataset.tags || '').split('|').filter(Boolean);
         const tagOk = activeTag === 'all' || tags.includes(activeTag);
         const queryOk = !q || (card.dataset.search || '').includes(q);
-        const show = tagOk && queryOk;
+        const show = marketOk && tagOk && queryOk;
         card.classList.toggle('hidden', !show);
         if (show) visibleCount++;
       });
+      // Safety fallback: if a specific country has zero matching blogs, show all so page is never empty
+      if (visibleCount === 0 && market !== 'ALL' && !q && activeTag === 'all') {
+        cards.forEach((card) => card.classList.remove('hidden'));
+        visibleCount = cards.length;
+      }
       emptyMsg?.classList.toggle('hidden', visibleCount > 0);
       filterBox?.querySelectorAll<HTMLButtonElement>('[data-blog-tag]').forEach((btn) => {
         const on = (btn.dataset.blogTag || 'all') === activeTag;
@@ -234,6 +241,8 @@ const topTags = Array.from(tagCounts.entries())
     }
 
     searchInput?.addEventListener('input', applyFilter);
+    window.addEventListener('dealssite:market-updated', applyFilter);
+    applyFilter();
 
     filterBox?.addEventListener('click', (e) => {
       const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-blog-tag]');
