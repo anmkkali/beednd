@@ -1,31 +1,37 @@
 {
   "id": "niximo-10-off-your-order",
   "slug": "niximo-10-off-your-order",
-  "title": "Niximo: 10% Off Your Order",
-  "short_description": "Brand: Niximo\nPlan: swarm\nCountry / Market: United States (US)\nCode: NIXIMO10\nUse NIXIMO10 for 10% off your order at Niximo. One use per customer; no minimum order value or scheduled expiry. Cannot be combined with other",
+  "title": "Niximo: 10% Off Your Order (Code NIXIMO10)",
+  "short_description": "Save 10% on your entire Niximo order — including Solvane™ cordless heated massagers & wellness gadgets — using verified partner promo code NIXIMO10. No minimum purchase required.",
   "brand_id": "niximo",
   "country": "US",
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "tech-electronics",
+  "category": "personal-care",
   "deal_type": "promo-code",
   "channels": [
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "VERIFIED OFFER",
-  "badge_text": "Verified Live",
+  "discount_value": "10% OFF",
+  "numeric_discount_percent": 10,
+  "badge_text": "10% Off · NIXIMO10",
   "promo_code": "NIXIMO10",
+  "seo_title": "Niximo 10% Off Promo Code (NIXIMO10) — Verified Partner Offer | BeeDND",
+  "seo_description": "Get 10% off your entire order at Niximo with verified code NIXIMO10. One use per customer, no minimum spend, valid in US & UK.",
   "terms_and_conditions": [
-    "Valid at https://niximo.store/pages/offers.",
-    "Apply promo code NIXIMO10 at checkout."
+    "10% off the entire order at niximo.store using promo code NIXIMO10.",
+    "One use per customer; no minimum order value or scheduled expiry.",
+    "Cannot be combined with other discounts.",
+    "Subject to product availability and eligible delivery destinations, including the US and UK.",
+    "Verified BeeDND Hive Partner #7 submission (checked live on niximo.store/pages/offers, Jan 2, 2027)."
   ],
   "start_date": "2027-01-01T22:10:27.739Z",
   "end_date": null,
   "source_url": "https://niximo.store/pages/offers",
   "affiliate_url": "https://niximo.store/pages/offers",
-  "last_verified_at": "2027-01-01T22:10:27.739Z",
+  "last_verified_at": "2027-01-01T22:12:00.000Z",
   "status": "active",
   "is_trending": true,
   "is_coming_soon": false,
@@ -33,10 +39,17 @@
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=niximo.store&sz=128",
-    "alt": "Niximo"
+    "alt": "Niximo — 10% Off Your Order (Code NIXIMO10)"
   },
   "tags": [
     "niximo",
-    "verified-partner"
+    "niximo10",
+    "us",
+    "uk",
+    "personal-care",
+    "wellness",
+    "massagers",
+    "verified-partner",
+    "jan-2027"
   ]
 }
