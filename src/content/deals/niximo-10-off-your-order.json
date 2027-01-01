@@ -1,0 +1,42 @@
+{
+  "id": "niximo-10-off-your-order",
+  "slug": "niximo-10-off-your-order",
+  "title": "Niximo: 10% Off Your Order",
+  "short_description": "Brand: Niximo\nPlan: swarm\nCountry / Market: United States (US)\nCode: NIXIMO10\nUse NIXIMO10 for 10% off your order at Niximo. One use per customer; no minimum order value or scheduled expiry. Cannot be combined with other",
+  "brand_id": "niximo",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "VERIFIED OFFER",
+  "badge_text": "Verified Live",
+  "promo_code": "NIXIMO10",
+  "terms_and_conditions": [
+    "Valid at https://niximo.store/pages/offers.",
+    "Apply promo code NIXIMO10 at checkout."
+  ],
+  "start_date": "2027-01-01T22:10:27.739Z",
+  "end_date": null,
+  "source_url": "https://niximo.store/pages/offers",
+  "affiliate_url": "https://niximo.store/pages/offers",
+  "last_verified_at": "2027-01-01T22:10:27.739Z",
+  "status": "active",
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=niximo.store&sz=128",
+    "alt": "Niximo"
+  },
+  "tags": [
+    "niximo",
+    "verified-partner"
+  ]
+}
