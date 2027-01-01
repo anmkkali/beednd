@@ -1,0 +1,42 @@
+{
+  "id": "nadula-new",
+  "slug": "nadula-new",
+  "title": "Nadula: UP TO $90 OFF (Code NEW)",
+  "short_description": "UP TO $90 OFF — verified Admitad offer using promo code NEW.",
+  "brand_id": "nadula",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "beauty-wellness",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "90 $ · NEW",
+  "badge_text": "90 $ · NEW",
+  "promo_code": "NEW",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code NEW at checkout."
+  ],
+  "start_date": "2027-01-01T09:37:54.469Z",
+  "end_date": "2027-01-11T18:59:00.000Z",
+  "source_url": "https://nadula.com/",
+  "affiliate_url": "https://xpuvo.com/g/edqz8gkw6x629f9736b645ffeb074b/?i=3",
+  "last_verified_at": "2027-01-01T09:37:54.469Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=nadula.com&sz=128",
+    "alt": "UP TO $90 OFF"
+  },
+  "tags": [
+    "nadula",
+    "admitad-verified"
+  ]
+}

@@ -31,6 +31,18 @@ const BRAND_BY_CAMPAIGN = {
   26773: { brand_id: 'suunto', domain: 'suunto.com', category: 'tech-electronics', country: 'GLOBAL' },
   6115: { brand_id: 'aliexpress', domain: 'aliexpress.com', category: 'tech-electronics', country: 'GLOBAL' },
   36687: { brand_id: 'reebok', domain: 'reebok.ae', category: 'footwear', country: 'AE' },
+  23157: { brand_id: 'wondershare', domain: 'wondershare.com', category: 'ai-tools', country: 'GLOBAL' },
+  23441: { brand_id: 'forest-essentials', domain: 'forestessentialsindia.com', category: 'beauty-wellness', country: 'IN' },
+  45941: { brand_id: 'ccleaner', domain: 'ccleaner.com', category: 'tech-electronics', country: 'GLOBAL' },
+  76891: { brand_id: 'elementor', domain: 'elementor.com', category: 'ai-tools', country: 'GLOBAL' },
+  24808: { brand_id: 'govee', domain: 'govee.com', category: 'tech-electronics', country: 'US' },
+  25572: { brand_id: 'hacoo', domain: 'hacoo.com', category: 'clothing-fashion', country: 'GLOBAL' },
+  22328: { brand_id: 'lenovo-india', domain: 'lenovo.com', category: 'tech-electronics', country: 'IN' },
+  20543: { brand_id: 'redmagic', domain: 'redmagic.gg', category: 'tech-electronics', country: 'GLOBAL' },
+  127037: { brand_id: 'notta-ai', domain: 'notta.ai', category: 'ai-tools', country: 'GLOBAL' },
+  20881: { brand_id: 'alibaba', domain: 'alibaba.com', category: 'tech-electronics', country: 'GLOBAL' },
+  23841: { brand_id: 'invideo-ai', domain: 'invideo.io', category: 'ai-tools', country: 'GLOBAL' },
+  27912: { brand_id: 'clarks-ae', domain: 'clarks.ae', category: 'footwear', country: 'AE' },
 };
 
 const slugify = (s) =>
@@ -64,7 +76,7 @@ async function main() {
     process.exit(1);
   }
 
-  const coupRes = await fetch(`https://api.admitad.com/coupons/website/${WEBSITE_ID}/?limit=250`, {
+  const coupRes = await fetch(`https://api.admitad.com/coupons/website/${WEBSITE_ID}/?limit=500`, {
     headers: { Authorization: `Bearer ${tok.access_token}` },
   });
   const coup = await coupRes.json();

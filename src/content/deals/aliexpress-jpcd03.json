@@ -1,0 +1,43 @@
+{
+  "id": "aliexpress-jpcd03",
+  "slug": "aliexpress-jpcd03",
+  "title": "Aliexpress: New Year Deals JP codes: JPCD03 : 4,800円-560円 (Code JPCD03)",
+  "short_description": "New Year Deals JP codes: JPCD03 : 4,800円-560円 — verified Admitad offer using promo code JPCD03.",
+  "brand_id": "aliexpress",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "13% · JPCD03",
+  "badge_text": "13% · JPCD03",
+  "numeric_discount_percent": 13,
+  "promo_code": "JPCD03",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code JPCD03 at checkout."
+  ],
+  "start_date": "2027-01-01T09:38:45.272Z",
+  "end_date": "2027-01-07T18:59:00.000Z",
+  "source_url": "https://aliexpress.com/",
+  "affiliate_url": "https://rzekl.com/g/m7hna03d7d629f9736b616525dc3e8/?i=3",
+  "last_verified_at": "2027-01-01T09:38:45.272Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aliexpress.com&sz=128",
+    "alt": "New Year Deals JP codes: JPCD03 : 4,800円-560円"
+  },
+  "tags": [
+    "aliexpress",
+    "admitad-verified"
+  ]
+}

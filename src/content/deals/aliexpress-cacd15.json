@@ -1,0 +1,43 @@
+{
+  "id": "aliexpress-cacd15",
+  "slug": "aliexpress-cacd15",
+  "title": "Aliexpress: New Year Deals CA codes: CACD15 C$2 off when spend C$15+ (Code CACD15)",
+  "short_description": "New Year Deals CA codes: CACD15 C$2 off when spend C$15+ — verified Admitad offer using promo code CACD15.",
+  "brand_id": "aliexpress",
+  "country": "GLOBAL",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "tech-electronics",
+  "deal_type": "promo-code",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "13% · CACD15",
+  "badge_text": "13% · CACD15",
+  "numeric_discount_percent": 13,
+  "promo_code": "CACD15",
+  "terms_and_conditions": [
+    "Auto-synced verified Admitad coupon offer.",
+    "Apply promo code CACD15 at checkout."
+  ],
+  "start_date": "2027-01-01T09:37:54.469Z",
+  "end_date": "2027-01-07T18:59:00.000Z",
+  "source_url": "https://aliexpress.com/",
+  "affiliate_url": "https://rzekl.com/g/1dfajoest9629f9736b616525dc3e8/?i=3",
+  "last_verified_at": "2027-01-01T09:37:54.469Z",
+  "status": "active",
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": true,
+  "offer_kind": "promo",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=aliexpress.com&sz=128",
+    "alt": "New Year Deals CA codes: CACD15 C$2 off when spend C$15+"
+  },
+  "tags": [
+    "aliexpress",
+    "admitad-verified"
+  ]
+}
