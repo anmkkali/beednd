@@ -2,7 +2,7 @@
   "id": "nike-dec-2026-offer",
   "slug": "nike-dec-2026-offer",
   "title": "Nike: Up to 50-60% off",
-  "short_description": "Cyber Monday sale up to 50% off plus extra 25% off select styles; student/military/first responder 10% off; free shipping over $50 for members",
+  "short_description": "New Year 2027 sale up to 50% off plus extra 25% off select styles; student/military/first responder 10% off; free shipping over $50 for members",
   "brand_id": "nike",
   "country": "US",
   "cities": [
@@ -24,15 +24,15 @@
     "Verified from Nike's official offer page on Dec 4, 2026.",
     "Eligibility, stock, and brand exclusions apply on the official store."
   ],
-  "start_date": "2026-12-04T00:00:00Z",
-  "end_date": "2026-12-04T23:59:00Z",
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": "2027-01-31T23:59:00Z",
   "source_url": "https://www.nike.com/be/en/w/cyber-monday-pqs2",
   "affiliate_url": "https://www.nike.com/be/en/w/cyber-monday-pqs2",
-  "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "expired",
+  "last_verified_at": "2027-01-01T09:50:00Z",
+  "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
-  "limited_time": true,
+  "limited_time": false,
   "offer_kind": "promo",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=nike.com&sz=128",
@@ -43,7 +43,7 @@
     "nike-discount-code",
     "nike-cyber-monday-sale"
   ],
-  "seo_title": "Nike UP TO 60% OFF (Dec 2026) \u2014 Code CYBER",
+  "seo_title": "Nike UP TO 60% OFF (New Year 2027) — Code CYBER",
   "seo_description": "Use code CYBER. Cyber Monday sale up to 50% off plus extra 25% off select styles; student/military/first responder 10% off; free sh Verified Dec 4, 2026 on BeeD",
   "promo_code": "CYBER",
   "numeric_discount_percent": 60
