@@ -8,7 +8,7 @@
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "beauty-wellness",
+  "category": "personal-care",
   "deal_type": "online",
   "channels": [
     "online"
@@ -36,6 +36,9 @@
     "alt": "Mamaearth"
   },
   "tags": [
-    "all-items"
+    "all-items",
+    "personal-care",
+    "serums",
+    "supplements"
   ]
 }

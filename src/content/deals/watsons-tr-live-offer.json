@@ -2,7 +2,7 @@
   "id": "watsons-tr-live-offer",
   "slug": "watsons-tr-live-offer",
   "title": "Watsons Turkey: Up to 50% Off Skincare & K-Beauty Deals",
-  "short_description": "Verified TR promotion at Watsons Turkey \u2014 up to 50% off skincare & k-beauty deals. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified TR promotion at Watsons Turkey — up to 50% off skincare & k-beauty deals. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "watsons-tr",
   "country": "TR",
   "cities": [
@@ -12,7 +12,7 @@
   ],
   "areas": [],
   "branch_info": [],
-  "category": "beauty-wellness",
+  "category": "personal-care",
   "deal_type": "store-sale",
   "channels": [
     "online",
@@ -42,6 +42,9 @@
   },
   "tags": [
     "skincare",
-    "makeup"
+    "makeup",
+    "personal-care",
+    "serums",
+    "supplements"
   ]
 }

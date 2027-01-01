@@ -1,0 +1,50 @@
+{
+  "id": "legoland-jan27-offer",
+  "slug": "legoland-jan27-offer",
+  "title": "LEGOLAND Windsor Tickets: Advance Online Day Pass Savings",
+  "short_description": "Save on LEGOLAND Windsor Resort family tickets and short breaks when booking early online.",
+  "brand_id": "legoland",
+  "country": "GB",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "SAVE ONLINE",
+  "badge_text": "Online Booking",
+  "terms_and_conditions": [
+    "Check official LEGOLAND page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.legoland.co.uk/tickets-passes/",
+  "affiliate_url": "https://www.legoland.co.uk/tickets-passes/",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "LEGOLAND SAVE ONLINE (Jan 2027) | BeeDND",
+  "seo_description": "Save on LEGOLAND Windsor Resort family tickets and short breaks when booking early online.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=legoland.co.uk&sz=128",
+    "alt": "LEGOLAND — SAVE ONLINE"
+  },
+  "tags": [
+    "legoland",
+    "gb",
+    "travel-lifestyle",
+    "jan-2027",
+    "legoland-ticket",
+    "legoland-tix",
+    "legoland-windsor-discount"
+  ]
+}

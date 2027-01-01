@@ -8,7 +8,7 @@
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "health-labs",
+  "category": "personal-care",
   "deal_type": "store-sale",
   "discount_type": "fixed_amount",
   "discount_value": "LIVE OFFER",
@@ -45,6 +45,9 @@
     "tr",
     "health-labs",
     "jan-2027",
-    "verified-live"
+    "verified-live",
+    "personal-care",
+    "serums",
+    "supplements"
   ]
 }

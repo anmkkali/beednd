@@ -8,7 +8,7 @@
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "health-labs",
+  "category": "personal-care",
   "deal_type": "store-sale",
   "discount_type": "percentage",
   "discount_value": "20% OFF",
@@ -46,6 +46,9 @@
     "ca",
     "health-labs",
     "jan-2027",
-    "verified-live"
+    "verified-live",
+    "personal-care",
+    "serums",
+    "supplements"
   ]
 }

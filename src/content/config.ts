@@ -26,6 +26,7 @@ const dealsCollection = defineCollection({
       'food-dining',
       'health-labs',
       'beauty-wellness',
+      'personal-care',
       'travel-lifestyle',
       'groceries-essentials',
       'pets'

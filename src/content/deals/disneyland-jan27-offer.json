@@ -1,0 +1,50 @@
+{
+  "id": "disneyland-jan27-offer",
+  "slug": "disneyland-jan27-offer",
+  "title": "Disneyland California Tickets: Multi-Day Park Pass Options",
+  "short_description": "Compare official Disneyland California 1-day to 5-day ticket options, Park Hopper upgrades, and seasonal offers.",
+  "brand_id": "disneyland",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "MULTI-DAY",
+  "badge_text": "Park Tickets",
+  "terms_and_conditions": [
+    "Check official Disneyland Resort page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://disneyland.disney.go.com/tickets/",
+  "affiliate_url": "https://disneyland.disney.go.com/tickets/",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "Disneyland Resort MULTI-DAY (Jan 2027) | BeeDND",
+  "seo_description": "Compare official Disneyland California 1-day to 5-day ticket options, Park Hopper upgrades, and seasonal offers.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=disneyland.disney.go.com&sz=128",
+    "alt": "Disneyland Resort — MULTI-DAY"
+  },
+  "tags": [
+    "disneyland",
+    "us",
+    "travel-lifestyle",
+    "jan-2027",
+    "tickets-for-disneyland-california",
+    "disneyland-california-deals",
+    "disney-world-park-ticket-prices"
+  ]
+}

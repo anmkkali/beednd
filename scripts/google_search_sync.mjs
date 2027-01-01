@@ -32,8 +32,9 @@ async function getAccessToken(sa, scope) {
   return data.access_token;
 }
 
-async function submitIndexNow() {
+async function submitIndexNow(extraUrls = []) {
   const keyUrls = [
+    ...extraUrls,
     'https://beednd.com/',
     'https://beednd.com/brands/',
     'https://beednd.com/trending/',
@@ -42,9 +43,9 @@ async function submitIndexNow() {
     'https://beednd.com/promo-codes/',
     'https://beednd.com/vouchers/',
     'https://beednd.com/store-sales/',
-    'https://beednd.com/bank-deals/',
+    'https://beednd.com/banks/',
     'https://beednd.com/country/us/',
-    'https://beednd.com/country/uk/',
+    'https://beednd.com/country/gb/',
     'https://beednd.com/country/pk/',
     'https://beednd.com/country/ae/',
     'https://beednd.com/country/ca/',
@@ -54,6 +55,7 @@ async function submitIndexNow() {
     'https://beednd.com/categories/kids-baby/',
     'https://beednd.com/categories/ai-tools/',
     'https://beednd.com/categories/tech-electronics/',
+    'https://beednd.com/categories/personal-care/',
   ];
   try {
     const res = await fetch('https://api.indexnow.org/indexnow', {
@@ -89,7 +91,8 @@ async function pingGoogleWebSub() {
 }
 
 async function main() {
-  await submitIndexNow();
+  const extraUrls = process.argv.slice(2).filter((a) => a.startsWith('http'));
+  await submitIndexNow(extraUrls);
   await pingGoogleWebSub();
 
   const sa = loadServiceAccount();

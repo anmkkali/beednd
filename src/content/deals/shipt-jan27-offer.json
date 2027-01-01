@@ -1,0 +1,50 @@
+{
+  "id": "shipt-jan27-offer",
+  "slug": "shipt-jan27-offer",
+  "title": "Shipt Grocery Delivery USA: Member Savings & Same-Day Offers",
+  "short_description": "Track Shipt same-day grocery delivery promos, membership perks, and Target Circle 360 savings in the USA.",
+  "brand_id": "shipt",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "groceries-essentials",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "LIVE OFFERS",
+  "badge_text": "Same-Day",
+  "terms_and_conditions": [
+    "Check official Shipt page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.shipt.com/",
+  "affiliate_url": "https://www.shipt.com/",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "Shipt LIVE OFFERS (Jan 2027) | BeeDND",
+  "seo_description": "Track Shipt same-day grocery delivery promos, membership perks, and Target Circle 360 savings in the USA.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=shipt.com&sz=128",
+    "alt": "Shipt — LIVE OFFERS"
+  },
+  "tags": [
+    "shipt",
+    "us",
+    "groceries-essentials",
+    "jan-2027",
+    "shipt-promo-code",
+    "shipt-coupon-code",
+    "cheapest-grocery-shopping"
+  ]
+}

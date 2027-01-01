@@ -1,0 +1,50 @@
+{
+  "id": "movie-world-jan27-offer",
+  "slug": "movie-world-jan27-offer",
+  "title": "Movie World Gold Coast Tickets: Multi-Park & Super Pass Savings",
+  "short_description": "Explore Warner Bros. Movie World Australia day tickets and Village Roadshow multi-park passes.",
+  "brand_id": "movie-world",
+  "country": "AU",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "PASS DEALS",
+  "badge_text": "Super Pass",
+  "terms_and_conditions": [
+    "Check official Warner Bros. Movie World page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://movieworld.com.au/tickets",
+  "affiliate_url": "https://movieworld.com.au/tickets",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "Warner Bros. Movie World PASS DEALS (Jan 2027) | BeeDND",
+  "seo_description": "Explore Warner Bros. Movie World Australia day tickets and Village Roadshow multi-park passes.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=movieworld.com.au&sz=128",
+    "alt": "Warner Bros. Movie World — PASS DEALS"
+  },
+  "tags": [
+    "movie-world",
+    "au",
+    "travel-lifestyle",
+    "jan-2027",
+    "movieworld-tickets",
+    "cheap-movie-world-tickets",
+    "movie-world-ticket-deals"
+  ]
+}

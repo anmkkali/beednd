@@ -8,7 +8,7 @@
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "beauty-wellness",
+  "category": "personal-care",
   "deal_type": "store-sale",
   "discount_type": "percentage",
   "discount_value": "UP TO 25% OFF",
@@ -46,6 +46,9 @@
     "pk",
     "beauty-wellness",
     "jan-2027",
-    "verified-live"
+    "verified-live",
+    "personal-care",
+    "serums",
+    "supplements"
   ]
 }

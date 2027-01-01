@@ -1,0 +1,50 @@
+{
+  "id": "pizza-max-jan27-offer",
+  "slug": "pizza-max-jan27-offer",
+  "title": "Pizza Max Pakistan: Everyday Value & Family Pizza Deals",
+  "short_description": "Save on Pizza Max crusts, loaded fries, and family platters across Karachi and major Pakistani cities.",
+  "brand_id": "pizza-max",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "LIVE DEALS",
+  "badge_text": "Value Deals",
+  "terms_and_conditions": [
+    "Check official Pizza Max page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://pizzamax.com.pk/",
+  "affiliate_url": "https://pizzamax.com.pk/",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "Pizza Max LIVE DEALS (Jan 2027) | BeeDND",
+  "seo_description": "Save on Pizza Max crusts, loaded fries, and family platters across Karachi and major Pakistani cities.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=pizzamax.com.pk&sz=128",
+    "alt": "Pizza Max — LIVE DEALS"
+  },
+  "tags": [
+    "pizza-max",
+    "pk",
+    "food-dining",
+    "jan-2027",
+    "pizza-max-deals",
+    "karachi-pizza-max",
+    "pizza-max-pakistan-menu-deals"
+  ]
+}

@@ -2,13 +2,13 @@
   "id": "shoppers-beauty-ca-live-offer",
   "slug": "shoppers-beauty-ca-live-offer",
   "title": "Shoppers Drug Mart: Up to 25% Off + PC Optimum Bonus Points",
-  "short_description": "Verified CA promotion at Shoppers Drug Mart \u2014 up to 25% off + pc optimum bonus points. Confirm eligible items and checkout terms on the official store.",
+  "short_description": "Verified CA promotion at Shoppers Drug Mart — up to 25% off + pc optimum bonus points. Confirm eligible items and checkout terms on the official store.",
   "brand_id": "shoppers-beauty-ca",
   "country": "CA",
   "cities": [],
   "areas": [],
   "branch_info": [],
-  "category": "beauty-wellness",
+  "category": "personal-care",
   "deal_type": "online",
   "channels": [
     "online"
@@ -37,6 +37,9 @@
   },
   "tags": [
     "skincare",
-    "makeup"
+    "makeup",
+    "personal-care",
+    "serums",
+    "supplements"
   ]
 }

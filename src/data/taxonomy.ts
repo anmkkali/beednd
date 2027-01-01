@@ -189,6 +189,28 @@ const baseCategories: Category[] = [
     ],
   },
   {
+    id: 'personal-care',
+    name: 'Personal Care',
+    icon: 'beauty',
+    blurb: 'Personal care essentials, vitamin C serums, sunscreens, glutathione tablets, collagen powders, protein supplements, and daily wellness brands.',
+    groups: [
+      group('serums', 'Serums & Actives', 'All serums & actives', [
+        { label: 'Vitamin C serum', sub: 'vitamin-c' },
+        { label: 'Niacinamide & acids', sub: 'actives' },
+      ]),
+      group('sunscreen', 'Sunscreen & SPF', 'All sunscreens', [
+        { label: 'Oily skin SPF', sub: 'oily-skin' },
+        { label: 'Daily SPF', sub: 'spf' },
+      ]),
+      group('supplements', 'Glutathione & Collagen', 'All supplements', [
+        { label: 'Glutathione tablets', sub: 'glutathione' },
+        { label: 'Collagen powder', sub: 'collagen' },
+        { label: 'Protein powder', sub: 'protein' },
+      ]),
+      group('personal-care', 'Personal Care', 'All personal care', []),
+    ],
+  },
+  {
     id: 'food-dining',
     name: 'Food & Dining',
     icon: 'food',

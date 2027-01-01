@@ -1,0 +1,71 @@
+name: Daily Cluster Blog Publisher
+
+on:
+  schedule:
+    # Runs once daily at 09:00 UTC (2:00 PM PKT)
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-daily-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Publish next queued cluster blog
+        id: gen
+        run: |
+          node scripts/daily_cluster_blog.mjs
+          if [ -f .last_published_blog_url ]; then
+            echo "url=$(cat .last_published_blog_url)" >> $GITHUB_OUTPUT
+            echo "has_blog=true" >> $GITHUB_OUTPUT
+            rm -f .last_published_blog_url
+          else
+            echo "has_blog=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Install dependencies & verify build
+        if: steps.gen.outputs.has_blog == 'true'
+        run: |
+          npm ci
+          ASTRO_TELEMETRY_DISABLED=1 npm run build
+
+      - name: Commit and push daily blog
+        if: steps.gen.outputs.has_blog == 'true'
+        run: |
+          git config user.name "BeeDND Editorial Bot"
+          git config user.email "bot@beednd.com"
+          git add src/content/blog scripts/blog_cluster_queue.json
+          git commit -m "chore(blog): publish daily SEO cluster guide"
+          git pull --rebase --autostash origin main
+          git push
+
+      - name: Wait for Cloudflare Pages live 200 before pinging Google & Bing
+        if: steps.gen.outputs.has_blog == 'true'
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          TARGET_URL="${{ steps.gen.outputs.url }}"
+          echo "Waiting for live deploy: $TARGET_URL"
+          for i in $(seq 1 18); do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "$TARGET_URL")
+            echo "Attempt $i -> HTTP $STATUS"
+            if [ "$STATUS" = "200" ]; then
+              echo "Live! Pinging IndexNow + Google WebSub + GSC..."
+              node scripts/google_search_sync.mjs "$TARGET_URL"
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "Timed out waiting for HTTP 200; pinging rss.xml anyway."
+          node scripts/google_search_sync.mjs

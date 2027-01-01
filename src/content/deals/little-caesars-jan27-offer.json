@@ -1,0 +1,51 @@
+{
+  "id": "little-caesars-jan27-offer",
+  "slug": "little-caesars-jan27-offer",
+  "title": "Little Caesars Deals USA: Online Pizza Coupons & Combo Specials",
+  "short_description": "Check official Little Caesars online coupons, Hot-N-Ready combos, and Crazy Bread bundle offers in the USA.",
+  "brand_id": "little-caesars",
+  "country": "US",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "food-dining",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "LIVE DEALS",
+  "badge_text": "Online Coupons",
+  "terms_and_conditions": [
+    "Check official Little Caesars page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://littlecaesars.com/en-us/order/deals/",
+  "affiliate_url": "https://littlecaesars.com/en-us/order/deals/",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "Little Caesars LIVE DEALS (Jan 2027) | BeeDND",
+  "seo_description": "Check official Little Caesars online coupons, Hot-N-Ready combos, and Crazy Bread bundle offers in the USA.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=littlecaesars.com&sz=128",
+    "alt": "Little Caesars — LIVE DEALS"
+  },
+  "tags": [
+    "little-caesars",
+    "us",
+    "food-dining",
+    "jan-2027",
+    "little-caesars-coupon",
+    "little-caesars-pizza-coupons",
+    "little-caesars-online-coupon",
+    "little-caesars-deals"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "motiongate-jan27-offer",
+  "slug": "motiongate-jan27-offer",
+  "title": "Motiongate Dubai Tickets: Online Day Passes & Multi-Park Combos",
+  "short_description": "Save on Motiongate Dubai theme park tickets and Dubai Parks & Resorts multi-park combo passes.",
+  "brand_id": "motiongate",
+  "country": "AE",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "travel-lifestyle",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "ONLINE PASS",
+  "badge_text": "Day Passes",
+  "terms_and_conditions": [
+    "Check official Motiongate Dubai page for live pricing, eligibility, and regional availability.",
+    "Verified on Jan 1, 2027 via BeeDND."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.motiongatedubai.com/en/tickets",
+  "affiliate_url": "https://www.motiongatedubai.com/en/tickets",
+  "last_verified_at": "2027-01-01T18:30:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": false,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "seo_title": "Motiongate Dubai ONLINE PASS (Jan 2027) | BeeDND",
+  "seo_description": "Save on Motiongate Dubai theme park tickets and Dubai Parks & Resorts multi-park combo passes.",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=motiongatedubai.com&sz=128",
+    "alt": "Motiongate Dubai — ONLINE PASS"
+  },
+  "tags": [
+    "motiongate",
+    "ae",
+    "travel-lifestyle",
+    "jan-2027",
+    "motiongate-tickets",
+    "motiongate-tickets-price",
+    "dubai-theme-park-tickets"
+  ]
+}
