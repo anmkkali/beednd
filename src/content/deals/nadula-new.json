@@ -1,10 +1,10 @@
 {
   "id": "nadula-new",
   "slug": "nadula-new",
-  "title": "Nadula: UP TO $90 OFF (Code NEW)",
-  "short_description": "UP TO $90 OFF — verified Admitad offer using promo code NEW.",
+  "title": "Nadula New Year Sale 2027: Up to $90 OFF Human Hair Wigs (Code NEW)",
+  "short_description": "Nadula Worldwide New Year Sale (Dec 30 – Jan 11, 2027): Save up to $90 OFF premium human hair wigs and extensions using promo code NEW at checkout.",
   "brand_id": "nadula",
-  "country": "US",
+  "country": "GLOBAL",
   "cities": [],
   "areas": [],
   "branch_info": [],
@@ -13,30 +13,41 @@
   "channels": [
     "online"
   ],
-  "discount_type": "percentage",
-  "discount_value": "90 $ · NEW",
-  "badge_text": "90 $ · NEW",
+  "discount_type": "fixed_amount",
+  "discount_value": "UP TO $90 OFF",
+  "badge_text": "$90 Off · NEW",
   "promo_code": "NEW",
+  "seo_title": "Nadula New Year Sale 2027 (Code NEW) — Up to $90 Off Wigs | BeeDND",
+  "seo_description": "Use Nadula promo code NEW from Dec 30, 2026 to Jan 11, 2027 for up to $90 OFF human hair wigs & extensions worldwide. Verified Admitad offer on BeeDND.",
   "terms_and_conditions": [
-    "Auto-synced verified Admitad coupon offer.",
-    "Apply promo code NEW at checkout."
+    "Save up to $90 OFF premium human hair wigs and extensions.",
+    "Apply promo code NEW at checkout.",
+    "Promotion period: December 30, 2026 – January 11, 2027 (US Time, Worldwide / Global).",
+    "Verified Admitad official offer."
   ],
-  "start_date": "2027-01-01T09:37:54.469Z",
-  "end_date": "2027-01-11T18:59:00.000Z",
-  "source_url": "https://nadula.com/",
+  "start_date": "2026-12-30T00:00:00.000Z",
+  "end_date": "2027-01-11T23:59:59.000Z",
+  "source_url": "https://www.nadula.com/",
   "affiliate_url": "https://xpuvo.com/g/edqz8gkw6x629f9736b645ffeb074b/?i=3",
-  "last_verified_at": "2027-01-01T09:37:54.469Z",
+  "last_verified_at": "2027-01-01T11:12:00.000Z",
   "status": "active",
-  "is_trending": false,
+  "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
   "offer_kind": "promo",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=nadula.com&sz=128",
-    "alt": "UP TO $90 OFF"
+    "src": "/images/logos/nadula.svg",
+    "alt": "Nadula New Year Sale 2027 — Up to $90 Off (Code NEW)"
   },
   "tags": [
     "nadula",
+    "new-year-2027",
+    "promo-code-new",
+    "human-hair-wigs",
+    "lace-wigs",
+    "hair-extensions",
+    "beauty",
+    "worldwide",
     "admitad-verified"
   ]
 }
