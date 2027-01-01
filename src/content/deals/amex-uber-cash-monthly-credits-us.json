@@ -1,7 +1,7 @@
 {
   "id": "amex-uber-cash-monthly-credits-us",
   "slug": "amex-uber-cash-monthly-credits-us",
-  "title": "Amex Uber Cash Monthly Credits: $10–$35/Month Rides & Uber Eats Savings (US)",
+  "title": "Amex Uber Cash Monthly Credits: $10\u2013$35/Month Rides & Uber Eats Savings (US)",
   "short_description": "Redeem up to $15/month ($35 in December) on Amex Platinum and $10/month on Amex Gold in Uber Cash for US Uber rides and Uber Eats orders.",
   "brand_id": "uber",
   "country": "US",
@@ -18,10 +18,10 @@
     "online"
   ],
   "discount_type": "fixed_amount",
-  "discount_value": "$10–$35/MO CREDIT",
+  "discount_value": "$10\u2013$35/MO CREDIT",
   "badge_text": "Amex Uber Cash",
   "numeric_discount_percent": 20,
-  "seo_title": "Amex Uber Cash Monthly Credits (Dec 2026) — How to Redeem $10–$35",
+  "seo_title": "Amex Uber Cash Monthly Credits (Dec 2026) \u2014 How to Redeem $10\u2013$35",
   "seo_description": "Claim monthly Amex Uber Cash credits ($15/mo + $20 Dec bonus on Platinum; $10/mo on Gold) and stack with Uber Eats promo codes in the US.",
   "bank_details": {
     "bank_id": "amex",
@@ -43,7 +43,7 @@
   "source_url": "https://www.uber.com/us/en/u/amex/",
   "affiliate_url": "https://www.uber.com/us/en/u/amex/",
   "last_verified_at": "2026-12-12T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

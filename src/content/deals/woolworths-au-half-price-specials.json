@@ -32,7 +32,7 @@
   "source_url": "https://www.woolworths.com.au/",
   "affiliate_url": "https://www.woolworths.com.au/",
   "last_verified_at": "2026-12-03T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -46,6 +46,6 @@
     "supermarket",
     "half-price"
   ],
-  "seo_title": "Woolworths Half Price Specials This Week (Dec 2026) — 50% Off AU",
+  "seo_title": "Woolworths Half Price Specials This Week (Dec 2026) \u2014 50% Off AU",
   "seo_description": "Browse Woolworths Australia weekly half-price (50% off) specials & December catalogue deals across Sydney, Melbourne & Brisbane on BeeDND."
 }

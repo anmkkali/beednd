@@ -25,14 +25,14 @@
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
     "Link a valid student ID / TOTUM card with your Boots Advantage Card.",
-    "Earn 3 points per £1 spent across Boots UK."
+    "Earn 3 points per \u00a31 spent across Boots UK."
   ],
   "start_date": "2026-11-30T18:05:00Z",
   "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.boots.com",
   "affiliate_url": "https://www.boots.com",
   "last_verified_at": "2026-11-30T18:05:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

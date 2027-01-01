@@ -2,18 +2,24 @@
   "id": "daraz-tabbani-bt003-tws-earbuds",
   "slug": "daraz-tabbani-bt003-tws-earbuds",
   "title": "Tabbani's BT-003 TWS Wireless Earbuds (1-Year Warranty): 39% Off (Rs. 2,761)",
-  "short_description": "Save 39% on Tabbani's BT-003 TWS Wireless Earbuds with 1-year warranty — Rs. 2,761 (original Rs. 4,499) on Daraz Pakistan.",
+  "short_description": "Save 39% on Tabbani's BT-003 TWS Wireless Earbuds with 1-year warranty \u2014 Rs. 2,761 (original Rs. 4,499) on Daraz Pakistan.",
   "brand_id": "daraz",
   "country": "PK",
-  "cities": ["Karachi", "Lahore", "Islamabad"],
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "tech-electronics",
   "deal_type": "store-sale",
-  "channels": ["online"],
+  "channels": [
+    "online"
+  ],
   "discount_type": "percentage",
-  "discount_value": "39% OFF · RS. 2,761",
-  "badge_text": "39% Off · Rs. 2,761",
+  "discount_value": "39% OFF \u00b7 RS. 2,761",
+  "badge_text": "39% Off \u00b7 Rs. 2,761",
   "numeric_discount_percent": 39,
   "seo_title": "TWS Wireless Earbuds Discount Pakistan: BT-003 at 39% Off (Rs. 2,761) | BeeDND",
   "seo_description": "Buy Tabbani's BT-003 TWS Wireless Earbuds with 1-year warranty at 39% off (Rs. 2,761 vs Rs. 4,499) on Daraz Pakistan via BeeDND.",
@@ -26,7 +32,7 @@
   "source_url": "https://www.daraz.pk/",
   "affiliate_url": "https://s.daraz.pk/s.2Ox7Q?cc&sub_id1=beednd",
   "last_verified_at": "2026-12-16T01:30:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
@@ -35,5 +41,10 @@
     "src": "https://www.google.com/s2/favicons?domain=daraz.pk&sz=128",
     "alt": "Tabbani BT-003 TWS Wireless Earbuds 39% Off"
   },
-  "tags": ["earbuds", "tws", "wireless", "tech"]
+  "tags": [
+    "earbuds",
+    "tws",
+    "wireless",
+    "tech"
+  ]
 }

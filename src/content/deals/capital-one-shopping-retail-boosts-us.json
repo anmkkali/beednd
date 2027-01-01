@@ -21,7 +21,7 @@
   "discount_value": "UP TO 10% BACK",
   "badge_text": "Capital One Boosts",
   "numeric_discount_percent": 10,
-  "seo_title": "Capital One Shopping Offers & Retail Boosts (Dec 2026) — US Stack",
+  "seo_title": "Capital One Shopping Offers & Retail Boosts (Dec 2026) \u2014 US Stack",
   "seo_description": "How to use Capital One Shopping rewards and Capital One cardholder portal boosts on Target and US retail holiday sales.",
   "bank_details": {
     "bank_id": "capitalone",
@@ -44,7 +44,7 @@
   "source_url": "https://capitaloneshopping.com/",
   "affiliate_url": "https://www.target.com/c/top-deals/-/N-4xw74",
   "last_verified_at": "2026-12-12T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

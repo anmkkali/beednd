@@ -22,7 +22,7 @@
   "discount_value": "UP TO $40 OFF",
   "badge_text": "Rewards + GOVX",
   "terms_and_conditions": [
-    "Beuta Bucks members earn 5 points per $1 spent and redeem 500–4,000 points for $5–$40 off.",
+    "Beuta Bucks members earn 5 points per $1 spent and redeem 500\u20134,000 points for $5\u2013$40 off.",
     "Verified military, veterans, and first responders can apply GOVX discount directly at checkout on beuta.com.",
     "Verified Dec 7, 2026."
   ],
@@ -31,7 +31,7 @@
   "source_url": "https://www.beuta.com/",
   "affiliate_url": "https://www.beuta.com/",
   "last_verified_at": "2026-12-07T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": false,

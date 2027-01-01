@@ -2,7 +2,7 @@
   "id": "lg-uk-dec-2026-offer",
   "slug": "lg-uk-dec-2026-offer",
   "title": "LG UK: Up to 22% OFF",
-  "short_description": "Multi-buy on LG.com/uk: 15% off 2 selected products, 20% off 3 selected products, plus an extra 2% LG member discount, up to 22% off RRP in total; discount applied automatically at checkout; UK mainland residents aged 18 and over; accessories and products £100 or under excluded",
+  "short_description": "Multi-buy on LG.com/uk: 15% off 2 selected products, 20% off 3 selected products, plus an extra 2% LG member discount, up to 22% off RRP in total; discount applied automatically at checkout; UK mainland residents aged 18 and over; accessories and products \u00a3100 or under excluded",
   "brand_id": "lg-uk",
   "country": "GB",
   "cities": [
@@ -28,7 +28,7 @@
   "source_url": "https://www.lg.com/uk/tncs/multi-buy-terms/?clickref=&utm_source=partnerize&utm_medium=affiliate&utm_content=lianneimbull",
   "affiliate_url": "https://www.lg.com/uk/tncs/multi-buy-terms/?clickref=&utm_source=partnerize&utm_medium=affiliate&utm_content=lianneimbull",
   "last_verified_at": "2026-12-04T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,

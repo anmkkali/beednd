@@ -1,8 +1,8 @@
 {
   "id": "yapikredi-world-worldpuan",
   "slug": "yapikredi-world-worldpuan",
-  "title": "Yapı Kredi World Mobil: High-Value Worldpuan & Retail Discounts",
-  "short_description": "Earn boosted Worldpuan and installment perks across Turkey’s largest merchant network via Yapı Kredi World Mobil.",
+  "title": "Yap\u0131 Kredi World Mobil: High-Value Worldpuan & Retail Discounts",
+  "short_description": "Earn boosted Worldpuan and installment perks across Turkey\u2019s largest merchant network via Yap\u0131 Kredi World Mobil.",
   "brand_id": "trendyol",
   "country": "TR",
   "cities": [
@@ -24,7 +24,7 @@
   "numeric_discount_percent": 15,
   "bank_details": {
     "bank_id": "yapi-kredi",
-    "bank_name": "Yapı Kredi (World)",
+    "bank_name": "Yap\u0131 Kredi (World)",
     "eligible_cards": [
       "Worldcard",
       "World Gold",
@@ -42,14 +42,14 @@
   "source_url": "https://www.worldcard.com.tr/kampanyalar",
   "affiliate_url": "https://www.trendyol.com/",
   "last_verified_at": "2026-11-30T17:35:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=www.worldcard.com.tr&sz=128",
-    "alt": "Yapı Kredi World Mobil: High-Value Worldpuan & Retail Discounts"
+    "alt": "Yap\u0131 Kredi World Mobil: High-Value Worldpuan & Retail Discounts"
   },
   "tags": [
     "men",

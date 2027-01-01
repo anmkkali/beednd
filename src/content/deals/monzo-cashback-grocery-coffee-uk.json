@@ -2,7 +2,7 @@
   "id": "monzo-cashback-grocery-coffee-uk",
   "slug": "monzo-cashback-grocery-coffee-uk",
   "title": "Monzo Cashback UK: Grocery, Supermarket & Coffee Boosts (Stack with Clubcard)",
-  "short_description": "Activate personalised Monzo Cashback offers in the Monzo app to earn 2%–10% back at UK supermarkets, coffee chains, and retail stores.",
+  "short_description": "Activate personalised Monzo Cashback offers in the Monzo app to earn 2%\u201310% back at UK supermarkets, coffee chains, and retail stores.",
   "brand_id": "tesco-uk",
   "country": "GB",
   "cities": [
@@ -22,7 +22,7 @@
   "discount_value": "UP TO 10% BACK",
   "badge_text": "Monzo Cashback",
   "numeric_discount_percent": 10,
-  "seo_title": "Monzo Cashback Grocery & Coffee Boosts UK (Dec 2026) — How to Stack",
+  "seo_title": "Monzo Cashback Grocery & Coffee Boosts UK (Dec 2026) \u2014 How to Stack",
   "seo_description": "Earn up to 10% UK cashback with Monzo Cashback supermarket and coffee boosts, and stack with Tesco Clubcard Prices in-store & online.",
   "bank_details": {
     "bank_id": "monzo",
@@ -45,7 +45,7 @@
   "source_url": "https://monzo.com/features/cashback/",
   "affiliate_url": "https://www.tesco.com/",
   "last_verified_at": "2026-12-12T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

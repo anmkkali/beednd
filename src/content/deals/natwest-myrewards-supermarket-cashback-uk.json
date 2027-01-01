@@ -23,7 +23,7 @@
   "badge_text": "NatWest MyRewards",
   "numeric_discount_percent": 10,
   "seo_title": "NatWest MyRewards Supermarket Cashback Retailers UK (Dec 2026)",
-  "seo_description": "Check NatWest MyRewards participating UK supermarkets, homeware stores, and credit card cashback rates — stackable with store loyalty prices.",
+  "seo_description": "Check NatWest MyRewards participating UK supermarkets, homeware stores, and credit card cashback rates \u2014 stackable with store loyalty prices.",
   "bank_details": {
     "bank_id": "natwest",
     "bank_name": "NatWest",
@@ -44,7 +44,7 @@
   "source_url": "https://www.natwest.com/current-accounts/reward-accounts/myrewards.html",
   "affiliate_url": "https://www.tesco.com/",
   "last_verified_at": "2026-12-12T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

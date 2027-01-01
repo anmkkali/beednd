@@ -2,7 +2,7 @@
   "id": "akbank-axess-chip-para",
   "slug": "akbank-axess-chip-para",
   "title": "Akbank Axess / Juzdan: Chip-Para Rewards on Shopping & Fuel",
-  "short_description": "Earn Çip-para rewards and fuel/retail campaign discounts across Turkey when you join active Axess offers in the Juzdan app.",
+  "short_description": "Earn \u00c7ip-para rewards and fuel/retail campaign discounts across Turkey when you join active Axess offers in the Juzdan app.",
   "brand_id": "trendyol",
   "country": "TR",
   "cities": [
@@ -20,7 +20,7 @@
   ],
   "discount_type": "percentage",
   "discount_value": "CHIP-PARA REWARDS",
-  "badge_text": "Çip-para",
+  "badge_text": "\u00c7ip-para",
   "numeric_discount_percent": 10,
   "bank_details": {
     "bank_id": "akbank",
@@ -34,15 +34,15 @@
     "cashback_percent": 10
   },
   "terms_and_conditions": [
-    "Click \"Katıl\" in Juzdan / Akbank Mobil before spending.",
-    "Çip-para works like cash at Akbank Axess member merchants."
+    "Click \"Kat\u0131l\" in Juzdan / Akbank Mobil before spending.",
+    "\u00c7ip-para works like cash at Akbank Axess member merchants."
   ],
   "start_date": "2026-11-30T17:35:00Z",
   "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.axess.com.tr/axess/kampanyalar",
   "affiliate_url": "https://www.trendyol.com/",
   "last_verified_at": "2026-11-30T17:35:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

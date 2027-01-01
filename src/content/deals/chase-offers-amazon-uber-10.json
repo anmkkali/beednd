@@ -2,7 +2,7 @@
   "id": "chase-offers-amazon-uber-10",
   "slug": "chase-offers-amazon-uber-10",
   "title": "Chase Offers & Prime Visa: 5% Back at Amazon + Targeted Cashback",
-  "short_description": "Earn 5% back at Amazon.com & Whole Foods with Prime Visa, plus targeted 10%–15% statement credits via Chase Offers on dining and retail.",
+  "short_description": "Earn 5% back at Amazon.com & Whole Foods with Prime Visa, plus targeted 10%\u201315% statement credits via Chase Offers on dining and retail.",
   "brand_id": "amazon",
   "country": "US",
   "cities": [
@@ -21,7 +21,7 @@
   ],
   "discount_type": "percentage",
   "discount_value": "5% AMAZON + CHASE OFFERS",
-  "badge_text": "5%–15% Back",
+  "badge_text": "5%\u201315% Back",
   "numeric_discount_percent": 10,
   "bank_details": {
     "bank_id": "chase",
@@ -36,14 +36,14 @@
   },
   "terms_and_conditions": [
     "Activate targeted Chase Offers inside the Chase Mobile app before checkout.",
-    "Statement credit posts 7–14 business days after purchase."
+    "Statement credit posts 7\u201314 business days after purchase."
   ],
   "start_date": "2026-11-30T17:35:00Z",
   "end_date": "2026-12-31T23:59:00Z",
   "source_url": "https://www.chase.com/personal/credit-cards",
   "affiliate_url": "https://www.amazon.com",
   "last_verified_at": "2026-11-30T17:35:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

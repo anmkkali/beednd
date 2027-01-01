@@ -2,18 +2,24 @@
   "id": "daraz-5in1-vegetable-cutter-slicer",
   "slug": "daraz-5in1-vegetable-cutter-slicer",
   "title": "5-in-1 Universal Vegetable Cutter & Onion Slicer: 70% Off (Rs. 299)",
-  "short_description": "Save 70% on a 5-in-1 kitchen vegetable cutter and universal slicer with 5 blade settings — Rs. 299 (original Rs. 1,000) on Daraz Pakistan.",
+  "short_description": "Save 70% on a 5-in-1 kitchen vegetable cutter and universal slicer with 5 blade settings \u2014 Rs. 299 (original Rs. 1,000) on Daraz Pakistan.",
   "brand_id": "daraz",
   "country": "PK",
-  "cities": ["Karachi", "Lahore", "Islamabad"],
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "groceries-essentials",
   "deal_type": "store-sale",
-  "channels": ["online"],
+  "channels": [
+    "online"
+  ],
   "discount_type": "percentage",
-  "discount_value": "70% OFF · RS. 299",
-  "badge_text": "70% Off · Rs. 299",
+  "discount_value": "70% OFF \u00b7 RS. 299",
+  "badge_text": "70% Off \u00b7 Rs. 299",
   "numeric_discount_percent": 70,
   "seo_title": "5-in-1 Vegetable Cutter & Kitchen Slicer 70% Off (Rs. 299) | BeeDND",
   "seo_description": "Get 70% off the 5-in-1 universal vegetable cutter & onion slicer (Rs. 299 vs Rs. 1,000) in Pakistan via Daraz on BeeDND.",
@@ -26,7 +32,7 @@
   "source_url": "https://www.daraz.pk/",
   "affiliate_url": "https://s.daraz.pk/s.2OxSh?cc&sub_id1=beednd",
   "last_verified_at": "2026-12-16T01:30:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": false,
   "is_coming_soon": false,
   "limited_time": true,
@@ -35,5 +41,9 @@
     "src": "https://www.google.com/s2/favicons?domain=daraz.pk&sz=128",
     "alt": "5-in-1 Vegetable Cutter Slicer 70% Off"
   },
-  "tags": ["kitchen", "home-essentials", "daraz"]
+  "tags": [
+    "kitchen",
+    "home-essentials",
+    "daraz"
+  ]
 }

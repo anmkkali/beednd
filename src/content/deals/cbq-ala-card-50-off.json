@@ -1,7 +1,7 @@
 {
   "id": "cbq-ala-card-50-off",
   "slug": "cbq-ala-card-50-off",
-  "title": "Commercial Bank À La Card: Up to 50% Off 100+ Doha Restaurants",
+  "title": "Commercial Bank \u00c0 La Card: Up to 50% Off 100+ Doha Restaurants",
   "short_description": "Enjoy up to 50% off dining at over 100 top restaurants in Doha (including Orient Pearl, Smat, Beefbar, Jamavar) with CBQ premium cards.",
   "brand_id": "talabat",
   "country": "QA",
@@ -32,7 +32,7 @@
     "cashback_percent": 50
   },
   "terms_and_conditions": [
-    "Valid under Commercial Bank À La Card dining program in Doha.",
+    "Valid under Commercial Bank \u00c0 La Card dining program in Doha.",
     "Advance reservation may be required at fine-dining venues."
   ],
   "start_date": "2026-11-30T17:35:00Z",
@@ -40,14 +40,14 @@
   "source_url": "https://www.cbq.qa/EN/Personal/Cards/Pages/default.aspx",
   "affiliate_url": "https://www.talabat.com/uae",
   "last_verified_at": "2026-11-30T17:35:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=www.cbq.qa&sz=128",
-    "alt": "Commercial Bank À La Card: Up to 50% Off 100+ Doha Restaurants"
+    "alt": "Commercial Bank \u00c0 La Card: Up to 50% Off 100+ Doha Restaurants"
   },
   "tags": [
     "cbq",

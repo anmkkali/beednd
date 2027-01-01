@@ -2,7 +2,7 @@
   "id": "best-buy-us-apple-gift-ready-deals-dec-2026",
   "slug": "best-buy-us-apple-gift-ready-deals-dec-2026",
   "title": "Best Buy US Holiday Deals (Dec 2026): Up to 50% Off Gift-Ready Tech & Apple Event",
-  "short_description": "Shop Best Buy US December 2026 countdown deals: Apple Sales Event (Dec 7–10), Gift-Ready Deals up to 50% off (Dec 11–17), and Last-Minute Savings (Dec 18–24).",
+  "short_description": "Shop Best Buy US December 2026 countdown deals: Apple Sales Event (Dec 7\u201310), Gift-Ready Deals up to 50% off (Dec 11\u201317), and Last-Minute Savings (Dec 18\u201324).",
   "brand_id": "best-buy",
   "country": "US",
   "cities": [],
@@ -19,7 +19,7 @@
   "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
-    "Weekly Best Buy US holiday schedule: Apple Sales Event (Dec 7–10), Gift-Ready Deals up to 50% off (Dec 11–17), Last-Minute Savings (Dec 18–24).",
+    "Weekly Best Buy US holiday schedule: Apple Sales Event (Dec 7\u201310), Gift-Ready Deals up to 50% off (Dec 11\u201317), Last-Minute Savings (Dec 18\u201324).",
     "Same-day store pickup and My Best Buy member perks available on qualifying items.",
     "Verified Dec 2026 via Best Buy US."
   ],
@@ -28,7 +28,7 @@
   "source_url": "https://www.bestbuy.com/",
   "affiliate_url": "https://www.bestbuy.com/",
   "last_verified_at": "2026-12-09T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,

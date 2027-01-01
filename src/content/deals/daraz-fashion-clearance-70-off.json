@@ -5,17 +5,24 @@
   "short_description": "Save up to 70% on men's and women's trousers, hoodies, kurtas, and seasonal fashion clearance deals across verified Daraz Mall stores in Pakistan.",
   "brand_id": "daraz",
   "country": "PK",
-  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Rawalpindi"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "clothing-fashion",
   "deal_type": "store-sale",
-  "channels": ["online"],
+  "channels": [
+    "online"
+  ],
   "discount_type": "percentage",
   "discount_value": "UP TO 70% OFF",
   "badge_text": "Up to 70% Off",
   "numeric_discount_percent": 70,
-  "seo_title": "Daraz Fashion Clearance Pakistan (Dec 2026) — Up to 70% Off Apparel",
+  "seo_title": "Daraz Fashion Clearance Pakistan (Dec 2026) \u2014 Up to 70% Off Apparel",
   "seo_description": "Shop Daraz Pakistan Fashion Clearance with up to 70% off men's trousers, winter jackets, kurtas, and women's pret. Verified Dec 2026 offer on BeeDND.",
   "terms_and_conditions": [
     "Valid on participating Daraz Fashion Clearance items in Pakistan.",
@@ -26,7 +33,7 @@
   "source_url": "https://www.daraz.pk/",
   "affiliate_url": "https://s.daraz.pk/s.2Oxhj?cc&sub_id1=beednd",
   "last_verified_at": "2026-12-16T01:30:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -35,5 +42,13 @@
     "src": "https://www.google.com/s2/favicons?domain=daraz.pk&sz=128",
     "alt": "Daraz Pakistan Fashion Clearance Up to 70% Off"
   },
-  "tags": ["men", "women", "trousers", "winter", "kurta", "pret", "fashion"]
+  "tags": [
+    "men",
+    "women",
+    "trousers",
+    "winter",
+    "kurta",
+    "pret",
+    "fashion"
+  ]
 }

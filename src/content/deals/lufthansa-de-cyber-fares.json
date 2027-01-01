@@ -30,7 +30,7 @@
   "source_url": "https://www.lufthansa.com/",
   "affiliate_url": "https://www.lufthansa.com/",
   "last_verified_at": "2026-12-03T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -42,6 +42,6 @@
   "tags": [
     "flights"
   ],
-  "seo_title": "Lufthansa Cyber Monday, Boxing Day & Winter Deals (2026) — 20% Off",
-  "seo_description": "Verified Lufthansa Cyber Monday, Boxing Day & December 2026 flight deals — save up to 20% on European and long-haul fares from Berlin, Munich & Frankfurt."
+  "seo_title": "Lufthansa Cyber Monday, Boxing Day & Winter Deals (2026) \u2014 20% Off",
+  "seo_description": "Verified Lufthansa Cyber Monday, Boxing Day & December 2026 flight deals \u2014 save up to 20% on European and long-haul fares from Berlin, Munich & Frankfurt."
 }

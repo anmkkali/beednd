@@ -1,7 +1,7 @@
 {
   "id": "organic-traveller-live-offer",
   "slug": "organic-traveller-live-offer",
-  "title": "Organic Traveller: Flat 25% Off Sale",
+  "title": "Organic Traveller: Flat 10% Off Sale",
   "short_description": "Save flat 20% off on beauty & skincare at Organic Traveller (Flat 10% Off) online in Pakistan through 2026-12-14.",
   "brand_id": "organic-traveller",
   "country": "PK",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 25% OFF",
-  "badge_text": "Flat 25% Off",
-  "numeric_discount_percent": 25,
+  "discount_value": "FLAT 10% OFF",
+  "badge_text": "Flat 10% Off",
+  "numeric_discount_percent": 10,
   "terms_and_conditions": [
     "Applies to eligible beauty & skincare on Organic Traveller's official storefront (online) through 2026-12-14.",
     "Markdown applies directly on qualifying items at Organic Traveller with no separate code required."
   ],
   "start_date": "2026-11-27T19:48:38Z",
-  "end_date": "2027-01-03T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://organictraveller.store/",
   "affiliate_url": "https://organictraveller.store/",
-  "last_verified_at": "2026-12-31T19:09:54Z",
+  "last_verified_at": "2027-01-01T01:43:24Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,

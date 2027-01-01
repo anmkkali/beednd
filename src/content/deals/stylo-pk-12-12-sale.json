@@ -5,17 +5,24 @@
   "short_description": "Shop Stylo Pakistan's 12.12 Online Sale with Flat 21% & Flat 51% off winter footwear, handbags, pret, kids' shoes & fragrances, plus Rs. 999 budget deals and Flat Rs. 99 delivery.",
   "brand_id": "stylo",
   "country": "PK",
-  "cities": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  "cities": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Rawalpindi"
+  ],
   "areas": [],
   "branch_info": [],
   "category": "footwear",
   "deal_type": "store-sale",
-  "channels": ["online"],
+  "channels": [
+    "online"
+  ],
   "discount_type": "percentage",
   "discount_value": "FLAT 21% & 51% OFF",
-  "badge_text": "12.12 Sale · Up to 51% Off",
+  "badge_text": "12.12 Sale \u00b7 Up to 51% Off",
   "numeric_discount_percent": 51,
-  "seo_title": "Stylo 12.12 Sale Pakistan (Dec 2026) — Flat 21% & 51% Off | BeeDND",
+  "seo_title": "Stylo 12.12 Sale Pakistan (Dec 2026) \u2014 Flat 21% & 51% Off | BeeDND",
   "seo_description": "Save Flat 21% and Flat 51% off at Stylo Pakistan 12.12 Online Sale across winter shoes, boots, handbags, pret & kids' footwear, plus Flat Rs. 99 delivery.",
   "terms_and_conditions": [
     "Flat 21% and Flat 51% off apply on selected 12.12 Online Sale articles on stylo.pk.",
@@ -26,7 +33,7 @@
   "source_url": "https://stylo.pk/collections/sale",
   "affiliate_url": "https://stylo.pk/collections/sale",
   "last_verified_at": "2026-12-17T05:45:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -35,5 +42,15 @@
     "src": "https://www.google.com/s2/favicons?domain=stylo.pk&sz=128",
     "alt": "Stylo 12.12 Sale Flat 21% and 51% Off"
   },
-  "tags": ["stylo", "12-12", "womens-footwear", "mens-footwear", "boots", "heels", "flats", "bags", "kids-baby"]
+  "tags": [
+    "stylo",
+    "12-12",
+    "womens-footwear",
+    "mens-footwear",
+    "boots",
+    "heels",
+    "flats",
+    "bags",
+    "kids-baby"
+  ]
 }

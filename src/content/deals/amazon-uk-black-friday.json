@@ -30,7 +30,7 @@
   "source_url": "https://www.amazon.co.uk/deals",
   "affiliate_url": "https://www.amazon.co.uk/deals",
   "last_verified_at": "2026-12-01T01:35:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": true,
@@ -47,6 +47,6 @@
     "appliances",
     "audio"
   ],
-  "seo_title": "Amazon UK December Holiday Deals (Dec 2026) — Up to 60% Off Today",
+  "seo_title": "Amazon UK December Holiday Deals (Dec 2026) \u2014 Up to 60% Off Today",
   "seo_description": "Save up to 60% on Amazon UK December deals, Echo & Fire TV devices, toys & daily Lightning Deals with Prime next-day delivery."
 }

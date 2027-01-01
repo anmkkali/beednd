@@ -2,7 +2,7 @@
   "id": "economybookings-global-car-rental-deals-2026",
   "slug": "economybookings-global-car-rental-deals-2026",
   "title": "EconomyBookings: Up to 35% Off Seasonal Car Rentals + 5% Newsletter Promo (2026)",
-  "short_description": "Compare 800+ car rental suppliers worldwide on EconomyBookings with 10%–35% seasonal destination discounts plus 5% off via email signup.",
+  "short_description": "Compare 800+ car rental suppliers worldwide on EconomyBookings with 10%\u201335% seasonal destination discounts plus 5% off via email signup.",
   "brand_id": "economybookings",
   "country": "GLOBAL",
   "cities": [],
@@ -18,7 +18,7 @@
   "badge_text": "Up to 35% Off",
   "numeric_discount_percent": 35,
   "terms_and_conditions": [
-    "Seasonal and destination markdowns (10%–35% off) apply automatically on eligible pickup locations.",
+    "Seasonal and destination markdowns (10%\u201335% off) apply automatically on eligible pickup locations.",
     "5% newsletter promo code applies to eligible bookings via EconomyBookings email signup.",
     "Verified Dec 2026 via EconomyBookings official partner program."
   ],
@@ -27,7 +27,7 @@
   "source_url": "https://www.economybookings.com/",
   "affiliate_url": "https://economybookings.tpx.lt/lJelgV9M",
   "last_verified_at": "2026-12-13T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
@@ -42,6 +42,6 @@
     "travel",
     "global-deals"
   ],
-  "seo_title": "EconomyBookings Promo Code & Car Rental Deals (Dec 2026) — Up to 35% Off",
+  "seo_title": "EconomyBookings Promo Code & Car Rental Deals (Dec 2026) \u2014 Up to 35% Off",
   "seo_description": "Save up to 35% on global airport and city car rentals with EconomyBookings seasonal deals and 5% off email promo code in December 2026."
 }

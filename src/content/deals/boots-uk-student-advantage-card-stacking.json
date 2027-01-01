@@ -2,7 +2,7 @@
   "id": "boots-uk-student-advantage-card-stacking",
   "slug": "boots-uk-student-advantage-card-stacking",
   "title": "Boots UK Student Discount (10% Off) + Advantage Card Price & Points Stack",
-  "short_description": "Combine the Boots UK 10% Student Discount with Boots Advantage Card Price Advantage markdowns and 3 points per £1 spent online and in-store.",
+  "short_description": "Combine the Boots UK 10% Student Discount with Boots Advantage Card Price Advantage markdowns and 3 points per \u00a31 spent online and in-store.",
   "brand_id": "boots-uk",
   "country": "GB",
   "cities": [
@@ -22,11 +22,11 @@
   "discount_value": "10% + POINTS STACK",
   "badge_text": "Student + Advantage",
   "numeric_discount_percent": 10,
-  "seo_title": "Boots Student & Advantage Card Stacking UK (Dec 2026) — 10% Off + Points",
+  "seo_title": "Boots Student & Advantage Card Stacking UK (Dec 2026) \u2014 10% Off + Points",
   "seo_description": "How to stack Boots UK 10% Student Discount with Advantage Card Price Advantage markdowns and beauty promo codes online & in-store.",
   "terms_and_conditions": [
     "Link your Boots Advantage Card with a valid student ID (or UNiDAYS/Student Beans online) to unlock 10% off eligible lines.",
-    "Stacks with Price Advantage cardholder markdowns and earns 3 Advantage Card points per £1 spent.",
+    "Stacks with Price Advantage cardholder markdowns and earns 3 Advantage Card points per \u00a31 spent.",
     "Exclusions apply on prescriptions, infant milk, and select luxury beauty/gift sets."
   ],
   "start_date": "2026-12-01T00:00:00Z",
@@ -34,7 +34,7 @@
   "source_url": "https://www.boots.com/student-discount",
   "affiliate_url": "https://www.boots.com/student-discount",
   "last_verified_at": "2026-12-12T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,

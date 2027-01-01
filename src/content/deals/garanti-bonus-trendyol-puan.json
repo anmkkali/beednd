@@ -1,8 +1,8 @@
 {
   "id": "garanti-bonus-trendyol-puan",
   "slug": "garanti-bonus-trendyol-puan",
-  "title": "Garanti BBVA BonusFlaş: Extra BonusPuan on Trendyol & Fashion",
-  "short_description": "Join BonusFlaş campaigns to earn extra BonusPuan and interest-free installments on Trendyol, supermarkets, and Turkish fashion brands.",
+  "title": "Garanti BBVA BonusFla\u015f: Extra BonusPuan on Trendyol & Fashion",
+  "short_description": "Join BonusFla\u015f campaigns to earn extra BonusPuan and interest-free installments on Trendyol, supermarkets, and Turkish fashion brands.",
   "brand_id": "trendyol",
   "country": "TR",
   "cities": [
@@ -35,7 +35,7 @@
     "cashback_percent": 15
   },
   "terms_and_conditions": [
-    "Join the campaign in BonusFlaş (\"Katıl\") before purchasing.",
+    "Join the campaign in BonusFla\u015f (\"Kat\u0131l\") before purchasing.",
     "Valid on eligible Trendyol and partner POS transactions."
   ],
   "start_date": "2026-11-30T17:35:00Z",
@@ -43,14 +43,14 @@
   "source_url": "https://www.bonus.com.tr/kampanyalar",
   "affiliate_url": "https://www.bonus.com.tr/kampanyalar",
   "last_verified_at": "2026-11-30T17:35:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
   "offer_kind": "discount",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=www.bonus.com.tr&sz=128",
-    "alt": "Garanti BBVA BonusFlaş: Extra BonusPuan on Trendyol & Fashion"
+    "alt": "Garanti BBVA BonusFla\u015f: Extra BonusPuan on Trendyol & Fashion"
   },
   "tags": [
     "men",

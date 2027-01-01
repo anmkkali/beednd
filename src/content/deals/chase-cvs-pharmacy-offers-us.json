@@ -22,7 +22,7 @@
   "discount_value": "UP TO 10% BACK",
   "badge_text": "Chase + CVS Stack",
   "numeric_discount_percent": 10,
-  "seo_title": "Chase CVS Pharmacy Offers (Dec 2026) — 3% Cashback + ExtraCare Stack",
+  "seo_title": "Chase CVS Pharmacy Offers (Dec 2026) \u2014 3% Cashback + ExtraCare Stack",
   "seo_description": "How to stack Chase CVS Pharmacy Offers with Freedom 3% drugstore rewards and CVS ExtraCare digital coupons on US pharmacy & wellness orders.",
   "bank_details": {
     "bank_id": "chase",
@@ -45,7 +45,7 @@
   "source_url": "https://www.cvs.com/extracare/home",
   "affiliate_url": "https://www.cvs.com/extracare/home",
   "last_verified_at": "2026-12-12T00:00:00Z",
-  "status": "active",
+  "status": "expired",
   "is_trending": true,
   "is_coming_soon": false,
   "limited_time": false,
