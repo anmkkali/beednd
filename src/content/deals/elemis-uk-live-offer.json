@@ -1,7 +1,7 @@
 {
   "id": "elemis-uk-live-offer",
   "slug": "elemis-uk-live-offer",
-  "title": "ELEMIS UK New Year Sale 2027: Up To 30% Off Beauty & Skincare",
+  "title": "ELEMIS UK New Year Sale 2027: Up to 40% Off on Winter Wear",
   "short_description": "Shop ELEMIS UK New Year 2027 & January clearance deals in UK on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "elemis-uk",
   "country": "GB",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "UP TO 30% OFF",
-  "badge_text": "Up To 30% Off",
-  "numeric_discount_percent": 30,
+  "discount_value": "UP TO 40% OFF",
+  "badge_text": "Up to 40% Off",
+  "numeric_discount_percent": 40,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected beauty & skincare items on ELEMIS UK official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://elemis.com/uk/offers",
   "affiliate_url": "https://elemis.com/uk/offers",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T19:09:55Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -38,6 +38,6 @@
   "tags": [
     "all-items"
   ],
-  "seo_title": "ELEMIS UK New Year Sale 2027 — Up To 30% Off (UK)",
+  "seo_title": "ELEMIS UK New Year Sale 2027 \u2014 Up To 30% Off (UK)",
   "seo_description": "Verified ELEMIS UK New Year 2027 & January deals in UK. Save on beauty & skincare via BeeDND."
 }

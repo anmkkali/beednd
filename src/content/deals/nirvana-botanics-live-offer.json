@@ -1,7 +1,7 @@
 {
   "id": "nirvana-botanics-live-offer",
   "slug": "nirvana-botanics-live-offer",
-  "title": "Nirvana Botanics New Year Sale 2027: Flat 10% Off Beauty & Skincare",
+  "title": "Nirvana Botanics New Year Sale 2027: Flat 20% Off Sale",
   "short_description": "Shop Nirvana Botanics New Year 2027 & January clearance deals in Pakistan on beauty & skincare. Official store pricing updated Jan 1, 2027.",
   "brand_id": "nirvana-botanics",
   "country": "PK",
@@ -14,18 +14,18 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 10% OFF",
-  "badge_text": "Flat 10% Off",
-  "numeric_discount_percent": 10,
+  "discount_value": "FLAT 20% OFF",
+  "badge_text": "Flat 20% Off",
+  "numeric_discount_percent": 20,
   "terms_and_conditions": [
     "Refreshed for New Year 2027 (verified Jan 1, 2027).",
     "Valid on selected beauty & skincare items on Nirvana Botanics official store; regional availability and stock limits apply."
   ],
   "start_date": "2027-01-01T00:00:00Z",
-  "end_date": "2027-01-31T23:59:00Z",
+  "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.nirvanabotanics.com/",
   "affiliate_url": "https://www.nirvanabotanics.com/",
-  "last_verified_at": "2027-01-01T09:30:00Z",
+  "last_verified_at": "2027-01-01T19:09:55Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
@@ -38,6 +38,6 @@
   "tags": [
     "all-items"
   ],
-  "seo_title": "Nirvana Botanics New Year Sale 2027 — Flat 10% Off (Pakistan)",
+  "seo_title": "Nirvana Botanics New Year Sale 2027 \u2014 Flat 10% Off (Pakistan)",
   "seo_description": "Verified Nirvana Botanics New Year 2027 & January deals in Pakistan. Save on beauty & skincare via BeeDND."
 }

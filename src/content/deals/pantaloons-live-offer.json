@@ -1,7 +1,7 @@
 {
   "id": "pantaloons-live-offer",
   "slug": "pantaloons-live-offer",
-  "title": "Pantaloons: Flat 50% Off on Kurta & Waistcoats",
+  "title": "Pantaloons: Up to 50% Off on Kurta & Waistcoats",
   "short_description": "Save up to 60% off on fashion & apparel at Pantaloons (Black Friday) online in India through 2026-12-14.",
   "brand_id": "pantaloons",
   "country": "IN",
@@ -14,8 +14,8 @@
     "online"
   ],
   "discount_type": "percentage",
-  "discount_value": "FLAT 50% OFF",
-  "badge_text": "Flat 50% Off",
+  "discount_value": "UP TO 50% OFF",
+  "badge_text": "Up to 50% Off",
   "numeric_discount_percent": 50,
   "terms_and_conditions": [
     "Applies to eligible fashion & apparel on Pantaloons's official storefront (online) through 2026-12-14.",
@@ -25,7 +25,7 @@
   "end_date": "2027-01-04T23:59:00Z",
   "source_url": "https://www.pantaloons.com/",
   "affiliate_url": "https://www.pantaloons.com/",
-  "last_verified_at": "2027-01-01T01:43:24Z",
+  "last_verified_at": "2027-01-01T19:09:55Z",
   "status": "active",
   "is_trending": false,
   "is_coming_soon": false,
