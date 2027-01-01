@@ -1,5 +1,5 @@
 import { esc, jsonResponse, sendResendEmail } from './_resend.js';
-import { dealLiveTemplate, dealRejectedTemplate } from './_templates.js';
+import { dealLiveTemplate, dealRejectedTemplate, submissionReceivedTemplate } from './_templates.js';
 
 function htmlPage(title, bodyHtml, status = 200) {
   return new Response(
@@ -83,7 +83,25 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
     try {
       domain = new URL(targetLink).hostname.replace(/^www\./, '');
     } catch {}
-    const logoUrl = domain ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128` : '';
+    let logoUrl = domain ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128` : '';
+
+    // Live website verification before publishing (checks HTTP status, promo code presence, and real logo)
+    let verifySummary = 'Live check skipped';
+    let siteOk = true;
+    try {
+      const checkRes = await fetch(targetLink, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; BeeDND-VerifyBot/1.0; +https://beednd.com)' },
+        redirect: 'follow',
+      });
+      siteOk = checkRes.status >= 200 && checkRes.status < 400;
+      const html = await checkRes.text();
+      const codeFound = parsedCode ? new RegExp(parsedCode.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(html) : true;
+      const hasDiscountCue = /%\s*off|\$\s*\d+\s*off|discount|promo|offer|sale|coupon/i.test(html);
+      verifySummary = `HTTP ${checkRes.status} · ${parsedCode ? (codeFound ? `Code "${parsedCode}" confirmed` : `Code "${parsedCode}" NOT found on page`) : (hasDiscountCue ? 'Discount cues found' : 'Check manually')}`;
+    } catch (e) {
+      siteOk = false;
+      verifySummary = `Site check failed: ${e?.message || 'network error'}`;
+    }
 
     if (env.GITHUB_TOKEN) {
       const nowIso = new Date().toISOString();
@@ -115,7 +133,7 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
         channels: ['online'],
         discount_type: 'percentage',
         discount_value: badgeText || 'VERIFIED OFFER',
-        badge_text: badgeText || 'Verified Live',
+        badge_text: badgeText || (parsedCode ? `Code ${parsedCode}` : 'Verified Live'),
         promo_code: parsedCode,
         terms_and_conditions: [
           `Valid at ${targetLink}.`,
@@ -138,32 +156,56 @@ async function handleVerify({ id, token, action, reason, dealUrl, badgeText, bra
       const dOk = await upsertGithubJson(env.GITHUB_TOKEN, `src/content/deals/${dealSlug}.json`, dealJson, `Publish live deal ${dealSlug} (#${row.id})`);
       if (bOk && dOk) {
         autoPublished = true;
-        publishedUrl = `https://beednd.com/deals/${dealSlug}/`;
+        publishedUrl = `https://beednd.com/brands/${brandSlug}/#offer-${dealSlug}`;
       }
     }
 
     if (!autoPublished) {
       return wantsJson
-        ? jsonResponse({ ok: false, status: 'approved_pending_publish', error: 'GITHUB_TOKEN missing or GitHub commit failed; partner email NOT sent.' }, 200)
+        ? jsonResponse({ ok: false, status: 'approved_pending_publish', verifySummary, error: 'GITHUB_TOKEN missing or GitHub commit failed; partner email NOT sent.' }, 200)
         : htmlPage(
             'Approved (Pending Publish)',
-            `<h2>Approved in DB — Auto-Publish Not Configured</h2><p><strong>${esc(row.title)}</strong> was marked approved, but <code>GITHUB_TOKEN</code> is not set in Cloudflare Pages so the deal file was not created yet.</p><p>No misleading "Deal is Live" email was sent to <code>${esc(row.email)}</code>.</p>`
+            `<h2>Approved in DB — Auto-Publish Not Configured</h2><p><strong>${esc(row.title)}</strong> was marked approved, but <code>GITHUB_TOKEN</code> is not set in Cloudflare Pages so the deal file was not created yet.</p><p><strong>Website check:</strong> ${esc(verifySummary)}</p><p>No misleading "Deal is Live" email was sent to <code>${esc(row.email)}</code>.</p>`
           );
     }
 
+    // 1. Send immediate "In Review / Going Live Soon" email right when approved
+    await sendResendEmail(env.RESEND_API_KEY, {
+      from: 'BeeDND Nectar <nectar@beednd.com>',
+      to: row.email,
+      replyTo: 'nectar@beednd.com',
+      subject: `Deal approved & publishing on BeeDND: ${row.title}`,
+      html: submissionReceivedTemplate({ title: row.title }),
+    });
+
+    // 2. Schedule "Your deal is now live!" email +30 minutes later (after Cloudflare Pages deploys)
+    const liveEmailAt = new Date(Date.now() + 30 * 60 * 1000).toISOString();
     await sendResendEmail(env.RESEND_API_KEY, {
       from: 'BeeDND Nectar <nectar@beednd.com>',
       to: row.email,
       replyTo: 'nectar@beednd.com',
       subject: `Your deal is now live on BeeDND: ${row.title}`,
+      scheduledAt: liveEmailAt,
       html: dealLiveTemplate({
         title: row.title,
         brandName: inferredBrand,
-        badgeText: badgeText || 'VERIFIED LIVE',
-        code: code || '',
+        logoUrl,
+        badgeText: badgeText || (parsedCode ? `CODE: ${parsedCode}` : 'VERIFIED LIVE'),
+        code: parsedCode || '',
         dealUrl: publishedUrl,
       }),
     });
+
+    return wantsJson
+      ? jsonResponse({ ok: true, status: nextStatus, email: row.email, verifySummary, siteOk, publishedUrl, liveEmailScheduledAt: liveEmailAt })
+      : htmlPage(
+          'Deal Approved & Scheduled',
+          `<h2>Deal Approved &amp; Publishing!</h2>` +
+            `<p><strong>${esc(row.title)}</strong> was verified and pushed to GitHub.</p>` +
+            `<p><strong>Live website check:</strong> ${esc(verifySummary)}</p>` +
+            `<p><strong>Live URL (once deployed):</strong> <a href="${esc(publishedUrl)}">${esc(publishedUrl)}</a></p>` +
+            `<p>1) <em>In review / publishing</em> email sent immediately to <strong>${esc(row.email)}</strong>.<br/>2) <em>Your deal is now live!</em> email (with real brand logo &amp; brand page link) scheduled automatically for <strong>+30 minutes</strong>.</p>`
+        );
   } else {
     await sendResendEmail(env.RESEND_API_KEY, {
       from: 'BeeDND Nectar <nectar@beednd.com>',

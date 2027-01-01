@@ -13,7 +13,7 @@ export function jsonResponse(data, status = 200) {
   });
 }
 
-export async function sendResendEmail(apiKey, { from, to, subject, html, replyTo }) {
+export async function sendResendEmail(apiKey, { from, to, subject, html, replyTo, scheduledAt }) {
   if (!apiKey) {
     throw new Error('RESEND_API_KEY is not configured');
   }
@@ -29,6 +29,7 @@ export async function sendResendEmail(apiKey, { from, to, subject, html, replyTo
       subject,
       html,
       ...(replyTo ? { reply_to: replyTo } : {}),
+      ...(scheduledAt ? { scheduled_at: scheduledAt } : {}),
     }),
   });
   const data = await res.json();

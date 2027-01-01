@@ -241,7 +241,7 @@ export function relatedDealsDigestTemplate({ name, subscribedBrand, categoryLabe
         title: d.t,
         badgeText: d.bg,
         code: d.cd,
-        dealUrl: `https://beednd.com/deals/${d.s}/`,
+        dealUrl: d.bi ? `https://beednd.com/brands/${d.bi}/#offer-${d.s}` : `https://beednd.com/deals/${d.s}/`,
         expiresText: d.ex ? `Ends ${d.ex}` : '',
       })
     )
