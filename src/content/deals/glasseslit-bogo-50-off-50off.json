@@ -35,7 +35,7 @@
   "limited_time": false,
   "offer_kind": "promo",
   "image": {
-    "src": "https://www.google.com/s2/favicons?domain=glasseslit.com&sz=128",
+    "src": "/images/logos/glasseslit.png",
     "alt": "Glasseslit: Buy 1 Get 2nd 50% Off (Frames + Lenses) with Code 50OFF"
   },
   "tags": [
