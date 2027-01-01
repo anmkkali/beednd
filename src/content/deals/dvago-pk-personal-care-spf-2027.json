@@ -1,0 +1,50 @@
+{
+  "id": "dvago-pk-personal-care-spf-2027",
+  "slug": "dvago-pk-personal-care-spf-2027",
+  "title": "DVAGO Personal Care: Up to 15% Off Skincare, Sunblock & Supplements",
+  "short_description": "Shop authentic sunblock for oily skin, serums, multivitamins, and personal care essentials at DVAGO with up to 15% off and free delivery on Rs. 5,000+.",
+  "brand_id": "dvago-pk",
+  "country": "PK",
+  "cities": [],
+  "areas": [],
+  "branch_info": [],
+  "category": "personal-care",
+  "deal_type": "store-sale",
+  "channels": [
+    "online"
+  ],
+  "discount_type": "percentage",
+  "discount_value": "UP TO 15% OFF",
+  "numeric_discount_percent": 15,
+  "badge_text": "Up to 15% Off",
+  "terms_and_conditions": [
+    "Verified Jan 2027 on official pharmacy store.",
+    "Subject to stock and regional delivery availability."
+  ],
+  "start_date": "2027-01-01T00:00:00Z",
+  "end_date": null,
+  "source_url": "https://www.dvago.pk/",
+  "affiliate_url": "https://www.dvago.pk/",
+  "last_verified_at": "2027-01-01T21:12:00Z",
+  "status": "active",
+  "is_featured": false,
+  "is_sponsored": false,
+  "is_trending": true,
+  "is_coming_soon": false,
+  "limited_time": false,
+  "offer_kind": "discount",
+  "image": {
+    "src": "https://www.google.com/s2/favicons?domain=dvago.pk&sz=128",
+    "alt": "DVAGO Personal Care: Up to 15% Off Skincare, Sunblock & Supplements"
+  },
+  "tags": [
+    "dvago-pk",
+    "pk",
+    "personal-care",
+    "serums",
+    "supplements",
+    "vitamin-c",
+    "sunscreen",
+    "jan-2027"
+  ]
+}

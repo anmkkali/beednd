@@ -249,7 +249,8 @@ const filterHref = (categoryId: string, groupId: string, filter: { sub?: string;
     if (!sidebar) return;
     try {
       const market = root.dataset.activeMarket || 'ALL';
-      const cacheKey = `beednd_sb_counts_v1_${market}`;
+      const metaSig = (sidebar.dataset.dealsMeta || '').length;
+      const cacheKey = `beednd_sb_counts_v2_${market}_${metaSig}`;
       let map: Record<string, number> | null = null;
       let catMap: Record<string, number> | null = null;
       try {
