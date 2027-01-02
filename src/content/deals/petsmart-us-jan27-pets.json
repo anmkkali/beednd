@@ -2,7 +2,7 @@
   "id": "petsmart-us-jan27-pets",
   "slug": "petsmart-us-jan27-pets",
   "title": "PetSmart (USA): 40/20/10% first 3 Autoship max $20 each",
-  "short_description": "PetSmart in USA: 40/20/10% first 3 Autoship max $20 each. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "short_description": "PetSmart in USA: 40/20/10% first 3 Autoship max $20 each. Verified Jan 1, 2027 on BeeDND \u2014 check official page for live terms.",
   "brand_id": "petsmart",
   "country": "US",
   "cities": [],
@@ -15,7 +15,7 @@
   "numeric_discount_percent": 10,
   "terms_and_conditions": [
     "40/20/10% first 3 Autoship max $20 each (USA).",
-    "No promo code required — check official offer page.",
+    "No promo code required \u2014 check official offer page.",
     "Listed expiry: 1 Jan 2027 last day.",
     "Checked on Jan 1, 2027 via official source."
   ],
@@ -24,7 +24,7 @@
   "source_url": "https://www.petsmart.com/help/promotional-terms",
   "affiliate_url": "https://www.petsmart.com/help/promotional-terms",
   "last_verified_at": "2027-01-01T10:15:00Z",
-  "status": "active",
+  "status": "expired",
   "is_featured": false,
   "is_sponsored": false,
   "is_trending": false,
@@ -35,11 +35,11 @@
   ],
   "offer_kind": "discount",
   "badge_text": "10% OFF",
-  "seo_title": "PetSmart USA — 10% OFF (Jan 2027) | BeeDND",
-  "seo_description": "PetSmart in USA: 40/20/10% first 3 Autoship max $20 each. Verified Jan 1, 2027 on BeeDND — check official page for live terms.",
+  "seo_title": "PetSmart USA \u2014 10% OFF (Jan 2027) | BeeDND",
+  "seo_description": "PetSmart in USA: 40/20/10% first 3 Autoship max $20 each. Verified Jan 1, 2027 on BeeDND \u2014 check official page for live terms.",
   "image": {
     "src": "https://www.google.com/s2/favicons?domain=petsmart.com&sz=128",
-    "alt": "PetSmart USA — 10% OFF"
+    "alt": "PetSmart USA \u2014 10% OFF"
   },
   "tags": [
     "petsmart",
